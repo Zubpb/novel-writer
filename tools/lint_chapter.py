@@ -66,6 +66,34 @@ for n, line in enumerate(lines, 1):
         for w in re.findall(r"\b(actually|literally|seriously)\b", t, re.I):
             tics.setdefault(w.lower(), []).append(n)
 
+# Metronome: plain paragraph followed by an italic-only paragraph, again and again.
+paras = []
+for n, line in enumerate(lines, 1):
+    if line.strip() and not line.startswith("#") and line.strip() != "---":
+        paras.append((n, line.strip()))
+    elif line.strip() == "---":
+        paras.append((n, "---"))
+def italic_only(t):
+    return bool(re.fullmatch(r"(\*[^*]+\*\s*)+", t))
+run, start = 0, None
+for i in range(1, len(paras)):
+    prev, cur = paras[i - 1][1], paras[i][1]
+    if italic_only(cur) and prev != "---" and not italic_only(prev):
+        run += 1
+        start = start or paras[i - 1][0]
+    elif not italic_only(cur) and italic_only(prev):
+        continue
+    else:
+        if run >= 3:
+            hits.append((start, f"metronome: plain paragraph then one-line thought {run} times in a row; put his reaction in the narration"))
+        run, start = 0, None
+if run >= 3:
+    hits.append((start, f"metronome: plain paragraph then one-line thought {run} times in a row; put his reaction in the narration"))
+total = sum(1 for _, t in paras if t != "---")
+ital = sum(1 for _, t in paras if italic_only(t))
+if total and ital / total > 0.3:
+    hits.append((0, f"{ital} of {total} paragraphs are a lone italic thought; his head should mostly be in the narration"))
+
 for k, ns in openers.items():
     if len(ns) > 2:
         hits.append((0, f"{len(ns)} thoughts open with '{k}' (lines {ns}); max 2 a chapter"))
