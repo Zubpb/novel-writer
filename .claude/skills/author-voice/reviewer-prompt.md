@@ -32,7 +32,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 16. **Vague grief beat:** a line that gestures at a feeling without anything concrete happening. Real example the author rejected: "He tried to think of the next thing she'd say, and couldn't, and stopped trying."
 17. **Stock atmosphere:** generic fantasy mood he isn't actually noticing. Real example the author rejected: "Somewhere below, something called, a long hooting note, and something further off answered it, much deeper."
 18. **Mixed paragraph:** a memory's quote, the narration and his reply all in one paragraph. Give each its own line.
-19. **Formatting:** any em dash (—), any asterisk that isn't a thought's italics.
+19. **Narrator explains him:** narration that works out or labels his feeling or body for the reader ("It took him a moment to work out that he was hungry, really hungry, which had not happened in years"), often followed by a tidy plan thought ("*Out first. Then food.*"). Fix: a sensation, then his real reaction ("*Since when do I get hungry?*").
+20. **Formatting:** any em dash (—), any asterisk that isn't a thought's italics.
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 

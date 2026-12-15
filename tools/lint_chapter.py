@@ -36,6 +36,8 @@ for n, line in enumerate(lines, 1):
             hits.append((n, f"long sentence ({w} words): split it"))
     if re.search(r"\b(then again|tonight he|he had no idea what to do with)\b", nar, re.I):
         hits.append((n, "built-turn phrase (mini-essay family)"))
+    if re.search(r"\b(took him a (?:moment|second|while) to (?:work out|realise|understand)|which had not happened in|he realised that)\b", nar, re.I):
+        hits.append((n, "narrator explains his feeling: give the sensation and his reaction instead"))
     if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):
         hits.append((n, "narrator flourish the author rejected"))
     th = re.findall(r"\*([^*]+)\*", line)
