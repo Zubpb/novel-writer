@@ -25,7 +25,7 @@
 
 The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chapter) as the target. The text isn't stored here, only the lessons. These rules beat any older rule that seems to conflict.
 
-1. **He comments all the time.** Sunny reacts to almost everything in plain, grumbling words ("So bitter!", "What a rip-off.", "What a charming pair."). Luke can't talk, so his italic thoughts do that job. Aim for at least 8 thoughts per 1,000 words (chapter 1 had 10, the first chapter 2 draft had 1.3, which was the main problem).
+1. **He comments all the time.** Sunny reacts to almost everything in plain, grumbling words ("So bitter!", "What a rip-off.", "What a charming pair."). Luke can't talk, so his italic thoughts do that job. Write the thought he'd really have at that moment; never add one to fill a quota. (Reviewers use a rough count only as an alarm for when he goes quiet for long stretches.)
 2. **The narration follows his reasoning.** He works things out on the page: what he expected, what actually happened, the options, why he rejects one, what he decides ("crawling back... was a possibility. It was not a very good decision, though, because..."). Weighing and deciding is how the reader gets into his head.
 3. **He uses what he knows from Earth.** Sunny tries "status" because of webtoons he read. Luke uses his dragon books, physio advice, hospital habits, often wrongly. State plainly what he expected, then what happened.
 4. **Humour comes from small situations going wrong plus his attitude.** Expensive coffee tastes awful, so he drinks it anyway to get his money's worth. He misses the bin, then walks over and puts the cup in properly. Nothing is built like a joke.

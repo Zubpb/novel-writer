@@ -31,7 +31,7 @@ Test for every paragraph: **would someone in his situation, right now, think in 
 ## Step 1b: is he there enough? (the opposite failure)
 
 The target is Shadow Slave (`bible/style-guide.md`, "How Shadow Slave does it"). Count and report:
-- Italic thoughts per 1,000 words. Under 8 is a flag. Point to the stretches where he goes quiet and suggest the plain, grumbling thought he'd have there.
+- Stretches where he goes quiet for a long time (a rough alarm: well under 8 italic thoughts per 1,000 words). Suggest the plain thought he'd really have there. Also flag thoughts that feel stuffed in.
 - Moments where he should weigh options or work something out but just acts.
 - Sentences over 30 words, and "and... and... and" chains. Suggest splits.
 - Sad details that get more than one passing clause.

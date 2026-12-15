@@ -17,7 +17,7 @@ The rules below target specific bad lines the author pointed at, not flavour in 
 
 ## Shadow Slave rules come first
 
-`bible/style-guide.md` has "How Shadow Slave does it", 13 rules taken from the author's sample chapters. They are the target voice and they beat anything below that seems to conflict. The two biggest: his thoughts run through the whole chapter (8+ per 1,000 words), and the narration follows his reasoning.
+`bible/style-guide.md` has "How Shadow Slave does it", 13 rules taken from the author's sample chapters. They are the target voice and they beat anything below that seems to conflict. The two biggest: his thoughts run through the whole chapter, and the narration follows his reasoning.
 
 ## Craft engine (from research)
 
@@ -91,3 +91,4 @@ Add new entries at the bottom. Quote the bad example.
 - **Tacked-on comparisons and trailing tags.** Bad: "He went backwards, the way cats came down trees in videos, slowly and badly." The author: "just bad formulating, it's weird to read". A comparison wedged mid-sentence plus adverbs hung on the end makes the sentence wobble. Same family: "his heart going as if he'd climbed a building", "his tail kept swinging out over the drop as if it wanted to go first", "a hip like a broken chair", "as if they weren't there" (used twice). Say the action plainly: "He climbed down backwards." Use a comparison only when it's the clearest way to say what he sees, and almost never more than one per scene.
 - **Acted self-talk.** Bad: "*Okay. Left foot. Where's the left foot going?*" The author: "written so weird". It's a performance of concentrating, chopped into fragments, and nobody thinks "where's the left foot going" about their own foot. If he's concentrating, show what he does: "He found a crack with one back foot and let a little weight onto it." Italic thoughts are for real reactions (a joke, a question he actually has, a refusal), not narrating his own moves.
 - **Not enough of him (the chapter 2 draft).** Bad: a 2,300-word chapter with only three italic thoughts, long sentences chained with "and", 43-word paragraphs, and him only doing things while the narration watches. Compared with Shadow Slave, the author's target, it had almost no voice. Fix: see "How Shadow Slave does it" in the style guide.
+- **Don't report stats to the author.** Bad: "10.3 thoughts per 1,000 words, sentences averaging 10 words, none over 30." The author found this absurd. Counts are an internal alarm for reviewers only; tell the author what changed in the writing, in plain words.
