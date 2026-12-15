@@ -13,6 +13,8 @@
 - Even though everything is planned, the page shows only what he notices in the moment, with gaps left open. Don't spell out what things are or mean.
 - The old 2024 chapter is the reference for how much to show (not for its content).
 - **But not basic.** Draft 2 was too plain. Use vivid, entertaining wording, atmosphere and texture, and let his thoughts swing (fear, relief, jokes, doubt). Rich, but still checked against `no-ai-slop` every time. (Author, 2026-12-15.)
+- **His thoughts come first (author, 2026-12-15).** Light novel readers read for the MC's head. His inner thoughts should be as important as what he sees and does, or more. React like a real person (disbelief, "is this a dream?", excitement, fear). Cut description down to what he notices; long explanation of details is boring.
+- **No AI humor.** No polished one-liner punchlines ("X, and I get the discount version"). Jokes come from honest reactions.
 - **Prose like Shadow Slave:** close third person, past tense, short paragraphs, plain sentences, dry humor in his italic thoughts. (Author, 2026-12-15.)
 
 ## Length

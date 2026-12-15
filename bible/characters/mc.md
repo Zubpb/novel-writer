@@ -21,7 +21,7 @@ A true dragon hatchling with a human soul. He believes he's a runt, a defective 
 
 ## Voice
 
-Dry, sarcastic inner voice; humor is how he copes. Example of the tone: *Of course. Twenty years waiting for a better body and I get the discount version.*
+A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, "I'm a DRAGON", testing if it's a dream by biting his tail), rambles a little, jokes the way people actually joke when scared. Humor is how he copes. No neat one-liner quips (the author called "I get the discount version" AI humor). Example of the tone: *Nope. No. That's not mine. I don't have a tail. Humans don't have tails, that's like, the first thing about humans.*
 
 ## CURRENT STATE
 
