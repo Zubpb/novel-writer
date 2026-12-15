@@ -31,6 +31,8 @@ From `reports/Reader connection craft guide.md` (full 41 rules there). These are
 10. **He's always acting.** Even weak, he tests, counts, plans, tries Earth knowledge (often wrong). Proactivity, not pity.
 11. **Rhythm.** Mix sentence lengths. Mostly two to five sentence paragraphs; single-line paragraphs only for real impact, never stacked.
 12. **Chapter shape.** Each chapter has one small win or new thing learned, and ends on a hook (open question, raised stake, change), not a forced cliffhanger.
+13. **Memories need a trigger and a job.** A memory starts from something physical in the present (a sound, a smell, a body feeling), serves what he's doing or deciding right now, and returns to the present. Never set off by a loose thought, never decoration. Few and short in early chapters. (Cron, O'Neal, Writer's Digest; `research_notes/Reader connection craft guide/memory_and_grief_beats.md`)
+14. **End chapters on something concrete in the present:** a discovery, a decision in his own words, a new fact, a status change, or danger. Not a poetic callback, not a calm "closed his eyes" ending unless the sleep itself is the event. (First chapters of Re:Zero, Mushoku Tensei, So I'm a Spider, Slime, Lord of the Mysteries, Shadow Slave; `research_notes/Reader connection craft guide/first_chapter_endings.md`)
 
 ## How to use it
 

@@ -25,3 +25,4 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T17 | "Hollow" dragons: big but give little XP and sell for less; blamed on bad luck | arc 2+ | secrets #9 (fallen humans) |
 | T18 | He thinks about his sister as if she's alive now (her age, what she's doing) | 0001 onward | secrets #3b (a thousand years passed) |
 | T19 | Foster mother's pendant, hum, forehead gesture, staring toward human lands | growth arc | secrets #9 (she's a hollow), her lost child |
+| T20 | Lily smuggling chips onto the ward (vinegar smell under the blanket): save for his first real meal, set off by a taste or smell | later in growth arc | grief and joy together; T18 |
