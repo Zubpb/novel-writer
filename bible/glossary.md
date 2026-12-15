@@ -4,4 +4,6 @@
 |---|---|---|
 | true dragon | The ancient dragon species. Eggs take about a thousand years; hatchlings are small, white and weak. None left in the world at the start. | Lowercase in prose. |
 | the system | The level system humans have: levels, classes, skills, stats. | Secretly dragon-made (`secrets.md`). |
+| the nine | The nine primordial beings the universe knows of. | Not mentioned in the story until late. |
+| the Tenth | Placeholder for the erased tenth primordial. Real name chosen later. | Secret. Never named in the story until late. |
 | dead dragon world | How outsiders file this world. | Not said in the story until the outside layer is revealed. |

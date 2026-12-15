@@ -3,48 +3,68 @@
 The hidden truths of the story. The reader never sees this list. The narration only knows what the POV character knows (see `style-guide.md`).
 "Known by" is who in the story knows each truth at the start.
 
-## 1. The humans are the dragons (decided 2026-12-15)
+## How secrets are handled (author's rule, 2026-12-15)
 
-A thousand years ago the true dragons were dying out. One egg takes a thousand years, so the species could never recover from losses. To survive, they gave up their bodies. The **system** is what they built for it: it packs a dragon into a small, short-lived human body that breeds fast. **Levels are their old power leaking back** in small amounts. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
+- **These are secrets, not the main story.** The main story is his life, his people and this world.
+- **No explanations, no dreams, no inherited memories, no lore dumps.** The cosmic layer (secrets 5 and 6) stays completely unknown until he is on his way out of this world.
+- **Hints are background details, Attack on Titan style:** things that read as normal the first time and only make sense on a reread. A hint never points at itself.
+
+## 1. The humans are the dragons (decided)
+
+About a thousand years ago the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it packs a dragon into a small, short-lived human body that breeds fast, and caps it. **Levels are their old power leaking through the cage** in small amounts. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
 
 - The dragon hunters are killing their own ancestors.
-- His mother was one of the few true dragons who refused to change.
-- **Why the system reads the MC badly:** it reads dragon souls in human bodies. He's the exact reverse, a human soul in a dragon body.
+- **Why the system reads the MC badly:** it reads dragon souls in human bodies. He's the reverse, a human soul in a dragon body.
 - **Why he can see the system:** he believes it's his human soul. It's his dragon body. The system is dragon-made.
 - Known by: nobody alive at the start (possibly the background figure, see 3).
 
-Hints to plant (see `plot/threads-open.md`): his dragon body reacts to humans on instinct, the way it reacts to his mother's skeleton. Very high-level humans get feared "corruptions" (slit pupils, heat, scales) that the church hides. Noble "good bloodlines" are older dragon lines. The highest-level humans disappear and nobody asks where.
+## 2. He is the only one free (decided)
 
-## 2. The world is hiding from something outside (direction decided 2026-12-15)
+Everyone in the world has true dragon potential, but it's locked by the cage. He is the only true dragon born outside it in a thousand years. He isn't more gifted than anyone; he is the only one who can grow all the way.
 
-There are other worlds: an upper world, countless races, and old connections between this world and the rest of the universe. Outsiders have this world filed as a **dead dragon world**: cleared, closed, nothing left worth checking.
+- **Why his mother chose an Earth soul:** a dragon soul would have been pulled into the system like everyone else's. A soul from a world with no power can't be caged. That is also why the system can't classify him.
+- **Late story:** if he's free because of how he was born, others could be freed too. Ending question: open the cage or keep it shut.
 
-- From outside, the system makes the world look like an ordinary, low-level human world.
-- **His hatching is a signal.** A true dragon has appeared where the records say none exist. The stronger he grows, the easier he is to see.
-- The deeper lore (how this world connects to the rest of the universe, what the upper world is) is still to be designed.
-- Reveal order: hints only for a long time. The open reveal comes **after** secret 1, so each twist sets up the next.
-- Known by: nobody at the start.
+## 3. Why his soul is in the egg (decided: options 1 + 3)
 
-PROPOSED, not confirmed: something outside hunts true dragons across worlds, and hiding from it is the main reason the dragons became human (alongside the slow eggs).
-
-## 3. Why his soul is in the egg (decided 2026-12-15: options 1 + 3)
-
-- A true dragon egg needs a soul, and there were none left to take. Every dragon soul in the world was locked in a human disguise, and taking one would show the hunters where they are.
-- **His mother chose him.** She reached outside, to a world with no power where no hunter would look: Earth. She found a sick child who dreamed about dragons and pulled his soul in slowly, over about twenty years.
+- A true dragon egg needs a soul, and none could be taken from this world without showing the hunters where the dragons are.
+- **His mother chose him.** She reached to the one place the hunters never look: Earth. She didn't know what Earth really is (see 6). She found a sick child who dreamed about dragons and pulled his soul in slowly, over about twenty years.
 - **His illness was the egg.** Part of his soul was already in the cave. The doctors never found a cause because there wasn't one on Earth.
-- **She couldn't reach Earth herself, so she sent someone:** one of the disguised dragons who still remembers. On Earth this person was a background figure in his hospital years (exact role open: old patient in the next bed, night nurse, or a volunteer who brought him fantasy books and talked dragons with him). They were there on his last night. Many arcs later he meets them in the dragon world, and they recognise him first. See `characters/background-figure.md`.
-- What it means for him: she took his human life to save her species, and gave him the body he dreamed of. He has to decide whether to forgive a mother he never met for twenty years of hospital.
+- **She sent someone to do it:** one of the disguised dragons who still remembers. On Earth this person was a background figure in his hospital years and was with him on his last night. Many arcs later he meets them in this world, and they recognise him first. See `characters/background-figure.md`.
+- What it means for him: she took his human life to save her species, and gave him the body he dreamed of.
 - Known by: the background figure.
 
-Rejected: the MC as the first dragon / godfather of dragons reincarnated countless times (makes him a chosen one, nothing earned, and shrinks his human family).
+Rejected: the MC as the first dragon, reincarnated countless times (chosen one, nothing earned, shrinks his human family).
 
-## 4. True dragons start weak (decided 2026-12-15)
+## 4. True dragons start weak (decided)
 
-He is not a runt. True dragons hatch small, white and weak, and grow into the strongest beings in the world. Nobody alive has seen a hatchling.
-- Known by: nobody at the start.
+He is not a runt. True dragons hatch small, white and weak, and grow without a ceiling. Nobody alive has seen a hatchling.
+
+## 5. The Tenth (decided; name is a placeholder)
+
+- There were **ten** primordial beings, the first existences. Each is the first of one fixed thing and is that thing completely and forever.
+- The Tenth was **the first thing that grew**, the one existence able to become more than it started as. The nine couldn't. They judged something that never stops growing a danger to everything, and turned on him.
+- True dragons are his descendants. They inherited his nature: born weak, able to grow without limit.
+- He disappeared, and his race was forgotten. The universe knows of **nine** primordials. **How** it was forgotten is open: Claude recommends the nine destroyed him and deliberately erased him from history (temples rebuilt, names cut out, records burned), with no memory magic, to stay clear of Shadow Slave's forgotten daemon.
+- In-world placeholder name: "the Tenth". His real name is a late reveal, chosen later.
+- The Tenth vanished **before** the dragons built the cage. He knows nothing of it.
+
+## 6. Earth is what's left of the Tenth (decided)
+
+When the Tenth died, the last of him hid where the nine would never look: Earth. That's why Earth has no magic. Every soul born on Earth comes from the Tenth. The MC isn't special among Earth souls; his mother just picked one sick boy.
+- Nobody alive knows. The MC works it out himself, late, around the time he leaves this world.
+
+## 7. The outside (decided)
+
+- Other worlds, an upper world, countless races. The nine primordials themselves are gone or impossibly distant. What remains is what they left: the upper world and its law that nothing may grow beyond what it was made to be.
+- Ages after the Tenth, lesser beings rediscovered true dragons. They didn't know what dragons were, only that their bodies held absurd potential, and hunted them. That second, smaller hunt is what the dragons of this world hid from.
+- From outside, the system makes this world look like an ordinary, low-level human world.
+- **His growth is visible from outside.** The stronger he gets, the easier he is to find. Every big step-up moment costs something.
+- Reveal order: after secret 1.
 
 ## Still open
 
-- Exactly how his mother died, and who or what killed her (it happened about a thousand years ago; nobody alive did it).
+- His mother: why she stayed a dragon, how she died, who or what killed her. (None of Claude's three options were taken: left behind as a seed, changed back from human, killed by her own people for wanting to fight.)
+- How the Tenth was forgotten (see 5).
 - Whether ordinary (non-true) dragons exist in the world.
-- What the outside hunters are.
+- What the hunters outside are, specifically.

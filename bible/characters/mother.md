@@ -3,7 +3,7 @@
 ## Decided
 
 - A true dragon, far stronger than anything alive in the world today.
-- One of the few true dragons who refused to take a human body when the rest changed.
+- She stayed a true dragon when the rest hid in human bodies. Why is open (the author turned down: left behind as a seed, changed back from human, killed by her own people).
 - Died about a thousand years ago in the cave where the egg lay. Nobody alive killed her.
 - She chose the MC's soul: reached to Earth, picked a sick child who dreamed of dragons, and sent a disguised dragon there to bring him (`secrets.md` #3).
 - The MC never knew her and doesn't grieve her. His feelings about her come late, when he learns she took his human life to save her species.
