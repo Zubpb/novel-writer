@@ -28,6 +28,11 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 12. **Boomer voice / clueless reasoning:** "in the books" (or films, documentaries) used for things everyone knows, or more than once a chapter; him not knowing ordinary facts; thoughts that sound like an old man instead of a 20-year-old today. Real example the author rejected: "*Why do I even have this thing? In the books they balance with it.*" Fix: a normal person's reaction ("*Whose side are you on?*").
 13. **Neat verdict thought:** an italic thought that sums up, concludes or lands like a quotable line (a measurement plus a verdict, a little logic chain). Real example the author rejected: "*A hand's width. That counts.*" Fix: rough and unsure, often a question ("*Huh. I think the first one went further?*").
 14. **Fake depth:** any line that is there because it sounds deep.
+15. **Forced memory:** a memory with no physical trigger in the present, or one that doesn't help what he's doing or deciding. Real example the author rejected: a sudden memory of Lily smuggling chips onto the ward right after "*I couldn't catch a sheep.*" ("random throwback, feels forced").
+16. **Vague grief beat:** a line that gestures at a feeling without anything concrete happening. Real example the author rejected: "He tried to think of the next thing she'd say, and couldn't, and stopped trying."
+17. **Stock atmosphere:** generic fantasy mood he isn't actually noticing. Real example the author rejected: "Somewhere below, something called, a long hooting note, and something further off answered it, much deeper."
+18. **Mixed paragraph:** a memory's quote, the narration and his reply all in one paragraph. Give each its own line.
+19. **Formatting:** any em dash (—), any asterisk that isn't a thought's italics.
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
@@ -39,7 +44,12 @@ The target is Shadow Slave (`bible/style-guide.md`, "How Shadow Slave does it").
 - Sentences over 30 words, and "and... and... and" chains. Suggest splits.
 - Sad details that get more than one passing clause.
 - Pretty or literary wording where a plain phrase would do.
+- The opposite too: a stretch that's flat and basic, with no energy or humour (the author called one draft "too basic"). Fix the real problems; don't sand lines that are alive.
 Short plain beat lines ("He frowned.") are fine; don't flag them.
+
+## Step 0: run the checker
+
+Run `python3 tools/lint_chapter.py <chapter>` first. Every line it prints is a problem to report, unless it's clearly fine in context (say why).
 
 ## Step 2: line check
 

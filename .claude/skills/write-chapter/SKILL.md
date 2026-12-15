@@ -37,7 +37,7 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 
 ## 5. Self-check
 
-`author-voice` checklist, the `no-ai-slop` pass (its `eval.md`), then reread asking only: "would he think in this shape right now?"
+Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then the `author-voice` checklist, the `no-ai-slop` pass (its `eval.md`), then reread asking only: "would he think in this shape right now?"
 
 ## 6. Reviews (from `author-voice`)
 
@@ -53,6 +53,8 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 - Note any thread planted in `plot/threads-open.md`.
 
 ## 8. Deliver
+
+- Run `tools/lint_chapter.py` once more on the final text.
 
 - `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md`, then send `exports/NNNN.txt`.
 - Tell the author in plain words what happens and what changed. No stats, no process talk.

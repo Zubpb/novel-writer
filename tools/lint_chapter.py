@@ -1,0 +1,53 @@
+"""Mechanical checks for a chapter, from the author's rejected patterns.
+
+Usage: python3 tools/lint_chapter.py chapters/arc-01/0002.md
+Prints each hit with its line number. Judgement calls stay with the reviewers.
+"""
+import re
+import sys
+
+path = sys.argv[1]
+lines = open(path, encoding="utf-8").read().split("\n")
+hits = []
+
+def narration(line):
+    """The line with italic thoughts and quoted speech removed."""
+    return re.sub(r'"[^"]*"', "", re.sub(r"\*[^*]+\*", "", line))
+
+books = 0
+for n, line in enumerate(lines, 1):
+    if not line.strip() or line.startswith("#") or line.strip() == "---":
+        continue
+    nar = narration(line)
+    if "—" in line:
+        hits.append((n, "em dash"))
+    if re.search(r"\b[Hh]e'd\b", nar):
+        hits.append((n, "\"he'd\" in narration: write he had / he would, or simple past"))
+    for m in re.finditer(r"\b(in the books|every book|in films|in the films|documentary)\b", line, re.I):
+        books += 1
+        hits.append((n, f"book/film reference ({m.group(0)}): only for dragon fantasy ideas, max once a chapter"))
+    for m in re.finditer(r"\b(as if|as though|the way [a-z]+ (?:used to|did|do)|like a|like an)\b", nar):
+        hits.append((n, f"comparison \"{m.group(0)}\": is it the clearest way to say it?"))
+    if "!" in nar:
+        hits.append((n, "exclamation mark in narration"))
+    for s in re.split(r"(?<=[.?!])\s+", nar):
+        w = len(s.split())
+        if w > 30:
+            hits.append((n, f"long sentence ({w} words): split it"))
+    if re.search(r"\b(then again|tonight he|he had no idea what to do with)\b", nar, re.I):
+        hits.append((n, "built-turn phrase (mini-essay family)"))
+    if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):
+        hits.append((n, "narrator flourish the author rejected"))
+    th = re.findall(r"\*([^*]+)\*", line)
+    for t in th:
+        if re.search(r"\b(\w+)\b[^.?]*\. .*\b\1\b", t) and len(t.split()) <= 10:
+            hits.append((n, f"thought repeats a word, possible neat verdict or stacked line: *{t}*"))
+        if re.search(r"\b(that counts|so much for)\b", t, re.I):
+            hits.append((n, f"neat verdict thought: *{t}*"))
+
+if books > 1:
+    hits.append((0, f"{books} book/film references in the chapter (max 1)"))
+
+for n, msg in sorted(hits):
+    print(f"{path}:{n}: {msg}")
+print(f"{len(hits)} hit(s)")
