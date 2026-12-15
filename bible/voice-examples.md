@@ -56,5 +56,8 @@ The author marks a passage "approved" before it counts as a model. Until then th
 >
 > Then he started down the mountain, away from the bird, as fast as his ribs would let him.
 
+**Cold and weak, plainly** (0002, approved by the author: "I LOVE this"):
+> He squeezed into a dip at the back of a wide ledge and curled up with his tail over his nose. He shivered so hard his teeth clicked.
+
 **Approved ending line** (0001, approved by the author):
 > Then he turned round and started lowering himself towards it tail first, because that seemed like the least stupid way to do it.
