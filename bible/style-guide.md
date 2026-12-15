@@ -17,6 +17,10 @@
 - **No AI humor.** No polished one-liner punchlines ("X, and I get the discount version"). Jokes come from honest reactions.
 - **Prose like Shadow Slave:** close third person, past tense, short paragraphs, plain sentences, dry humor in his italic thoughts. (Author, 2026-12-15.)
 
+## He is weak, and it shows (author, 2026-12-15)
+
+- Early chapters make his weakness obvious and realistic, like the first chapters of Shadow Slave. Everything costs him: climbing takes all night, small animals beat him, injuries stay. Wins are tiny and paid for.
+
 ## Length
 
 2,000-3,000 words per chapter. End most chapters on a hook.
