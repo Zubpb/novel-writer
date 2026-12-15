@@ -1,4 +1,6 @@
-# MC (name not decided yet)
+# Luke, "Lucky" (the MC)
+
+**Name (decided 2026-12-15):** Luke. Everyone called him **Lucky**, a family joke that turned bitter: the boy who was sick for twenty years and never got a lucky day. Then he's reborn, and it's still not clear whether the name fits. The system shows his name as blank.
 
 ## Human life
 
