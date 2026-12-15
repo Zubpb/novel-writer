@@ -12,7 +12,7 @@ Choosing a premise. Taste answers so far are saved in `bible/core.md`. The autho
 
 - Premise (pick, mix, or reject the pitches in `ideas/inbox.md`)
 - Still unanswered: protagonist type, setting, romance
-- Walk questions (2026-12-15): first big step-up moment; the most important connection and which one breaks; why he's cold and what warmth he hides; with premise B, who gets a dead person's power; want vs. need; the final scene
+- Story concepts round 2 in `ideas/inbox.md` (Inheritance, Echo, Co-signed, Last Watch). The author is picking or mixing them. Claude recommends Inheritance.
 
 ## Phase 0 checklist
 
