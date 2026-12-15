@@ -11,9 +11,9 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T03 | He meets or hears of an ordinary dragon that grew fast and big, nothing like him | early to mid | secrets #4, #9 |
 | T04 | Old ruins or stories describe true dragons hatching small and white | late | secrets #4 reveal |
 | T05 | His dragon body reacts to humans on instinct, the way it reacts to the skeleton | arc 1-2 | secrets #1 (humans are dragons) |
-| T06 | High-level humans get feared "corruptions" (slit pupils, heat, scales) hidden by the church | arc 2+ | secrets #9 then #1 |
+| T06 | Strong people who are taken by a dragon often seemed feverish or strange in their last days (heat, sharp eyes); people read it as the dragon's curse or bad luck | arc 2+ | secrets #9 then #1 |
 | T07 | Noble "good bloodlines" | arc 2+ | secrets #1 |
-| T08 | The highest-level humans disappear and nobody asks where | mid | secrets #9 then #1 |
+| T08 | The strongest people are the ones dragons "take": they vanish and a dragon appears nearby the same night | mid | secrets #9 then #1 |
 | T09 | The night sky looks wrong (too few stars, or the same stars every season) | early | secrets #7 (the outside) |
 | T10 | Ruins built by something neither human nor dragon | mid | secrets #7 |
 | T11 | When very sick on Earth he dreamed of a cave (an ordinary memory, never explained) | ch 1 | secrets #3 (his illness was the egg) |

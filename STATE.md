@@ -23,7 +23,6 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 - His mother: why she stayed a dragon, how she died, who or what killed her
 - The background figure's role on Earth
 - Ending details (how the offer happens, tone)
-- World: do the dying world (power thinning, ruins of stronger ancestors) and the church's fake ascension sit under the dragon-eating world? (Claude recommends both.)
 - MC's name; setting details; romance (none, slow burn, or central)
 - Keep or replace Josh and Sarah; the empty-egg sibling idea (doubtful now that eggs take a thousand years)
 
@@ -31,7 +30,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 - [x] Premise and hook
 - [~] Protagonist (backstory and want/need done; name open)
-- [~] World and tone (foundation: a world that eats dragons; XP from kills)
+- [~] World and tone (foundation: a world that eats dragons, dragons almost gone from human lands; details open)
 - [~] Power system (core decided; math not designed yet)
 - [~] The 3-5 big mysteries **with their answers** (decided; details open, see `secrets.md`)
 - [x] Rough ending

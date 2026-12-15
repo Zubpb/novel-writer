@@ -85,7 +85,7 @@ When the dragons hid, long ago, they split. Most chose human bodies (the Shell).
 - Humans hunt dragons and dragons kill humans; neither knows they are one family.
 - The MC stands between them: a human soul in the body both halves gave up.
 
-**People who fall out of the Shell.** Very rarely, a human with enough old power concentrated in them breaks and turns back. They don't become a true dragon: they become a wild ordinary-dragon-like beast with no human mind left. The church hides it as "corruption". This is where the highest-level humans disappear to (threads T06, T08).
+**People who fall out of the Shell.** Very rarely, a human with enough old power concentrated in them breaks and turns back. They don't become a true dragon: they become a wild ordinary-dragon-like beast with no human mind left. Nobody knows, so nobody covers it up: a strong person disappears, a dragon shows up near their home the same night, and everyone concludes the dragon killed them. The family hires hunters to avenge them, and the hunters kill the dragon that was that person. This is where the highest-level humans disappear to (threads T06, T08).
 - **A fallen human looks exactly like any ordinary dragon.** No difference at all, because there is none: they are the same thing. Nobody can tell until someone sees it happen. (Decided 2026-12-15.)
 - **Hollow dragons.** A fallen human only has the dragon power their own line kept, which is less than a beast-line dragon's, so they give less XP. Hunters call them "hollow" dragons: big, but strangely little XP and worth less at market. Butchers blame bad luck. On a reread, every hollow dragon was a person. (Decided 2026-12-15.)
 - The MC kept his mind because his soul came from outside. They lose theirs.

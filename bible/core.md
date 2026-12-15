@@ -32,6 +32,12 @@ A young man who was chronically ill his whole life dies in a hospital and is reb
 - His mother pulled his soul in, then died. After that he slept in the egg for a thousand years or more. He doesn't know; he thinks he only just died.
 - The truth behind all of this is in `secrets.md`.
 
+## The world on the surface (decided 2026-12-15)
+
+- **The world eats dragons:** dragon hearts, blood and bones raise your level (see `power-system.md`).
+- **Dragons are almost gone from human lands.** Generations of hunting cleared them out. Dragon parts are rare and priceless: black markets, smugglers, fakes. A real dragon sighting sets off a gold rush. Even a weak hatchling is worth a fortune, so everyone who sees him wants him.
+- **Nobody in the world knows any of the truth.** No church conspiracy, no secret order. Everyone believes the wrong thing honestly.
+
 ## Level system (decided)
 
 See `bible/power-system.md`.
