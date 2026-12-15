@@ -6,12 +6,13 @@
 
 ## Working on now
 
-Choosing a premise. Seed pitches are in `ideas/inbox.md`. Waiting for the author's taste answers and their reaction to the pitches.
+Choosing a premise. Taste answers so far are saved in `bible/core.md`. The author is thinking over walk questions (listed below); collect their answers next.
 
 ## Decisions waiting on the author
 
-- Premise (pick, mix, or reject the pitches)
-- Taste questions: what to keep from Shadow Slave, what to avoid, protagonist type, setting, romance
+- Premise (pick, mix, or reject the pitches in `ideas/inbox.md`)
+- Still unanswered: protagonist type, setting, romance
+- Walk questions (2026-12-15): first big step-up moment; the most important connection and which one breaks; why he's cold and what warmth he hides; with premise B, who gets a dead person's power; want vs. need; the final scene
 
 ## Phase 0 checklist
 

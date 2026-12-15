@@ -1,3 +1,18 @@
-# core
+# Core
 
-(Not decided yet. Filled in during Phase 0.)
+## What this story is about (author's taste, decided 2026-12-15)
+
+- **Never overpowered from the start.** The protagonist gets stronger than others over time, and feeling that he is *actually* powerful is earned slowly.
+- **Big "step-up" moments are rare, and that's why they hit.** He doesn't solo everyone all the time. When he finally steps up, it should feel like the music just dropped: cold, overwhelming, unforgettable.
+- **Those moments are built on feeling.** They land because of everything he has been through: people in danger, people dead, what he has lost and carried. Every big moment pays off emotional setup.
+- **What it means matters more than what happens.** In-depth, character-driven, focused mainly on **the connections between people**.
+
+### Craft notes (Claude's recommendations, to confirm)
+
+- Treat step-up moments like foreshadowing: the emotional setups they pay off get tracked as threads, so every big moment is earned on purpose.
+- Budget them: roughly one major step-up per arc, plus smaller ones. Rarity is what makes them land.
+- A cold aura only works next to warmth. We must see what he cares about and how he's vulnerable elsewhere, or the coldness reads as flat.
+
+## Premise
+
+(Not decided yet. See `ideas/inbox.md`.)
