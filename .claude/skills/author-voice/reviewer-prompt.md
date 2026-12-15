@@ -59,7 +59,7 @@ Run `python3 tools/lint_chapter.py <chapter>` first. Every line it prints is a p
 
 ## Step 2: line check
 
-Then go sentence by sentence: sense and logic (what he can see, do and know right then; contradictions; timeline), clarity (ambiguous "he", wrong references), time slips, odd words, nearby repetition, British spelling, hints that point too hard at secrets (see `bible/secrets.md`).
+Then go sentence by sentence. **Scene clarity:** at every point where he sizes something up or decides (a climb, a fight, a route), can the reader picture where he is, how far things are and where he's heading? The author rejected the end of 0001 for "not explained how far down we need to climb". Then sense and logic (what he can see, do and know right then; contradictions; timeline), clarity (ambiguous "he", wrong references), time slips, odd words, nearby repetition, British spelling, hints that point too hard at secrets (see `bible/secrets.md`).
 
 ## How to report
 
