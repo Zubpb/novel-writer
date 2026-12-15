@@ -11,7 +11,7 @@ The secrets are background, not the main story. The main story is his life, his 
 | 1 | Why is he a runt? | He isn't. True dragons start weak. | decided |
 | 2 | Why can he see the system, and why does it read him badly? | The system is dragon-made; he's a dragon. It reads dragon souls in human bodies, and he's the reverse. | decided |
 | 3 | What happened a thousand years ago? | Hunted for their potential, the true dragons hid inside human bodies through the system. The humans are the dragons. | decided |
-| 4 | Why is he different from everyone else? | He's the only true dragon born outside the cage. | decided |
+| 4 | Why is he different from everyone else? | He's the only true dragon born outside the Shell. | decided |
 | 5 | Why was his soul in the egg? | His mother chose him and sent a disguised dragon to Earth to bring him. His illness was the egg. | decided |
 | 6 | Where do true dragons come from? | The Tenth primordial, the first thing that grew. He sacrificed himself so the universe would forget him and his species, which is why only nine are known. | decided |
 | 7 | What is Earth? | What's left of the Tenth. | decided |
@@ -26,7 +26,7 @@ The secrets are background, not the main story. The main story is his life, his 
 ## Ending
 
 Not decided. Claude's draft for the author to react to: he ends among the strongest beings in existence, and the final test is trusting someone else with the thing he fears most, being helpless. His want and his need meet there.
-Open question for late arcs: does he open the cage and wake the dragons, knowing it ends the only world they know?
+Open question for late arcs: does he open the Shell and hatch the dragons, knowing it ends the only world they know?
 
 ## Arcs
 

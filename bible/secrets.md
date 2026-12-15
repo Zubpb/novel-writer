@@ -11,7 +11,9 @@ The hidden truths of the story. The reader never sees this list. The narration o
 
 ## 1. The humans are the dragons (decided)
 
-About a thousand years ago the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it packs a dragon into a small, short-lived human body that breeds fast, and caps it. **Levels are their old power leaking through the cage** in small amounts. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
+**The Shell** is our name for what the system does: the human body every dragon is hidden inside. He is the only one who hatched. Nobody in the story knows the word or the truth until the reveal.
+
+About a thousand years ago the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it packs a dragon into a small, short-lived human body that breeds fast, and caps it. **Levels are their old power leaking through the Shell** in small amounts. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
 
 - The dragon hunters are killing their own ancestors.
 - **Why the system reads the MC badly:** it reads dragon souls in human bodies. He's the reverse, a human soul in a dragon body.
@@ -20,10 +22,10 @@ About a thousand years ago the true dragons of this world, hunted for their pote
 
 ## 2. He is the only one free (decided)
 
-Everyone in the world has true dragon potential, but it's locked by the cage. He is the only true dragon born outside it in a thousand years. He isn't more gifted than anyone; he is the only one who can grow all the way.
+Everyone in the world has true dragon potential, but it's locked inside the Shell. He is the only true dragon born outside it in a thousand years. He isn't more gifted than anyone; he is the only one who can grow all the way.
 
-- **Why his mother chose an Earth soul:** a dragon soul would have been pulled into the system like everyone else's. A soul from a world with no power can't be caged. That is also why the system can't classify him.
-- **Late story:** if he's free because of how he was born, others could be freed too. Ending question: open the cage or keep it shut.
+- **Why his mother chose an Earth soul:** a dragon soul would have been pulled into the system like everyone else's. A soul from a world with no power can't be shelled. That is also why the system can't classify him.
+- **Late story:** if he's free because of how he was born, others could be freed too. Ending question: open the Shell (hatch a whole people) or keep it shut.
 
 ## 3. Why his soul is in the egg (decided: options 1 + 3)
 
@@ -48,7 +50,7 @@ He is not a runt. True dragons hatch small, white and weak, and grow without a c
 - **He sacrificed himself so the universe would forget him.** Not only him: the whole true dragon species, as a part of him, was erased from memory with him. That is why everyone knows of **nine** primordials and not ten. The dragons survived because nothing remembered they existed. (Decided by the author 2026-12-15.)
 - The forgetting erased memory, not the dragons. Ages later, lesser beings found them again without knowing what they were (see 7).
 - In-world placeholder name: "the Tenth". His real name is a late reveal, chosen later.
-- The Tenth vanished **before** the dragons built the cage. He knows nothing of it.
+- The Tenth vanished **before** the dragons built the Shell. He knows nothing of it.
 
 ## 6. Earth is what's left of the Tenth (decided)
 
@@ -66,6 +68,5 @@ When the Tenth died, the last of him hid where the nine would never look: Earth.
 ## Still open
 
 - His mother: why she stayed a dragon, how she died, who or what killed her. (None of Claude's three options were taken: left behind as a seed, changed back from human, killed by her own people for wanting to fight.)
-- Name for what the system does to them ("the cage" is a working term, not the in-world name).
 - Whether ordinary (non-true) dragons exist in the world.
 - What the hunters outside are, specifically.

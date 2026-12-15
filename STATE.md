@@ -22,7 +22,6 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 - Do ordinary (non-true) dragons exist in the world? (Claude recommends a few, rare and hunted.)
 - His mother: why she stayed a dragon, how she died, who or what killed her
-- The in-world name for what the system does to the dragons ("the cage" is a working term)
 - The background figure's role on Earth
 - The ending
 - MC's name; setting details; romance (none, slow burn, or central)
