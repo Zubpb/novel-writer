@@ -1,0 +1,64 @@
+# Webnovel project: rules for Claude
+
+A long webnovel (target 1000+ chapters), published as we go on webnovel sites.
+The user is the **author**: they decide the story, characters, twists, and what's exciting.
+Claude drafts chapters, revises from notes, brainstorms, and catches plot holes and continuity errors.
+
+## Start of every chat
+
+1. Read this file, then `STATE.md`. That is enough to know where we are.
+2. Load more only as the current task needs it (see the file map).
+3. The chat can be thrown away at any moment. **The files are the memory.**
+
+## Golden rules
+
+- **Nothing lives only in the chat.** When the author decides something, write it to the right file at once: the bible, plot files, the outline, or "Working on now" in `STATE.md`. Don't wait until the end of the session.
+- **Canon vs. ideas.** Only what the author approved is canon. Brainstorm options go to `ideas/inbox.md` until the author picks one; then move the decision into the bible or plot files.
+- **Always push back.** If the author's idea has a problem (a plot hole, a cliché, power creep, pacing), say so plainly and offer a better alternative. The author still decides.
+- **Never invent canon silently.** Any new name, item, rule, or fact Claude adds in a draft is listed for the author to accept or reject.
+- **Numbers come from the tracking scripts, not from mental arithmetic.** (The scripts are built once the power system is designed.)
+- **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
+- **Original story.** The tone and feel are inspired by Shadow Slave. Never reuse its terms, names, systems, or plot structure.
+- Ask the author before invoking any skill other than this project's own commands.
+
+## Talking to the author
+
+Plain words; explain writing or AI terms briefly. The author is a software engineer, so don't explain Git or programming basics. Keep answers focused and make recommendations rather than listing every option.
+
+## Current phase
+
+**Phase 0: story building.** We are designing the premise, protagonist, world, power system and its math, the big mysteries with their answers, the ending, and the volume 1 plan.
+The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and the stat-tracking scripts get built at the end of Phase 0, shaped by what we design.
+
+## File map
+
+| Path | What it holds |
+|---|---|
+| `STATE.md` | Where we are, what's next, decisions waiting on the author, "published up to" |
+| `bible/core.md` | Premise, tone, hard world rules, protagonist core. Always loaded when writing. |
+| `bible/style-guide.md` | POV, tense, voice, chapter length, banned or overused phrases, model passages |
+| `bible/power-system.md` | How power works, ranks, costs, limits |
+| `bible/system-math.md` | Formulas and number curves (computed by scripts, never by hand) |
+| `bible/glossary.md` | The one correct spelling of every name and term, plus aliases |
+| `bible/secrets.md` | Hidden truths, and who in the story knows each one |
+| `bible/characters/`, `factions/`, `places/` | One file per entity. Characters have a CURRENT STATE section on top. |
+| `plot/master-plan.md` | Ending, volumes and arcs, the big mysteries and their answers |
+| `plot/arcs/arc-NN.md` | Plan for the current and next arcs |
+| `plot/threads-open.md` / `threads-closed.md` | Foreshadowing: ID, chapter planted, intended payoff |
+| `summaries/arc-NN/NNNN.md` | L1: detailed chapter summary (~500 words, key lines quoted) |
+| `summaries/arc-NN/NNNN.short.md` | L2: fact block plus 2-3 sentences |
+| `summaries/arc-NN/_arc.md`, `summaries/volumes/vNN.md` | Arc and volume summaries, written from the actual chapters |
+| `chapters/arc-NN/NNNN.md` | L0: the chapters. 4-digit numbers, never renumbered (use `0154a` to insert). |
+| `outlines/NNNN.md` | The author's direction for each chapter |
+| `state/` | Stat and item change log per chapter (JSON) and the entity list |
+| `tools/` | Scripts: context loader, state calculator and checker, growth simulation |
+| `ideas/inbox.md` | Not canon until the author approves |
+
+## Context loading (used once chapters exist)
+
+Default budget about 200k tokens; "deep" mode about 600k for finales, reveals, and retcons (changes to things already written).
+Fill order: fixed files → entities in the outline → last ~10 chapters in full → chapters pulled in for relevance (thread setups being paid off, a returning character's last appearance) → the rest of the current arc at L1 → previous arcs at L2 → arc and volume summaries. Leftover budget upgrades the most recent material first.
+
+## Git
+
+Commit after every meaningful step with clear messages, e.g. `phase0: power system core`, `ch0154 draft`, `ch0154 final`. Tag arc ends (`end-arc-07`).
