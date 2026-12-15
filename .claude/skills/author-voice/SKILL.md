@@ -7,6 +7,14 @@ description: The author's own writing rules for Rebirth of the True Dragon, lear
 
 The author's taste, collected from what they've said. `no-ai-slop` catches general AI patterns; this skill catches what this author in particular hates. Both run on every chapter before it reaches the author.
 
+## Don't overcorrect
+
+The rules below target specific bad lines the author pointed at, not flavour in general. A chapter that avoids every bad pattern but has no energy, no humour and no personality is also a failure ("too basic"). So:
+- Fix the line that's wrong; don't sand down the lines around it.
+- Keep jokes that come from his real reactions, keep vivid words, keep expressive moments.
+- When a reviewer flags something, fix only real problems. If a line is alive and makes sense, it stays.
+- Don't add a new rule for every small note. Add one only when the author points at a pattern, and quote the example.
+
 ## How to use it
 
 1. Write the draft.
