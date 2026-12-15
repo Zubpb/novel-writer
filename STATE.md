@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 (draft, waiting on the author's notes)
+**Last chapter written:** 0001 "Lucky" (final, reviewed; ready to publish)
 **Published up to:** none
 
 ## Working on now
