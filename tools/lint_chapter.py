@@ -94,6 +94,14 @@ ital = sum(1 for _, t in paras if italic_only(t))
 if total and ital / total > 0.3:
     hits.append((0, f"{ital} of {total} paragraphs are a lone italic thought; his head should mostly be in the narration"))
 
+filler = {}
+for n, line in enumerate(lines, 1):
+    for m in re.finditer(r"\b(just|really|actually|honestly|simply|literally|truly|basically|suddenly|slowly)\b", narration(line), re.I):
+        filler.setdefault(m.group(1).lower(), []).append(n)
+for w, ns in filler.items():
+    if len(ns) > 2:
+        hits.append((0, f"often-empty adverb \"{w}\" {len(ns)} times in narration (lines {ns}): cut the ones that add nothing (no-ai-slop)"))
+
 emph = []
 for n, line in enumerate(lines, 1):
     for m in re.finditer(r"\b(not once|every single|at all|in (?:his|my) life|whatsoever|not one single)\b", narration(line), re.I):

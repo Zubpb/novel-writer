@@ -37,7 +37,7 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 
 ## 5. Self-check
 
-Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then the `author-voice` checklist, the `no-ai-slop` pass (its `eval.md`), then reread asking only: "would he think in this shape right now?"
+Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then **the no-ai-slop pass: a separate agent with `.claude/skills/author-voice/slop-pass.md`** (never skipped, never done from memory; its report answers every `eval.md` item pass or fail). Fix its hits. Then the `author-voice` checklist, then reread asking only: "would he think in this shape right now?"
 
 ## 6. Reviews (from `author-voice`)
 
