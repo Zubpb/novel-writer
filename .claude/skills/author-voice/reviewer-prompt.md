@@ -22,7 +22,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 6. **Landing line:** the paragraph ends on a short, neat line. Also count across the section: three such endings close together is a flag even if each one is fine.
 7. **Stacked fragments or acted reactions:** "It wasn't. He knew it wasn't.", repeated words, exclamation marks, choreography lists of body parts.
 8. **Narrator flourish or AI humour:** clever tags on thoughts, template jokes, lines that sound written instead of thought.
-9. **Fake depth:** any line that is there because it sounds deep.
+9. **Tacked-on comparison or trailing tag:** an "as if", "the way", "like" comparison wedged into an action sentence, or adverbs hung on the end. Real example the author rejected: "He went backwards, the way cats came down trees in videos, slowly and badly." Also flag any comparison repeated in the chapter. Fix: say the action plainly ("He climbed down backwards").
+10. **Fake depth:** any line that is there because it sounds deep.
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
