@@ -19,7 +19,14 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 - **Numbers come from the tracking scripts, not from mental arithmetic.** (The scripts are built once the power system is designed.)
 - **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
 - **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
-- Ask the author before invoking any skill other than this project's own commands.
+- Use any skill freely without asking. Always apply `.claude/skills/no-ai-slop` to anything written for this project, both chapters and chat.
+
+## Writing rules (from the author's feedback)
+
+- **Stay inside the MC's head.** Before saying what he feels, check it against what he actually lived through and knows. He never knew his dragon mother; his family is human.
+- **No fake drama.** Never write a line because it sounds deep. The author's example of the worst kind: "He finally got the body he dreamed about, and it's weak too. That hurts more than dying did." It's false and it's AI-styled.
+- No AI rhythm: no dramatic fragments, no stacked punchy lines, no "deep" closing line, no "it's not X, it's Y".
+- Keep chat replies short and plain. Recommend one option instead of listing many.
 
 ## Talking to the author
 
