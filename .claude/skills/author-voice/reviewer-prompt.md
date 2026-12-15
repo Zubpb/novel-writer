@@ -28,6 +28,16 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
+## Step 1b: is he there enough? (the opposite failure)
+
+The target is Shadow Slave (`bible/style-guide.md`, "How Shadow Slave does it"). Count and report:
+- Italic thoughts per 1,000 words. Under 8 is a flag. Point to the stretches where he goes quiet and suggest the plain, grumbling thought he'd have there.
+- Moments where he should weigh options or work something out but just acts.
+- Sentences over 30 words, and "and... and... and" chains. Suggest splits.
+- Sad details that get more than one passing clause.
+- Pretty or literary wording where a plain phrase would do.
+Short plain beat lines ("He frowned.") are fine; don't flag them.
+
 ## Step 2: line check
 
 Then go sentence by sentence: sense and logic (what he can see, do and know right then; contradictions; timeline), clarity (ambiguous "he", wrong references), time slips, odd words, nearby repetition, British spelling, hints that point too hard at secrets (see `bible/secrets.md`).

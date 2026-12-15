@@ -21,6 +21,24 @@
 
 - Early chapters make his weakness obvious and realistic, like the first chapters of Shadow Slave. Everything costs him: climbing takes all night, small animals beat him, injuries stay. Wins are tiny and paid for.
 
+## How Shadow Slave does it (from the author's sample chapters, 2026-12-15)
+
+The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chapter) as the target. The text isn't stored here, only the lessons. These rules beat any older rule that seems to conflict.
+
+1. **He comments all the time.** Sunny reacts to almost everything in plain, grumbling words ("So bitter!", "What a rip-off.", "What a charming pair."). Luke can't talk, so his italic thoughts do that job. Aim for at least 8 thoughts per 1,000 words (chapter 1 had 10, the first chapter 2 draft had 1.3, which was the main problem).
+2. **The narration follows his reasoning.** He works things out on the page: what he expected, what actually happened, the options, why he rejects one, what he decides ("crawling back... was a possibility. It was not a very good decision, though, because..."). Weighing and deciding is how the reader gets into his head.
+3. **He uses what he knows from Earth.** Sunny tries "status" because of webtoons he read. Luke uses his dragon books, physio advice, hospital habits, often wrongly. State plainly what he expected, then what happened.
+4. **Humour comes from small situations going wrong plus his attitude.** Expensive coffee tastes awful, so he drinks it anyway to get his money's worth. He misses the bin, then walks over and puts the cup in properly. Nothing is built like a joke.
+5. **He has an edge.** Petty irritation, sarcasm about others, grudges ("the asshole was really pretty, too", "I will watch you die first"). Luke can be annoyed at the bird, the mountain, his own legs.
+6. **Sad things get one passing clause, then the story moves on.** "His little sister was called Rain... back when she still lived with them, at least." "There's no one. Don't bother." Never stop to place a sad detail.
+7. **Pain and weakness are stated directly and concretely,** body part by body part, with the cause ("His wrists were the main source of agony: badly hurt by the iron shackles..."). One clear failure shows weakness best (Kai can't draw his bow).
+8. **Short one-line paragraphs are fine for plain beats:** "Sunny frowned." "Nothing happened." "Sunny blinked a few times." What's banned is a short line that tries to sound deep or poetic.
+9. **Real shock can be loud.** At a real peak (a terrible discovery), one short exclamation is fine ("What... what the hell is this?"). Not stacked, not at every beat. This loosens the older "no exclamation marks" rule. (Author to confirm.)
+10. **Plain wording beats pretty wording.** Shadow Slave uses everyday phrases, even clichés ("gone belly up", "a tall task"), and reads human because it isn't trying to be beautiful. Don't polish sentences into literary ones.
+11. **Short-to-medium sentences.** Average about 12 words. Few sentences over 30 words. No long "and... and... and" chains.
+12. **When something needs explaining, explain it simply,** through what he knows or works out ("So that was what it meant to..."). Clarity beats mystery for world rules he can see. Secrets still stay hidden.
+13. **Chapter endings can be his attitude.** A dry or spiteful closing thought in character ("And you, second.") works. What doesn't work is a poetic or deep-sounding ending.
+
 ## Length
 
 2,000-3,000 words per chapter. End most chapters on a hook.
