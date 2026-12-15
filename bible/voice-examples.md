@@ -99,6 +99,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "*A hand's width. That counts.*" / "*A whole night for seven ledges.*" | Neat, quotable verdict; nobody thinks like that. "Stuff like this ruins my [reading]." | "*Huh. I think the first one went further?*" / "*Seven? That's it?*" |
 | "His stomach hurt, too. It took him a moment to work out that he was hungry, really hungry, which had not happened in years. / *Out first. Then food.*" | The narrator explains his body to the reader, then a tidy plan thought. "Typical AI thinking... not a real dude with actual thoughts." | "His stomach growled, so loud it echoed in the box. / *Since when do I get hungry?* / He scraped faster." |
 | "*Okay. That's actually amazing.*" / "*Oh. Okay. That's way better.*" / "*Great. A dark forest.*" | Emotion labels and stock phrases any character could say; "Okay" and "actually" as tics. "Fucking AI thought." | "*Is all of that forest?*" / "*Oh. My legs stopped shaking.*" / (cut) |
+| The metronome: plain paragraph, "*Is that outside?*", plain paragraph, "*How high up is this cave?*", plain paragraph, "*Is all of that forest?*" | Stoic, predictable: "like a program wrote this using a specific algorithm." | His reaction in the narration with feeling, one loud blurt at the peak (section 3, cave mouth). |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
 
 ## 3. Luke's voice (model passages from our own chapters)
@@ -135,6 +136,15 @@ The author named chapter 2 as the example to follow (2026-12-15), so its passage
 > His cheek was cut open and stinging, and blood was running into the corner of his mouth. His shoulder was worse: three long cuts from the talons that burned whenever he moved. The torn claw from the night. His ribs, from the fall, which caught every time he breathed in.
 >
 > *Beaten up by a bird.*
+
+**His head in the narration, a loud blurt at the peak** (0001 cave mouth, approved by the author: "I think it's better"):
+> He went up the tunnel far too fast. His claws kept skidding on the smooth stone and he kept not caring, and the wind got stronger and colder, and then the walls just stopped and he nearly ran straight off the edge.
+>
+> He stopped with his front feet on the lip and his heart going like mad.
+>
+> There was no ground. There was the moon, huge and white, and under it, where the ground should have been, was cloud. [...] And the whole thing was moving, sliding past slow as anything, and he was standing *above* it.
+>
+> *Holy shit.*
 
 **Approved ending line** (0001, approved by the author):
 > Then he turned round and started lowering himself towards it tail first, because that seemed like the least stupid way to do it.

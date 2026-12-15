@@ -10,6 +10,10 @@ Read first: `bible/characters/mc.md` (who Luke is: a 20-year-old who spent his l
 
 Run `python3 tools/lint_chapter.py <chapter> --thoughts` to list every thought with its line number.
 
+## First: the shape of the whole chapter
+
+Before judging single thoughts, report the rhythm. List the italic thoughts in order and mark every run where a plain paragraph is followed by a short calm italic line three or more times in a row (the metronome). Say where he's stoic or polite where he'd really be excited, scared or angry. The author's verdict on that pattern: "like a program has written this using a specific algorithm." Fixes put the reaction into the narration with feeling (style guide rule 0) and keep italics for rare, loud blurts. Cutting a thought is only a fix if the narration then carries his feeling.
+
 ## For EVERY thought, one line each, no skipping
 
 Give: line number, the thought, then `keep` or `FIX: <reason>`.
@@ -31,8 +35,8 @@ The test to use on each one: **if you heard a 20-year-old say this out loud unde
 
 ## Replacements
 
-- For every FIX, give the replacement, and check it against the same ten rules before you write it down. Most good replacements are either a specific question about the thing in front of him ("*Is all of that forest?*"), a concrete thing he notices ("*Oh. My legs stopped shaking.*"), a rough half-thought ("*If I fall off here for an egg...*"), or cutting the thought completely and letting the action stand.
-- Cutting is often best. A paragraph doesn't need a thought after it.
+- For every FIX, give the replacement, and check it against the same ten rules before you write it down. Good replacements are usually his reaction moved into the narration with feeling, or a loud real blurt ("*Holy shit.*", "*Outside. That's outside!*"). Don't turn everything into calm little questions: that's the metronome.
+- Cutting is often right, but then the narration must carry his feeling. Never leave a beat emotionally flat.
 - Never replace an AI thought with another polished line.
 
 ## Report
