@@ -32,6 +32,7 @@ From the chapters the author pasted (2026-12-15). Only a line or two each, to sh
 | "He finally got the body he dreamed about, and it's weak too. That hurts more than dying did." | Fake drama. | (Cut. Never write a line because it sounds deep.) |
 | "He'd be able to see the holds", "the edge he'd climbed over" | "He'd" can mean "he had" or "he would"; tricky to read. Shadow Slave writes it out. | "In daylight he would at least see the holds." / "the edge he climbed over last night" |
 | "*Why do I even have this thing? In the books they balance with it.*" | Everyone knows animals balance with tails; "in the books" makes him sound like a boomer. "I can't relate at all." | "*Whose side are you on?*" |
+| "*A hand's width. That counts.*" / "*A whole night for seven ledges.*" | Neat, quotable verdict; nobody thinks like that. "Stuff like this ruins my [reading]." | "*Huh. I think the first one went further?*" / "*Seven? That's it?*" |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
 
 ## 3. Luke's voice (model passages from our own chapters)

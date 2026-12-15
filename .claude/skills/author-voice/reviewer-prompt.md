@@ -26,7 +26,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 10. **Acted self-talk:** an italic thought that narrates his own moves or performs concentrating. Real example the author rejected: "*Okay. Left foot. Where's the left foot going?*" Fix: show the action ("He found a crack with one back foot and let a little weight onto it").
 11. **"He'd" in the narration:** flag every one outside his thoughts and speech. The author rejected it ("tricky to read"). Fix: "he had" / "he would", or the simple past.
 12. **Boomer voice / clueless reasoning:** "in the books" (or films, documentaries) used for things everyone knows, or more than once a chapter; him not knowing ordinary facts; thoughts that sound like an old man instead of a 20-year-old today. Real example the author rejected: "*Why do I even have this thing? In the books they balance with it.*" Fix: a normal person's reaction ("*Whose side are you on?*").
-13. **Fake depth:** any line that is there because it sounds deep.
+13. **Neat verdict thought:** an italic thought that sums up, concludes or lands like a quotable line (a measurement plus a verdict, a little logic chain). Real example the author rejected: "*A hand's width. That counts.*" Fix: rough and unsure, often a question ("*Huh. I think the first one went further?*").
+14. **Fake depth:** any line that is there because it sounds deep.
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
