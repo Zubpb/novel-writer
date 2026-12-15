@@ -25,8 +25,12 @@ The secrets are background, not the main story. The main story is his life, his 
 
 ## Ending
 
-Not decided. (An "offer of permanence" ending was proposed by Claude and is NOT chosen.)
-Kept from that discussion: growth brought death into the universe, and the nine were right about that but still evil (`bible/secrets.md` #5).
+**Direction decided 2026-12-15: permanence.** Far in the future, when he is close to the Tenth's level, he is offered, or realises he could take, the chance to become fixed like the nine: never sick, never weaker, never dying, never helpless again. It is the exact wish he had in the hospital. The price is that he stops changing for good: no learning, no healing a broken friendship, no growing closer to anyone. He says no and chooses a life that will one day end.
+
+- How it happens (who offers it, or how he realises it) is open and doesn't need deciding yet.
+- Built on: growth brought death into the universe, and the nine were right about that but still evil (`bible/secrets.md` #5).
+- His human body was change going the wrong way, his dragon body change going the right way. In the end he learns they are the same thing.
+- Tone (bitter, sweet, bittersweet) still open.
 
 **Possible late arc or step before the ending:** the vessel (`bible/secrets.md` #8) as a late arc.
 
