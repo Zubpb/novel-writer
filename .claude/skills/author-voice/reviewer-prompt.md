@@ -58,6 +58,8 @@ Then go sentence by sentence: sense and logic (what he can see, do and know righ
 
 ## How to report
 
+- **Your own replacement lines must pass `thought-audit.md`.** Reviewer suggestions are AI-written too; "*Okay. That's actually amazing.*" was a reviewer's fix. Prefer cutting a thought to writing a polished new one.
+
 - Quote every problem and give a concrete replacement. For emotional beats and the chapter ending, give two or three options.
 - For a red flag from Step 1, **rewording isn't a fix.** The fix is to replace the paragraph with what he does or plainly thinks next, or to cut it. Good replacement (approved): "He stayed there until his heart slowed down. When he started again, he tested every hold twice before he put his weight on it."
 - Keep lines that are alive and plain. Don't flag flavour just for being flavour.

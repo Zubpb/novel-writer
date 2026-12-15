@@ -1,6 +1,7 @@
 """Mechanical checks for a chapter, from the author's rejected patterns.
 
 Usage: python3 tools/lint_chapter.py chapters/arc-01/0002.md
+       python3 tools/lint_chapter.py chapters/arc-01/0002.md --thoughts   (list every thought)
 Prints each hit with its line number. Judgement calls stay with the reviewers.
 """
 import re
@@ -9,6 +10,15 @@ import sys
 path = sys.argv[1]
 lines = open(path, encoding="utf-8").read().split("\n")
 hits = []
+
+if "--thoughts" in sys.argv:
+    for n, line in enumerate(lines, 1):
+        for t in re.findall(r"\*([^*]+)\*", line):
+            print(f"{n}: *{t}*")
+    sys.exit(0)
+
+openers = {}
+tics = {}
 
 def narration(line):
     """The line with italic thoughts and quoted speech removed."""
@@ -46,6 +56,22 @@ for n, line in enumerate(lines, 1):
             hits.append((n, f"thought repeats a word, possible neat verdict or stacked line: *{t}*"))
         if re.search(r"\b(that counts|so much for)\b", t, re.I):
             hits.append((n, f"neat verdict thought: *{t}*"))
+        if re.search(r"\b(amazing|embarrassing|awesome|incredible|beautiful|wow|so cool|way better|great\.)", t, re.I):
+            hits.append((n, f"emotion label in a thought: *{t}*"))
+        if re.search(r"\b(some kind of record|what could possibly go wrong|discount version)\b", t, re.I):
+            hits.append((n, f"template joke: *{t}*"))
+        m = re.match(r"\s*(okay|huh|wait|hang on|come on|great|fine)\b", t, re.I)
+        if m:
+            k = m.group(1).lower(); openers.setdefault(k, []).append(n)
+        for w in re.findall(r"\b(actually|literally|seriously)\b", t, re.I):
+            tics.setdefault(w.lower(), []).append(n)
+
+for k, ns in openers.items():
+    if len(ns) > 2:
+        hits.append((0, f"{len(ns)} thoughts open with '{k}' (lines {ns}); max 2 a chapter"))
+for k, ns in tics.items():
+    if len(ns) > 1:
+        hits.append((0, f"'{k}' in {len(ns)} thoughts (lines {ns}); it's a tic, max 1"))
 
 if books > 1:
     hits.append((0, f"{books} book/film references in the chapter (max 1)"))

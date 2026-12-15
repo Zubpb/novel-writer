@@ -98,6 +98,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "*Why do I even have this thing? In the books they balance with it.*" | Everyone knows animals balance with tails; "in the books" makes him sound like a boomer. "I can't relate at all." | "*Whose side are you on?*" |
 | "*A hand's width. That counts.*" / "*A whole night for seven ledges.*" | Neat, quotable verdict; nobody thinks like that. "Stuff like this ruins my [reading]." | "*Huh. I think the first one went further?*" / "*Seven? That's it?*" |
 | "His stomach hurt, too. It took him a moment to work out that he was hungry, really hungry, which had not happened in years. / *Out first. Then food.*" | The narrator explains his body to the reader, then a tidy plan thought. "Typical AI thinking... not a real dude with actual thoughts." | "His stomach growled, so loud it echoed in the box. / *Since when do I get hungry?* / He scraped faster." |
+| "*Okay. That's actually amazing.*" / "*Oh. Okay. That's way better.*" / "*Great. A dark forest.*" | Emotion labels and stock phrases any character could say; "Okay" and "actually" as tics. "Fucking AI thought." | "*Is all of that forest?*" / "*Oh. My legs stopped shaking.*" / (cut) |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
 
 ## 3. Luke's voice (model passages from our own chapters)

@@ -46,6 +46,11 @@ Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then the `
 - Merge: replace or cut every red-flag paragraph, never just reword it. Keep plain lines that are alive.
 - After a big merge, run one more fresh-eyes reviewer on the result.
 
+## 6b. Thought audit (always last, after every merge)
+
+- One separate agent per chapter, prompt = the whole of `.claude/skills/author-voice/thought-audit.md`. It judges every italic thought one by one, including lines that came from reviewers' suggestions.
+- Apply its fixes, run `tools/lint_chapter.py` again, and if any thought changed, run the audit once more on the changed thoughts. Nothing reviewers wrote goes to the author without passing this.
+
 ## 7. Bookkeeping
 
 - List every new name, creature, fact or detail at the bottom of the outline under "New details invented in the draft".
