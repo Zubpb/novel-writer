@@ -105,38 +105,10 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 
 ## 3. Luke's voice (model passages from our own chapters)
 
-The author named chapter 2 as the example to follow (2026-12-15), so its passages below are approved models. Imitate these before anything else: they're Luke, not Sunny.
+Only passages the author approved, word for word as they stand in the chapters. When a chapter is revised, update or remove any passage here that changed (the final no-ai-slop pass on 2026-12-15 found five "approved" passages that later rounds had rewritten; they were removed).
 
-**Weighing, then deciding** (0002, approved):
-> He thought about waiting for daylight. He'd be able to see the holds, at least. But the wind was getting colder, and he was already hungry. If he sat here until morning, he'd be just as hungry and a lot stiffer.
->
-> *Slowly, then.*
-
-**Expectation from the books, then reality** (0002, approved):
-> The wind cut straight through his thin scales. He'd always thought dragons were supposed to be warm inside, with a fire in their bellies or something. If there was a fire in there, it wasn't doing anything.
-
-**Weakness shown by one clear failure, plus his reaction** (0002, approved):
-> He bit it. His teeth went through the feathers and closed on something like boot leather, and they didn't go any further. What was this thing made of?
-
-**Fair and petty at once** (0002, approved):
-> *Fair enough. I was eating her eggs.*
->
-> He glared up at the crack anyway. *You didn't have to go for the face, though.*
-
-**Hurt, plainly, then one grumble** (0002, approved):
-> He made it the rest of the way down one claw at a time and flattened himself on the fourth ledge. The claw that had caught him was torn half off, hanging loose at the root, and the toe under it was raw. He licked it and tasted blood.
->
-> *Ow.*
-
-**A failed attempt, then a real reaction** (0002, approved):
-> He opened his mouth at the bird and pushed out everything in his chest. Warm air came out, and some spit.
->
-> The bird didn't even blink.
-
-**Checking what hurt** (0002, approved):
-> His cheek was cut open and stinging, and blood was running into the corner of his mouth. His shoulder was worse: three long cuts from the talons that burned whenever he moved. The torn claw from the night. His ribs, from the fall, which caught every time he breathed in.
->
-> *Beaten up by a bird.*
+**Cold and weak, plainly** (0002, approved by the author: "I LOVE this"):
+> He squeezed into a dip at the back of a wide ledge and curled up with his tail over his nose. He shivered so hard his teeth clicked.
 
 **His head in the narration, a loud blurt at the peak** (0001 cave mouth, approved by the author: "I think it's better"):
 > He went up the tunnel far too fast. His claws kept skidding on the smooth stone and he kept not caring, and the wind got stronger and colder, and then the walls just stopped and he nearly ran straight off the edge.
@@ -146,6 +118,8 @@ The author named chapter 2 as the example to follow (2026-12-15), so its passage
 > There was no ground. There was the moon, huge and white, and under it, where the ground should have been, was cloud. [...] And the whole thing was moving, sliding past slow as anything, and he was standing *above* it.
 >
 > *Holy shit.*
+
+**Fixes the author accepted** (single lines): "*Whose side are you on?*" (his swinging tail), "*Seven? That's it?*", "*Oh. My legs stopped shaking.*", "*Since when do I get hungry?*"
 
 **Approved ending line** (0001, approved by the author):
 > Then he turned round and started lowering himself towards it tail first, because that seemed like the least stupid way to do it.
