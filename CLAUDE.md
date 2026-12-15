@@ -20,6 +20,7 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 - **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
 - **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
 - Use any skill freely without asking. Always apply `.claude/skills/no-ai-slop` to anything written for this project, both chapters and chat.
+- **Every chapter passes two checks before the author sees it:** the full `no-ai-slop` pass and the `author-voice` check (`.claude/skills/author-voice`). Whenever the author criticises any writing, add the lesson to `author-voice` in the same turn and commit it.
 
 ## Writing rules (from the author's feedback)
 
@@ -65,6 +66,10 @@ The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and 
 
 Default budget about 200k tokens; "deep" mode about 600k for finales, reveals, and retcons (changes to things already written).
 Fill order: fixed files → entities in the outline → last ~10 chapters in full → chapters pulled in for relevance (thread setups being paid off, a returning character's last appearance) → the rest of the current arc at L1 → previous arcs at L2 → arc and volume summaries. Leftover budget upgrades the most recent material first.
+
+## Publishing to Webnovel
+
+Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md` and give the author `exports/NNNN.txt`. The app drops italics when pasting, so in that file his thoughts are in single quotes (‘like this’) and scene breaks are `***`. The chapter title is typed separately in the app (just the title, no "Chapter N").
 
 ## Git
 

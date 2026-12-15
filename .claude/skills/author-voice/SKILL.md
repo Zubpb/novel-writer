@@ -1,0 +1,44 @@
+---
+name: author-voice
+description: The author's own writing rules for Rebirth of the True Dragon, learned from their feedback. Use on every chapter, scene, synopsis or any prose for this novel, together with no-ai-slop, before anything is shown to the author. Also use whenever the author criticises a piece of writing, to record the lesson here.
+---
+
+# Author voice
+
+The author's taste, collected from what they've said. `no-ai-slop` catches general AI patterns; this skill catches what this author in particular hates. Both run on every chapter before it reaches the author.
+
+## How to use it
+
+1. Write the draft.
+2. Run the `no-ai-slop` pass (the full checklist in its `eval.md`, not only a banned-word search).
+3. Run the check below line by line. Fix every hit.
+4. Only then export (`tools/export_chapter.py`) and send it.
+5. **When the author criticises anything** (a line, a joke, a style, a choice), add it to "Learned from the author" below in the same turn, with the bad example quoted and what to do instead. Then commit. Never wait to be asked.
+
+## The check
+
+For every paragraph, ask:
+
+1. **Is this AI humor?** A polished one-liner, a punchline built like a joke from a template, a clever comparison that sounds written rather than thought. Cut it. Jokes come only from honest reactions.
+2. **Would a real person think this right now?** If Luke wouldn't actually think it in that moment, cut it.
+3. **Are his thoughts carrying the scene?** His inner reaction should matter as much as, or more than, the place and the action. If a paragraph is only description, shorten it or give it his reaction.
+4. **Is this description needed?** Keep only what he notices. No long lists of details.
+5. **Is it too plain?** Simple words are fine, flat isn't. Reactions should have energy.
+6. **Does it explain a secret or point at a hint?** Hints are plain details or memories that never draw attention to themselves (see `bible/secrets.md`).
+7. **Is it awkwardly phrased?** Read it aloud. If it stumbles, rewrite it simpler.
+8. **Fake drama or a "deep" closing line?** Cut it.
+
+## Learned from the author
+
+Add new entries at the bottom. Quote the bad example.
+
+- **AI humor, cut on sight.** Bad: "the slow throb behind his eyes that the nurses called a headache and he called Tuesday." Bad: "*Of course. Twenty years waiting for a better body, and I get the discount version.*" Bad (same family): "Darkness in a hospital was a polite suggestion", "hunger had been a theory", "The hunger was back, and it had brought friends", "He was building quite a pile of things to set aside", "He was getting very good at deciding not to think about things", "He had not missed it."
+- **React like a person.** Waking up as a dragon should get real surprise: disbelief, "is this a dream?", testing it, excitement, panic. Not a calm sarcastic remark. Good: *Nope. No. That's not mine. I don't have a tail. Humans don't have tails, that's like, the first thing about humans.*
+- **Thoughts first.** Light novel readers (and the author) find long explanations of details boring. His inner thoughts and connection to the reader come first.
+- **Not too basic.** A draft with short plain sentences and no flavour was "too basic". Keep energy and some vivid wording, without purple prose.
+- **Keep it mysterious.** Even though everything is planned, don't explain it on the page.
+- **Awkward phrasing.** Bad: "faded, washed-out grey, like ash or old paper, nothing like the gleaming red and gold dragons on the covers of the books he used to read three at a time." Too long and stacked. Say one thing simply.
+- **Confusing mixed paragraphs.** Bad: a memory's quote, narration and his reply mixed in one paragraph. Give the memory, the quote and his reply their own lines.
+- **No fake drama.** Bad (from the author's notes): "He finally got the body he dreamed about, and it's weak too. That hurts more than dying did." Never write a line because it sounds deep.
+- **No em dashes.**
+- **Formatting for Webnovel.** The app drops italics. Thoughts go out in single quotes through `tools/export_chapter.py`. Never send text with asterisks.

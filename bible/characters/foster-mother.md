@@ -1,0 +1,29 @@
+# The foster mother (ordinary dragon; name open)
+
+## Decided (2026-12-15)
+
+- A wild ordinary dragon who finds the MC in the growth arc and raises him as her own. She can't talk and doesn't think like him, but she feeds him, guards him and teaches him to hunt by example. He's a human who never had a dragon mother, and he gets one by accident.
+- **Secret: she is a hollow** (`secrets.md` #9). She was a woman in human lands, strong enough to fall out of the Shell. When she changed, she lost her child, who stayed behind as a human. She fled into the wild because hunters were after her. She adopts him because the one thing left of her is that she was a mother.
+- She is the first plant for the double twist.
+
+## Foreshadowing rules
+
+Every human behaviour must fit two readings: "dragons are smarter and more emotional than I thought", and on a reread, "that's a person". His Earth fantasy books explain everything wrongly, and the reader believes him.
+
+- **The pendant.** A small metal pendant on a broken chain in her nest. Reads as a dragon keeping something shiny. He jokes about her tiny hoard. Shown at most twice (when he finds it, and when she won't let him touch it), then never mentioned again in the arc. No echoes planted later. It never pays off through a matching object (author: too obvious). It is simply hers.
+- **A hum at night.** A low hum, the same short pattern, only when he's falling asleep. He thinks it's a dragon thing. (It's a lullaby.)
+- **A gesture.** Before sleep she presses her snout to the same spot on his forehead. (A goodnight kiss.)
+- **A direction she watches.** At dusk she sometimes stares one way for a long time, toward human lands. He thinks she's watching for danger.
+- **Contrast later.** The beast-line dragons he meets later are cold animals. He decides she was special.
+
+## Arc 1 meaning
+
+He lets her care for him, then loses her. The wrong lesson he takes from it: caring ends in losing, so need nobody. His want gets stronger.
+
+## How she dies (decided 2026-12-15)
+
+- at the end of the growth arc, dragon hunters come into the wild (his first humans ever). They've been tracking her for years. Her own family hired them to avenge her, because everyone believes a dragon killed her. They kill her to avenge her. His first view of humans is as the people who killed the only mother he had in this world.
+
+## CURRENT STATE
+
+Not yet met (growth arc).
