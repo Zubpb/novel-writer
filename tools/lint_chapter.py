@@ -94,6 +94,13 @@ ital = sum(1 for _, t in paras if italic_only(t))
 if total and ital / total > 0.3:
     hits.append((0, f"{ital} of {total} paragraphs are a lone italic thought; his head should mostly be in the narration"))
 
+emph = []
+for n, line in enumerate(lines, 1):
+    for m in re.finditer(r"\b(not once|every single|at all|in (?:his|my) life|whatsoever|not one single)\b", narration(line), re.I):
+        emph.append((n, m.group(0)))
+for n, w in emph:
+    hits.append((n, f"emphasis tag \"{w}\": does the sentence need it? (max one in a chapter)"))
+
 for k, ns in openers.items():
     if len(ns) > 2:
         hits.append((0, f"{len(ns)} thoughts open with '{k}' (lines {ns}); max 2 a chapter"))
