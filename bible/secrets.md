@@ -91,6 +91,8 @@ When the dragons hid, long ago, they split. Most chose human bodies (the Shell).
 - The MC kept his mind because his soul came from outside. They lose theirs.
 - One day he faces one that used to be a person he knew.
 
+**When hollows started (decided 2026-12-15):** hollows did not exist before his mother died. Without her holding it, the Shell still works but is very slightly weaker, so a few people fall out of it. It worsens only over thousands of years, never fast. Nobody knows when she died. People only noticed that some dragons give less XP ("hollow dragons"); nobody noticed the dragon population growing. This is never discussed in the story.
+
 **The double twist with a delay (decided):**
 1. First reveal: **dragons can be humans.** He learns some dragons were people once. He and the reader take it as a curse or disease that turns humans into monsters.
 2. A whole arc or more later: **humans are dragons.** The "curse" is the old body coming back. Everyone is a dragon, and always was.
