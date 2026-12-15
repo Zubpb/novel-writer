@@ -21,8 +21,8 @@ for n, line in enumerate(lines, 1):
     nar = narration(line)
     if "—" in line:
         hits.append((n, "em dash"))
-    if re.search(r"\b[Hh]e'd\b", nar):
-        hits.append((n, "\"he'd\" in narration: write he had / he would, or simple past"))
+    if re.search(r"\b(?:[Hh]e|[Ss]he|[Tt]hey|[Ii]t)'d\b", nar):
+        hits.append((n, "\"he'd/she'd/they'd/it'd\" in narration: write had / would, or simple past"))
     for m in re.finditer(r"\b(in the books|every book|in films|in the films|documentary)\b", line, re.I):
         books += 1
         hits.append((n, f"book/film reference ({m.group(0)}): only for dragon fantasy ideas, max once a chapter"))
