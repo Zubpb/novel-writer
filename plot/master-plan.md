@@ -43,6 +43,8 @@ Not decided. Earlier draft shape (proposed): arc 1 the hatchling and the mountai
 
 **Decided:** the first part is a growth arc deep in the wild. Emotional core: an ordinary dragon who adopts him, secretly a hollow (`bible/characters/foster-mother.md`).
 
+**Decided:** his closest human in arcs 2 and 3 is the foster mother's daughter (`bible/characters/foster-daughter.md`).
+
 Claude's proposal for what the early arcs mean:
 - Arc 1: he survives alone and it seems to work, which teaches him the wrong lesson (he needs nobody).
 - Arc 2: he can only survive by trusting a human who could kill him.
