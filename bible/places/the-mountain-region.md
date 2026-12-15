@@ -5,7 +5,10 @@
 - Raised by his mother with her last power after the attack, in the middle of the wilderness.
 - A huge area, maybe continent-sized, turned into hills and mountains that get higher and stranger towards the centre. Like the pillar mountains in China (Zhangjiajie): sheer blocks of rock rising out of the land.
 - Above the clouds there are still large stretches of land with forests that suddenly end at a cliff edge where the cloud sea starts. Some forests sit at cloud height.
-- At the very centre: the tallest mountain in the world, far taller than anything around it, unreal, with sheer cliffs on every side, as if it was made to hold the cave. The cave with the egg is at the top.
+- At the very centre: the tallest mountain, higher than everything around it. The cave with the egg is near the top.
+- **It looks grown, not made** (author, 2026-12-15): as if her power naturally shaped the land this way. No walls, nothing artificial.
+- **It's real ground, reachable.** The land is mostly just above the clouds: plateaus, ridges, forests, lakes, with cloud drifting between them like slow rivers. Below the cave mouth the mountain falls away in steps and broken shelves he can climb down. The further from the starter mountain, the lower the land sits, until it's half sunk into the cloud. There are real places to hunt; it's scattered, and much easier if you can fly.
+- **Full daylight description in chapter 2**, so the reader gets a complete picture of what the area looks like. Make it beautiful.
 - Almost impossible to travel through. Later it may be revealed as the most unique and mysterious area in the world, home to the strongest beings.
 
 ## Leaning (from discussion, not final)
