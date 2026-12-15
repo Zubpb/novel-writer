@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0002 "Breakfast" (rewritten in the Shadow Slave voice). 0001 rewritten the same way (same events, same ending). Nothing published yet.
+**Last chapter written:** 0002 "Breakfast". 0001 and 0002 rewritten in the Shadow Slave voice with Luke's personality; both passed the review gate. Nothing published yet.
 **Published up to:** none
 
 ## Working on now
