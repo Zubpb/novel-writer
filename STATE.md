@@ -6,13 +6,12 @@
 
 ## Working on now
 
-Choosing a premise. Taste answers so far are saved in `bible/core.md`. The author is thinking over walk questions (listed below); collect their answers next.
+Brainstorming the premise in the chat. The author's taste is in `bible/core.md`.
 
 ## Decisions waiting on the author
 
-- Premise (pick, mix, or reject the pitches in `ideas/inbox.md`)
-- Still unanswered: protagonist type, setting, romance
-- Story concepts round 3 in `ideas/inbox.md` (Zero, Fine Print, The Long Night, Long Odds). Round 2 was rejected (Claude misread "connections" as a power mechanic). Claude recommends Zero.
+- Premise and setting
+- Protagonist type, romance
 
 ## Phase 0 checklist
 

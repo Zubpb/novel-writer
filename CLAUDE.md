@@ -12,13 +12,13 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 
 ## Golden rules
 
-- **Nothing lives only in the chat.** When the author decides something, write it to the right file at once: the bible, plot files, the outline, or "Working on now" in `STATE.md`. Don't wait until the end of the session.
-- **Canon vs. ideas.** Only what the author approved is canon. Brainstorm options go to `ideas/inbox.md` until the author picks one; then move the decision into the bible or plot files.
+- **No decision lives only in the chat.** When the author decides something, write it to the right file at once: the bible, plot files, the outline, or "Working on now" in `STATE.md`.
+- **Don't write down brainstorming.** Brainstorm in the chat. Only decisions go into files. `ideas/inbox.md` is only for ideas the author explicitly says to keep for later.
 - **Always push back.** If the author's idea has a problem (a plot hole, a cliché, power creep, pacing), say so plainly and offer a better alternative. The author still decides.
 - **Never invent canon silently.** Any new name, item, rule, or fact Claude adds in a draft is listed for the author to accept or reject.
 - **Numbers come from the tracking scripts, not from mental arithmetic.** (The scripts are built once the power system is designed.)
 - **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
-- **Original story.** The tone and feel are inspired by Shadow Slave. Never reuse its terms, names, systems, or plot structure.
+- **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
 - Ask the author before invoking any skill other than this project's own commands.
 
 ## Talking to the author

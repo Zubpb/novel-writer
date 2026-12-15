@@ -8,12 +8,6 @@
 - **What it means matters more than what happens.** In-depth and character-driven: the protagonist has **real, deep relationships** with other people. It is not just a power trip and training.
   - NOTE: "connections" means relationship depth in the *storytelling*. It is NOT a power mechanic. Don't build the power system out of relationships or bonds.
 
-### Craft notes (Claude's recommendations, to confirm)
-
-- Treat step-up moments like foreshadowing: the emotional setups they pay off get tracked as threads, so every big moment is earned on purpose.
-- Budget them: roughly one major step-up per arc, plus smaller ones. Rarity is what makes them land.
-- A cold aura only works next to warmth. We must see what he cares about and how he's vulnerable elsewhere, or the coldness reads as flat.
-
 ## Premise
 
-(Not decided yet. See `ideas/inbox.md`.)
+(Not decided yet.)
