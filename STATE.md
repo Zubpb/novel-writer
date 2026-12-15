@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** none
+**Last chapter written:** 0001 (draft, waiting on the author's notes)
 **Published up to:** none
 
 ## Working on now
