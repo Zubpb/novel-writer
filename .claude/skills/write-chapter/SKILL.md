@@ -7,6 +7,12 @@ description: The fixed process for writing or rewriting a chapter of Rebirth of 
 
 Follow these steps in order. Don't skip the reviews, and don't show the author anything before step 8.
 
+**This is enforced (author, 2026-12-15: "how can you write chapters without going through the process? You shouldn't be able to").** `tools/review_gate.py` keeps every step's report in `reviews/NNNN/`, stamped with a fingerprint of the chapter text. `tools/export_chapter.py` refuses to export, and a hook in `.claude/settings.json` blocks sending an export to the author, unless:
+- `fresh-eyes` and `sections` reports exist, and
+- `lint`, `slop` and `thought-audit` were all run on the exact final text. Any edit after them means running them again.
+
+Record each step as it's done: `python3 tools/review_gate.py record <chapter> <step> <report-file>` (save the agent's report to a file first), and `python3 tools/review_gate.py lint <chapter>` for the checker. `python3 tools/review_gate.py check <chapter>` shows what's missing. Never write a report by hand to get past the gate.
+
 ## 1. Load
 
 - `CLAUDE.md`, `STATE.md`, the chapter's `outlines/NNNN.md`.
@@ -59,7 +65,7 @@ Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then **the
 
 ## 8. Deliver
 
-- Run `tools/lint_chapter.py` once more on the final text.
+- Record the final `lint`, `slop` and `thought-audit` on the final text, then `python3 tools/review_gate.py check <chapter>` must pass.
 - `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md`, then send `exports/NNNN.txt`.
 - Tell the author in plain words what happens and what changed. No stats, no process talk.
 - Commit and push.

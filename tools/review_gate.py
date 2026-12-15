@@ -1,0 +1,116 @@
+"""Review gate: a chapter can't be exported or sent to the author until every review step has run.
+
+Each step's report is saved in reviews/NNNN/<step>.md, stamped with the sha256 of the chapter text
+it was run on. The last steps must have been run on the exact current text, so any edit after them
+means running them again.
+
+Usage:
+  python3 tools/review_gate.py record <chapter.md> <step> <report-file>   save a step's report
+  python3 tools/review_gate.py lint <chapter.md>                          run lint_chapter.py and record it
+  python3 tools/review_gate.py check <chapter.md>                         exit 0 if the gate passes
+  python3 tools/review_gate.py hook                                       PreToolUse hook (reads JSON on stdin)
+
+Steps:
+  fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
+  lint, slop, thought-audit   must be stamped with the CURRENT chapter text
+"""
+import hashlib
+import json
+import pathlib
+import re
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ANY_VERSION = ["fresh-eyes", "sections"]
+CURRENT_VERSION = ["lint", "slop", "thought-audit"]
+STEPS = ANY_VERSION + CURRENT_VERSION
+
+
+def chapter_hash(path):
+    return hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
+
+
+def number(path):
+    return pathlib.Path(path).stem
+
+
+def review_dir(path):
+    return ROOT / "reviews" / number(path)
+
+
+def record(path, step, text):
+    if step not in STEPS:
+        sys.exit(f"unknown step {step!r}; steps are {STEPS}")
+    if len(text.strip()) < 200 and step != "lint":
+        sys.exit(f"report for {step} is too short to be a real report")
+    d = review_dir(path)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{step}.md").write_text(f"chapter-sha256: {chapter_hash(path)}\n\n{text}", encoding="utf-8")
+    print(f"recorded {step} for {number(path)}")
+
+
+def problems(path):
+    out = []
+    h = chapter_hash(path)
+    d = review_dir(path)
+    for step in STEPS:
+        f = d / f"{step}.md"
+        if not f.exists():
+            out.append(f"{step}: missing")
+            continue
+        first = f.read_text(encoding="utf-8").split("\n", 1)[0]
+        if step in CURRENT_VERSION and first != f"chapter-sha256: {h}":
+            out.append(f"{step}: run on an older version of the chapter; run it again on the final text")
+    return out
+
+
+def find_chapter(num):
+    hits = sorted((ROOT / "chapters").glob(f"*/{num}.md"))
+    return hits[0] if hits else None
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    cmd = sys.argv[1]
+    if cmd == "record":
+        record(sys.argv[2], sys.argv[3], pathlib.Path(sys.argv[4]).read_text(encoding="utf-8"))
+    elif cmd == "lint":
+        r = subprocess.run([sys.executable, str(ROOT / "tools" / "lint_chapter.py"), sys.argv[2]],
+                           capture_output=True, text=True)
+        record(sys.argv[2], "lint", r.stdout)
+    elif cmd == "check":
+        p = problems(sys.argv[2])
+        if p:
+            print(f"REVIEW GATE FAILED for {number(sys.argv[2])}:")
+            for x in p:
+                print("  - " + x)
+            sys.exit(1)
+        print(f"review gate passed for {number(sys.argv[2])}")
+    elif cmd == "hook":
+        data = json.load(sys.stdin)
+        files = data.get("tool_input", {}).get("files", []) or []
+        bad = []
+        for f in files:
+            m = re.search(r"exports/(\d{4}[a-z]?)\.(txt|html)$", str(f))
+            if not m:
+                continue
+            ch = find_chapter(m.group(1))
+            if ch is None:
+                bad.append(f"{f}: no chapter file found")
+                continue
+            bad += [f"{m.group(1)} {x}" for x in problems(ch)]
+            stamp = ROOT / "exports" / f"{m.group(1)}.sha256"
+            if not stamp.exists() or stamp.read_text().strip() != chapter_hash(ch):
+                bad.append(f"{m.group(1)}: export is out of date with the chapter; run tools/export_chapter.py again")
+        if bad:
+            print("Blocked: this chapter hasn't been through the whole review process.\n" + "\n".join(bad),
+                  file=sys.stderr)
+            sys.exit(2)
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()

@@ -12,6 +12,15 @@ import re
 import sys
 
 src = pathlib.Path(sys.argv[1])
+
+# The review gate: no export until every review step has run on this exact text.
+import hashlib
+import subprocess
+_gate = subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parent / "review_gate.py"), "check", str(src)],
+                       capture_output=True, text=True)
+if _gate.returncode != 0:
+    sys.exit(_gate.stdout + "\nExport refused. Finish the write-chapter process first.")
+
 lines = src.read_text(encoding="utf-8").split("\n")
 
 title = ""
@@ -48,6 +57,7 @@ h1 {{ font-size: 22px; }}
 
 exports = pathlib.Path(__file__).resolve().parent.parent / "exports"
 exports.mkdir(exist_ok=True)
+(exports / f"{src.stem}.sha256").write_text(hashlib.sha256(src.read_bytes()).hexdigest() + "\n")
 (exports / f"{src.stem}.html").write_text(page, encoding="utf-8")
 
 # Plain text for pasting into the Webnovel app, which drops italics:
