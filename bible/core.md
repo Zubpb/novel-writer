@@ -19,7 +19,7 @@
 A young man who was chronically ill his whole life dies in a hospital and is reborn as a **true dragon hatchling** in an unknown fantasy world.
 
 - **Opening:** he wakes in total darkness, doesn't understand what he is, and thinks he's a trapped human (a coffin, a cage). The reveal that he's inside an egg, and is a dragon, is eased in slowly across the first chapter. No truck death.
-- **He looks like a runt:** dull, thin white scales (more like kitten fur than armor), stunted wings, the size of a housecat. Weak.
+- **He looks like a runt:** almost colourless, thin scales, a faded washed-out grey like ash or old paper (more like kitten fur than armor), stunted wings, the size of a housecat. Weak. (Colour changed from white to colourless by the author, 2026-12-15.)
 - **He isn't a runt. True dragons start like this.** Nobody alive has seen a true dragon hatchling, so everyone, him included, reads him as a failed, defective dragon. He believes it for many arcs. See `secrets.md`.
 - **He knows nothing about this world.** Everything he assumes about dragons comes from Earth fantasy books, and much of it is wrong. The reader learns the world with him.
 - **His first reaction is relief, not despair.** He's used to a body that hurt; this one doesn't. Frustration comes later, in small doses, and his sarcastic inner voice jokes about it.

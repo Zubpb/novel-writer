@@ -46,7 +46,7 @@ Only the big beats and where each twist lands. Details get decided while writing
 3. **Deeper in:** how the world lives with levels and dragon parts; the bond deepens.
 4. **First twist:** dragons can be humans (someone falls; looks like a curse).
 5. **Fallout:** hunted; meets cold beast-line dragons; decides his foster mother was special.
-6. **Second twist:** humans are dragons; he's the only one in a true dragon body; true dragons hatch small and white.
+6. **Second twist:** humans are dragons; he's the only one in a true dragon body; true dragons hatch small and colourless.
 7. **His past:** the old man reappears and recognises him; why his soul was chosen; a thousand years passed, his family is dead.
 8. **Freeing the Shells:** the long quest; his growth now visible from outside.
 9. **The outside arrives:** hunters from beyond; possibly the vessel arc.

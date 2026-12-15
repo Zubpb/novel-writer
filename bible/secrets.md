@@ -51,7 +51,7 @@ The same thousand years or more passed on Earth. His sister, parents and everyon
 
 ## 4. True dragons start weak (decided)
 
-He is not a runt. True dragons hatch small, white and weak, and grow without a ceiling. Nobody alive has seen a hatchling.
+He is not a runt. True dragons hatch small, colourless and weak, and grow without a ceiling. Nobody alive has seen a hatchling.
 
 ## 5. The Tenth (decided; name is a placeholder)
 
