@@ -29,8 +29,7 @@ A young man who was chronically ill his whole life dies in a hospital and is reb
 
 - There are no true dragons left in the world. They vanished far longer ago than a thousand years, so long ago that even the upper world's ordinary people have forgotten (only the immensely powerful remember).
 - A true dragon egg takes about a thousand years to develop. That is why the species could never replace its losses.
-- He was in the egg for about a thousand years. He doesn't know; nobody knows.
-- His mother: when and how she died is open (see `characters/mother.md`).
+- His mother pulled his soul in, then died. After that he slept in the egg for a thousand years or more. He doesn't know; he thinks he only just died.
 - The truth behind all of this is in `secrets.md`.
 
 ## Level system (decided)

@@ -33,6 +33,7 @@ Everyone in the world descends from true dragons, but the power has thinned out 
 ## 3. Why his soul is in the egg (decided: options 1 + 3)
 
 - A true dragon egg needs a soul, and none could be taken from this world without showing the hunters where the dragons are.
+- **Timeline:** she pulled him in over his twenty years on Earth, died when it was done, and the egg then slept for a thousand years or more before he hatched.
 - **His mother chose him.** She reached to the one place the hunters never look: Earth. She didn't know what Earth really is (see 6). She found a sick child who dreamed about dragons and pulled his soul in slowly, over about twenty years.
 - **His illness was the egg.** Part of his soul was already in the cave. The doctors never found a cause because there wasn't one on Earth.
 - **She sent someone to do it:** one of the disguised dragons who still remembers. On Earth this person was a background figure in his hospital years and was with him on his last night. Many arcs later he meets them in this world, and they recognise him first. See `characters/background-figure.md`.
