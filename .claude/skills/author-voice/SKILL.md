@@ -15,10 +15,28 @@ The rules below target specific bad lines the author pointed at, not flavour in 
 - When a reviewer flags something, fix only real problems. If a line is alive and makes sense, it stays.
 - Don't add a new rule for every small note. Add one only when the author points at a pattern, and quote the example.
 
+## Craft engine (from research)
+
+From `reports/Reader connection craft guide.md` (full 41 rules there). These are what make the reader feel connected instead of just reading words:
+
+1. **The narration thinks in his words.** Every paragraph carries at least one word or judgment that is his. Don't write "event, then one italic line" as the default; fold his reaction into how the event is told. Italics are for his direct voice (jokes, questions, refusals).
+2. **Emotion carries forward.** After every setback: feel it on the page, weigh it, decide. The decision is the next goal. No beat resets to neutral.
+3. **Stakes before attempts.** Before he tries something, the reader knows what it means to him, tied to his old life in one line (the ward window, the hills). Small acts matter because of the wound.
+4. **No two failures the same.** Each try changes method, raises the cost or reveals more ("yes, but" / "no, and").
+5. **Gaps the reader fills.** Give the detail, never the sentence that explains what it means. Name at most one emotion per beat, and only the unexpected one.
+6. **Two pulls at once.** Interior passages hold opposite feelings (relief and suspicion of relief, hope and contempt for hoping). One feeling alone reads flat.
+7. **His old body is the lens.** New sensations are measured against the sick body: ease feels strange before it feels good. One specific body detail beats a list.
+8. **Memory through the senses.** A present sensation pulls in one vivid detail of the past and lets go. No backstory paragraphs.
+9. **The joke is the bandage, the reader sees the wound.** Jokes are honest reactions with something he cares about under them. Sometimes a joke dies halfway, or doesn't come at all when it gets close to the illness or his family.
+10. **He's always acting.** Even weak, he tests, counts, plans, tries Earth knowledge (often wrong). Proactivity, not pity.
+11. **Rhythm.** Mix sentence lengths. Mostly two to five sentence paragraphs; single-line paragraphs only for real impact, never stacked.
+12. **Chapter shape.** Each chapter has one small win or new thing learned, and ends on a hook (open question, raised stake, change), not a forced cliffhanger.
+
 ## How to use it
 
 1. Write the draft.
-2. Run the `no-ai-slop` pass (the full checklist in its `eval.md`, not only a banned-word search).
+2. Check it against the craft engine above.
+2b. Run the `no-ai-slop` pass (the full checklist in its `eval.md`, not only a banned-word search).
 3. Run the check below line by line. Fix every hit.
 4. **Fresh-eyes review.** Hand the finished chapter to a separate reviewer agent that hasn't seen the drafts (it reads this skill, no-ai-slop, the style guide and secrets.md). It reports, line by line: sense and logic (what he can see, do and know at that moment; contradictions; timeline), clarity (ambiguous "he", mixed memory and present, who is speaking), AI patterns, acted reactions, grammar and British spelling, and hints that point too hard. Fix everything it finds, then reread the whole chapter once more from the top.
 5. **Section review, in parallel.** Then run one reviewer per section (the parts between `---` breaks), all at the same time. Each reads the whole chapter for context but only answers for its own section, sentence by sentence: AI-ish phrasing, stage-direction lists, time slips ("all day" after a few hours), things he can't see or know right then, odd words, clunky rhythm, nearby repetition. Every reviewer gives a concrete replacement for each problem, and for important lines (the reveal, emotional beats, the chapter ending) two or three alternative fixes. One merger reads all reports, resolves disagreements against this skill, and applies the fixes; reviewers never edit the file themselves. Fix the real hits, keep lines that are alive. Repeat the whole-chapter review once after the fixes if anything big changed.
