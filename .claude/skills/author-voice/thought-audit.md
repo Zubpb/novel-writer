@@ -29,7 +29,8 @@ A thought fails if any of these is true:
 7. **Template joke.** A joke with a stock shape ("that has to be some kind of record", "X, and I get the discount version", "what could possibly go wrong").
 8. **Clueless.** A 20-year-old wouldn't think it, or it cites "the books" for ordinary facts.
 9. **Tic.** Count across the chapter and flag every repeat beyond the first: thoughts opening with "Okay", "Huh", "Wait", "Hang on", "Come on", "Great", "Fine"; the words "actually", "literally", "seriously". Two of the same in a chapter is the limit.
-10. **Not him.** It contradicts his personality (sarcasm about Lily, cold where he'd feel for someone, calm where he'd be impatient).
+10. **Doesn't make sense in the scene.** It isn't literally true to what he can see right then, or it repeats what the narration just said. Real example the author rejected: "*It doesn't even hit the ground!*" (a waterfall seen from above the cloud, after the narration said it "never hit anything").
+11. **Not him.** It contradicts his personality (sarcasm about Lily, cold where he'd feel for someone, calm where he'd be impatient).
 
 The test to use on each one: **if you heard a 20-year-old say this out loud under his breath in this exact situation, would it sound like a real person, or like a line in a script?**
 
