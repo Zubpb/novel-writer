@@ -38,6 +38,7 @@ The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chap
 11. **Short-to-medium sentences.** Average about 12 words. Few sentences over 30 words. No long "and... and... and" chains.
 12. **When something needs explaining, explain it simply,** through what he knows or works out ("So that was what it meant to..."). Clarity beats mystery for world rules he can see. Secrets still stay hidden.
 13. **Chapter endings can be his attitude.** A dry or spiteful closing thought in character ("And you, second.") works. What doesn't work is a poetic or deep-sounding ending.
+14. **No "he'd" in the narration.** Shadow Slave writes "he had", "he would", "did not". "He'd" can mean either, which makes the reader stop and work it out, and lots of it makes everything read like a flashback. Write "he had" / "he would", or better, use the simple past ("the edge he climbed over last night"). Contractions are fine inside his thoughts and in speech. (Author, 2026-12-15.)
 
 ## Length
 

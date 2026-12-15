@@ -30,6 +30,7 @@ From the chapters the author pasted (2026-12-15). Only a line or two each, to sh
 | "*Of course. Twenty years waiting for a better body, and I get the discount version.*" | AI humour, a built punchline. | (Jokes come from what happens: "*Beaten up by a bird.*") |
 | "*No way. No way, no way, no way.*" | Acted, stacked reaction. | One plain thought: "*That's not mine. I don't have a tail.*" |
 | "He finally got the body he dreamed about, and it's weak too. That hurts more than dying did." | Fake drama. | (Cut. Never write a line because it sounds deep.) |
+| "He'd be able to see the holds", "the edge he'd climbed over" | "He'd" can mean "he had" or "he would"; tricky to read. Shadow Slave writes it out. | "In daylight he would at least see the holds." / "the edge he climbed over last night" |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
 
 ## 3. Luke's voice (model passages from our own chapters)

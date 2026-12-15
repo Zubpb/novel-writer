@@ -24,7 +24,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 8. **Narrator flourish or AI humour:** clever tags on thoughts, template jokes, lines that sound written instead of thought.
 9. **Tacked-on comparison or trailing tag:** an "as if", "the way", "like" comparison wedged into an action sentence, or adverbs hung on the end. Real example the author rejected: "He went backwards, the way cats came down trees in videos, slowly and badly." Also flag any comparison repeated in the chapter. Fix: say the action plainly ("He climbed down backwards").
 10. **Acted self-talk:** an italic thought that narrates his own moves or performs concentrating. Real example the author rejected: "*Okay. Left foot. Where's the left foot going?*" Fix: show the action ("He found a crack with one back foot and let a little weight onto it").
-11. **Fake depth:** any line that is there because it sounds deep.
+11. **"He'd" in the narration:** flag every one outside his thoughts and speech. The author rejected it ("tricky to read"). Fix: "he had" / "he would", or the simple past.
+12. **Fake depth:** any line that is there because it sounds deep.
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
