@@ -40,7 +40,7 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "narrator flourish the author rejected"))
     th = re.findall(r"\*([^*]+)\*", line)
     for t in th:
-        if re.search(r"\b(\w{4,})\b[^.?]*\. .*\b\1\b", t) and len(t.split()) <= 10:
+        if re.search(r"\b(\w{4,})\b[^.?]*\. .*\b\1\b", t, re.I) and len(t.split()) <= 10:
             hits.append((n, f"thought repeats a word, possible neat verdict or stacked line: *{t}*"))
         if re.search(r"\b(that counts|so much for)\b", t, re.I):
             hits.append((n, f"neat verdict thought: *{t}*"))
