@@ -2,7 +2,7 @@
 
 | Term | Meaning | Notes |
 |---|---|---|
-| true dragon | The ancient dragon species. Eggs take about a thousand years; hatchlings are small, white and weak. None left in the world at the start. | Lowercase in prose. |
+| true dragon | The ancient dragon species. Eggs take about a thousand years; hatchlings are small, white and weak. None left in the world at the start (gone for far longer than a thousand years). | Lowercase in prose. |
 | the system | The level system humans have: levels, classes, skills, stats. | Secretly dragon-made (`secrets.md`). |
 | the Shell | Planning name for the human body each dragon is hidden in by the system. | Secret. Nobody in the story knows it until the reveal. |
 | the nine | The nine primordial beings the universe knows of. | Not mentioned in the story until late. |

@@ -27,10 +27,10 @@ A young man who was chronically ill his whole life dies in a hospital and is reb
 
 ## World facts the story starts from (decided)
 
-- There are no true dragons left in the world. They vanished about a thousand years ago.
+- There are no true dragons left in the world. They vanished far longer ago than a thousand years, so long ago that even the upper world's ordinary people have forgotten (only the immensely powerful remember).
 - A true dragon egg takes about a thousand years to develop. That is why the species could never replace its losses.
-- His egg lay in the cave for 1000+ years. He doesn't know; nobody knows.
-- His mother died about a thousand years ago. Nobody alive killed her.
+- He was in the egg for about a thousand years. He doesn't know; nobody knows.
+- His mother: when and how she died is open (see `characters/mother.md`).
 - The truth behind all of this is in `secrets.md`.
 
 ## Level system (decided)

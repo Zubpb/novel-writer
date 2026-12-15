@@ -14,7 +14,7 @@ The hidden truths of the story. The reader never sees this list. The narration o
 
 **The Shell** is our name for what the system does: the human body every dragon is hidden inside. He is the only one who hatched. Nobody in the story knows the word or the truth until the reveal.
 
-About a thousand years ago the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it turns a dragon into a small, short-lived human body that breeds fast. **There is no cap or limit.** Their power thinned out over generations: today there are something like ten thousand times more humans than there ever were dragons, and each one is far weaker. Levels are what's left of that power. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
+**Far longer ago than a thousand years** (so long that even the upper world's ordinary people have forgotten; only the immensely powerful still remember, like a cultivation world's old monsters), the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it turns a dragon into a small, short-lived human body that breeds fast. **There is no cap or limit.** Their power thinned out over generations: today there are something like ten thousand times more humans than there ever were dragons, and each one is far weaker. Levels are what's left of that power. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
 
 - The dragon hunters are killing their own ancestors, and the whole world **eats** its own family for levels.
 - **Why XP works:** growth came from the Tenth, so everything alive carries a trace of him. XP is that trace taken from what you kill. Every level-up in the book is someone taking a piece of the Tenth.
@@ -25,7 +25,7 @@ About a thousand years ago the true dragons of this world, hunted for their pote
 
 ## 2. He is the only one free (decided)
 
-Everyone in the world descends from true dragons, but the power has thinned out across a thousand years of fast-breeding human generations. He is the only true dragon born in a true dragon body in a thousand years, with nothing thinned out. He still starts weak and has to grow like any true dragon.
+Everyone in the world descends from true dragons, but the power has thinned out across countless fast-breeding human generations. He is the only true dragon born in a true dragon body in an age, with nothing thinned out. He still starts weak and has to grow like any true dragon.
 
 - **Why his mother chose an Earth soul:** a dragon soul would have been pulled into the system like everyone else's. A soul from a world with no power can't be shelled. That is also why the system can't classify him.
 - **Late story:** if he's free because of how he was born, others could be freed too. Mid to late quest: freeing the dragons from their Shells.
@@ -72,7 +72,7 @@ When the Tenth died, the last of him hid where the nine would never look: Earth.
 
 ## 9. Ordinary dragons (decided 2026-12-15)
 
-When the dragons hid a thousand years ago, they split. Most chose human bodies (the Shell). Others chose beasts: they mixed into beasts to have young that hatch and grow fast. Over generations those lines evolved into today's ordinary dragons, subspecies of their former true dragon form, losing most of their power and mind along the way.
+When the dragons hid, long ago, they split. Most chose human bodies (the Shell). Others chose beasts: they mixed into beasts to have young that hatch and grow fast. Over generations those lines evolved into today's ordinary dragons, subspecies of their former true dragon form, losing most of their power and mind along the way.
 
 - Humans hunt dragons and dragons kill humans; neither knows they are one family.
 - The MC stands between them: a human soul in the body both halves gave up.
