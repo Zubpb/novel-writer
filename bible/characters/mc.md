@@ -36,4 +36,4 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After 0002: hatched, climbed down from the cave to the first plateau where the forest starts. About the size of a cat. Injured: front claw torn half off (others worn to stubs), cut cheek, three talon cuts on one shoulder, sore ribs. Has eaten one bird egg; thirsty, no water found. Wings open about halfway; can't fly or breathe fire. Standing by large fresh bones and a huge footprint at the forest edge.
+After 0002: hatched, climbed down from the cave to the first plateau where the forest starts. About the size of a cat. Injured: front claw torn half off (others worn to stubs), cut cheek, three talon cuts on one shoulder, sore ribs. Has eaten one bird egg; thirsty, no water found. Wings open about halfway; can't fly or breathe fire. Standing by large fresh bones and a huge footprint at the forest edge; backing away from the forest. Left the bird's other two eggs alone after losing to her.
