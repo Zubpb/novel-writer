@@ -12,7 +12,7 @@ Choosing a premise. Taste answers so far are saved in `bible/core.md`. The autho
 
 - Premise (pick, mix, or reject the pitches in `ideas/inbox.md`)
 - Still unanswered: protagonist type, setting, romance
-- Story concepts round 2 in `ideas/inbox.md` (Inheritance, Echo, Co-signed, Last Watch). The author is picking or mixing them. Claude recommends Inheritance.
+- Story concepts round 3 in `ideas/inbox.md` (Zero, Fine Print, The Long Night, Long Odds). Round 2 was rejected (Claude misread "connections" as a power mechanic). Claude recommends Zero.
 
 ## Phase 0 checklist
 

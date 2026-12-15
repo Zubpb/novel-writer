@@ -21,7 +21,8 @@ The protagonist sees the probability of outcomes and can force unlikely ones to 
 - Math: probability, expected value, a hidden "balance" that has to be settled.
 - Mystery: someone else has been balancing the world's odds on purpose for centuries.
 
-## Story concepts, round 2 (2026-12-15): built around the author's taste (connections, earned power, meaning)
+## Story concepts, round 2 (2026-12-15): REJECTED
+Claude misread "connections" as a power mechanic. The author meant relationship depth in the storytelling. Kept for reference only.
 
 ### 1. Inheritance (Claude's top pick; grew out of seed B)
 - Hook: when you die, your power passes to the people you're **bonded** to, not to your killer. Die with no bonds and your power goes wild and becomes a monster. **Loneliness literally makes the monsters.**
@@ -53,6 +54,37 @@ The protagonist sees the probability of outcomes and can force unlikely ones to 
 - About: found family under siege, and the lies you're told about what you're protecting.
 - An ensemble story with a deep cast; the cast changes as people die and new ones arrive.
 - Mystery: what they're guarding is not what they've been told.
+
+## Story concepts, round 3 (2026-12-15): story first; the power system stands on its own
+
+### 1. Zero (Claude's pick)
+- World: the total power in the world is fixed. When someone dies, their power goes to their killer. Society is ranked by how much power you hold, and great clans hoard it through generations of killing.
+- Protagonist: born with exactly zero, the lowest thing in the world. Nobody gains anything by killing him, so nobody even bothers. Works as a porter for an expedition company that hunts beasts beyond the walls.
+- What chapters are about: dangerous expeditions, the crew, surviving, slowly rising, and clan politics later on.
+- The people: the expedition crew becomes his found family (a captain who sees something in him, a reckless friend, a quiet veteran hiding something). Some of them won't make it. A clan heir carries enormous inherited power and is his opposite in every way.
+- Big moments: his first real kill, when the world notices that a zero just changed. Much later, when someone finally learns what his zero really is.
+- Mystery: the world's total power is slowly shrinking. Something is draining it, and his zero is connected.
+
+### 2. Fine Print (seed A, story first)
+- World: all power is borrowed from things in the dark, with interest. Everyone is in debt. Default and they take your body, your memories, or your name.
+- Protagonist: a debt collector's apprentice who can see the real terms hidden in the contracts.
+- What chapters are about: collections that go wrong, outsmarting contracts, a city run by its creditors. Clever and dark; a heist and mystery feel.
+- The people: a mentor who is lying to him; a girl whose family's debt he's assigned to collect; his little brother, who secretly took a loan to save his life.
+- Mystery: humanity as a whole owes something ancient, and the bill is coming due.
+
+### 3. The Long Night
+- World: the sun went out 300 years ago. Humanity lives in lamp-lit cities connected by fragile lit roads; the dark between them is alive. Power comes from embers taken from the things in the dark.
+- Protagonist: a road-warden kid, one of the people who go out to keep the road lights burning. The most expendable job there is.
+- What chapters are about: convoys, cities going dark, exploring the old world.
+- The people: his road crew; the city he's trying to keep alive.
+- Mystery: what killed the sun, and the hint that it's coming back wrong.
+
+### 4. Long Odds (seed C, story first)
+- World: a war humanity is losing.
+- Protagonist: a conscript who sees probabilities and can force unlikely outcomes. Every miracle is paid for somewhere else, later.
+- What chapters are about: war, a squad, impossible survival.
+- The people: his squad. He slowly realizes his miracles may be costing them, and has to decide whether to keep using them.
+- Mystery: someone has been balancing the world's odds on purpose for centuries.
 
 ### D. Cartographer
 Every night the world rewrites itself: roads move and cities vanish. Only maps drawn by people with the protagonist's rare ability stay true. Exploring the shifting dark is how anyone survives or grows stronger.
