@@ -1,6 +1,13 @@
 # The MC's dragon mother (name open)
 
-## Decided
+## Decided (2026-12-15, author)
+
+- **She made and held the Shell.** That's why she was never inside it: she was the one doing it.
+- **She was the strongest dragon and had always protected humans; they were friends.** Greedy humans wanted her for XP / dragon power, believing a dragon that strong would give exponentially more.
+- **The strongest humans in the world attacked her in her sleep,** after years of preparing a stealth attack through spells and trickery (details can be revealed later or never).
+- **She was so strong that even then she got away.** With her last power she raised the mountain and transformed a whole region into impossible terrain (see `bible/places/the-mountain-region.md`).
+- **She died before the egg cracked,** so nobody was there to protect him when he got out.
+
 
 - A true dragon, far stronger than anything alive in the world today.
 - She stayed a true dragon when the rest hid in human bodies. Why is open (the author turned down: left behind as a seed, changed back from human, killed by her own people).
