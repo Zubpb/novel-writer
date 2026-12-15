@@ -36,6 +36,7 @@ A young man who was chronically ill his whole life dies in a hospital and is reb
 
 - **The world eats dragons:** dragon hearts, blood and bones raise your level (see `power-system.md`).
 - **Dragons are almost gone from human lands.** Generations of hunting cleared them out. Dragon parts are rare and priceless: black markets, smugglers, fakes. A real dragon sighting sets off a gold rush. Even a weak hatchling is worth a fortune, so everyone who sees him wants him.
+- **The mountain is deep in wild land, far from humans.** The first part of the story is a growth arc: growing up and getting stronger among beasts. Humans aren't the focus until later. (Decided 2026-12-15.)
 - **Nobody in the world knows any of the truth.** No church conspiracy, no secret order. Everyone believes the wrong thing honestly.
 
 ## Level system (decided)
