@@ -8,6 +8,7 @@ The hidden truths of the story. The reader never sees this list. The narration o
 - **These are secrets, not the main story.** The main story is his life, his people and this world.
 - **No explanations, no dreams, no inherited memories, no lore dumps.** The cosmic layer (secrets 5 and 6) stays completely unknown until he is on his way out of this world.
 - **Hints are background details, Attack on Titan style:** things that read as normal the first time and only make sense on a reread. A hint never points at itself.
+- **Why we write every secret down this early: foreshadowing.** Each secret here exists so it can be planted many arcs before it pays off. When planning any arc or chapter, check this file and `plot/threads-open.md` for what can be seeded in it.
 
 ## 1. The humans are the dragons (decided)
 
@@ -45,7 +46,9 @@ He is not a runt. True dragons hatch small, white and weak, and grow without a c
 ## 5. The Tenth (decided; name is a placeholder)
 
 - There were **ten** primordial beings, the first existences. Each is the first of one fixed thing and is that thing completely and forever.
-- The Tenth was **the first thing that grew**, the one existence able to become more than it started as. The nine couldn't. They judged something that never stops growing a danger to everything, and turned on him.
+- The Tenth was **the first thing that grew**, the one existence able to become more than it started as. The nine couldn't.
+- **Growth brought death.** Fixed things can't get sick, old or die, because those are all change. When the first thing that could change appeared, decay, sickness and death came into existence with it. Before the Tenth, nothing had ever died.
+- **The nine were right, but still evil.** They were right that growth brings death. Their answer was to destroy the one being who made life possible and keep the universe safe and frozen: they would rather have nothing alive than anything that dies. This was their fear and their choice, never a law.
 - True dragons are his descendants. They inherited his nature: born weak, able to grow without limit.
 - **He sacrificed himself so the universe would forget him.** Not only him: the whole true dragon species, as a part of him, was erased from memory with him. That is why everyone knows of **nine** primordials and not ten. The dragons survived because nothing remembered they existed. (Decided by the author 2026-12-15.)
 - The forgetting erased memory, not the dragons. Ages later, lesser beings found them again without knowing what they were (see 7).
@@ -59,14 +62,19 @@ When the Tenth died, the last of him hid where the nine would never look: Earth.
 
 ## 7. The outside (decided)
 
-- Other worlds, an upper world, countless races. The nine primordials themselves are gone or impossibly distant. What remains is what they left: the upper world and its law that nothing may grow beyond what it was made to be.
+- Other worlds, an upper world, countless races. How present the nine still are is open; they don't remember the Tenth (see 5). There is no universal law against growth; that was only the nine's fear.
 - Ages after the Tenth, lesser beings rediscovered true dragons. They didn't know what dragons were, only that their bodies held absurd potential, and hunted them. That second, smaller hunt is what the dragons of this world hid from.
 - From outside, the system makes this world look like an ordinary, low-level human world.
 - **His growth is visible from outside.** The stronger he gets, the easier he is to find. Every big step-up moment costs something.
 - Reveal order: after secret 1.
+
+## 8. Possible late arc: the vessel (kept as an option, not decided)
+
+The background figure never wanted only to save one egg. He wants the Tenth back, the one being strong enough to protect the dragons forever. Bringing him back means waking what sleeps in Earth, which ends Earth and everyone on it, his sister included. An Earth soul in a free dragon body is the one thing that can hold the Tenth, which is the real reason the MC was brought. Usable as a late arc or as the step before the ending. The reader trusts the background figure from the prologue, so the help he gives across many arcs reads as kindness.
 
 ## Still open
 
 - His mother: why she stayed a dragon, how she died, who or what killed her. (None of Claude's three options were taken: left behind as a seed, changed back from human, killed by her own people for wanting to fight.)
 - Whether ordinary (non-true) dragons exist in the world.
 - What the hunters outside are, specifically.
+- How the nine (who forgot the Tenth) come to make the MC the offer in the ending, and which of them does it.

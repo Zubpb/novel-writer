@@ -23,10 +23,17 @@ The secrets are background, not the main story. The main story is his life, his 
 3. The background figure and why his soul was chosen, after his bond with the world's humans is deep.
 4. The outside, the Tenth and Earth: unknown until he is on his way out of this world.
 
-## Ending
+## Ending (decided 2026-12-15)
 
-Not decided. Claude's draft for the author to react to: he ends among the strongest beings in existence, and the final test is trusting someone else with the thing he fears most, being helpless. His want and his need meet there.
-Open question for late arcs: does he open the Shell and hatch the dragons, knowing it ends the only world they know?
+**The offer of permanence.** Near the end he is offered the chance to become fixed like the nine: never sick, never weaker, never dying, never helpless again. It is the exact wish he had in the hospital. The price is that he stops changing for good: he can't learn, heal a broken friendship or grow closer to anyone. He would be a photo of himself. He says no, and chooses a life that will one day end.
+
+- The last conflict is an offer, not a fight. Readers expect the final boss to be the strongest enemy; instead it's his own oldest wish.
+- His human body was change going the wrong way (twenty years of getting worse), his dragon body change going the right way. In the end he learns they are the same thing.
+- Overall tone (bitter, sweet, bittersweet) follows from this and is still to be decided.
+
+**Before it, possibly:** the vessel (`bible/secrets.md` #8) as a late arc.
+
+**Mid to late story quest (not the ending):** freeing the dragons from their Shells. Open question: does he open the Shell and hatch them, knowing it ends the only world they know?
 
 ## Arcs
 
