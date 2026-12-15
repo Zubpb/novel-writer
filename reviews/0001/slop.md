@@ -1,52 +1,64 @@
-chapter-sha256: 20e3dd36b68a7364b973b6db427f942d0051b6c1f4533fc5ef92a82865605141
+chapter-sha256: b963c2b1f4431b92159fd46648c81d714c35d68052b852f815e0f4a3600be71d
 
 RECHECK slop1
 
-No-ai-slop DETECT re-check of /home/user/novel-writer/chapters/arc-01/0001.md. No files edited.
+Detect-mode re-check of /home/user/novel-writer/chapters/arc-01/0001.md. I edited no files.
 
-Author-approved passages (voice-examples section 3), noted and not failed: the cave-mouth run (lines 163-169, including "*Holy shit.*"), "*Since when do I get hungry?*" (51), and the ending line (175).
+Approved passages from voice-examples section 3 are noted and not failed: the cave-mouth run (lines 163-169), "*Since when do I get hungry?*" (51) and the ending line (181).
 
 ## Editing principles
-1. Point kept, nothing added: PASS
-2. Voice (20-year-old, blunt, funny, italic blurts): PASS
+1. Point preserved, no added claims: PASS
+2. Voice preserved (20-year-old, blurts, swearing): PASS
 3. Strong lines left alone: PASS
-4. Cutting in proportion: PASS
-5. Leads with what the reader needs: PASS. "Nothing hurt. / Luke lay very still, because he didn't trust it." is a real hook tied to his illness.
-6. Front-loading: PASS
-7. Concrete facts and direct verbs: PASS. Monitor, radio, school jumper, counted bites, kitchen-chair rock.
-8. Portability test: PASS
-9. Active voice: PASS. Inanimate things doing human verbs ("The pain always woke up before he did. It sat in his knees", "his body flatly refused", "four legs that kept arguing with each other") is kept because it is the character's humour and his lived pain, not abstract filler.
+4. Cutting proportional: PASS
+5. Leads with what the reader needs: PASS. "Nothing hurt." (3) is a real hook, not throat-clearing.
+6. Front-loading not forced: PASS
+7. Sentences earn their place, concrete: PASS
+8. Portability test: PASS. Details are specific (fourth-floor ward and car park, school jumper, kitchen-chair rock).
+9. Active voice, human subjects: PASS
 10. Edge and structure kept: PASS
-11. Cadence: PASS
+11. Tangled sentences fixed, cadence kept: PASS, with one clarity nit. Line 109, "It was all a bit too good, though." The "though" has nothing to contrast with, because the line before is "the grin slowly went off his face." Fix: drop "though".
 
 ## Words to cut
-1. PASS. No banned words, no em or en dashes, no filler phrases. Every adverb is earning its place:
-- "his lungs just filled" (33), "His arms just stopped aching instead" (45): contrast with the burn and fatigue he expected. Keep.
-- "and honestly, he loved it a bit" (53): spoken voice. Keep.
-- "just to prove the point" (71), "A sheep would just sit on him" (153): humour in his voice. Keep.
-- "He actually turned his head to tell her" (85): stresses that he really did it. Keep.
-- "really, really picturing it" (105): a kid straining. Keep.
-No intensifier tags ("at all", "not once", "every single"). "every one of them was curved" (61) and "Every scale on him went flat" (129) are literal, not emphasis.
+1. Banned words, filler phrases, empty adverbs: PASS. No banned words, filler phrases or em dashes (count is 0). The adverbs left in are spoken voice or carry meaning, so keep them:
+- "his lungs just filled, all the way to the bottom" (33): "just" carries the surprise of it being easy.
+- "His arms just stopped aching instead" (45): contrast with the expected heavy tiredness.
+- "He wiggled it, just to prove the point" (71) and "that was basically the first thing about humans" (71): his voice.
+- "and honestly, he loved it a bit" (53): a real admission, in voice.
+- "He actually turned his head to tell her" (85): "actually" means he really did it, so it carries meaning.
+- "really, really picturing it" (105): a kid's trying-hard voice.
+- "A sheep would just sit on him." (153): comic voice.
 
 ## Patterns to cut
-1. Binary contrasts, negative listings, rhetorical setups, throat-clearing: PASS. Line 9, "Except morphine had never done this. It only ever made the pain blurry.", is his own reasoning from what he lived through, not a not-X-but-Y flourish. Line 159, "it didn't smell of dust or old bone. It didn't smell of anything.", repeats a shape, but it's a real sensory beat (outside air). Optional nit: "and it didn't smell of dust or old bone, or of anything."
-2. Colon reveals, superficial -ing, fake-strong verbs, synonym cycling, dramatic fragments, robotic rhythm: PASS with one nit.
-- "Knees. Wrists. Chest." (7) and "Nothing." (9) are his morning check, so the fragments are real. Keep.
-- Coffin to box to egg to shell is his understanding changing, not synonym cycling.
-- Nit, repeated shape: several beats end on a "because" clause explaining him. "because he didn't trust it" (5), "because it was a dream, and because it worked" (43), "because there was no way he was losing to his own back" (93), "because he had been in the air" (101), "because he didn't trust his body not to take him somewhere else" (145), plus the approved 175. Line 145 also echoes line 5 word for word ("didn't trust"). That may be a deliberate callback. If it isn't, change 145 to something like "and stayed exactly where he was until he was sure his body wasn't going anywhere else." Not a fail.
-3. Puffery and weasel attribution: PASS
-4. Interpretive metadiscourse: PASS. "that was basically the first thing about humans" (71) is his joke, not the narrator stepping in.
-5. Fake-profound kickers: PASS. Scene ends land on actions: 37, 55, 121, 145, 175. Line 119, "it hit him that nobody was going to come and tell him to lie back down", comes closest to a "deep" line. It passes because it's concrete and grounded in his hospital life, and it leads straight into the lap around the pool instead of ending the scene.
+1. Binary contrasts, negative listings, rhetorical setups, throat-clearing: PASS. Borderline lines, all kept:
+- "Except morphine had never done this. It only ever made the pain blurry." (9): real reasoning, not an X/Y flourish.
+- "It didn't smell of dust or old bone. It didn't smell of anything." (159): a concrete sense detail. Optional tightening: "and it didn't smell of dust or old bone, or of anything at all."
+- "That was what a dying brain would make up, wasn't it?" (109): an internal question, not a self-answered setup.
+2. Faux-insight, colon reveals, superficial -ing, fake-strong verbs, synonym cycling, dramatic fragments, robotic rhythm: PASS overall, with two minor flags.
+- "Knees. Wrists. Chest." (7) and "A tail. Long and thin and pale..." (69): fragments that act out a real check and a real reaction, so keep them.
+- Box, coffin, wall, shell, egg: the words change as his understanding changes, so this is not synonym cycling.
+- Minor flag: "When he could think again, he leaned out to see how bad the way down was. / Bad." (173-175). The one-word paragraph answers its own setup, close to a self-answered "Question? Answer." beat. It's mild and reads as voice. Optional fix: "It was bad." joined to the next sentence.
+- Minor flag (repeated shape): the chapter leans on "He went…" ("He went to stand up" 65, "He went over to it" 75, "He went to open them" 89, "He went looking" 95, "He went again" 105, "He went back to the pool" 151, "He went up the tunnel" 163). "He went to stand up" and "He went to open them" have the same shape. Fix: vary one, e.g. "He tried to open them right away" (89).
+3. Puffery, weasel attribution: PASS
+4. Interpretive metadiscourse: PASS
+5. Fake-profound kickers: PASS. Scene endings land on action or concrete detail: "laughed into the dust, because he had been in the air" (101), "sat looking at the little tooth marks" (111), "flopped onto his back, panting" (121). One borderline line, kept: "it hit him that nobody was going to come and tell him to lie back down" (119). It is concrete to his hospital life, and an action follows it at once.
 6. Summary-recap endings: PASS. The chapter ends on an action (approved line).
-7. Formatting slop: PASS. `---` scene breaks, italics only for thoughts.
-8. Colon case: PASS. No colons in the prose.
-9. Em dashes: PASS. None.
+7. Formatting slop: PASS. Only `---` scene breaks.
+8. Case after colons: PASS (no colons in the prose).
+9. Em dashes: PASS (0).
 
 ## Final read
-1. Robotic symmetry and stacked punchy lines: PASS. There are several one-line paragraphs (3, 11, 13, 67, 95, 107, 157), but they're spread out and each one is an action or a reaction. "He lasted about a minute." (157) is a comic beat. The only near-repetition is the "because" tails above (nit).
-2. Writer would recognise their voice: PASS
-3. Natural read aloud: PASS
-4. Full draft plus What changed: N/A (detect mode)
-5. Detect format (patterns quoted with fixes, no rewrite, no score, no AI guess): PASS
+1. No robotic symmetry: PASS, apart from the minor "He went…" repetition above. Small nit: the stomach-eating image comes three times ("trying to eat its way out of him" 53, "his stomach eating itself" 155, "noises he could feel in his teeth" 177). The first two are close. Optional fix: change 155 to "his stomach growling".
+2. Writer would recognize it as his own voice: PASS
+3. Sounds natural read aloud: PASS
+4. Full edited draft plus What changed: N/A (detect mode)
+5. Detect format followed, no rewrite, no score: PASS
 
-Verdict: all eval items pass. The only remaining item is a nit, optional for the author: the repeated "because" explanation tails, and the "didn't trust" echo between line 145 and line 5. Nothing blocks the chapter.
+## Verdict
+PASS. No hard failures remain. The optional nits, from most to least useful:
+- "though" at line 109
+- "He went to open them" at line 89
+- the "Bad." paragraph at line 175
+- the repeated stomach-eating image at line 155
+
+DECISION: verdict PASS; optional nits not applied.

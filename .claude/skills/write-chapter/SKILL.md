@@ -55,7 +55,7 @@ Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then **the
 ## 6b. Thought audit (always last, after every merge)
 
 - One separate agent per chapter, prompt = the whole of `.claude/skills/author-voice/thought-audit.md`. It judges every italic thought one by one, including lines that came from reviewers' suggestions.
-- Apply its fixes, run `tools/lint_chapter.py` again, and if any thought changed, run the audit once more on the changed thoughts. Nothing reviewers wrote goes to the author without passing this.
+- Apply its fixes, run `tools/lint_chapter.py` again, and if any thought changed, run the audit once more. **Re-checks judge only the lines that changed since the last full pass** (plus the overall rhythm); a line that passed a full audit isn't reopened unless the author flags it. Otherwise audits flip on the same lines and a chapter never finishes. Any FIX the merger rejects is written into the recorded report with the reason. Nothing reviewers wrote goes to the author without passing this.
 
 ## 7. Bookkeeping
 
