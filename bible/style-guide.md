@@ -7,6 +7,12 @@
 - The narration knows only what the POV character knows. No hints at secrets the POV character doesn't have.
 - Occasional chapters from other characters' points of view are allowed, mainly to show the protagonist from outside or to set up dramatic irony.
 
+## Keep it mysterious (author's feedback on 0001 draft, 2026-12-15)
+
+- Describe less. The chapter 1 draft described and explained too much.
+- Even though everything is planned, the page shows only what he notices in the moment, with gaps left open. Don't spell out what things are or mean.
+- The old 2024 chapter is the reference for how much to show (not for its content or style of prose).
+
 ## Length
 
 2,000-3,000 words per chapter. End most chapters on a hook.
