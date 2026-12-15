@@ -45,7 +45,8 @@ He is not a runt. True dragons hatch small, white and weak, and grow without a c
 - There were **ten** primordial beings, the first existences. Each is the first of one fixed thing and is that thing completely and forever.
 - The Tenth was **the first thing that grew**, the one existence able to become more than it started as. The nine couldn't. They judged something that never stops growing a danger to everything, and turned on him.
 - True dragons are his descendants. They inherited his nature: born weak, able to grow without limit.
-- He disappeared, and his race was forgotten. The universe knows of **nine** primordials. **How** it was forgotten is open: Claude recommends the nine destroyed him and deliberately erased him from history (temples rebuilt, names cut out, records burned), with no memory magic, to stay clear of Shadow Slave's forgotten daemon.
+- **He sacrificed himself so the universe would forget him.** Not only him: the whole true dragon species, as a part of him, was erased from memory with him. That is why everyone knows of **nine** primordials and not ten. The dragons survived because nothing remembered they existed. (Decided by the author 2026-12-15.)
+- The forgetting erased memory, not the dragons. Ages later, lesser beings found them again without knowing what they were (see 7).
 - In-world placeholder name: "the Tenth". His real name is a late reveal, chosen later.
 - The Tenth vanished **before** the dragons built the cage. He knows nothing of it.
 
@@ -65,6 +66,6 @@ When the Tenth died, the last of him hid where the nine would never look: Earth.
 ## Still open
 
 - His mother: why she stayed a dragon, how she died, who or what killed her. (None of Claude's three options were taken: left behind as a seed, changed back from human, killed by her own people for wanting to fight.)
-- How the Tenth was forgotten (see 5).
+- Name for what the system does to them ("the cage" is a working term, not the in-world name).
 - Whether ordinary (non-true) dragons exist in the world.
 - What the hunters outside are, specifically.

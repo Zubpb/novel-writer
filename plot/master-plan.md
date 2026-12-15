@@ -13,7 +13,7 @@ The secrets are background, not the main story. The main story is his life, his 
 | 3 | What happened a thousand years ago? | Hunted for their potential, the true dragons hid inside human bodies through the system. The humans are the dragons. | decided |
 | 4 | Why is he different from everyone else? | He's the only true dragon born outside the cage. | decided |
 | 5 | Why was his soul in the egg? | His mother chose him and sent a disguised dragon to Earth to bring him. His illness was the egg. | decided |
-| 6 | Where do true dragons come from? | The Tenth primordial, the first thing that grew, erased from history by the other nine. | decided, how it was erased open |
+| 6 | Where do true dragons come from? | The Tenth primordial, the first thing that grew. He sacrificed himself so the universe would forget him and his species, which is why only nine are known. | decided |
 | 7 | What is Earth? | What's left of the Tenth. | decided |
 
 ## Reveal order (decided)
