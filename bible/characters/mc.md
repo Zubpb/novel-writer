@@ -3,7 +3,7 @@
 ## Human life
 
 - Chronically ill for most of his life; spent much of his childhood in hospital rooms. He read fantasy and loved dragons, the strongest and freest thing he could imagine.
-- Family: mother, father, a **little sister, Lily** (his main emotional anchor). Childhood friends Josh and Sarah (from the 2024 chapter; keep or replace).
+- Family: mother, father, a **little sister, Lily** (his main emotional anchor).
 - Died quietly in a hospital bed with Lily holding his hand.
 - SECRET: his illness was his soul being pulled into the egg, and a background figure in his hospital years was sent by his mother. See `bible/secrets.md` #3.
 

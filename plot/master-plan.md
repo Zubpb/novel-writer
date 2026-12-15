@@ -39,7 +39,7 @@ The secrets are background, not the main story. The main story is his life, his 
 
 ## Arcs
 
-Not decided. Earlier draft shape (proposed): arc 1 the hatchling and the mountain; arc 2 humans and dragon hunters; arc 3 a missing sibling (doubtful now that eggs take a thousand years, revisit).
+Not decided. The old 2024 chapter and its characters are not part of this story.
 
 **Decided:** the first part is a growth arc deep in the wild. Emotional core: an ordinary dragon who adopts him, secretly a hollow (`bible/characters/foster-mother.md`).
 
