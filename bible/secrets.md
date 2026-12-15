@@ -68,6 +68,21 @@ When the Tenth died, the last of him hid where the nine would never look: Earth.
 - **His growth is visible from outside.** The stronger he gets, the easier he is to find. Every big step-up moment costs something.
 - Reveal order: after secret 1.
 
+## 9. Ordinary dragons (decided 2026-12-15)
+
+When the dragons hid a thousand years ago, they split. Most chose human bodies (the Shell). Others chose beasts: they mixed into beasts to have young that hatch and grow fast. Over generations those lines evolved into today's ordinary dragons, subspecies of their former true dragon form, losing most of their power and mind along the way.
+
+- Humans hunt dragons and dragons kill humans; neither knows they are one family.
+- The MC stands between them: a human soul in the body both halves gave up.
+
+**People who fall out of the Shell.** Very rarely, a human with enough old power concentrated in them breaks and turns back. They don't become a true dragon: they become a wild ordinary-dragon-like beast with no human mind left. The church hides it as "corruption". This is where the highest-level humans disappear to (threads T06, T08).
+- The MC kept his mind because his soul came from outside. They lose theirs.
+- One day he faces one that used to be a person he knew.
+
+**The double twist with a delay (decided):**
+1. First reveal: **dragons can be humans.** He learns some dragons were people once. He and the reader take it as a curse or disease that turns humans into monsters.
+2. A whole arc or more later: **humans are dragons.** The "curse" is the old body coming back. Everyone is a dragon, and always was.
+
 ## 8. Possible late arc: the vessel (kept as an option, not decided)
 
 The background figure never wanted only to save one egg. He wants the Tenth back, the one being strong enough to protect the dragons forever. Bringing him back means waking what sleeps in Earth, which ends Earth and everyone on it, his sister included. An Earth soul in a free dragon body is the one thing that can hold the Tenth, which is the real reason the MC was brought. Usable as a late arc or as the step before the ending. The reader trusts the background figure from the prologue, so the help he gives across many arcs reads as kindness.
@@ -75,5 +90,4 @@ The background figure never wanted only to save one egg. He wants the Tenth back
 ## Still open
 
 - His mother: why she stayed a dragon, how she died, who or what killed her. (None of Claude's three options were taken: left behind as a seed, changed back from human, killed by her own people for wanting to fight.)
-- Whether ordinary (non-true) dragons exist in the world.
 - What the hunters outside are, specifically.

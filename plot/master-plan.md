@@ -19,9 +19,10 @@ The secrets are background, not the main story. The main story is his life, his 
 ## Reveal order (decided)
 
 1. Runt and system clues build for many arcs.
-2. Humans are dragons, and he's the only one free.
-3. The background figure and why his soul was chosen, after his bond with the world's humans is deep.
-4. The outside, the Tenth and Earth: unknown until he is on his way out of this world.
+2. Dragons can be humans: some dragons were people (looks like a curse).
+3. A whole arc or more later: humans are dragons, and he's the only one born in a true dragon body.
+4. The background figure and why his soul was chosen, after his bond with the world's humans is deep.
+5. The outside, the Tenth and Earth: unknown until he is on his way out of this world.
 
 ## Ending
 

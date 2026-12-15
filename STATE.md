@@ -20,7 +20,6 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Decisions waiting on the author
 
-- Do ordinary (non-true) dragons exist in the world? (Claude recommends a few, rare and hunted.)
 - His mother: why she stayed a dragon, how she died, who or what killed her
 - The background figure's role on Earth
 - Ending details (how the offer happens, tone)
