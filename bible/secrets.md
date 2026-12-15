@@ -16,7 +16,9 @@ The hidden truths of the story. The reader never sees this list. The narration o
 
 About a thousand years ago the true dragons of this world, hunted for their potential, hid. The **system** is what they built for it: it turns a dragon into a small, short-lived human body that breeds fast. **There is no cap or limit.** Their power thinned out over generations: today there are something like ten thousand times more humans than there ever were dragons, and each one is far weaker. Levels are what's left of that power. Over generations they forgot. Everyone in the world believes they're human and that dragons are monsters.
 
-- The dragon hunters are killing their own ancestors.
+- The dragon hunters are killing their own ancestors, and the whole world **eats** its own family for levels.
+- **Why XP works:** growth came from the Tenth, so everything alive carries a trace of him. XP is that trace taken from what you kill. Every level-up in the book is someone taking a piece of the Tenth.
+- **Why humans give more XP than beasts:** they are dragons. Ordinary dragons give even more because their power has thinned over fewer generations than the fast-breeding humans.
 - **Why the system reads the MC badly:** it reads dragon souls in human bodies. He's the reverse, a human soul in a dragon body.
 - **Why he can see the system:** he believes it's his human soul. It's his dragon body. The system is dragon-made.
 - Known by: nobody alive at the start (possibly the background figure, see 3).

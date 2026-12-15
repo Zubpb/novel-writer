@@ -12,6 +12,14 @@
 - The official history: humans getting the system is why dragons were nearly wiped out, because humans levelled fast and out-scaled them. **This history is a lie** (see `secrets.md`).
 - The author wants **real math**: proper formulas, designed number curves, computed by scripts and never by hand. See `system-math.md`.
 
+## Where XP comes from (decided 2026-12-15)
+
+- **XP is growth taken from what you kill.** Everything that lives and grows carries a trace of growth: a rabbit a tiny bit, a wolf a little more, a dragon a huge amount.
+- **Dragon kills give enormous XP, and eating dragons raises your level.** Hearts, blood and bones are worth a fortune. The world economy runs on it: hunters, butchers, merchants, dragon farms. A dragon is a product.
+- **Killing people gives XP too.** Laws against it, bandits who level off travellers, wars that make people stronger.
+- **Humans give more XP than beasts of the same size or strength,** and ordinary dragons give the most. The world has its own wrong explanation for this. (Truth in `secrets.md` #1, #5.)
+- **The MC grows the same way, without numbers.** Dragons always grew by eating and fighting. The system didn't invent it; it only put numbers on it.
+
 ## Why his power has to grow slowly (decided with the outside-worlds layer)
 
 A true dragon growing stronger can be noticed from outside the world. The stronger he gets, the more visible he is. Every big step-up moment costs something, because it exposes him. When he steps up, he chose to be seen to save someone.

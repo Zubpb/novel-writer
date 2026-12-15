@@ -20,3 +20,5 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T12 | One line in his memories about a background figure in hospital | ch 1 | secrets #3 (the background figure) |
 | T14 | Things built for ten: an old star with one point chiseled off, a counting rhyme that stops at nine | mid to late | secrets #5 (the Tenth) |
 | T13 | Ancient spearhead in his mother's rib (proposed) | ch 1-3 | how the true dragons fell |
+| T15 | Humans give noticeably more XP than beasts of the same strength; the world has a wrong explanation for it | arc 2+ | secrets #1 |
+| T16 | Levelling by killing and eating looks exactly like how dragons grow | early | secrets #1 (system is dragon-made) |

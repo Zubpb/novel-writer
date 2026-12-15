@@ -30,7 +30,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 - [x] Premise and hook
 - [~] Protagonist (backstory and want/need done; name open)
-- [ ] World and tone
+- [~] World and tone (foundation: a world that eats dragons; XP from kills)
 - [~] Power system (core decided; math not designed yet)
 - [~] The 3-5 big mysteries **with their answers** (decided; details open, see `secrets.md`)
 - [x] Rough ending
