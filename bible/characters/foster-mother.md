@@ -6,6 +6,10 @@
 - **Secret: she is a hollow** (`secrets.md` #9). She was a woman in human lands, strong enough to fall out of the Shell. When she changed, she lost her child, who stayed behind as a human. She fled into the wild because hunters were after her. She adopts him because the one thing left of her is that she was a mother.
 - She is the first plant for the double twist.
 
+## First appearance (decided 2026-12-15)
+
+The huge four-toed footprint beside the goat bones at the end of 0002 is hers. He first knows her as the thing that eats animals bigger than a horse. She finds him around chapter 6-10.
+
 ## Foreshadowing rules
 
 Every human behaviour must fit two readings: "dragons are smarter and more emotional than I thought", and on a reread, "that's a person". His Earth fantasy books explain everything wrongly, and the reader believes him.
