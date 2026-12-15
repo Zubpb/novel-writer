@@ -11,7 +11,8 @@
 
 - Describe less. The chapter 1 draft described and explained too much.
 - Even though everything is planned, the page shows only what he notices in the moment, with gaps left open. Don't spell out what things are or mean.
-- The old 2024 chapter is the reference for how much to show (not for its content or style of prose).
+- The old 2024 chapter is the reference for how much to show (not for its content).
+- **Prose like Shadow Slave:** close third person, past tense, short paragraphs, plain sentences, dry humor in his italic thoughts. (Author, 2026-12-15.)
 
 ## Length
 
