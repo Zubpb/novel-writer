@@ -42,6 +42,13 @@ Everyone in the world descends from true dragons, but the power has thinned out 
 
 Rejected: the MC as the first dragon, reincarnated countless times (chosen one, nothing earned, shrinks his human family).
 
+## 3b. His family is long dead (decided 2026-12-15)
+
+The same thousand years or more passed on Earth. His sister, parents and everyone he knew died long ago. He doesn't know: for many arcs he holds on to his sister as if she's still out there living her life. When he learns how long he slept, he loses his family a second time, all at once.
+- Planted every time he thinks about his sister. Needs no villain.
+- Earth itself is still there (still what's left of the Tenth, #6); only his family is gone.
+- Known by: nobody.
+
 ## 4. True dragons start weak (decided)
 
 He is not a runt. True dragons hatch small, white and weak, and grow without a ceiling. Nobody alive has seen a hatchling.
