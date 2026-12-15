@@ -21,7 +21,6 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 ## Decisions waiting on the author
 
 - His mother: why she stayed a dragon, how she died, who or what killed her
-- The background figure's role on Earth
 - Ending details (how the offer happens, tone)
 - MC's name; setting details; romance (none, slow burn, or central)
 - Keep or replace Josh and Sarah; the empty-egg sibling idea (doubtful now that eggs take a thousand years)

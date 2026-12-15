@@ -1,4 +1,4 @@
-# The background figure (name and role open)
+# The old man (name open)
 
 ## Decided
 
@@ -8,15 +8,14 @@
 - Many arcs later the MC meets them in the dragon world, and they recognise him first.
 - This is the story's "standing in the background" moment: readers meet them in the prologue memories and forget them.
 
+## Role on Earth (decided 2026-12-15)
+
+An old man, a fellow patient, who was there for him through his hospital years. He told him stories about dragons for fun, to pass the time. A kind man. On the page, nothing more and nothing less: no strange details, no hints.
+
 ## Open
 
-- Their Earth role: old patient in the next bed, night nurse, or a volunteer who brought him fantasy books and talked dragons with him.
-- How they travelled between worlds, and whether they can go back.
-- When they reappear and what they want.
-
-## First hint (proposed)
-
-One line in his memories in chapter 1, e.g. the old man who always asked if he dreamed about caves.
+- How he travelled between worlds, and whether he can go back.
+- When he reappears and what he wants.
 
 ## CURRENT STATE
 
