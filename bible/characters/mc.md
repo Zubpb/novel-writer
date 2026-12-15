@@ -28,7 +28,7 @@ Built from twenty years in a hospital bed. These decide how he reacts to anythin
 3. **Casual about pain and death.** Twenty years around both, so he jokes about them the way nurses do ("*Death number two, then.*"). It's how he copes, not edginess.
 4. **Gamer brain.** Stuck in bed, he gamed and watched videos a lot, so he thinks in game terms without trying (tutorial area, boss, respawn). **An occasional reflex, not a habit,** especially once the system appears, so it never turns into a generic game-story.
 5. **Lily is the one thing he's never sarcastic about.** The humour stops when she comes up.
-6. **Kind and righteous, as a stance.** Not a daily personality trait or speeches. It shows in how he judges what happens: he feels for others (the mother bird defending her eggs is in the right; he feels bad taking them), he thinks it's fair when it's fair, even against him, and cruelty bothers him. He can be petty and kind at once ("*Fine. You win. Keep your kids.*").
+6. **Kind and righteous, as a stance.** Not a daily personality trait or speeches. It shows in how he judges what happens: he feels for others (the mother bird defending her eggs is in the right; he feels bad taking them), he thinks it's fair when it's fair, even against him, and cruelty bothers him. He can be petty and kind at once ("*Fair enough. I was eating her eggs.*" then "*You didn't have to go for the face, though.*").
 
 ## Voice
 

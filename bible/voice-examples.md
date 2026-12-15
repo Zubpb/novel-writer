@@ -116,15 +116,10 @@ The author named chapter 2 as the example to follow (2026-12-15), so its passage
 **Weakness shown by one clear failure, plus his reaction** (0002, approved):
 > He bit it. His teeth went through the feathers and closed on something like boot leather, and they didn't go any further. What was this thing made of?
 
-**Edge and humour from the situation** (0002, approved):
-> He glared up at the crack.
+**Fair and petty at once** (0002, approved):
+> *Fair enough. I was eating her eggs.*
 >
-> *Enjoy them while you can. I'll be back for the other two.*
->
-> Then he started down the mountain, away from the bird, as fast as his ribs would let him.
-
-**Cold and weak, plainly** (0002, approved by the author: "I LOVE this"):
-> He squeezed into a dip at the back of a wide ledge and curled up with his tail over his nose. He shivered so hard his teeth clicked.
+> He glared up at the crack anyway. *You didn't have to go for the face, though.*
 
 **Hurt, plainly, then one grumble** (0002, approved):
 > He made it the rest of the way down one claw at a time and flattened himself on the fourth ledge. The claw that had caught him was torn half off, hanging loose at the root, and the toe under it was raw. He licked it and tasted blood.
