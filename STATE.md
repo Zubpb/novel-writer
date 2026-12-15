@@ -22,7 +22,8 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 - His mother: why she stayed a dragon, how she died, who or what killed her
 - Ending details (how the offer happens, tone)
-- MC's name; setting details; romance (none, slow burn, or central)
+- MC's name (Earth name); setting details
+- Romance: **slow burn** (decided 2026-12-15); who with is open
 
 ## Phase 0 checklist
 

@@ -25,6 +25,10 @@ A young man who was chronically ill his whole life dies in a hospital and is reb
 - **His first reaction is relief, not despair.** He's used to a body that hurt; this one doesn't. Frustration comes later, in small doses, and his sarcastic inner voice jokes about it.
 - **His real family is human:** parents and a little sister. He never knew a dragon mother and doesn't grieve one.
 
+## Romance (decided 2026-12-15)
+
+Slow burn. Who with is open.
+
 ## World facts the story starts from (decided)
 
 - There are no true dragons left in the world. They vanished far longer ago than a thousand years, so long ago that even the upper world's ordinary people have forgotten (only the immensely powerful remember).
