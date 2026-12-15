@@ -66,6 +66,10 @@ The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and 
 Default budget about 200k tokens; "deep" mode about 600k for finales, reveals, and retcons (changes to things already written).
 Fill order: fixed files → entities in the outline → last ~10 chapters in full → chapters pulled in for relevance (thread setups being paid off, a returning character's last appearance) → the rest of the current arc at L1 → previous arcs at L2 → arc and volume summaries. Leftover budget upgrades the most recent material first.
 
+## Publishing to Webnovel
+
+Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md` and give the author `exports/NNNN.html`: real italics, scene breaks as `***`, title on top. The author copies the text from it and pastes it into the app.
+
 ## Git
 
 Commit after every meaningful step with clear messages, e.g. `phase0: power system core`, `ch0154 draft`, `ch0154 final`. Tag arc ends (`end-arc-07`).
