@@ -4,7 +4,7 @@
 "# Chapter N: Title" heading becomes just the title (Webnovel numbers chapters itself).
 
 Usage: python3 tools/export_chapter.py chapters/arc-01/0001.md
-Writes exports/<number>.html next to the repo root.
+Writes exports/<number>.txt (paste this into the Webnovel app; thoughts in single quotes) and exports/<number>.html.
 """
 import html
 import pathlib
@@ -46,7 +46,20 @@ h1 {{ font-size: 22px; }}
 </body></html>
 """
 
-out = pathlib.Path(__file__).resolve().parent.parent / "exports" / f"{src.stem}.html"
-out.parent.mkdir(exist_ok=True)
-out.write_text(page, encoding="utf-8")
+exports = pathlib.Path(__file__).resolve().parent.parent / "exports"
+exports.mkdir(exist_ok=True)
+(exports / f"{src.stem}.html").write_text(page, encoding="utf-8")
+
+# Plain text for pasting into the Webnovel app, which drops italics:
+# thoughts (*text*) become single-quoted, scene breaks become ***.
+plain = []
+for p in paragraphs:
+    if p == "---":
+        plain.append("***")
+        continue
+    t = " ".join(p.split("\n"))
+    t = re.sub(r"\*(.+?)\*", "\u2018\\1\u2019", t)
+    plain.append(t)
+out = exports / f"{src.stem}.txt"
+out.write_text("\n\n".join(plain) + "\n", encoding="utf-8")
 print(out)

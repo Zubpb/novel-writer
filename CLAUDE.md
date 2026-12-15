@@ -68,7 +68,7 @@ Fill order: fixed files → entities in the outline → last ~10 chapters in ful
 
 ## Publishing to Webnovel
 
-Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md` and give the author `exports/NNNN.html`: real italics, scene breaks as `***`, title on top. The author copies the text from it and pastes it into the app.
+Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md` and give the author `exports/NNNN.txt`. The app drops italics when pasting, so in that file his thoughts are in single quotes (‘like this’) and scene breaks are `***`. The chapter title is typed separately in the app (just the title, no "Chapter N").
 
 ## Git
 
