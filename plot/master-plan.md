@@ -41,6 +41,8 @@ The secrets are background, not the main story. The main story is his life, his 
 
 Not decided. Earlier draft shape (proposed): arc 1 the hatchling and the mountain; arc 2 humans and dragon hunters; arc 3 a missing sibling (doubtful now that eggs take a thousand years, revisit).
 
+**Decided:** the first part is a growth arc deep in the wild. Emotional core: an ordinary dragon who adopts him, secretly a hollow (`bible/characters/foster-mother.md`).
+
 Claude's proposal for what the early arcs mean:
 - Arc 1: he survives alone and it seems to work, which teaches him the wrong lesson (he needs nobody).
 - Arc 2: he can only survive by trusting a human who could kill him.
