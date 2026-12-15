@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 "Lucky" (final, author is publishing it)
+**Last chapter written:** 0002 "Breakfast" (draft, sent to the author)
 **Published up to:** none
 
 ## Working on now
@@ -9,7 +9,7 @@
 Decided so far: premise (true dragon hatchling, working title *Rebirth of the True Dragon*), MC backstory, the level system, and the big secrets (`bible/secrets.md`): the humans are the dragons, he's the only one free, why his soul is in the egg, true dragons start weak, the Tenth primordial, Earth as what's left of the Tenth, and the outside.
 **Rule:** secrets are background, hinted only through ordinary details (Attack on Titan style). No dreams or lore dumps. The cosmic layer stays unknown until he leaves this world.
 **Ending direction decided** (permanence, `plot/master-plan.md`).
-**Next:** write chapter 2 (beats in `outlines/0002.md`). The system does not appear yet. Follow `.claude/skills/author-voice` for every chapter, including the review process.
+**Next:** author reads chapter 2 and accepts or rejects the new details listed in `outlines/0002.md`; then plan chapter 3 (what made the bones and the footprint). The system does not appear yet. Keep his weakness obvious and realistic (style guide). Follow `.claude/skills/author-voice` for every chapter, including the review process.
 
 ## Proposed by Claude, not yet confirmed by the author
 
