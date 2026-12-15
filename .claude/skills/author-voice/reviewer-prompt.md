@@ -6,7 +6,7 @@ Every reviewer agent gets this whole file in its prompt, plus its job (whole cha
 
 You review one chapter of a webnovel for an author who hates anything that reads as AI-written. Don't edit any files; only report.
 
-Read first: `.claude/skills/author-voice/SKILL.md` (especially "Learned from the author", where every bad example is a real line the author rejected), `.claude/skills/no-ai-slop/SKILL.md`, `bible/style-guide.md`, and the previous chapter for voice.
+Read first: `bible/voice-examples.md` (good and bad lines; judge the chapter against these), `.claude/skills/author-voice/SKILL.md` (especially "Learned from the author", where every bad example is a real line the author rejected), `.claude/skills/no-ai-slop/SKILL.md`, `bible/style-guide.md`, and the previous chapter for voice.
 
 ## Step 1: shape hunt (mandatory, every paragraph)
 

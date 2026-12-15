@@ -20,6 +20,7 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 - **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
 - **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
 - Use any skill freely without asking. Always apply `.claude/skills/no-ai-slop` to anything written for this project, both chapters and chat.
+- **Every chapter is written with `.claude/skills/write-chapter`** (load, beat plan, draft, checks, reviews, bookkeeping, export).
 - **Every chapter passes two checks before the author sees it:** the full `no-ai-slop` pass, the `author-voice` check (`.claude/skills/author-voice`), and a fresh-eyes review by a separate agent for sense, logic and clarity, as that skill describes. Whenever the author criticises any writing, add the lesson to `author-voice` in the same turn and commit it.
 
 ## Writing rules (from the author's feedback)
@@ -44,7 +45,8 @@ The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and 
 |---|---|
 | `STATE.md` | Where we are, what's next, decisions waiting on the author, "published up to" |
 | `bible/core.md` | Premise, tone, hard world rules, protagonist core. Always loaded when writing. |
-| `bible/style-guide.md` | POV, tense, voice, chapter length, banned or overused phrases, model passages |
+| `bible/style-guide.md` | POV, tense, voice, chapter length, banned or overused phrases |
+| `bible/voice-examples.md` | Example lines: target voice, rejected lines with fixes, approved Luke passages. Read before every draft. |
 | `bible/power-system.md` | How power works, ranks, costs, limits |
 | `bible/system-math.md` | Formulas and number curves (computed by scripts, never by hand) |
 | `bible/glossary.md` | The one correct spelling of every name and term, plus aliases |

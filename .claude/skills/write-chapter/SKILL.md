@@ -1,0 +1,63 @@
+---
+name: write-chapter
+description: The fixed process for writing or rewriting a chapter of Rebirth of the True Dragon, from outline to the export the author pastes into Webnovel. Use whenever a chapter is drafted, rewritten or heavily revised.
+---
+
+# Writing a chapter
+
+Follow these steps in order. Don't skip the reviews, and don't show the author anything before step 8.
+
+## 1. Load
+
+- `CLAUDE.md`, `STATE.md`, the chapter's `outlines/NNNN.md`.
+- `bible/style-guide.md` (especially "How Shadow Slave does it") and **`bible/voice-examples.md`**. Read the examples right before drafting, not at the start of a long session.
+- `bible/core.md`, `bible/secrets.md`, `plot/threads-open.md` (what may be planted), and the files for any character or place in the outline.
+- The previous two chapters in full, for voice and continuity.
+
+## 2. Settle open questions with the author
+
+If the outline leaves a real choice open (what a creature is, how a scene ends), ask in plain chat, short, with a recommendation. Write the answers into the outline before drafting.
+
+## 3. Beat plan (internal, not shown)
+
+For each beat of the outline, write one line each for:
+- what he wants right now,
+- what he thinks or expects (often from his books or the hospital), and what actually happens,
+- what he decides next,
+- the cost (weakness shows through one clear failure).
+
+This is where his reasoning and thoughts come from. A beat without a thought or a decision isn't ready.
+
+## 4. Draft
+
+- Close third, past tense, British spelling, 2,000-3,000 words.
+- Write his thoughts as he'd really have them, plainly, all the way through. Never add one to fill space.
+- Short to medium sentences. Plain words. One passing clause for anything sad.
+- Imitate `voice-examples.md` sections 1 and 3; avoid everything in section 2.
+
+## 5. Self-check
+
+`author-voice` checklist, the `no-ai-slop` pass (its `eval.md`), then reread asking only: "would he think in this shape right now?"
+
+## 6. Reviews (from `author-voice`)
+
+- One fresh-eyes reviewer for the whole chapter, then one per section (`tools/split_sections.py`), all in parallel.
+- Each prompt is the whole of `.claude/skills/author-voice/reviewer-prompt.md`, plus the section text pasted in. Reviewers also read `bible/voice-examples.md`.
+- Merge: replace or cut every red-flag paragraph, never just reword it. Keep plain lines that are alive.
+- After a big merge, run one more fresh-eyes reviewer on the result.
+
+## 7. Bookkeeping
+
+- List every new name, creature, fact or detail at the bottom of the outline under "New details invented in the draft".
+- Update the main character's CURRENT STATE, and `STATE.md` (last chapter, next step).
+- Note any thread planted in `plot/threads-open.md`.
+
+## 8. Deliver
+
+- `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md`, then send `exports/NNNN.txt`.
+- Tell the author in plain words what happens and what changed. No stats, no process talk.
+- Commit and push.
+
+## 9. When the author criticises anything
+
+In the same turn: fix it, add the bad line and the fix to `voice-examples.md` section 2, add the lesson to `author-voice` ("Learned from the author"), and add a red flag to `reviewer-prompt.md` if it's a new pattern. Commit.

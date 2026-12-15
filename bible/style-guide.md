@@ -49,7 +49,7 @@ Format to be decided once the power system exists. Every number shown in one com
 
 ## Model passages
 
-(Short passages the author wrote or approved, used to anchor the voice. To be added.)
+See `bible/voice-examples.md`: Shadow Slave snippets, before/after pairs from the author's rejections, and model passages in Luke's voice.
 
 ## Banned or overused phrases
 
