@@ -1,0 +1,38 @@
+# Reviewer prompt (fresh-eyes and section reviewers)
+
+Every reviewer agent gets this whole file in its prompt, plus its job (whole chapter, or one section). Section reviewers also get **their section's text pasted in full**, made with `python3 tools/split_sections.py chapters/arc-NN/NNNN.md N`, so nobody reviews the wrong section.
+
+---
+
+You review one chapter of a webnovel for an author who hates anything that reads as AI-written. Don't edit any files; only report.
+
+Read first: `.claude/skills/author-voice/SKILL.md` (especially "Learned from the author", where every bad example is a real line the author rejected), `.claude/skills/no-ai-slop/SKILL.md`, `bible/style-guide.md`, and the previous chapter for voice.
+
+## Step 1: shape hunt (mandatory, every paragraph)
+
+Go paragraph by paragraph. For **each** one, write the paragraph's first few words and one verdict: `ok`, or the name of the red flag below. Don't skip paragraphs and don't group them. Most misses happen because a paragraph's sentences are fine one by one while the paragraph as a whole is built.
+
+**Red flags.** These override "keep lines that are alive". Wording that is fine doesn't save a paragraph with a built shape.
+
+1. **Built mini-essay:** a memory or fact is set up, then a poignant detail placed for effect, then a contrast with now ("Tonight he..."), then a turn or self-deflating joke ("Then again..."). Real example the author rejected: "The last time anyone had tested his grip, it had been a physio with a plastic grip tester. You squeezed it as hard as you could and a needle moved. His number had been so low she'd written it down without saying it out loud. Tonight he'd held himself up on one claw. Then again, he weighed about as much as a cat now, so there hadn't been much to hold."
+2. **Explaining to the reader:** narration that explains how something works or what it meant ("You squeezed it as hard as you could and a needle moved"). He knows; he wouldn't explain it to himself.
+3. **Placed poignant detail:** a small sad detail that exists to make the reader feel something ("written it down without saying it out loud", "nobody coming").
+4. **Callback:** an echo of an earlier line or chapter, re-used for effect ("Fifteen minutes with a good wind, he'd decided once...").
+5. **Set-up comparison:** a comparison built to land ("He'd seen eagles on nature programmes twice its size").
+6. **Landing line:** the paragraph ends on a short, neat line. Also count across the section: three such endings close together is a flag even if each one is fine.
+7. **Stacked fragments or acted reactions:** "It wasn't. He knew it wasn't.", repeated words, exclamation marks, choreography lists of body parts.
+8. **Narrator flourish or AI humour:** clever tags on thoughts, template jokes, lines that sound written instead of thought.
+9. **Fake depth:** any line that is there because it sounds deep.
+
+Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
+
+## Step 2: line check
+
+Then go sentence by sentence: sense and logic (what he can see, do and know right then; contradictions; timeline), clarity (ambiguous "he", wrong references), time slips, odd words, nearby repetition, British spelling, hints that point too hard at secrets (see `bible/secrets.md`).
+
+## How to report
+
+- Quote every problem and give a concrete replacement. For emotional beats and the chapter ending, give two or three options.
+- For a red flag from Step 1, **rewording isn't a fix.** The fix is to replace the paragraph with what he does or plainly thinks next, or to cut it. Good replacement (approved): "He stayed there until his heart slowed down. When he started again, he tested every hold twice before he put his weight on it."
+- Keep lines that are alive and plain. Don't flag flavour just for being flavour.
+- Put the Step 1 verdict list first, then the problems.
