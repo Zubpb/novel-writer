@@ -7,13 +7,22 @@ description: The author's own writing rules for Rebirth of the True Dragon, lear
 
 The author's taste, collected from what they've said. `no-ai-slop` catches general AI patterns; this skill catches what this author in particular hates. Both run on every chapter before it reaches the author.
 
+## Don't overcorrect
+
+The rules below target specific bad lines the author pointed at, not flavour in general. A chapter that avoids every bad pattern but has no energy, no humour and no personality is also a failure ("too basic"). So:
+- Fix the line that's wrong; don't sand down the lines around it.
+- Keep jokes that come from his real reactions, keep vivid words, keep expressive moments.
+- When a reviewer flags something, fix only real problems. If a line is alive and makes sense, it stays.
+- Don't add a new rule for every small note. Add one only when the author points at a pattern, and quote the example.
+
 ## How to use it
 
 1. Write the draft.
 2. Run the `no-ai-slop` pass (the full checklist in its `eval.md`, not only a banned-word search).
 3. Run the check below line by line. Fix every hit.
-4. Only then export (`tools/export_chapter.py`) and send it.
-5. **When the author criticises anything** (a line, a joke, a style, a choice), add it to "Learned from the author" below in the same turn, with the bad example quoted and what to do instead. Then commit. Never wait to be asked.
+4. **Fresh-eyes review.** Hand the finished chapter to a separate reviewer agent that hasn't seen the drafts (it reads this skill, no-ai-slop, the style guide and secrets.md). It reports, line by line: sense and logic (what he can see, do and know at that moment; contradictions; timeline), clarity (ambiguous "he", mixed memory and present, who is speaking), AI patterns, acted reactions, grammar and British spelling, and hints that point too hard. Fix everything it finds, then reread the whole chapter once more from the top.
+5. Only then export (`tools/export_chapter.py`) and send it.
+6. **When the author criticises anything** (a line, a joke, a style, a choice), add it to "Learned from the author" below in the same turn, with the bad example quoted and what to do instead. Then commit. Never wait to be asked.
 
 ## The check
 
@@ -27,6 +36,8 @@ For every paragraph, ask:
 6. **Does it explain a secret or point at a hint?** Hints are plain details or memories that never draw attention to themselves (see `bible/secrets.md`).
 7. **Is it awkwardly phrased?** Read it aloud. If it stumbles, rewrite it simpler.
 8. **Fake drama or a "deep" closing line?** Cut it.
+9. **Does it make sense?** Could he see, hear, do and know this right now? Does it contradict anything earlier in the chapter or in the bible?
+10. **Is every "he" clear?** With two men in a sentence (Luke and the old man), use names.
 
 ## Learned from the author
 
