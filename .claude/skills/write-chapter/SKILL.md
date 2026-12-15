@@ -55,11 +55,10 @@ Run `python3 tools/lint_chapter.py <chapter>` and fix every real hit. Then the `
 ## 8. Deliver
 
 - Run `tools/lint_chapter.py` once more on the final text.
-
 - `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md`, then send `exports/NNNN.txt`.
 - Tell the author in plain words what happens and what changed. No stats, no process talk.
 - Commit and push.
 
 ## 9. When the author criticises anything
 
-In the same turn: fix it, add the bad line and the fix to `voice-examples.md` section 2, add the lesson to `author-voice` ("Learned from the author"), and add a red flag to `reviewer-prompt.md` if it's a new pattern. Commit.
+In the same turn: fix it, add the bad line and the fix to `voice-examples.md` section 2, add the lesson to `author-voice` ("Learned from the author"), add a red flag to `reviewer-prompt.md` if it's a new pattern, and a check to `tools/lint_chapter.py` if it's a word or phrase. Commit.
