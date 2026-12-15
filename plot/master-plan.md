@@ -37,15 +37,17 @@ The secrets are background, not the main story. The main story is his life, his 
 
 **Mid to late story quest (not the ending):** freeing the dragons from their Shells.
 
-## Arcs
+## Arcs (rough draft, loose on purpose)
 
-Not decided. The old 2024 chapter and its characters are not part of this story.
+Only the big beats and where each twist lands. Details get decided while writing, when the story gets there.
 
-**Decided:** the first part is a growth arc deep in the wild. Emotional core: an ordinary dragon who adopts him, secretly a hollow (`bible/characters/foster-mother.md`).
-
-**Decided:** his closest human in arcs 2 and 3 is the foster mother's daughter (`bible/characters/foster-daughter.md`).
-
-Claude's proposal for what the early arcs mean:
-- Arc 1: he survives alone and it seems to work, which teaches him the wrong lesson (he needs nobody).
-- Arc 2: he can only survive by trusting a human who could kill him.
-- Arc 3: someone close, and letting them in.
+1. **Growth arc** (deep wild): hatches, the foster mother raises him, he grows; ends with hunters killing her.
+2. **Into human lands:** he's a priceless hatchling in a world with no dragons, hiding; first human bond (the foster mother's daughter).
+3. **Deeper in:** how the world lives with levels and dragon parts; the bond deepens.
+4. **First twist:** dragons can be humans (someone falls; looks like a curse).
+5. **Fallout:** hunted; meets cold beast-line dragons; decides his foster mother was special.
+6. **Second twist:** humans are dragons; he's the only one in a true dragon body; true dragons hatch small and white.
+7. **His past:** the old man reappears and recognises him; why his soul was chosen; a thousand years passed, his family is dead.
+8. **Freeing the Shells:** the long quest; his growth now visible from outside.
+9. **The outside arrives:** hunters from beyond; possibly the vessel arc.
+10. **Leaving the world:** the upper world; the Tenth and Earth much later; the ending near the Tenth's level.
