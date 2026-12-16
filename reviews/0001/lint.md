@@ -1,4 +1,4 @@
-chapter-sha256: 98b751064216a2dab16ce0be1911e032fea88f72e044ae24684cb3ab173c0360
+chapter-sha256: 362d81fd7352db767a62076a64d16a378589204f6be485eaff70db1b4daebbdf
 
 chapters/arc-01/0001.md:17: long sentence (38 words): split it
 chapters/arc-01/0001.md:21: thought repeats a word, possible neat verdict or stacked line: *A coffin. I'm in a coffin!*
