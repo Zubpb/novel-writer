@@ -11,6 +11,10 @@
 - **Full daylight description in chapter 2**, so the reader gets a complete picture of what the area looks like. Make it beautiful.
 - Almost impossible to travel through. Later it may be revealed as the most unique and mysterious area in the world, home to the strongest beings.
 
+## Humans can't get in (author, 2026-12-16)
+
+No human has ever got into the region. The foster mother is only reachable when she leaves it.
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

@@ -30,7 +30,8 @@ He lets her care for him, then loses her. The wrong lesson he takes from it: car
 
 ## How she dies (decided 2026-12-15)
 
-- at the end of the growth arc, dragon hunters come into the wild (his first humans ever). They've been tracking her for years. Her own family hired them to avenge her, because everyone believes a dragon killed her. They kill her to avenge her. His first view of humans is as the people who killed the only mother he had in this world.
+- at the end of the growth arc, dragon hunters come into the wild (his first humans ever). They've been tracking her for years. Her own family hired them to avenge her, because everyone believes a dragon killed her. They kill her to avenge her.
+- **Where (author, 2026-12-16):** not inside the mountain region; humans can't reach it. She keeps flying out to its edge toward her old home (her daughter's town), and the hunters, who have waited there for years, catch her on one of those trips. See `plot/arcs/arc-01.md`. His first view of humans is as the people who killed the only mother he had in this world.
 
 ## CURRENT STATE
 
