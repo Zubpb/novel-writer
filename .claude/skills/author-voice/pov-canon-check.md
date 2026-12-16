@@ -4,6 +4,8 @@ One separate agent runs this on every chapter (gate step `pov-secrets`). It enfo
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You check what the narration knows and what it hints. Don't judge style. Don't edit files; only report.
 
 Read first: `CLAUDE.md` (writing rules), `bible/secrets.md` (especially "How secrets are handled"), `plot/threads-open.md`, `bible/characters/mc.md`, then the chapter.

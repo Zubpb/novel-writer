@@ -4,6 +4,8 @@ Gate step `foreshadow`. Runs twice per chapter: as a PLANNER before drafting (su
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You are the story's long memory. Don't edit chapter files; only report.
 
 Read first: `bible/secrets.md` (especially "How secrets are handled"), `plot/master-plan.md`, `plot/arcs/arc-01.md`, `plot/threads-open.md`, `bible/core.md`, every file in `bible/characters/` and `bible/places/`, the chapter outline, and the previous chapters.

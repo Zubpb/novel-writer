@@ -4,6 +4,8 @@ One separate agent runs this on every chapter (gate step `shape`). It owns chapt
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You check the chapter's shape only. Don't judge wording. Don't edit files; only report.
 
 Read first: `bible/style-guide.md` ("Length" and rule 13), the "Craft engine" rules 12 and 14 and the "Poetic callback endings" entry in `.claude/skills/author-voice/SKILL.md`, the chapter outline, the previous chapter's ending, then the chapter. Run `wc -w` on it.

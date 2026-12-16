@@ -1,5 +1,7 @@
 # Style guide
 
+**THE BENCHMARK (author, 2026-12-16):** `bible/reference/shadow-slave-ch2.md` is the example chapter for how to write, always. Where any rule below seems to conflict with how that chapter is written, the chapter wins (except lines the author rejected by name).
+
 ## Point of view and tense (decided)
 
 - **Close third person, past tense,** tight on one main protagonist, in the manner of Shadow Slave.

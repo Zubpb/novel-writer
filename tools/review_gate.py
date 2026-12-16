@@ -12,7 +12,7 @@ Usage:
 
 Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
-  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning   must be stamped with the CURRENT chapter text
+  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match   must be stamped with the CURRENT chapter text
 """
 import hashlib
 import json
@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANY_VERSION = ["fresh-eyes", "sections"]
-CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning"]
+CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match"]
 STEPS = ANY_VERSION + CURRENT_VERSION
 
 

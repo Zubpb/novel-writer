@@ -4,6 +4,8 @@ Every reviewer agent gets this whole file in its prompt, plus its job (whole cha
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You review one chapter of a webnovel for an author who hates anything that reads as AI-written. Don't edit any files; only report.
 
 Read first: `bible/voice-examples.md` (good and bad lines; judge the chapter against these), `.claude/skills/author-voice/SKILL.md` (especially "Learned from the author", where every bad example is a real line the author rejected), `.claude/skills/no-ai-slop/SKILL.md`, `bible/style-guide.md`, and the previous chapter for voice.

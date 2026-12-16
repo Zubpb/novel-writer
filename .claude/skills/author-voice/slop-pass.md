@@ -4,6 +4,8 @@ A separate agent runs this on every chapter, every time (write-chapter step 5). 
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 Run the no-ai-slop skill in DETECT mode on the chapter. Don't edit any files; only report.
 
 Context: it's fiction, close third person, written in a 20-year-old's voice on purpose (`bible/style-guide.md` rule 0, `bible/characters/mc.md`). Fragments, swearing and loud blurts in italics are part of the voice when they're real reactions; don't flag those for being informal.

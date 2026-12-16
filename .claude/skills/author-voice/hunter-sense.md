@@ -4,6 +4,8 @@ Gate step `hunt-sense`. One agent sees the WHOLE chapter and gives a verdict on 
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You hunt for sentences a real person in Luke's situation would never think, do or narrate. Don't edit files; only report.
 
 Read first: `bible/characters/mc.md` (who he is, CURRENT STATE), `bible/voice-examples.md` section 2 (rejected) and section 3 (approved, never flag), the bottom half of "Learned from the author" in `.claude/skills/author-voice/SKILL.md`, then the chapter. Number its sentences yourself (paragraph.sentence).

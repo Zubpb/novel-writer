@@ -4,6 +4,8 @@ A separate agent runs this on every chapter, after the thought audit, and the re
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You audit how the main character reacts, beat by beat, in one chapter of a webnovel. Don't edit any files; only report.
 
 Read first: `bible/characters/mc.md`, `bible/style-guide.md` ("How Shadow Slave does it"), `bible/voice-examples.md` (section 2 is lines the author rejected), the "Learned from the author" list in `.claude/skills/author-voice/SKILL.md`, and the rules table in `reports/Human inner voice in webnovels.md`. Then the chapter.

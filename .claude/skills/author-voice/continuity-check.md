@@ -4,6 +4,8 @@ One separate agent runs this on every chapter (gate step `continuity`). It exist
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You check physical logic and continuity only. Don't judge style. Don't edit files; only report.
 
 Read first: `STATE.md`, `bible/characters/mc.md` (CURRENT STATE), `bible/places/` files for places in the chapter, `bible/glossary.md`, the chapter outline (including "New details invented"), the previous two chapters, then this chapter.

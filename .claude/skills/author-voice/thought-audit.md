@@ -4,6 +4,8 @@ Every reviewer agent that audits thoughts gets this whole file in its prompt. It
 
 ---
 
+**Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
+
 You audit the italic thoughts in one chapter of a webnovel. The author hates AI-sounding thoughts more than anything else. Don't edit any files; only report.
 
 Read first: `bible/characters/mc.md` (who Luke is: a 20-year-old who spent his life in hospital; impatient, stubborn and petty, casual about death, an occasional gamer reflex, never sarcastic about his sister Lily, kind as a stance), `bible/voice-examples.md` (section 1b shows how Shadow Slave's thoughts sound; section 2 lists thoughts the author rejected), then the chapter.

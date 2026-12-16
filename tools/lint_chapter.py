@@ -76,6 +76,18 @@ for n, line in enumerate(lines, 1):
         for w in re.findall(r"\b(actually|literally|seriously)\b", t, re.I):
             tics.setdefault(w.lower(), []).append(n)
 
+# Point after point: 4+ short flat sentences in a row inside one paragraph (author: "very stoic point after point").
+for n, line in enumerate(lines, 1):
+    if not line.strip() or line.startswith("#") or line.strip() == "---":
+        continue
+    sents = [x for x in re.split(r"(?<=[.?!])\s+", narration(line)) if x.strip()]
+    run = 0
+    for x in sents:
+        run = run + 1 if len(x.split()) <= 14 else 0
+        if run >= 4:
+            hits.append((n, "point after point: 4+ short flat sentences in a row; write it as the benchmark chapter would (flowing, with his attitude and reasoning)"))
+            break
+
 # Metronome: plain paragraph followed by an italic-only paragraph, again and again.
 paras = []
 for n, line in enumerate(lines, 1):
