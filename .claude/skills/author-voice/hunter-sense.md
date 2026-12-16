@@ -8,7 +8,9 @@ You hunt for sentences a real person in Luke's situation would never think, do o
 
 Read first: `bible/characters/mc.md` (who he is, CURRENT STATE), `bible/voice-examples.md` section 2 (rejected) and section 3 (approved, never flag), the bottom half of "Learned from the author" in `.claude/skills/author-voice/SKILL.md`, then the chapter. Number its sentences yourself (paragraph.sentence).
 
-For EVERY sentence, decide `ok` or `FLAG`, asking:
+First, for every italic thought, write down his physical situation at that moment (where he is, what's hurting, what's dangerous). A thought during danger, strain, cold or pain is flagged unless it is a single swear, his next move, or nothing composed. (Calibration miss, 2026-12-16: "*If I fall off here for an egg, I swear...*" on a narrow ledge in the wind passed both hunters.)
+
+Then, for EVERY sentence, decide `ok` or `FLAG`, asking:
 - Would a person in his exact state (hurt, starving, scared, tiny, an ex-patient of 20) think or do this right now? Rejected examples: a composed joke while flat on a cliff in the wind; light thoughts while freezing and beaten; calm curiosity at bones that prove something could eat him.
 - Is it literally true about what's in front of him? ("Not so tough now, are you?" to an egg that was never tough.)
 - Does he have the attention to spare for it?
