@@ -21,3 +21,9 @@ Rejected / kept:
 - "Knees. Wrists. Chest." kept: his morning check, approved in earlier passes.
 - "Mum and Dad would know by now." kept as the one grief line (T18 / secret #3b seed).
 - Night/day of death: left as is (night cues), for the author to confirm.
+
+## Round 2 (12 reports) -> v3
+
+Passed outright: shape, thought-audit, pov-secrets, stakes.
+Fixed: "something had killed it" (foreshadow + meaning: the hook is size and the curl round the egg, not a killer); "the first thing all day... bothered him... Dreams didn't do cramps" (time slip, label, verdict) now his rough question; "He needed food" and "because he was starving" labels cut; "because" motive clauses cut; repeated "heart going"/"legs shaking" reduced; dream-rule verdict lines replaced with reactions (claws now get a real reaction; waking in the box brings the coffin fear back); "It wasn't a hospital. It was rock" (not-X-but-Y) rewritten; tail fragments joined; "He meant to look first" cut; old man reduced to one plain clause and the shell glance restored so he works out he hatched; grief line now includes Lily; continuity: wet (not cold) inside the box, he crawls back to the shell, wings snap partway, stone not dust, "still in the cave"; ending: he backs into the light and crouches as small as he can (ties danger to his weakness, no poetic kicker).
+Kept: "Mum and Dad would know by now" (secret #3b seed), "He turned his head to tell Lily." (plain reflex), "They had said it would be soon."
