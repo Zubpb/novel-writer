@@ -2,8 +2,8 @@
 
 ## How to use
 
-- **Drafter:** keep this open while you write. Before you finish each paragraph, find the "When" that fits it and write it the "Do instead" way. Read `bible/reference/shadow-slave-ch2.md` in full before the first draft of a session. This rulebook replaces comparing every paragraph to Shadow Slave again.
-- **Voice-match checker:** go through the chapter one paragraph at a time. For each paragraph, name the rules that apply and mark each pass or fail. Every fail must quote the line and give a replacement written the "Do instead" way. Replace a failing line. Don't just delete it, because that leaves a flat spot. Also check the whole chapter for overuse (see "Tics to watch" at the end). A rule applied in every paragraph becomes the same metronome the author rejected.
+- **Drafter:** keep this open while you write. Before you finish each paragraph, find the "When" that fits it and write it the "Do instead" way, then run "Line checks before you finish a paragraph" on it. Read `bible/reference/shadow-slave-ch2.md` in full before the first draft of a session. This rulebook replaces comparing every paragraph to Shadow Slave again.
+- **Voice-match checker:** go through the chapter one paragraph at a time. For each paragraph, name the rules that apply and mark each pass or fail. Every fail must quote the line and give a replacement written the "Do instead" way. Then run every item of "Line checks before you finish a paragraph" on the paragraph and mark each pass or fail the same way. Replace a failing line. Don't just delete it, because that leaves a flat spot. Also check the whole chapter for overuse (see "Tics to watch" at the end). A rule applied in every paragraph becomes the same metronome the author rejected.
 - **What always wins:** the author's rejections in `.claude/skills/author-voice/SKILL.md` ("Learned from the author") and `bible/voice-examples.md` section 2 override everything here. No rule below permits any of these:
   - narrator quips
   - ", which was [verdict]" tags
@@ -46,13 +46,16 @@
   - No "before he could think better of it" tag. Don't let his tail react before his mind has added things up.
   - Don't build a set-up, contrast and twist arc: that is the rejected mini-essay.
   - Give each step its own sentence, and name the feeling at the exact step that causes it, not earlier on a side detail (the light chest is not what scares him; the only explanation left is). Shadow Slave names the feeling at the step that triggers it: "He quickly found the rune describing his Aspect… and, finally, lost his composure." A remembered warning works as a step when it comes with its connector ("After all, the doctors had said..."); the fault in "We did" was leaving it stand-alone.
-  - Keep the steps plain: "That made no sense, though." / "That left one other explanation, and it scared him." Don't hang a poetic tag on the feeling ("one explanation he was scared to look at"), and never reuse wording the author already rejected (for example "Morphine had never done this"): check "Learned from the author" before keeping a line that sounds familiar.
+  - Keep the steps plain: "That made no sense, though." / "That left one other explanation, and it scared him." Start a new paragraph at the step that brings the fear, so it doesn't run on inside the calmer reasoning before it. The new paragraph carries on past the fear line (the reason for it, or what he does); it never stops on it as a one-liner. Shadow Slave gives its turn a paragraph of its own: "However, the Spell was as much about challenge as it was about balance." Don't hang a poetic tag on the feeling ("one explanation he was scared to look at"), and never reuse wording the author already rejected (for example "Morphine had never done this"): check "Learned from the author" before keeping a line that sounds familiar.
   - When he works out something big about himself (what he has turned into), show the pieces he puts together and let him reach the answer himself, as a thought with the shock in it (?!). Don't have the narrator announce "he realised X" (rule 20 is only for things he sees happen). Use at most one memory fact, the one the deduction needs.
+  - He can only recognise what he has actually seen. Something he was only told about tells him what the pieces add up to ("The old man in the next bed had told enough stories for Luke to know what that added up to"), never "He knew that face". Nothing hangs off the end of the realisation ("only much bigger" reads as a built-in joke). Shadow Slave uses a told fact as a general rule, not as recognition: "As the old policeman said, it created trials, not executions."
   - When he acts on a belief, put the one step linking the belief to the action on the page (it is a dream, and a dragon in a dream would have wings). "Then he remembered it was a dream" is not a link.
+  - When he talks himself into something risky (jumping off a rock to fly), give his own confident, slightly flawed logic in a casual register: a turn word, a thing everyone knows, then "pretty sure" ("Still, people flew in dreams all the time, so Luke was pretty sure the wings would work"). Not a neutral rule about how things ought to work ("A dragon in a dream ought to be able to fly"). Shadow Slave: "So Sunny was pretty sure that". Vary the wording; don't turn "So Luke was pretty sure that" into a template.
   - Put his confidence inside the conclusion sentence ("so this had to be a dream"). Never hang a separate self-qualifying tag after a conclusion the narration already drew ("He was pretty sure of that, at least."). Shadow Slave builds it in: "So Sunny was pretty sure that". Its short "at least" closer adds new content (what he hopes to get); it doesn't re-qualify the same claim.
   - State his confidence once, at his level ("pretty sure"). One short hedge at most, never a stack of qualifiers trailing off the end ("if he got some air under them, a little at least"). Shadow Slave: "So Sunny was pretty sure that, to counter this abysmal start, it would reward him with something good."
-  - A rationalisation is his actual line of reasoning with a turn word: "It was only a dream, though, so it hardly mattered what was growing out of his fingers." Not a short claim plus "he told himself".
-  - Once the reader has seen the evidence for a heavy conclusion (he really died), don't restate it as if-then logic. Go straight to what it means for him: the people he left, with one concrete image he pictures (a specific person doing a specific thing, such as his mum answering the phone), never an abstract "when he thought about them getting the call", and no wry tag on the end ("however much he wanted to argue"). Shadow Slave goes straight from the event to his feeling: "Sunny watched him go with well-concealed malice." And when he imagines something, it is a specific picture: "If this was a historical drama, the soldier would definitely be a male lead."
+  - A rationalisation is his actual line of reasoning with a turn word: "It was only a dream, though, so it hardly mattered what was growing out of his fingers." Not a short claim plus "he told himself". That holds while the belief still fits what he knows. Once the evidence is against it (he has just seen he is a dragon, Lily isn't there), the belief is denial, and it must be marked as his own insistence, then joined to what he does: "This was a dream, he told himself, and a dragon in a dream would have wings". The narration never states the false belief flatly ("It was still a dream, though"). Shadow Slave makes the denial his effort: "trying to convince himself that he was maybe just seeing things" (method only; don't reuse the phrase).
+  - When a test settles a big question (the bite proves it isn't a dream), he first states the result to himself in one short plain sentence ("It wasn't a dream, then."), and the fallout follows straight on in the same paragraph. Never leave the result as a stand-alone line. Don't skip the conclusion and jump to the grief; the reader has to fill the gap. Shadow Slave puts the read on the page before his reaction: "However you judged it, things were really bad." The fault in "So he really had died." (We did) was a bare conclusion left on its own; join it straight to what it means.
+  - Once the conclusion is on the page, don't restate it as if-then logic. Go straight to what it means for him: the people he left, with one concrete image he pictures (a specific person doing a specific thing, such as his mum answering the phone), never an abstract "when he thought about them getting the call", and no wry tag on the end ("however much he wanted to argue"). Shadow Slave goes straight from the event to his feeling: "Sunny watched him go with well-concealed malice." And when he imagines something, it is a specific picture: "If this was a historical drama, the soldier would definitely be a male lead."
 
 ## 2. One beat per sentence; no "and... and..." chains
 
@@ -119,7 +122,8 @@
   - Say a dangerous hindsight fact from his side, with his attitude in the wording, inside his reasoning.
   - End a tense scene on a plain action plus what he is focused on or trying to do, in one sentence. Not a camera shot.
   - Allow at most one short closing line per scene, and only as his own hedge or a plain fact.
-  - Don't close a beat on a tidy statement of a decision ("He decided to believe that, at least for now."). Close on a plain action that fits (so he got up). Don't end on a trailing participle phrase about his feelings ("..., feeling a bit stupid about all the screaming"). Shadow Slave closes on what he does: "Sunny silently shook his head and concentrated on not falling again."
+  - Don't close a beat on a tidy statement of a decision ("He decided to believe that, at least for now."). Close on a plain action that fits (so he got up). Shadow Slave closes on what he does: "Sunny silently shook his head and concentrated on not falling again."
+  - When a scare resolves, close on how he feels about himself, not on a neat logic verdict ("A dream couldn't run out of air"). His feeling never trails after the action as a tag ("..., feeling a bit stupid about all the screaming"); if it goes in, it leads and the plain action ends the sentence ("Feeling a bit stupid about all the screaming, he lay there and waited for his heart to calm down"; example, don't reuse). A leading participle is one option, not a template. Shadow Slave leads with his state: "Speechless, Sunny stared at the runes".
 
 ## 5. Measure the strange thing against his normal
 
@@ -138,7 +142,8 @@
   - When something feels different, name the concrete thing that normally happened instead (a breath that deep usually ended in a coughing fit). Shadow Slave names the normal concretely: "Usually, freshly chosen aspirants would find themselves in a scenario that presented them with a fair amount of agency".
   - Show an unusual sensation through something he does to test it (he blinked three times to be sure his eyes were open). Never an "X, more X than ever" intensifier. Shadow Slave shows his attention through an action: "Sunny turned his head slightly, listening."
   - When something impossible-good happens (his lungs work, nothing hurts), he tests or repeats it before the narration moves on (he tried a second time and a third, and the air kept coming). Don't just report that it worked. Shadow Slave has him stare again at what he can't believe: "Speechless, Sunny stared at the runes".
-  - In a discovery beat (dark, no monitor, walls), keep his head in it: one comparison of feelings ("more confused than scared") or one live question in the narration ("Where was the monitor?"), not only a list of what he finds.
+  - In a discovery beat (dark, no monitor, walls), keep his head in it: one comparison of feelings ("more confused than scared") or one live question in the narration ("Where was the monitor?"), not only a list of what he finds. The comparison comes after the finds that cause it, never as the paragraph's opening verdict, and it must not contradict the fear named just before it. Shadow Slave names his state only after the chain, the slaves and the horsemen are on the page: "Sunny was more bewildered than panicked."
+  - When his old body would have punished something (tiredness, a deep breath), say what he waits for in his own words ("waited for the bad part", "that kind of tired") and show his doubt in what he does next ("He flexed his arms in the dark", plus his doubt in his own words). Not "He was bewildered when the ache faded". Shadow Slave shows attention through an action, not a label: "Sunny turned his head slightly, listening."
 
 ## 6. Name feelings plainly, once, with no hedges or emphasis
 
@@ -152,13 +157,16 @@
   - "That left one other explanation, and he didn't like it."
 - **Do instead:**
   - State one plain word (scared, bewildered, irked, furious) straight, in the narration.
+  - For a sensation in his own body, give him a stance toward it (he doesn't trust it, he waits for the catch), not a generic word: "his chest felt so light that he didn't trust it", not "so light that it confused him" (example; find the stance that fits each time, don't reuse "trust it"). Never the frame "He was [feeling] when [event]". Shadow Slave gives an attitude, not a mood: "Sunny watched him go with well-concealed malice."
   - Cut "for a moment", "actually", "not once" and "at all".
   - Make each reasoning step once, and don't add a clause that repeats the proof.
   - Name one emotion per beat at most.
   - Feeling labels belong in the narration, never in italic thoughts. "*That's actually amazing*" is rejected.
   - Size the feeling to what it means for him: a threat to his life gets fear, not mild unease.
-  - At a panic peak, don't just label it ("he panicked"). Give the specific thought and the body response it is made of: "For a second all he could think was coffin, and his breath stuck in his throat." Plain feeling words are for weighing calmer states. A body sign of fear (a caught breath) with no thought behind it is a stage direction; put the concrete thing he fears next to it.
+  - At a panic peak, don't just label it ("he panicked"). Give the specific thought and the body response it is made of: "For a second all he could think was coffin, and his breath stuck in his throat." (example, don't reuse). Plain feeling words are for weighing calmer states. A body sign of fear (a caught breath) with no thought behind it is a stage direction; put the concrete thing he fears next to it.
   - But if an italic thought just said it (*A coffin. I'm in a coffin!*), don't paraphrase it in narration ("all he could think was that they had buried him alive"). Go straight to the body's reaction or the next concrete worry. Shadow Slave follows a thought with what it does to him: "As soon as this thought appeared in his mind, he lost the rhythm of his steps and stumbled".
+  - In panic, his leap is a certainty, the way a scared person jumps to it: "They must have thought he was dead and shut him in a box". A conditional ("If they had shut him in a box...") reads as calm analysis. Shadow Slave's threat is stated flat: "The weakling will be dead by sunrise anyway."
+  - A later scare whose cause he can't see (waking in the dark again) gets its concrete thought too, not just body signs (breath stuck, groping). When the cause was just shown on the page (the skull), a body reaction alone is fine ("Every scale on him went flat.").
   - When he panics, put the specific thing he fears will happen on the page, in his terms (the air in the box would run out sooner or later), so the stakes are clear and a later beat can pay it off. Shadow Slave names the concrete outcome and when: "The weakling will be dead by sunrise anyway."
 
 ## 7. Plain words, not writerly turns
@@ -174,7 +182,8 @@
   - Say it as a plain fact with its cause, and give his practical attitude to it.
   - Show a startle with a plain word or a slip in his body (he stumbles, loses his rhythm).
   - No personified pain, no figurative "back in", no images of clinging to an idea. That includes cute actions given to an abstract thing ("the pain always woke up before he did"). State a habitual feeling or routine literally, with its history (for as long as he could remember, the pain was there before he was properly awake), and keep what he waits for exact ("waited for it to start", not "waited for that to change"). Shadow Slave states a recurring fact literally: "Sunny was often mistaken for someone younger."
-  - A habit gets his own reason in the same sentence, so the reader sees what it means to him: he checked his joints every morning so he would know how bad the day was going to be. Shadow Slave gives a habit its purpose: "Usually, he didn't hesitate to use it to his advantage". Not a flat list of joints.
+  - A habit gets his own reason, so the reader sees what it means to him: he checked his joints every morning so he would know how bad the day was going to be. Shadow Slave gives a habit its purpose: "Usually, he didn't hesitate to use it to his advantage". Not a flat list of joints.
+  - When a habit comes with a list and a purpose, break at the natural pause: the fact, a colon, the list, then the purpose in its own sentence ("the pain had been there before he was properly awake: in his knees, in his wrists, heavy on his ribs. Every morning, he checked on it before he moved, so he would know..."). Don't chain all three with commas and "so". Shadow Slave sets the list off with a colon: "His wrists were the main source of agony:"
   - Swap stock phrases ("a trick of the light") for what this person would actually hope, in plain words (he hoped it would be gone). Shadow Slave's denial is plain too: "maybe just seeing things" (method only, don't reuse it).
   - Give a small action a motive in his own terms, not a neutral function word: he buries his face so he wouldn't have to hear himself, not "to muffle it". Shadow Slave: "concentrated on not falling again."
 
@@ -195,7 +204,7 @@
   - Move to the next event with plain time words (A moment later, Then, and rarely Suddenly).
   - Open a paragraph of effort on his situation or attitude, not on a neutral summary.
   - A free-standing narration line may only be his plain read of how bad or good things are. It must never be a joke, a verdict on him, or a past-tense "That was X" tag.
-  - Don't frame his belief with "he told himself" unless the reasoning it introduces is on the page in the same sentence. A bare "It was the dream, he told himself" adds nothing; write the reasoning itself (rule 1).
+  - Don't frame his belief with "he told himself" unless the reasoning it introduces is on the page in the same sentence. A bare "It was the dream, he told himself" adds nothing; write the reasoning itself (rule 1). The exception is denial after the evidence has turned against him: then "he told himself" is what marks it as his, and the narration must not state the belief as true (rule 1).
 
 ## 9. When he examines something wrong, show what he wants to be true
 
@@ -290,8 +299,8 @@
   - An action with no reason, then a stock freeze and a vague "wrong" before the detail: "He pressed his hands against the wall in front of him, and froze. His fingertips felt wrong..."
   - A test with an emphasis tag in a bare one-line paragraph: "He pulled his tail round in front of his face and bit down on it, hard." (Here the reason is fine, because the dream question before it supplies it. The fault is "hard" and the bare paragraph.)
 - **Do instead:**
-  - Give the reason in one clause from what he is thinking right now, or from something any normal person knows (people pinch themselves to check for dreams).
-  - Skip the reason when the line before already makes it obvious. Adding it would spell it out.
+  - Give the reason in one clause from what he is thinking right now.
+  - Skip the reason when the line before already makes it obvious, or when the test is one every reader knows (checking for a dream right after "You didn't get cramps in dreams... did you?"). Stating it ("People pinched themselves to check") explains the joke. Just have him do it. Shadow Slave never says why he listens: "Sunny turned his head slightly, listening."
   - Then the action, then the concrete find. No "froze", no "felt wrong". Name the thing.
   - When he uses a new body part for the first time, say what it took or felt like from the inside (opening them took a muscle across his shoulders that he had never had before), not "he found a muscle", which is the narrator reporting a discovery. Shadow Slave describes a new ability by how it works for him: "the meaning behind it was somehow clear".
 
@@ -355,6 +364,28 @@
 
 ---
 
+## Line checks before you finish a paragraph
+
+The drafter runs these on every paragraph before moving on. The voice-match checker runs them on every paragraph and marks each pass or fail. They are the small slips the blind judges still found in the third chapter 1 test. Mark a check that doesn't fit the paragraph N/A and report only the fails, each with a replacement line. A fail is fixed by rewriting the line, never by cutting it. The Luke lines quoted here are examples of the fix, not lines to reuse.
+
+1. **Discovery order.** Things happen in the order he finds them out: he blinks, bangs his head, finds the walls, then listens. Every "so" must follow from the clause before it ("banged his head, so he pushed out" doesn't). Shadow Slave has him look first, then find: "Sunny looked up and down, noticing a long chain winding up the road".
+2. **Feeling after its cause.** A summary feeling ("more confused than scared") comes after the reader has seen what causes it, never as a paragraph opener, and it doesn't contradict the feeling just before it (rule 5). Shadow Slave: the chain and the slaves first, then "Sunny was more bewildered than panicked."
+3. **"Kept doing", "again" and "still doing" only after the first time.** "Kept kicking" needs a kick earlier on the page. ("Still," as a hinge word is a different thing and is fine.) A breakthrough keeps its momentum: each action follows from the one before, in quick clauses ("He shoved, a piece of the wall came away, and..."). Shadow Slave: "once again pulling on the chain" comes after he has already pulled it down once.
+4. **Panic leaps.** In panic his conclusion is a certainty ("They must have"), not a conditional ("If they had") (rule 6). Shadow Slave: "The weakling will be dead by sunrise anyway."
+5. **Fear has its thought.** When fear hits and its cause isn't on the page (the dark, the box), the one concrete thing his mind jumps to sits beside the body sign, on a later scare too. When the cause was just shown, a body reaction alone is fine (rule 6). Shadow Slave: "Cold shivers ran down Sunny's back as he noticed human bones".
+6. **Stance, not label.** A sensation in his own body gets his attitude to it (distrust, suspicion), not a generic word ("it confused him"), and never the frame "He was [feeling] when [event]" (rules 5 and 6). A plain state word placed after its causes ("more bewildered than panicked") is still fine. Shadow Slave: "with well-concealed malice".
+7. **Denial is his.** Once the evidence is against a belief, it is his insistence ("he told himself", or a thought); the narration never states it as true (rule 1). Shadow Slave: "trying to convince himself" (method only; don't reuse it).
+8. **One phrase, one meaning.** A phrase that already means something in the chapter ("the other explanation" = death) is never reused for something else. Name the new thing plainly. Shadow Slave keeps one label for one man all chapter: "The broad-shouldered man cast a look back."
+9. **No stock idioms, no "the kind that..." tags.** "startled him into silence" becomes "startled him so much that he stopped". Don't hang "the kind that took an hour to fade" on a detail that already lands. Shadow Slave says it plainly: "he lost the rhythm of his steps and stumbled".
+10. **Plain verbs in physical comedy.** Finite verbs in order, each with a clear subject: "he landed on his belly and slid", not "dropping him on his belly to slide". Shadow Slave: "The sun rose from the west, streaked across the sky and disappeared in the east."
+11. **No dangling participles, anywhere.** A participle belongs to the subject of its sentence: "when he opened them, watering" leaves "watering" with no owner. Shadow Slave keeps its participle on its subject: "Without even glancing at the slaves, the older soldier pierced his younger colleague".
+12. **Don't explain a test the reader knows.** He just does it, and the result comes in his casual words ("It stung like crazy"), with no tag that restates the verb ("It hurt, a sharp sting...") (rule 14). Shadow Slave never says why he listens: "Sunny turned his head slightly, listening."
+13. **Recognition only from what he has.** He puts together what is in front of him; second-hand knowledge says what it adds up to, never "he knew that face". No wry qualifier after it (rule 1). Shadow Slave: "As the old policeman said, it created trials, not executions."
+14. **Risky try, his logic.** He justifies it in his own confident, slightly flawed words ("Still,", "pretty sure"), not as a rule about how things ought to work (rule 1). Shadow Slave: "So Sunny was pretty sure that".
+15. **Result before fallout.** When a test settles a big question, he says the result to himself in one plain sentence, and the grief or panic it causes follows straight on in the same paragraph (rule 1). Shadow Slave: "However you judged it, things were really bad."
+16. **Break a habit, a list and a purpose apart.** Fact, colon, list; then the purpose in its own sentence (rule 7). Shadow Slave: "His wrists were the main source of agony:"
+17. **Resolve on him.** A scare that resolves closes on how he feels about himself with a plain action, not on a tidy logic verdict, and the feeling never trails as a tag (rule 4). Shadow Slave: "Speechless, Sunny stared at the runes".
+
 ## Tics to watch (whole-chapter check)
 
 Shadow Slave uses each of these once or twice in a whole chapter. Above these caps they become the rejected metronome:
@@ -364,6 +395,11 @@ Shadow Slave uses each of these once or twice in a whole chapter. Above these ca
 - "Indeed": at most 1
 - "Still,": at most 2
 - "when... and" turn sentences: at most 2
+- "he told himself": at most 1 (only for denial after the evidence, line check 7)
+- "pretty sure": at most 2
+- "trust it" / "not trusting it": at most 1
+- "all he could think was": at most 1
+- leading feeling participles ("Feeling a bit stupid..., he"): at most 2
 - denial-plus-question beats (rule 9): at most 1 per scene
 - short closing lines (rule 4): at most 1 per scene
 - italic thoughts: no fixed number, but never after every event, and never calm questions
