@@ -24,6 +24,12 @@ Every human behaviour must fit two readings: "dragons are smarter and more emoti
 - **A direction she watches.** At dusk she sometimes stares one way for a long time, toward human lands. He thinks she's watching for danger.
 - **Contrast later.** The beast-line dragons he meets later are cold animals. He decides she was special.
 
+## Arc 1 details (author, 2026-12-16)
+
+- She leaves for weeks at a time (flights to the region's edge, toward her old home). From the centre, her dusk staring is at an empty horizon.
+- Once she comes back with a broken iron arrowhead in her shoulder; he digs it out.
+- He clings to her on the last trip; she leaves him on a ledge at the edge and dies below. See `plot/arcs/arc-01.md`.
+
 ## Arc 1 meaning
 
 He lets her care for him, then loses her. The wrong lesson he takes from it: caring ends in losing, so need nobody. His want gets stronger.
