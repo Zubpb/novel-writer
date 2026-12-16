@@ -26,12 +26,13 @@ For each beat, quote it, then answer every question with yes / no and a few word
 8. **Paste test.** Could any line in the beat be dropped into another novel unchanged? Quote each one that could. Flat lines ("The bite failed.") fail this too.
 9. **Literal sense.** Is every joke, gloat and familiar phrase literally true about the thing in front of him? ("*Not so tough now, are you?*" to an egg that was never tough = fail.)
 10. **Rejected shapes.** Any quip addressed to an object, pun-shaped gloat, mild disbelief question ("*Wait, seriously? That worked?*"), stock phrase in the wrong place ("*Sit there and think about what you did*"), neat verdict line, emotion label, stock body phrase (heart skipped, cold sweat, wave of), or a line chosen because "he should feel X here"?
-11. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
+11. **Spare attention?** Is he in danger, pain, cold or hard effort? Then he has no room for a composed thought, joke or comment on his situation. Real example the author rejected: "*If I fall off here for an egg, I swear...*" while flat against a cliff on a ledge narrower than his feet. Thoughts there are nothing, one swear, or the next move.
+12. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
 
 ## Step 3: replacements
 
 For every failing beat, write a replacement built in this order, using fewer steps when the moment is quick but keeping the order: body, what he notices, his petty or wrong conclusion, what he does, then (only if needed) a short thought that may stop halfway. Rules for your replacement:
-- It must pass every question above, including the paste test. Run it yourself and say so.
+- It must pass every question above (1-12), including the paste test. Run it yourself and say so.
 - Never write a quip, pun, comeback or punchline. Humour has to come out of what he does and gets wrong.
 - Never add a memory or backstory link as the fix.
 - Replace, don't delete. If you cut a line, put something specific in its place.
