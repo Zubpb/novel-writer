@@ -44,3 +44,9 @@ Kept on purpose: "Humans didn't have tails, that was like the first thing about 
 ## Author rejection after v5 -> v6 (voice rewrite)
 
 The author: the opening is "very stoic point after point"; use the Shadow Slave chapter as the example of how to write, always. Saved as `bible/reference/shadow-slave-ch2.md`. Whole chapter rewritten in that register: flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", loud blurts. Beats unchanged. Lines "kept on purpose" earlier are reopened for this round.
+
+## Round 6 (v6, 13 roles incl. new voice-match) -> v7
+
+Passed: shape, pov-secrets, meaning, stakes, continuity, foreshadow.
+Fixed: thought "*...What?*" -> "*That's not mine!*"; grief moment no longer two flat lines (Lily holding his hand, the three of them in the room, his throat closes; a whine he muffles in his tail); "He turned his head to tell Lily" now has its beat and leads back to the dream belief; repeated "still in the cave" joined; skull fear in one flowing sentence; air fear resolved while breathing; "darkness thinned... make it out" contradiction fixed (he feels his way); skeleton "just past the edge of the light"; damp egg set up; grit not dust; exhaustion beat shown in action (second "It never came" gone); stock phrases replaced ("Horror grabbed him", "Then it clicked", "racing heart", "one terrible second", "last piece fell into place", "too amazed to complain", "to his own surprise"); tail thrashes before the DRAGON blurt; "He was out." folded; old man + his own reading credited for knowing dragons; trimmed back under 2,000 words.
+Kept: "Knees, wrists, chest." (the benchmark itself does "Step. Step. Another step."), "*A coffin. I'm in a coffin!*" (benchmark-style loud repeat).

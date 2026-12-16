@@ -1,15 +1,18 @@
-chapter-sha256: 817c35f82cb3185f41a293ad360a9b30245939e8f0f47f67f3dfc448fcfcb792
+chapter-sha256: 8e5a24f7cbd08c6cae2f1685d0f0e64d1521a08547d9652f86ad97330bed884a
 
-chapters/arc-01/0001.md:15: long sentence (33 words): split it
-chapters/arc-01/0001.md:19: long sentence (33 words): split it
-chapters/arc-01/0001.md:23: thought repeats a word, possible neat verdict or stacked line: *A coffin. I'm in a coffin!*
-chapters/arc-01/0001.md:25: long sentence (33 words): split it
-chapters/arc-01/0001.md:27: comparison "like a": is it the clearest way to say it?
-chapters/arc-01/0001.md:43: long sentence (31 words): split it
-chapters/arc-01/0001.md:45: long sentence (38 words): split it
-chapters/arc-01/0001.md:51: emphasis tag "at all": does the sentence need it? (max one in a chapter)
-chapters/arc-01/0001.md:59: long sentence (36 words): split it
-chapters/arc-01/0001.md:61: long sentence (34 words): split it
-chapters/arc-01/0001.md:73: long sentence (31 words): split it
-chapters/arc-01/0001.md:87: long sentence (39 words): split it
-12 hit(s)
+chapters/arc-01/0001.md:17: long sentence (38 words): split it
+chapters/arc-01/0001.md:21: thought repeats a word, possible neat verdict or stacked line: *A coffin. I'm in a coffin!*
+chapters/arc-01/0001.md:23: long sentence (33 words): split it
+chapters/arc-01/0001.md:25: comparison "like a": is it the clearest way to say it?
+chapters/arc-01/0001.md:41: long sentence (32 words): split it
+chapters/arc-01/0001.md:43: long sentence (40 words): split it
+chapters/arc-01/0001.md:49: comparison "like an": is it the clearest way to say it?
+chapters/arc-01/0001.md:59: long sentence (34 words): split it
+chapters/arc-01/0001.md:71: long sentence (31 words): split it
+chapters/arc-01/0001.md:71: long sentence (36 words): split it
+chapters/arc-01/0001.md:81: long sentence (35 words): split it
+chapters/arc-01/0001.md:83: long sentence (31 words): split it
+chapters/arc-01/0001.md:91: long sentence (31 words): split it
+chapters/arc-01/0001.md:95: long sentence (32 words): split it
+chapters/arc-01/0001.md:107: long sentence (33 words): split it
+15 hit(s)
