@@ -1,0 +1,354 @@
+# Voice rulebook: writing like Shadow Slave chapter 2
+
+## How to use
+
+- **Drafter:** keep this open while you write. Before you finish each paragraph, find the "When" that fits it and write it the "Do instead" way. Read `bible/reference/shadow-slave-ch2.md` in full before the first draft of a session. This rulebook replaces comparing every paragraph to Shadow Slave again.
+- **Voice-match checker:** go through the chapter one paragraph at a time. For each paragraph, name the rules that apply and mark each pass or fail. Every fail must quote the line and give a replacement written the "Do instead" way. Replace a failing line. Don't just delete it, because that leaves a flat spot. Also check the whole chapter for overuse (see "Tics to watch" at the end). A rule applied in every paragraph becomes the same metronome the author rejected.
+- **What always wins:** the author's rejections in `.claude/skills/author-voice/SKILL.md` ("Learned from the author") and `bible/voice-examples.md` section 2 override everything here. No rule below permits any of these:
+  - narrator quips
+  - ", which was [verdict]" tags
+  - "that still counts" verdicts
+  - gushing win thoughts
+  - runs of flat statements
+  - callback or reference blurts
+  - caps for effect
+  - a body part deciding for him
+  - composed thoughts while he is in danger or pain
+  - "of course" winks at the reader
+  - spelling out what the reader already gets
+
+  The one rule over all the others: reactions should feel natural. Lines the author wrote himself stay word for word, for example *But what the hell is with that weak-looking body?*
+- **Borrow the method, never the content.** Shadow Slave quotes show the shape only. Don't copy its wording, setting or tropes. Don't reuse its signature phrases verbatim ("lost his composure", "in a world of pain", "To Sunny's irritation", "However you judged it", "trying to convince himself", "Surely... right?"). Write Luke's own version. Plain single words like scared or bewildered are fine. Don't copy its em dashes either: we never use them.
+- **No "he'd" in the narration.** Write "he had" or "he would", or use the simple past, as Shadow Slave does. Contractions are fine in his thoughts and speech.
+- Rules are ordered by how often the problem showed up in chapter 1, most often first.
+
+---
+
+## 1. Reason on the page, in linked steps
+
+- **When:** he is working out what is happening, talking himself into or out of something, reaching a conclusion he fears, or recovering from a letdown. This rule does not apply while he is in danger or pain. Then his head has no room for an argument: show the body and what he does.
+- **Shadow Slave does:**
+  - The reasoning is in the narration, one step per sentence, joined by plain connectors (True, Usually, However, So, After all).
+  - Something he was told earlier goes into the argument as evidence.
+  - The end shows how sure he is, in his own words ("pretty sure", "at least").
+  - Example: "However, the Spell was as much about challenge as it was about balance. As the old policeman said, it created trials, not executions. So Sunny was pretty sure that, to counter this abysmal start, it would reward him with something good. A powerful Aspect, at least."
+- **We did:** flat facts one after another, a warning left as a stand-alone ominous sentence, and conclusions with no link to what came before.
+  - "They thought he was dead. They had put him in a box and shut it while he was still breathing, and..."
+  - "The doctors had said it would be soon."
+  - "If this was a dream, then he could probably fly."
+  - "So he really had died."
+- **Do instead:**
+  - Let him argue it out in three or four steps at most, each step one sentence joined to the next by a connector.
+  - Use what he knows or was told as a reason, but only when it is the actual thing he is reasoning about. Never bring it in as decoration or as a joke callback.
+  - End on what he now believes and how sure he is, in rough, slightly hopeful or grudging words. Then the action.
+  - Heavy conclusions come from inside him and are still half resisted.
+  - Write it as narration, not as a "he remembered" report. The action follows straight from the logic.
+  - No "before he could think better of it" tag. Don't let his tail react before his mind has added things up.
+  - Don't build a set-up, contrast and twist arc: that is the rejected mini-essay.
+
+## 2. One beat per sentence; no "and... and..." chains
+
+- **When:** any sentence over about 30 words, or any sequence of attempts, sensations or failures.
+- **Shadow Slave does:**
+  - A sequence becomes separate sentences, or one clean list with commas and a single "and": "Time slowed, stopped, and then resumed its usual pace."
+  - A sudden turn is one cause-and-result sentence with the sensation inside it: "He was just about to take the flask when a whip cracked in the air, and suddenly Sunny was in a world of pain."
+- **We did:**
+  - Three or four clauses joined by "and", so separate beats blur together:
+    - "He turned his head to tell Lily, and found only the dark past the light, and for a second he didn't move."
+    - "He tried to make it lie still, and instead the tip curled up on its own and flicked, and he felt it flick, all the way up his spine."
+    - "He put a claw on it, and it was dry and ridged and cold, and it was bone."
+  - The opposite fault too: a short sensory sentence dropped between two action sentences, so the turn reads like camera shots: "Finally, his claws broke through. Cold air touched the tips. He shoved..."
+- **Do instead:**
+  - Never use more than one "and" to join clauses in a sentence. A comma list of verbs with a final "and" is fine.
+  - Say each failure or attempt once.
+  - Write a turn (a breakthrough, a hit, a fall) as one "when..." cause-and-result sentence that carries the sensation, not as separate shots. "Suddenly" is optional and rare (see the tics list).
+  - When he finds out what something is, put the discovery in the main clause, early. Details can follow after a colon or in a participle clause: "It was bone, dry and ridged and cold under his claw." Don't build a list of adjectives with the key fact held back to the end.
+  - Separate sentences must still flow with connectors and his attitude. Short sentences with no links are the rejected point-after-point run.
+
+## 3. Reveal things in the order he notices them, with his reaction in the same sentence
+
+- **When:** something big, new or frightening comes into view (a tail, a bone, a skeleton, his reflection).
+- **Shadow Slave does:**
+  - "He noticed" sits in an ordinary sentence, with the reaction in the same sentence: "Cold shivers ran down Sunny's back as he noticed human bones littering the ground."
+  - The look, the find and the reaction stay together: "He quickly found the rune describing his Aspect… and, finally, lost his composure."
+- **We did:**
+  - We made the look its own drumroll paragraph ("Luke looked round.").
+  - We wrote "There was X." and then repeated X in a fragment with adjectives ("There was a tail. A long, thin, pale tail, and it was coming out of him.").
+  - We held the thing back as a teaser at the end of a paragraph ("and, just past the edge of the light, something pale.").
+  - We wrote size lists with no sign of him in them, and put the scariest fact inside a modifier ("running round behind the broken shell").
+- **Do instead:**
+  - Name the thing once, in a full sentence tied to his noticing, with his body reaction attached.
+  - Give the fact that connects it to him (it is wrapped round his own shell, it is coming out of him) a clause of its own.
+  - No suspense paragraph made of one look, no noun followed by an adjective fragment, no teaser at the end of a paragraph.
+  - A blurt can follow only at a real peak (rule 12). Many reveals need no thought at all.
+
+## 4. Paragraph endings: no landing lines
+
+- **When:** you are writing the last sentence of any paragraph.
+- **Shadow Slave does:**
+  - Most paragraphs end mid-flow, on a plain action with what he is concentrating on, a consequence, or his reason: "Sunny silently shook his head and concentrated on not falling again."
+  - Its few short closers are his own hedge, in his words, attached to reasoning ("A powerful Aspect, at least."). They are never an image, a summary or a neat cadence.
+- **We did:**
+  - three-word list fragments ("Knees, wrists, chest.")
+  - short action tags ("He scraped faster.")
+  - balanced images that repeat a verb ("and the beam of light stayed on the floor and the cave stayed where it was.")
+  - placed hindsight lines ("He had been kicking and squeaking and laughing in here for hours.")
+  - a closing shot of him staring into the dark ("Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull.")
+- **Do instead:**
+  - Fold a short closing action into the sentence that carries the feeling or the consequence, without breaking rule 2.
+  - End most paragraphs on an action or a fact that leads somewhere.
+  - Say a dangerous hindsight fact from his side, with his attitude in the wording, inside his reasoning.
+  - End a tense scene on a plain action plus what he is focused on or trying to do, in one sentence. Not a camera shot.
+  - Allow at most one short closing line per scene, and only as his own hedge or a plain fact.
+
+## 5. Measure the strange thing against his normal
+
+- **When:** he wakes up somewhere wrong, his body works better or worse than he expects, or he meets something for the first time.
+- **Shadow Slave does:** one plain word for his state, then a "True... / Usually..." comparison with what he knows is normal. It is written as narration that turns into his reasoning: "Sunny was more bewildered than panicked. True, these circumstances were not like what the First Nightmares were supposed to be."
+- **We did:**
+  - We logged one sense after another, or repeated actions, with no attitude:
+    - "The darkness was so complete that he blinked three times before he was sure his eyes were open."
+    - "He breathed out and did it again, and then a third time, and the stale air didn't seem to be running out after all."
+  - Or we made the comparison with no attitude to the gap: "When his arms grew tired he stopped to rest, braced for the heavy kind of exhaustion... Instead, the ache faded."
+- **Do instead:**
+  - Name his state in one plain word.
+  - Set his old body or old life against now in one sentence, and let his attitude to the gap (bewildered, suspicious, delighted) come through in it.
+  - Keep it to one comparison. A "tonight" contrast with a punchline is a built mini-essay, which the author rejected.
+  - Vary the connector ("Usually" is capped in the tics list).
+
+## 6. Name feelings plainly, once, with no hedges or emphasis
+
+- **When:** he feels something unexpected, gets startled, or reacts to a realisation.
+- **Shadow Slave does:** a plain feeling word stated with confidence in the narration, often weighed against another feeling or carried by "really". The point is made once.
+  - "However you judged it, things were really bad."
+  - "Sunny was more bewildered than panicked."
+- **We did:** hedges, emphasis clauses and dry understatement.
+  - "his chest felt so light that for a moment it actually scared him"
+  - "because morphine had never done this for him, and on a good night it only blurred the pain"
+  - "That left one other explanation, and he didn't like it."
+- **Do instead:**
+  - State one plain word (scared, bewildered, irked, furious) straight, in the narration.
+  - Cut "for a moment", "actually", "not once" and "at all".
+  - Make each reasoning step once, and don't add a clause that repeats the proof.
+  - Name one emotion per beat at most.
+  - Feeling labels belong in the narration, never in italic thoughts. "*That's actually amazing*" is rejected.
+  - Size the feeling to what it means for him: a threat to his life gets fear, not mild unease.
+
+## 7. Plain words, not writerly turns
+
+- **When:** you are describing a condition, a sensation, a startle, a calming moment or a fear coming back.
+- **Shadow Slave does:** it states a condition as a fact with its cause, then what he does about it. It never personifies the condition: "Due to his thin body and small stature, both caused by malnourishment, Sunny was often mistaken for someone younger."
+- **We did:**
+  - "It lived in his knees and his wrists and sat on his ribs like it owned them"
+  - "it shocked him quiet for a moment"
+  - "He grabbed onto that and held on until his heart calmed down."
+  - "for a second he was back in the coffin and couldn't breathe"
+- **Do instead:**
+  - Say it as a plain fact with its cause, and give his practical attitude to it.
+  - Show a startle with a plain word or a slip in his body (he stumbles, loses his rhythm).
+  - No personified pain, no figurative "back in", no images of clinging to an idea.
+
+## 8. The narrator never winks, announces or explains
+
+- **When:** you are about to add a sentence that frames his thought, comments on him, or announces a turn.
+- **Shadow Slave does:**
+  - The reasoning belongs to him ("Sunny was pretty sure that...").
+  - Its rare free-standing lines are his own plain read of a real situation ("things were really bad"), not jokes about him.
+  - Turns use plain time words: "Suddenly, a third voice joined the conversation from somewhere further back."
+- **We did:**
+  - "Well, it was a dream, and dreams were allowed to be weird." (a wry past-tense tag)
+  - "Then he had it." (a drumroll)
+  - "That was when his stomach cramped" (a storyteller's set-up)
+  - "It was slow work." (a stage note with nothing of him in it)
+- **Do instead:**
+  - Give the excuse or belief to him as his own reasoning, slightly hopeful and self-serving, then go to the action.
+  - Move to the next event with plain time words (A moment later, Then, and rarely Suddenly).
+  - Open a paragraph of effort on his situation or attitude, not on a neutral summary.
+  - A free-standing narration line may only be his plain read of how bad or good things are. It must never be a joke, a verdict on him, or a past-tense "That was X" tag.
+
+## 9. When he examines something wrong, show what he wants to be true
+
+- **When:** after the first shock, he looks at something impossible about himself (a new limb, his reflection) or something that threatens his dream theory.
+- **Shadow Slave does:** the fact and his effort to deny it share one sentence, and a rough, doubting question follows in the narration: "Speechless, Sunny stared at the runes, trying to convince himself that he was maybe just seeing things. Surely, he couldn't be that unlucky… right?"
+- **We did:** camera lists with no sign of what he wants.
+  - "They were hooked, and they grew out of the ends of his fingers where his nails should have been."
+  - "He crept back. It was all neck and eyes..."
+- **Do instead:**
+  - Put his hope or his denial into the sentence where he examines the thing, as something he is doing (he tells himself the light is bad, he checks again for the fingernails).
+  - Then let one rough question in his own words come out of that mood, at most once a scene.
+  - Use your own words. Don't reuse "trying to convince himself" or "Surely... right?".
+  - Already right in chapter 1: "You didn't get cramps in dreams... did you?"
+
+## 10. Failures that should be funny: the order of events does the joke
+
+- **When:** a small failure or comedown (the tail follows him, a squeak instead of a roar, a crash landing), or a reaction that doesn't fit the situation, such as laughing while freezing.
+- **Shadow Slave does:** the attempt and the failure are stated once each, with the concrete result, and one connector carries the irony. Nobody is told it is funny: "He stumbled, once again pulling on the chain and causing the shifty slave behind him to curse."
+- **We did:**
+  - The payoff was buried in an and-chain: "He tried again from lower down in his chest, and it cracked even higher, and the thing in the water... just stood there with its mouth open."
+  - The narrator explained the joke: "which was ridiculous, because he didn't have a tail", rejected by the author.
+  - A laugh came with no cost before it: "He lay there and laughed until he coughed."
+- **Do instead:**
+  - State the failure and end the sentence. Then give the result, or his stunned look, its own sentence.
+  - If he reacts against the grain, give the cost first and turn on a hinge word (Still, but).
+  - No ", which was...", no "of course" wink, no "because" clause explaining the joke.
+  - Plain telling must not remove his reaction. A big comedown still gets his honest, plain reaction, as `fun-check.md` plans it. Model reaction (the author's line): *But what the hell is with that weak-looking body?*
+  - Model sentence: "He scrambled backwards in a panic to get away from it, and it came with him, scraping over the stone wherever he went."
+
+## 11. Needs: name them once, then the action
+
+- **When:** hunger, thirst or cold overrides what he meant to do, pushes him into something odd, or gets him moving again after a low point.
+- **Shadow Slave does:** a short, plain sentence of its own names the need as the reason his plan or pride lost, then moves straight on: "Still, he was really thirsty."
+- **We did:** the need was never named, so the action looked random or simply happened to him.
+  - "He meant to have a look first, but the moment his nose touched the water he was drinking, gulping..."
+  - "He sniffed it and then bit it anyway"
+  - "A thin, squeaky whine kept leaking out of him... He only made himself get up when the cold crept back into him and his stomach cramped again."
+- **Do instead:**
+  - Name the need once, either as a plain state sentence ("He was really thirsty") or as one telling sign ("His stomach growled, so loud it echoed in the box."). Never both.
+  - Then the action. Never explain the action afterwards.
+  - No body part decides for him.
+
+## 12. Thoughts: aimed at the exact thing, raw, never built
+
+- **When:** the first shock or the one big shock of a scene, or a moment when someone or something specific offends, annoys or wrongs him.
+- **Shadow Slave does:**
+  - Peaks get one loud thought aimed at the specific thing in front of him, so it could only be said in that moment. The shock is in the punctuation (?!) or in a swear or stammer. The narration sets it up, and nothing explains or repeats it afterwards.
+    - "'What kind of a situation is this?!'"
+    - "'What?! What the actual fuck?!'"
+  - Between peaks, short sour or hostile thoughts aimed at a person or a situation that is treating him badly:
+    - "'What are you looking at? You're not much older than me!'"
+    - "'What a charming pair.'"
+    - "'I don't know how, but I will watch you die first.'"
+  - When things are bad, his thoughts sound like someone having a bad time: outraged, sulky, bitter.
+- **We did:**
+  - A generic blurt that would fit any event and used up a phrase the author's canon line needs later ("*What the hell...?*").
+  - Caps for effect ("*I'm a DRAGON!*").
+  - A callback joke ("*The old man's dragons ate KNIGHTS!*", rejected by the author).
+  - Stacked denial ("*No, no. That is not mine… People don't have tails!*", rejected by the author).
+- **Do instead:**
+  - Write one blurt per peak, literally true to what he sees, rude if that fits.
+  - Outside peaks, italics are only for a sour, petty or bitter reaction to something specific.
+  - Never use italics for:
+    - a calm question after every event (the rejected metronome)
+    - a gushing win thought
+    - wit while he is in danger or pain
+    - narrating his own moves
+  - No caps, no callbacks to stories, no built contrast, no stacked repeats.
+  - When he is merely confused or searching, put the question in the narration in the past tense, not in another italic line.
+
+## 13. Memories: one way in, plain past, a job to do now
+
+- **When:** a memory comes up, including a loved one's words.
+- **Shadow Slave does:** the memory comes in through one clause in the simple past and is put to work at once, either as evidence or as a method: "Remembering popular webtoons he read as a child, Sunny concentrated and thought about words like "status", "myself" and "information"."
+- **We did:**
+  - A chain of "had": "The last time he had heard the monitor, it had been slowing down... Lily had been sitting..."
+  - Flashback grammar on a quote: "'You're okay, Lucky,' she had whispered."
+  - A placed sentimental line: "He had pictured that face a hundred times, lying awake in the dark while the old man in the next bed told his stories."
+- **Do instead:**
+  - Use one entry phrase ("The last thing he remembered was...") and then the plain past.
+  - Give a kind line its own paragraph with a plain tag. Never explain why it matters, and move on.
+  - A memory needs a trigger in the present and a job: how to do something, what to expect, or the feeling he is having right now (the people he lost when he realises he died). Never use one for mood.
+
+## 14. Every test or discovery has a reason he could say
+
+- **When:** he touches, tries or tests something and finds out something about his body or surroundings.
+- **Shadow Slave does:** the ordinary source of the idea comes first, then the action, in one flowing sentence. The discovery is reported plainly as the result. See the quote in rule 13, followed by "Indeed, as soon as he focused, shimmering runes appeared in the air in front of him."
+- **We did:**
+  - An action with no reason, then a stock freeze and a vague "wrong" before the detail: "He pressed his hands against the wall in front of him, and froze. His fingertips felt wrong..."
+  - A test with an emphasis tag in a bare one-line paragraph: "He pulled his tail round in front of his face and bit down on it, hard." (Here the reason is fine, because the dream question before it supplies it. The fault is "hard" and the bare paragraph.)
+- **Do instead:**
+  - Give the reason in one clause from what he is thinking right now, or from something any normal person knows (people pinch themselves to check for dreams).
+  - Skip the reason when the line before already makes it obvious. Adding it would spell it out.
+  - Then the action, then the concrete find. No "froze", no "felt wrong". Name the thing.
+
+## 15. Retries show how he is reacting
+
+- **When:** a second attempt after a failure, or repeating an action because he won't accept the result.
+- **Shadow Slave does:** the retry shows a change in effort or method: "Sunny hurriedly dismissed the runes, which were only visible to him, and tried to recover his balance."
+- **We did:**
+  - "when he tried again, the same thing happened"
+  - "He yelped and let go, then bit down again, harder, until his eyes watered"
+- **Do instead:** show what he changes (he hurries, concentrates, tries another way), or say once, plainly, that he refuses to accept the result. "Harder" by itself is choreography, not a person.
+
+## 16. His attitude rides in one charged word, not in a quip
+
+- **When:** he is annoyed during an action beat, or a small scare has just ended and he is recovering.
+- **Shadow Slave does:** his own charged word or a plain feeling phrase sits inside the narration, and that is where the humour lives: "To Sunny's irritation, the asshole was really pretty, too."
+- **We did:**
+  - A neutral recovery with no attitude: "He grabbed onto that and held on until his heart calmed down."
+  - In rejected drafts, a whole narrator quip sentence: "He had owned a tail for about half a day and he already hated it."
+- **Do instead:**
+  - Give him an honest attitude through one word of his inside a normal sentence. "the stupid tail" is right.
+  - Never write a separate joke sentence or a wry past-tense tag.
+  - Don't copy the "To X's irritation" frame.
+  - The attitude must fit the stakes. After a real threat (the skeleton), fear comes first, not irritation or embarrassment.
+
+## 17. Pain comes with its cause, in the moment
+
+- **When:** he gets hurt, or remembers what his old body cost him.
+- **Shadow Slave does:** the pain and its cause share one sentence, joined by a colon or a participle clause, in everyday words. Then it goes straight to what the pain makes him do: "His wrists were the main source of agony: badly hurt by the iron shackles, they sent a sharp pang of pain every time the freezing metal touched his broken skin."
+- **We did:** a separate background sentence after the action ("Shouting always cost him a hot ache low in his chest that took an hour to fade.").
+- **Do instead:** put the old cost inside the action sentence as what he is bracing for, then go to what happens.
+
+## 18. A reaction the reader can't explain gets one line of background
+
+- **When:** a short reaction fires and the reader really lacks the background to see why it hit him that way.
+- **Shadow Slave does:** one narration sentence sets his usual life against now. "'Child? Child?!'" is followed by "Usually, he didn't hesitate to use it to his advantage, but now, for some reason, being called a child really irked him."
+- **Do instead:**
+  - Add one such sentence, and only when the reader lacks the fact.
+  - First check whether the line before already supplies it. In chapter 1, "*Since when do I get hungry?*" already explains the grin, so adding a line there would spell it out.
+  - Never explain a joke or an implication the reader can already work out (author rule: no spelling out).
+
+## 19. Small wins: report them, don't celebrate them
+
+- **When:** an attempt partly works.
+- **Shadow Slave does:** it reports the success plainly in the narration and moves on: "Indeed, as soon as he focused, shimmering runes appeared in the air in front of him."
+- **We did:** in chat fixes, a gushing thought and a smug verdict, both rejected by the author: "*I flew. I actually flew.*" / "and that still counted".
+- **Do instead:**
+  - Narrate the win plainly. His pleasure can show in one word or a plain feeling phrase in the narration, or say nothing.
+  - No italic thought that celebrates it, and no verdict on whether it counts.
+
+## 20. When he realises something, say so in one sentence
+
+- **When:** something he sees overturns what he believed, and he now has enough to know it.
+- **Shadow Slave does:** "Sunny realized that he was seeing the flow of time in reverse."
+- **We did:** we described the evidence and ended on the clue like a punchline, while his old belief silently stayed in place ("...dark and crusted on the outside like old stone, and all of them were curved.").
+- **Do instead:**
+  - Once he knows, say it in one plain sentence, with no reasoning added after it.
+  - This covers only his own conclusions. Story secrets stay hidden, and you never explain an implication for the reader.
+
+---
+
+## Tics to watch (whole-chapter check)
+
+Shadow Slave uses each of these once or twice in a whole chapter. Above these caps they become the rejected metronome:
+
+- "Usually" / "True," comparisons (rules 5 and 18 together): at most 2
+- "Suddenly": at most 1
+- "Indeed": at most 1
+- "Still,": at most 2
+- "when... and" turn sentences: at most 2
+- denial-plus-question beats (rule 9): at most 1 per scene
+- short closing lines (rule 4): at most 1 per scene
+- italic thoughts: no fixed number, but never after every event, and never calm questions
+
+## Already right in chapter 1 (models, not faults)
+
+- Chapter opening: one plain declarative ("Nothing hurt.").
+- First quiet shock thought, on its own line, with nothing after it: *Am I... dead?*
+- After a thought, a bare action: "He opened his eyes."
+- Peak blurt: *A coffin. I'm in a coffin!*
+- Approved need beat: "His stomach growled, so loud it echoed in the box." / *Since when do I get hungry?*
+- The big shock: "When he finally did look, a face looked back up at him, and he jerked away so hard that he sat down."
+- Need and action in one sentence: "It fell on the floor a short crawl away, so he dragged himself into it on his elbows and lay in the warm patch..."
+- Need shown through one action: "kept licking the bare shell long after the taste was gone".
+- A rough doubting question in the narration: "You didn't get cramps in dreams... did you?"
+- Fear as a body reaction: "Every scale on him went flat."
+- Plain step between beats: "He got up and wobbled towards it."
+- Author's canon line, kept word for word: *But what the hell is with that weak-looking body?*
+
+## Dropped from the 77
+
+- Duplicates were merged into the 20 rules above.
+- "Action first, reaction after; no leading participle" ("Gagging, he wiped...") was dropped because it is wrong. Shadow Slave leads with participles itself ("Speechless, Sunny stared...", "Remembering popular webtoons...").
+- The "keep this" findings became the list above instead of rules.
+- The "honest attitude after a scare" rule was merged into rule 16 and limited to one charged word. On its own it would invite the narrator quips the author rejected.

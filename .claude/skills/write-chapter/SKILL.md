@@ -43,7 +43,7 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 - Close third, past tense, British spelling, 1,500-2,000 words (shorter chapters from chapter 3, see the style guide).
 - Write his thoughts as he'd really have them, plainly, all the way through. Never add one to fill space.
 - Short to medium sentences. Plain words. One passing clause for anything sad.
-- Right before drafting, read the whole benchmark chapter `bible/reference/shadow-slave-ch2.md` and write in its way (author, 2026-12-16: "always"). Then `voice-examples.md` sections 1, 1b and 3 (what to sound like) and the section 2 pairs (what never to write). Examples beat rules.
+- Right before drafting, read the whole benchmark chapter `bible/reference/shadow-slave-ch2.md` and write in its way (author, 2026-12-16: "always"). Then apply `.claude/skills/author-voice/ss-rulebook.md` paragraph by paragraph while drafting: it holds the rules learned by comparing every paragraph of chapter 1 with the benchmark, so drafts don't need a fresh comparison each time. Then `voice-examples.md` sections 1, 1b and 3 (what to sound like) and the section 2 pairs (what never to write). Examples beat rules.
 
 ## 5. Self-check
 
@@ -79,7 +79,7 @@ The author asked for separate agents each checking their own thing, run in paral
 | `continuity` | `continuity-check.md` | position, time, body, objects, physics, canon, clarity |
 | `pov-secrets` | `pov-canon-check.md` | only what he knows; secrets hidden; threads |
 | `shape` | `shape-check.md` | length, ending at a natural pause, payoff, hook, pacing |
-| `voice-match` | `voice-match.md` | every paragraph against the Shadow Slave benchmark chapter: no point-after-point, attitude and reasoning like the benchmark |
+| `voice-match` | `voice-match.md` | every paragraph against `ss-rulebook.md` and the Shadow Slave benchmark chapter: no point-after-point, attitude and reasoning like the benchmark |
 | `foreshadow` | `foreshadow-check.md` | lore and the future plan: plants, hints too pointed, contradictions, threads |
 | `meaning` | `meaning-check.md` | what the chapter is quietly about; depth carried by action, nothing stated |
 | `fun` | `fun-check.md` | fun beats: his honest funny or cool reactions at big moments, no AI humour, not just description |

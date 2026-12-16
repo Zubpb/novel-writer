@@ -4,6 +4,8 @@ Gate step `voice-match`. One agent compares the chapter, paragraph by paragraph,
 
 
 **Spelled-out implication (author, 2026-12-16).** Also flag the opposite of trusting the reader: narration that names what the action already showed. Bad: "and of course it followed him, which was ridiculous, because he didn't have a tail." "Of course" is fine when it is his reasoning; it is wrong when it winks at the reader about a joke the event already made. Flag ", which was [verdict]" tags, "because" clauses that explain a joke or irony, and sentences that restate what the previous action showed.
+
+**Rulebook (author, 2026-12-16).** Check every paragraph against `.claude/skills/author-voice/ss-rulebook.md`. For each paragraph, name the rules that apply and mark each pass or fail; every fail quotes the line and gives a replacement written the rulebook's "Do instead" way. Also check the rulebook's "Tics to watch" across the whole chapter.
 ---
 
 Read `bible/reference/shadow-slave-ch2.md` in full first. That is how this author wants the book to read. Then read the chapter. Don't edit files; only report.
