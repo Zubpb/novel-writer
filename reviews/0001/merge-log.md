@@ -92,3 +92,9 @@ Passed: shape, stakes, foreshadow, meaning, pov-secrets, thought-audit. More cas
 - L91: "sharp and real" gave away the test result → "a sharp sting"; "exactly" cut.
 - L99: the gag-contrast callback cut. L49: "like an idiot" (narrator verdict) → "anyway". L7: third statement of "always hurt" cut. L93: "must have still been holding".
 Kept: "So he really had died", "he wasn't laughing any more", the squeak "nothing like a person" (his perception).
+
+## Round 12 merge (v13 → v14)
+Passed: foreshadow, continuity, pov-secrets, shape, reaction-audit. The L77 rewrite from the last merge brought in a wry tag ("only never this small, or this wet"), and seven roles flagged it. It also lost the word "stories", which unplanted T12. Now: "He had pictured that face a hundred times, lying awake in the dark while the old man in the next bed told his stories."
+- L87 "he wasn't laughing any more" (a stated mood change; flagged by stakes, meaning and sections) → "and even after it let go, he didn't get up."
+- L49 "anyway" cut (third use in the chapter, pointing at the contrast). L93 "must still have been".
+Lesson for merging: a fix line can bring in the very failure it was meant to remove, so every new line goes through a full round.
