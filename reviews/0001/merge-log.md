@@ -68,3 +68,9 @@ Passed in round 8: shape, meaning, foreshadow, pov-secrets, continuity, thought-
 - L7 "either" fixed and the line split. L15 "more confused than scared" brings back his state, and the three flat sentences are joined. L39 the dip is worn over time.
 - L49 "The hunger sat". L55 laugh wording. L81 the grin slides off when Lily isn't there. L99 "long after the taste was gone", plus "Around him there was only stone and water." L101 "something pale he could just make out", "dazzled".
 - Trims to stay ≤2,000: the tail "until he wanted to bite it", the pool look, the "pale shapes" line in L59.
+
+## Round 9 merge (v10 → v11)
+Passed in round 9: shape, continuity, stakes, pov-secrets, thought-audit, meaning, voice-match, reaction-audit, sections.
+- L99 "Around him there was only stone and water." was false, because the spine runs behind the shell (flagged by foreshadow, hunt-shape, hunt-sense, fresh-eyes and three others). He now looks round for food and sees the pool, the wet stone, and something pale past the edge; L101 "wobbled towards it", "eyes still used to the sun".
+- L107: the "while" tense clash is fixed. The fear gets its reason ("if there had been one, there could be more"), and the ribs/dark clause is cut to avoid echoing the last line.
+- L55 laugh grammar; L15 comma splice; L7 second "even" cut; L71 "have a look"; L81 stock "grin slid off" → "stared into it with his mouth still open"; two "just" cut.
