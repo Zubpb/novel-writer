@@ -1,18 +1,14 @@
-chapter-sha256: 1df755a4e04965ed96961b57635918e6c07cca2e458537f2b74fdd70425d70ab
+chapter-sha256: f6fa5bfb239cbc9dcf6c924bf8943a1e102155e9ea8fc1351da7933113296c57
 
-chapter-sha256: 1df755a4e04965ed96961b57635918e6c07cca2e458537f2b74fdd70425d70ab
+chapter-sha256: f6fa5bfb239cbc9dcf6c924bf8943a1e102155e9ea8fc1351da7933113296c57
+RECHECK final
 
-RECHECK egg scene v3
+Changed lines (narration only, no italics touched):
+- L101: "licking it off his chest" -> "licking it off" (the previous line already says it went down his chest, so this drops the repeat). Pass.
+- L139: "its wings" -> "her wings" (matches "She" in the same paragraph and "the mum" at L123). Pass.
 
-**Rhythm, lines 67-125.** The thoughts come in this order: 71 *Eggs!*, 77 *If I fall off here for an egg, I swear...*, 99 *I might be a beast now, but I've got class.*, 109 *Oh. My legs stopped shaking.*, 123 *That's the mum?!*
+Thought list (lint_chapter.py --thoughts, exit 0): the same 12 thoughts at lines 9, 13, 25, 55, 67, 73, 97, 109, 123, 145, 147, 173. None of them changed, so none are reopened.
 
-There's no metronome. Lines 71 and 77 are back to back, but both are loud blurts, not calm lines. Lines 99 and 109 are the only calm ones, and each is separated from the next thought by several paragraphs that carry his feelings: "nearly cheered", "nearly brought it straight back up", "never eaten anything that good". Line 123 is a loud blurt. Nothing to fix.
+Rhythm: the thoughts are spaced out through the chapter with no run of three or more short calm italic lines (no metronome). The only adjacent pair is 145/147, which passed the last full audit and is unchanged. The edits don't affect any emotional beat.
 
-**Line 99: *I might be a beast now, but I've got class.*: keep.**
-- Rule 10: it fits. He's swirling the egg like a wine snob, and the thought jokes about that move.
-- Rule 1: not portable; tied to the swirl and his new beast body.
-- Rule 7: the shape is familiar, the only real risk. It's the author's wording, and the next line undercuts it (the egg slops over, he stops swirling), so it reads as goofing around. Not a break.
-- Rules 3 and 6: self-mocking banter, not a verdict or a performed feeling.
-- Tics: none.
-
-**Result:** no fixes. The egg scene passes.
+Verdict: pass. No fixes.
