@@ -49,7 +49,8 @@ The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chap
 
 ## Length
 
-2,000-3,000 words per chapter. End most chapters on a hook.
+**Shorter chapters from chapter 3 on (author, 2026-12-16):** the author wants a high chapter count and natural pauses at chapter ends instead of mid-scene. Target about 1,500-2,000 words (Claude's recommendation; author may adjust). Each chapter is one beat or scene with its own small turn, and ends on a hook. Chapters 1-2 (about 2,500 and 2,800 words) stay as they are.
+End most chapters on a hook.
 
 ## System messages
 

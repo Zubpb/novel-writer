@@ -36,7 +36,7 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 
 ## 4. Draft
 
-- Close third, past tense, British spelling, 2,000-3,000 words.
+- Close third, past tense, British spelling, 1,500-2,000 words (shorter chapters from chapter 3, see the style guide).
 - Write his thoughts as he'd really have them, plainly, all the way through. Never add one to fill space.
 - Short to medium sentences. Plain words. One passing clause for anything sad.
 - Imitate `voice-examples.md` sections 1 and 3; avoid everything in section 2.

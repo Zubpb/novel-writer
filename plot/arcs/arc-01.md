@@ -2,7 +2,7 @@
 
 ## Decided (author, 2026-12-15)
 
-- **Length:** about 40-60 chapters.
+- **Length:** about 40-60 chapters at the old length. With shorter chapters (style guide, 2026-12-16) the same story runs to more chapters; chapter numbers in the beats are rough.
 - **The footprint at the end of 0002 belongs to the foster mother.** The thing he fears, which cracks horse-sized goats for marrow, is the dragon who adopts him.
 - **She finds him after a stretch alone,** around chapter 6-10.
 - **He first sees the system early,** around chapter 3-5, the first time he really eats or kills something and feels himself grow: his own broken stat sheet (name blank, race unreadable), with no one to compare it to.
