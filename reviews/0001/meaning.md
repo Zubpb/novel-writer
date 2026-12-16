@@ -1,31 +1,28 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# Meaning check, v16 (checker mode, whole chapter re-read fresh)
+# Meaning check (CHECKER), 0001 v17
 
-## My round-14 flags
-1. L69 "in a panic": cut. Now "He scrambled away from it, and it came with him, scraping over the stone." The joke and the horror are left to the reader. Fixed.
-2. L107 "and if there had been one, there could be more": gone. Fixed (judged below).
+Read fresh in full, along with the benchmark (shadow-slave-ch2), the "Learned from the author" list, voice-examples section 2, the merge log, the outline, core.md and mc.md. The chapter is 1,958 words.
 
-## L107 on its own merits
-"Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours."
-This works. The second sentence is a concrete fact he remembers, not a conclusion. The reader does the sum: something big lived here, and he has been making a racket next to it. It also carries the chapter's undercurrent without saying it. The kicking, squeaking and laughing are the joy of a body that finally works (L25, L55, L85), and in one line that joy becomes a danger. Every item is true to the page: kicking L25/L51, squeak L25/L55/L95, laughing L55/L85. "For hours" fits the scraping, the sleep and the time spent grieving. It isn't point-after-point flat, because L109 flows straight on from it ("He backed into the patch of light one step at a time. Then he crouched there..."). It also doesn't call the bones a predator, so the next chapter's whimper at the skeleton stays open. Keep.
+## 1. Undercurrent
+The chapter is quietly about having a body that works after twenty years of one that didn't, and about how far that body falls short of the dream. Both live in actions. He braces for pain that never comes (L5-7, L25-27, L41) and grins at his first hunger (L49). The new roar beat (L83) carries the meaning without saying it. He roars "with everything he had" and tries again "from lower down in his chest", which is the chest that used to burn after one shout (L25). Nothing burns now, and the roar still comes out as a squeak. The new lungs and the cat-sized result sit in the same sentence, and nothing points at either. This is the "want" (never helpless again) meeting a body that is still small, and it's left for the reader to feel.
 
-## Sweep for narration that spells out the point (whole chapter)
-I found no ", which was X" tags, and no "because" clauses explaining a joke or a feeling. Checked and kept:
-- L5 "because it always did", L7 the morphine reasoning, L9 "he didn't like it", L15 "More confused than scared" (the benchmark's "more bewildered than panicked"), L29 "Of course, this was a dream" (his own reasoning, the benchmark's use, not a wink at the reader), L39, L83, L87 "You didn't get cramps in dreams... did you?", L93 "So he really had died" (his step from "not a dream" to "dead", which the grief needs).
-- L59 "and all of them were curved", L77 "looked at the curved pieces of shell, then back at the pool": the egg is never named, and the reader puts it together. Good.
-- L49 "he was grinning in the dark" while hungry, L81 turning to tell Lily, L91 "the cave stayed where it was", L99 "long after the taste was gone": all shown, nothing stated.
-- L87 "It had hurt the way the bad mornings used to hurt": this is his perception and it is what drives the bite test. It isn't a summary from the narrator.
+## 2. Stated instead of felt
+I found nothing new. The added beat holds no lesson, no summary of his feelings and no narrator verdict. "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open" is what he sees, and "the thing" is his own distance from it, not a wink from the narrator. *The old man's dragons ate KNIGHTS!* is a loud, outraged blurt, the same kind as Sunny's "No useless Aspects my ass!". It's literally true to what he knows (L77 planted the stories), and it reacts to the gap rather than putting a label on it. It is not a pun, a quip aimed at an object, or a neat verdict.
 
-## Undercurrent, turn, fit
-- Undercurrent: a body that works after years of one that didn't, carried by the morning check finding nothing, the lungs filling, the ache fading, the grin while hungry. The cramp and the skeleton then turn that body into something that can hurt and be hunted. It is never stated.
-- Turn: the grief at L93-95 is earned by Lily's hand (L17), the bite test, and turning to tell her (L81). It is sized to what he lived through (Lily, the phone call to Mum and Dad, the whine he hides). Nothing in it is felt that he hasn't lived.
-- Flatness: none. The paragraphs flow and keep his attitude ("the stupid tail", "Well, it was a dream", "laughed until he coughed").
+## 3. Is the turn earned?
+Yes, and the new beat makes it stronger. The chapter climbs from "I'm a DRAGON!" through the outrage at the squeak, to the jump and the belly-flop laugh (L89), and only then drops into the cramp, the tail bite and "So he really had died" (L97). A higher point before the drop makes L97-99 land harder. The Lily beat (L81, "he didn't move") is still short and has no joke in it, which fits the rule that the humour stops when she comes up. He then escapes it by reaching for "it's a dream", and the comedy that follows reads as that escape, not as tone-deafness.
 
-## Optional (not must-fix)
-- L95 "so he wouldn't have to hear it": this is his motive, not a verdict from the narrator. Could go if anyone wants it tighter: "...and he pushed his face into his tail, and for a long time he didn't move." (-6 words). I'd keep it.
+## 4. Fits what he has lived?
+Yes. He knows the knights from the old man's stories. He knows his squeak from L25 and L55, but now he expects a dragon's voice, so the second disappointment has a new cause. The family and death beat (L97) stays with what he could know: Lily in the room, Mum and Dad getting a call.
 
-Word count: 1,896 (wc). Under 2,000.
+## 5. Shallow spots
+None that a reader would notice. Optional nits, not must-fix:
+- "squeak" now appears at L25, L55, L83 (twice in effect) and L99 ("squeaky whine"), plus "squeaking" at L111. L111 needs it, so this is fine as a motif. If a word needs to go, L99 could become "A thin whine kept leaking out of him". That's a one-word cut.
+- L87 "If this was a dream, then he could probably fly" now comes after the roar, not straight after the wings drop, so the jump's link to the failed wings is a little looser. It still reads clearly, and I'd leave it.
+
+## Must-fix
+None.
 
 VERDICT: PASS

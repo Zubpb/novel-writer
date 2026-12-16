@@ -1,42 +1,43 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# Stakes check, 0001 v16 (whole chapter read fresh)
+# Stakes check, 0001 v17
 
-## Round-15 flags
-I had no must-fix in v15 (PASS). My one optional note (L69 "in a panic") is now cut, and the beat is not thinner: "*That's not mine!*" comes before it, then the scramble, then the tail coming with him, scraping. The reader gets the panic and the joke without being told. The L87 change ("double him over") keeps the cramp the same size.
+Read: CLAUDE.md, benchmark ch2, author-voice "Learned" list (incl. "spelling out" and "no fun" entries), mc.md CURRENT STATE, merge-log, r17.diff, whole chapter fresh.
 
-## Scene 1: waking in the dark
-- Stake: "I'm shut in a box and the air is going to run out."
-- Size: right. He goes cold, kicks, screams, is shocked quiet by the squeak, screams again anyway, then braces for the chest burn. The panic ends for a body reason (his lungs keep filling), and only then does he grab the dream idea.
-- Needs and carry-over: fine. The morning pain check sets up every later "waiting for the catch".
+## Scene 1: waking, "coffin" (L3-29)
+- Stake: he thinks he's been buried alive and the air will run out.
+- Size: right. He goes cold, kicks, screams till his lungs empty, then grabs the dream idea to calm down. The missing chest burn is shown through his body, not stated. "More confused than scared" (L15) is before he knows it's a box, so it fits.
+- Needs: nothing skipped.
+- Carry-over: n/a (first chapter); the hospital past drives every reaction (bracing for the burn, the exhaustion).
 
-## Scene 2: scraping out
-- Stake: "Get out before this body gives up like the old one did."
-- Size: right. The coffin fear comes back for a second when he wakes in the goo. Hunger drives him ("He scraped faster").
+## Scene 2: scraping out (L33-51)
+- Stake: getting out; the claws are a first scare.
+- Size: right. He snatches his hand back, then shrugs it off as dream-weird, which fits the dream belief he just took up. The coffin panic coming back on waking (L43) carries the fear forward.
+- Needs: hunger arrives as joy for an ex-patient ("grinning"), and it makes him scrape faster. That's a need driving an action. He wipes the goo off his face rather than eating it, but that's before he knows it's food and before the hunger shows up, so it's fine.
 
-## Scene 3: cave, tail, pool, jump, bite, grief
-- Stake: cold and wet, then "what am I?", then "did I die?"
-- Size: right. Cold sends him into the light. Thirst beats his plan to look first. Tail: blurt, scramble, the tail follows him, he can't control it. "*I'm a DRAGON!*" is a real peak, cut short when Lily isn't there. The bite test gets harder ("until his eyes watered") and the unchanged cave gives the answer. Grief: the whine into his tail, and he only gets up because of the cold and the cramps.
-- Carry-over: sore tail under his chin, cramps coming back.
+## Scene 3: cave, reflection, wings, roar, jump, cramp, grief (L55-99)
+- Stake: cold and wet, then wonder, then finding out he's real, tiny, and dead to his family.
+- Size: right throughout.
+  - Cold drives him into the light, and the water hurts his teeth.
+  - He drinks before he looks, which is thirst winning.
+  - The tail scramble has no stated verdict, so the reader gets the joke and the horror alone.
+- **New beat (L83-85):** this is sized correctly. He's just hit his biggest dream and the wings flopped, and a 20-year-old would try the roar. It squeaks, he tries again lower, and it cracks higher. He has already heard himself squeak (L25, L55), so the second try is stubborn hope, which is believable. The blurt is literally true to the story he remembers and doesn't repeat the narration. It's outrage at the gap between that dragon and the cat in the pool, not a narrator joke. Bouncing straight to "if this was a dream, then he could probably fly" fits, because he still thinks it's a dream, so the letdown can't stick yet. That's correct for the stakes.
+- After the cramp, the reaction is big where it should be: he bites his own tail twice, and his throat closes up when he thinks about the phone call. The whine and lying still for a long time are not melodrama.
+- Needs: the cold and a second cramp are what get him up (L99), so his needs push him past the grief.
+- Carry-over: the sore tail (L99) and the cramps coming back are good.
 
-## Scene 4: food, skeleton
-- Stake: "I'm starving with nothing to eat, and something huge lived here, and I've been loud."
-- Size: right. He licks bare shell long after the taste is gone, bites the bone after sniffing it, his scales go flat, he backs away one step at a time and makes himself small.
-- L107 on its own merits: "He had been kicking and squeaking and laughing in here for hours." This works for stakes. It is a fact he would think of in that moment (his own noise), it turns the dead skeleton into a danger from something living without the narrator saying "there could be more", and it explains why he stares at the dark behind the skull. "Kicking and squeaking and laughing" brings back his own earlier actions instead of a stated fear, and it sounds like him, not flat. Keep it.
-- Carry-over: hunger and cold both still drive him (the light patch is the warm patch).
+## Scene 4: shell, bone, skeleton (L103-113)
+- Stake: food, then the discovery that something big enough to have ribs taller than a door lived and died here, and he has been loud for hours.
+- Size: right.
+  - Hunger makes him do things he wouldn't normally do: he licks bare shell long after the taste is gone, and bites bone "anyway".
+  - The fear is all body: scales flat, backing up a step at a time, crouching small, staring at the dark. The "for hours" line lets the reader reach the danger without being told.
+  - The world feels hard through what happens to him: his teeth skid on bone, and he can't see in the dark.
+- Carry-over: cold, the cramp and the tail aren't mentioned in these 10 lines, which is fine for a short beat. mc.md CURRENT STATE matches the ending.
 
-## Sweep: narration telling the point the action already made
-I read every sentence looking for ", which was X" tags, "of course" winks, "because" clauses explaining the obvious, and restatements. I found none in my area that a reader or the author would notice. Checked and kept:
-- L5 "because it always did", L7 the morphine "because": he is reasoning his way to "dead" (the benchmark's "However... So Sunny was pretty sure" move).
-- L15 "More confused than scared": the benchmark does this almost word for word ("more bewildered than panicked").
-- L29 "Of course, this was a dream.": his own relief grabbing at an answer, not a wink at the reader about an event.
-- L87 "It had hurt the way the bad mornings used to hurt. You didn't get cramps in dreams... did you?": his own doubt, which leads to the bite.
-- L93 "So he really had died.": the turn of the chapter, and what follows is new (Mum and Dad, the phone call), not a restatement.
+## Fixes
+None required. The chapter's reactions match what's at stake for him, and his needs (cold, thirst, hunger) drive what he does in every scene.
 
-## Flatness guard
-No cuts suggested, so no flat spots. 1,896 words (wc), under 2,000.
-
-Must-fix: none.
+Optional, not blocking: L105 "with his eyes still used to the sun". "Light" would be truer, since he's in a beam and not out in the sun (word swap, 0 net). Already listed as an optional nit in round 15.
 
 VERDICT: PASS

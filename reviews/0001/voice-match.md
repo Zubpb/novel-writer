@@ -1,63 +1,44 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# Voice match, 0001 v16 (whole chapter read fresh against shadow-slave-ch2.md)
+# Voice match, 0001 v17 (1,958 words)
 
-## Round-15 (v15) items
-- My v15 report had no must-fix items.
-- The changes since v12, checked:
-  - L69 "He scrambled away from it, and it came with him, scraping over the stone.": ok. Every part of the rejected line that named the point is gone ("in a panic", "of course", "which was ridiculous", "because he didn't have a tail"). It isn't flat either. The panic is already carried by the blurt just before it (*That's not mine!*), and the flick he feels "all the way up his spine" lands the horror that the tail is his without saying so.
-  - L87 "double him over": ok. It's plain and there's no repeated "fold".
-  - L107 "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours.": ok, judged on its own. The body reaction does what the benchmark's "Cold shivers ran down Sunny's back as he noticed human bones" does. The second sentence is his realisation in the narration and gives a concrete fact, not a conclusion. The reader works out the danger (something that size, and the noise he's been making), and L109 "stared at the darkness behind the skull" finishes the thought with an action. It doesn't restate L105 and doesn't name the fear. It isn't point-after-point: it's two sentences at a real peak, and the second one moves him to a new thought.
+Benchmark read in full (bible/reference/shadow-slave-ch2.md). Question for each paragraph: would it sit naturally in that chapter with Luke in Sunny's place?
 
 ## Paragraph verdicts
-- L3 ok (the benchmark opens the same way).
-- L5 ok. "because it always did" is his reasoning; "Knees, wrists, chest." works the way "Step. Step. Another step." does.
-- L7 ok. "it actually scared him" states his feeling plainly; "That made no sense, though, because..." is the benchmark's reasoning register.
-- L9, L11, L13 ok.
-- L15 ok. "More confused than scared" works like "more bewildered than panicked".
+- L3 "Nothing hurt." ok. It opens the way the benchmark does ("Sunny dreamt of a mountain.").
+- L5 ok. Flowing sentences with his habit and attitude.
+- L7 ok. He reasons it through the way Sunny does ("That made no sense, though, because...").
+- L9 ok.
+- L11 blurt ok.
+- L13 ok. A single short action line; the benchmark does the same ("Step. Step. Another step.").
+- L15 ok. "More confused than scared" matches "more bewildered than panicked".
 - L17, L19 ok.
-- L21 ok, a loud blurt.
-- L23 ok. His panic runs ahead of him, so it extends L21 instead of restating it.
-- L25 ok. Nothing names the squeak. "shocked him quiet" and "screamed again anyway" keep his reaction on the page, and the hot-ache sentence is concrete pain with its cause.
-- L27 ok. The relief comes through his breathing.
-- L29 ok. "Of course, this was a dream" is his reasoning, not a wink at the reader.
+- L21 blurt ok. Loud and specific.
+- L23 ok. Panic reasoning that builds.
+- L25, L27 ok.
+- L29 ok. "Of course, this was a dream" is his own reasoning, not a wink at the reader.
 - L33, L35, L37 ok.
-- L39 ok. "dreams were allowed to be weird" and "worked better than fingernails, so..." are his reasoning.
-- L41 ok. The ache fading is shown, and nothing says "he isn't sick any more".
-- L43, L45, L47 ok.
-- L49 ok. The grin carries the beat without comment.
-- L51, L55, L57 ok.
-- L59 ok. "and all of them were curved" leaves the egg to the reader.
-- L61, L63, L65, L67 ok.
-- L69 ok (see above).
-- L71 ok. "the stupid tail" is his attitude, and "the moment his nose touched the water he was drinking" shows the thirst.
-- L73, L75 ok. The reflection is shown ("When he opened his mouth, it opened its mouth").
-- L77, L79 ok.
-- L81 ok. Lily's absence is shown and never named.
-- L83, L85 ok.
-- L87 ok. The doubt is his own ("... did you?").
-- L89, L91 ok. The test result comes as an image.
-- L93 ok. "So he really had died" moves him from "not a dream" to "dead", and the grief comes as a body reaction.
-- L95 ok.
-- L99 ok. "kept licking the bare shell long after the taste was gone" shows the hunger without naming it.
-- L101 ok. "with his eyes still used to the sun" is needed for the reader to see the scene, so it isn't an explanation of a point.
-- L103 ok. "bit it anyway" is his hunger.
-- L105 ok.
-- L107 ok (see above).
-- L109 ok. It ends on an action, not a punchline.
+- L39 ok. "Well, it was a dream, and dreams were allowed to be weird" is reasoning with attitude.
+- L41, L43, L45, L47, L49, L51 ok.
+- L55, L57 ok.
+- L59 ok. A little descriptive, but short and it's what he sees.
+- L61, L63, L65, L67, L69 ok. L69 lets the action carry the joke with no tag.
+- L71, L73, L75, L77, L79, L81 ok.
+- L83 (NEW) ok. The roar comes out as a squeak, he tries again lower and it cracks higher, and the cat-sized reflection stands there gaping. The joke comes from what happens, with no narrator verdict or "which was" tag. "No bigger than a cat" is the comparison the author asked for, and it describes what he sees.
+- L85 (NEW) ok. "*The old man's dragons ate KNIGHTS!*" is a loud, specific, aggrieved blurt in the same family as "No useless Aspects my ass!". It is literally true to what he knows (the stories). It leaves the reader to work out "...and I can't even roar", so the implication isn't spelled out. It isn't a pun or a quip aimed at an object.
+- L87, L89 ok.
+- L91 ok. "...did you?" is real doubt.
+- L93, L95 ok.
+- L97, L99 ok. The grief is plain and concrete (the phone call).
+- L103, L105, L107, L109 ok.
+- L111, L113 ok. The fear is shown through a concrete fact; there's no deep closing line.
 
-## Sweep for the new failure (narration naming what the action already showed)
-- ", which was X" tags: none.
-- "of course": one (L29). It's his reasoning, so keep it.
-- "because": L5 and L7. Both are his reasoning, and neither explains a joke or an irony.
-- "anyway" (L25, L103), "actually" (L7) and "after all" (L27): each is his attitude or his action, and none points the reader at a joke.
-- Sentences that restate the one before: none found.
-- The flat side: no runs of one-fact sentences. The short beats (L61-L67, L107) sit at real peaks.
+## Flags
+None must-fix.
 
-Word count: 1,896 (wc), which is under 2,000.
+Optional nit (not required): L83 "It came out as a squeak." is a short landing sentence mid-paragraph. Joining it ("...roared at it with everything he had, and it came out as a squeak.") keeps the flow closer to the benchmark at no word cost. The current version is also fine, because this is the punch of the gag.
 
-## Must-fix
-None.
+The new beat delivers what the author asked for: a funny realization of the weak, cat-sized version. It comes from his honest reaction (outrage measured against the old man's stories) and not from narration. It doesn't spell out the implication, and it doesn't add stoic point-after-point lines.
 
 VERDICT: PASS

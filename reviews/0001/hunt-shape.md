@@ -1,39 +1,24 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# hunt-shape, 0001 v16 (whole chapter read fresh against shadow-slave-ch2.md, voice-examples section 2, newest lesson "Spelling out what the reader already gets")
+# v17 shape hunt (0001)
 
-IDs are paragraph.sentence; paragraph = file line number.
+Read: CLAUDE.md, bible/reference/shadow-slave-ch2.md (full), author-voice "Learned from the author" (all, including the newest entries), voice-examples section 2, no-ai-slop SKILL.md, reviews/0001/merge-log.md, r17.diff. Whole chapter read fresh; every sentence judged.
 
-## Round-15 flags (v15-shape.md): resolved
-- 107.2 (optional flag, "it had lived right next to his egg" restating L105): replaced. Now "He had been kicking and squeaking and laughing in here for hours." Judged on its own merits: it gives one concrete fact and lets the reader work out the danger (something here could have heard him). It doesn't name the fear, restate the skeleton, or state a conclusion. It's a plain fact, not a quip or a "deep" closer, and L109 carries the actual close. ok.
-- 69.1 "in a panic" cut: "He scrambled away from it, and it came with him, scraping over the stone." It's the clean form of the author's rejected line. The event makes the joke and nothing names it. 69.2 "and he felt it flick, all the way up his spine" adds new information (it's his), so it isn't a restatement. ok.
-- 87.1 "double him over": ok.
+## Flags
 
-## Flags (none must-fix)
+| id | line | quote | resembles | fix type / replacement |
+|---|---|---|---|---|
+| 85.1 | L85 | "*The old man's dragons ate KNIGHTS!*" | Same device as "*I'm a DRAGON!*" six lines up (L79): beat, then a caps-word blurt. Two caps-and-exclamation blurts this close is the start of the "every beat ending on a thought" pattern (rejected: "He glared up at the crack. *She went for my FACE!*"). The line itself is fine: it is outrage at his own situation, like the benchmark's "'No useless Aspects my ass!'", and it adds a new fact (the stories), so it doesn't restate the action. | Optional, not must-fix. Keep the line and drop the caps so DRAGON stays the one caps peak: "*The old man's dragons ate knights!*" Same word count. |
 
-| id | quote | resembles | fix type | concrete replacement | must-fix? |
-|---|---|---|---|---|---|
-| 7.2 | "his chest felt so light that for a moment it actually scared him" | Emphasis tag pointing at the irony (rejected "Except morphine had never done this, not once."; "actually" is listed as a tic) | cut the tag | "his chest felt so light that for a moment it scared him." | no |
-| 95.2 | "he pushed his face into his tail so he wouldn't have to hear it" | Motive clause after the action that already shows it (hunter list: "a clause that explains his motive...when the action already showed it") | cut | "A thin, squeaky whine kept leaking out of him, and he pushed his face into his tail, and for a long time he didn't move." | no (borderline: you could also read it as his reasoning) |
+Checked and not flagged:
+- L83 "It came out as a squeak." A plain fact in the middle of the paragraph, not a closing line. The squeak is already known from L25, but he still expects a roar, so the beat works.
+- L83 "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." His view of the reflection, with attitude like the benchmark narrator's. There's no ", which was..." tag and no "because" explaining the joke. "No bigger than a cat" also sets up the size for the skull at L109.
+- L81 "for a second he didn't move". Plain, and it fixes the "mouth open" repeat.
+- The rest of the chapter is unchanged from v16 and passed again on a fresh read. L91 "...did you?" and L29 "Of course, this was a dream." match the benchmark. No em dashes, no "which was [verdict]" tags, no body part deciding for him, no stacked fragments.
 
-## New-failure hunt, whole chapter
-- ", which was X" tags: none (grep-checked).
-- "Of course": one, 29.2 "Of course, this was a dream." It's his reasoning (the benchmark's "Of course" register), not a wink. Keep.
-- "because": 5.1 "because it always did" (his habit) and 7.3 the morphine reasoning. Both are his thinking on the page and neither explains a joke. Keep.
-- Restating the previous action: none must-fix. Checked and kept:
-  - 75.2 "When he opened his mouth, it opened its mouth." shows it without naming it.
-  - 77.2 shell, then pool, then tail thrashing: the realisation is left to the reader until his blurt.
-  - 81.1 "turned his head to tell Lily, and found only the dark" is implication done right.
-  - 91.2 "the beam of light stayed on the floor and the cave stayed where it was" shows the result.
-  - 93.1 "So he really had died" is his inference past "not a dream", the emotional turn. Cutting it would flatten the beat.
-  - 99.1 "kept licking the bare shell long after the taste was gone" shows the hunger.
-  - 39.1 "dreams were allowed to be weird" and 87.4 "You didn't get cramps in dreams... did you?" are his reasoning, in the benchmark's "Surely... right?" register.
-- Other shape checks: no em dashes, no "not X but Y", no stacked fragments, no clusters of closing lines, no wry narrator tags, no quip or verdict thoughts. "Knees, wrists, chest." is his routine check (benchmark "Step. Step. Another step."). "More confused than scared" matches the benchmark's "more bewildered than panicked".
-- Flatness: the prose flows, with reasoning and feeling carried in long sentences (5, 7, 23, 27, 29, 93, 95). There are no point-after-point runs, and the cuts since v11 removed tags, not reactions.
+Small note, no flag: "squeak" is now used five times (L25, L55, L83, L99 "squeaky", L111). That's acceptable because it's his voice, but "cracked" also appears at both L55 and L83.
 
-Word count: 1,896 (limit 2,000).
-
-sentences judged: 118, flagged: 2 (0 must-fix)
+sentences judged: 128, flagged: 1 (optional)
 
 VERDICT: PASS

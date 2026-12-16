@@ -119,3 +119,6 @@ Lines that went back and forth, listed for the author: L107, the skeleton fear (
 The author: "There's no funny realization with the weak-looking cat version?? ... so it's not just descriptions." A new `fun` checker role was added and reviewed with plan-check. Its planner proposed the gap between the old man's dragons and the cat-sized reflection.
 - New beat after the wings fail: he roars at the reflection, it comes out as a squeak, and he tries again lower and it cracks higher. "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." Then *The old man's dragons ate KNIGHTS!* (new canon: listed in the outline).
 - L81 "with his mouth still open" → "he didn't move" (to avoid repeating "mouth open").
+
+## Round 16 (v17): all 14 roles PASS (fun added). Gate passed. Exported.
+Watch items for the author: caps in *The old man's dragons ate KNIGHTS!* (the fallback is lowercase); "squeak" is used five times.

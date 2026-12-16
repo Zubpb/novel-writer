@@ -1,43 +1,36 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# v16 point of view and secrets check (whole chapter, read fresh)
+# v17 point of view and secrets check (chapters/arc-01/0001.md, 1,958 words)
 
-Read: pov-canon-check.md, CLAUDE.md, author-voice "Learned from the author" (newest: "Spelling out what the reader already gets"), secrets.md, threads-open.md, merge-log through round 14, r16.diff, my v15 report. 1,896 words (wc), under 2,000.
-
-## v15 flags
-I had none. The three r16 changes are clean for POV:
-- L69 "in a panic" cut: the scramble carries it; "and he felt it flick, all the way up his spine" lets the reader get that it is his without the narrator saying so.
-- L87 "double him over": wording only.
-- L107 "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours." Judged on its own: it is his realisation, made of things he did and knows (kicking and squeaking in the egg, laughing at L55 and L85), and "for hours" is a fair guess after sleeping in the dark. It names no conclusion; the reader works out that a thing that size might have company that heard him, and the next line (staring at the darkness behind the skull) points his fear the right way. No narrator foresight, no secret touched. It does not read as the skeleton being family to him. Pass.
+Read fresh in full, after CLAUDE.md, bible/secrets.md, plot/threads-open.md, bible/characters/mc.md, the r17 diff and the newest "Learned from the author" entries.
 
 ## 1. Only what he knows
-Clean. Conclusions are his reasoning on the page (morphine, coffin, dream, bite test, "So he really had died").
+No narrator foresight anywhere. Everything is what he sees, feels or guesses. The new beat (L83-85) stays inside him: "no bigger than a cat" is his own measure of what he sees in the pool, and "the thing in the water" is how he would think of a reflection he doesn't want to be. "with his eyes still used to the sun" (L105) is reasoning he could do himself. No problems.
 
 ## 2. His feelings fit his life
-Clean. Grief goes to Lily, Mum and Dad. Nothing for a dragon mother; the skeleton is a threat.
+- He grieves Lily, Mum and Dad, never a dragon mother (L97-99). Correct.
+- L97 "Mum and Dad would know by now" treats his family as alive right now. Correct per secret 3b.
+- He believes he only just died: the monitor memory (L17) and L97 both fit.
+- The blurt "*The old man's dragons ate KNIGHTS!*" (L85) only uses something he really lived through (the old man's bedtime stories, L77). It is literally true to the gap he is looking at, it isn't a pun, and the narration around it doesn't explain the joke. It fits his life.
+- Skeleton (L109-113): fear, with no recognition and no grief. Correct. He doesn't know it's his mother, and nothing hints that it is.
 
 ## 3. Secrets stay hidden
-Clean. Pain gone on waking (secret 3, illness was the egg), pale scales, and the skeleton by the egg are details he has his own reasons to notice; none is pointed.
+- The shell's outside, "dark and crusted on the outside like old stone" (L59), reads as plain description the first time. A reread suggests a long sleep, so it's a good quiet hint for secret 3b, and it doesn't point at itself.
+- Size, colour and weakness (L75, L81, L83: "scales so pale they hardly had any colour", "no bigger than a cat", the squeak) show secret 4 without anyone calling him a runt. The narration never says he's defective. Good.
+- Optional, not a must-fix: the old man now comes up three times (L17, L77, L85), and two of those are 8 lines apart in the dragon moment. Each one has its own reason in the scene (the old man is where his idea of a dragon comes from), so it doesn't read as a pointed hint, and he is one of only four people in Luke's small world. If a later chapter adds more old-man mentions, watch that it doesn't turn into a pattern. If the author wants to thin it, swap L85 to "*Dragons are supposed to eat KNIGHTS!*" (same word count). I'd keep it as written, because "the old man's dragons" is more specific and more his.
 
-## New failure hunt (narration telling the point)
-Whole chapter read for it; nothing to flag in my area.
-- No ", which was X" tags (grepped).
-- "Of course" (L29) is his own grab at an explanation, the benchmark's use, not a wink at the reader.
-- "because" (L5, L7) is his reasoning about pain and morphine, not a joke explained.
-- "So he really had died" (L93) turns the bite result into the next step (dead, then Mum and Dad); it adds, not restates.
-- L91 "the beam of light stayed on the floor and the cave stayed where it was" shows the failed waking without saying it.
-- Cuts have not left flat runs; tail, pool, bite and skeleton paragraphs still flow.
-
-## 4. Threads touched
-- T12: radio on low (L17); "the old man in the next bed told his stories" (L77).
-- T18: turning to tell Lily (L81); "Mum and Dad would know by now" (L93).
-- Secret 4 background: "scales so pale they hardly had any colour" (L75).
-- Skeleton by the egg sets up T13 (no spearhead yet). T05 correctly not planted at the skeleton. T11 not planted, correct.
+## 4. Threads
+- T12 (the old man): touched at L17 and L77, and again at L85 (new). Add L85 to the T12 "Planted" note.
+- T18 (sister alive now): L81 "He turned his head to tell Lily", L97 "Mum and Dad would know by now".
+- Secret 3b quiet hint: L59 shell crusted "like old stone". There is no thread ID for this. Bookkeeping can record it under T18 or leave it unlisted.
+- Secret 4 (starts weak): L75, L83. T02/T04 are not planted yet, so this is only background.
+- T13 (spearhead in the rib): not planted. The skeleton appears, but there's no spearhead yet.
 
 ## 5. Original story
-Clean.
+A hatchling in a cave with a skeleton, and a sick boy's soul. Nothing from Shadow Slave's setting, premise or tropes. No system appears.
 
-No must-fix flags. No optional flags.
+## Must-fix
+None.
 
 VERDICT: PASS

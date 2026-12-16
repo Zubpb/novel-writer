@@ -1,59 +1,41 @@
-chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
+chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
 
 
-# Hunt: sense in the scene, v16 (whole chapter, read fresh)
+# hunt-sense, chapter 0001 v17
 
-Read first: CLAUDE.md, the benchmark (bible/reference/shadow-slave-ch2.md, in full), "Learned from the author" (newest: spelling out what the reader already gets), voice-examples section 2, merge-log (rounds 10-14), mc.md. Word count: 1,896 (under 2,000).
+Read before judging: CLAUDE.md, bible/reference/shadow-slave-ch2.md (in full), the "Learned from the author" list in author-voice/SKILL.md (including the newest entries), voice-examples section 2, bible/characters/mc.md, reviews/0001/merge-log.md, and r17.diff. I read the whole chapter fresh. It is 1,954 words.
 
-## My v15 flags
+## Italic thoughts and his physical state at each one
 
-- L107 (must-fix, "lived right next to his egg" restating L105): FIXED. The restatement is gone. New line judged below.
-- L101 (optional, "eyes still used to the sun"): not changed. Still optional; a reader won't trip on it.
+| Line | Thought | Situation | Verdict |
+|---|---|---|---|
+| L11 | *Am I... dead?* | Lying still, no pain, not in danger yet | ok |
+| L21 | *A coffin. I'm in a coffin!* | Shut in the dark, panic starting | ok: a raw blurt, nothing composed |
+| L37 | *What the hell...?* | Feeling claws in the dark | ok |
+| L47 | *Since when do I get hungry?* | Hungry, safe in the egg (the author approved this line) | ok |
+| L67 | *That's not mine!* | Just saw the tail, panicking | ok: a single blurt |
+| L79 | *I'm a DRAGON!* | At the pool, thrilled, cold but safe | ok |
+| L85 | *The old man's dragons ate KNIGHTS!* | At the pool, wet and cold, just squeaked twice at his reflection. No danger or pain at that moment (the cramp comes later). | ok: see below |
 
-## Italic thoughts against his physical state
+L85 in detail. It is literally true, because L77 has set up the old man's stories and the new canon says his dragons ate knights. It does not repeat the narration: L83 gives the squeak and the cat-sized reflection, and the thought adds the stories he is measuring himself against. The reader works out "and I'm this?" alone, so nothing is spelled out. Its register is Sunny's outraged blurt ("No useless Aspects my ass!"), not a quip: it isn't addressed to anything, isn't a pun, and isn't a neat verdict. He is not in danger or pain, so he has attention to spare for it. It also fits the impatient, petty kid in mc.md. Pass.
 
-| Thought | State | Verdict |
-|---|---|---|
-| *Am I... dead?* | lying still, no pain, has just reasoned it out | ok |
-| *A coffin. I'm in a coffin!* | dark, folded tight, panic starting | ok (loud blurt) |
-| *What the hell...?* | feeling claws in the dark | ok (swear) |
-| *Since when do I get hungry?* | in the egg, no danger | ok (approved line) |
-| *That's not mine!* | has just found the tail | ok (blurt) |
-| *I'm a DRAGON!* | at the pool, the high point | ok (blurt) |
-| "You didn't get cramps in dreams... did you?" (narration, L87) | curled up after the cramp let go | ok (his reasoning, like the benchmark's "Surely... right?") |
+## The new beat (L83 to L87)
 
-No thought during the skeleton danger at the end. Correct: he has no attention to spare for one.
+- L83 "planted all four feet and roared at it with everything he had": in L61 and L71 he can only manage all fours, so planting four feet fits. It is the most natural thing to try right after *I'm a DRAGON!*.
+- "It came out as a squeak." He already heard his voice squeak in L25, so a reader might ask why he expects a roar. He hopes the dragon body can do it, though, and the second try "from lower down in his chest" is exactly what a real person does when their voice cracks. That is honest, not textbook.
+- "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open": this is his own view of the reflection as a separate creature, and he is the one standing there gaping. It is an image, not a verdict tag. The "just" sits on the edge of a narrator wink but stays on the right side: it describes what the reflection does rather than judging him. Not flagged.
+- L87 "If this was a dream, then he could probably fly.": the move from outrage straight back to dream logic is a bit sudden. Still, an impatient 20-year-old who has just been embarrassed by his reflection would jump straight to proving himself some other way, and "He jumped before he could think better of it" carries that. ok.
 
-## Sweep for spelled-out implications (every paragraph)
+## Flagged sentences
 
-- ", which was X" tags: none in the chapter.
-- "of course": only L29 "Of course, this was a dream", which is his reasoning (the benchmark uses it this way). Keep.
-- "because": L5 "because it always did" and L7 the morphine reasoning. Both are his reasoning, not a joke being explained. Keep.
-- L69 (changed): "He scrambled away from it, and it came with him, scraping over the stone." The event makes the joke and nothing names it. With "in a panic" cut, the scramble still carries the panic. Good.
-- L87 (changed): "double him over" is fine. The cramp, then "It had hurt the way the bad mornings used to hurt", gives a new link to his old life rather than restating the cramp.
-- L107 (changed): "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours." Judged on its own merits, it works. The first sentence is his body reacting. The second states no conclusion: it brings back a fact the reader already has (his noise) at the moment it becomes dangerous, and the reader joins the steps on their own (something that size lived here, there could be others, and he has been loud). L109's stare "at the darkness behind the skull" confirms the fear without naming it. The reaction fits a cat-sized, starving newborn who can barely walk: body first, then he makes himself small, and no composed thought. It doesn't restate L105, and it isn't a narrator quip or verdict. Not flat: it sits between a physical reaction and action, and it isn't a run of one-fact statements.
-- L27 "the stale air didn't seem to be running out after all": his own inference from breathing, not a wink. Keep.
-- L81 "stared into it with his mouth still open": the grief for Lily is left to the reader. Good.
-- L91 "the beam of light stayed on the floor and the cave stayed where it was": the test result is shown. Good.
-- L93 "So he really had died": a further step in his reasoning, not a restatement of the bite. Keep.
-- L95 "so he wouldn't have to hear it": his motive, not obvious from the action. Keep.
-- L103 "and then bit it anyway": "anyway" carries the hunger; it explains nothing the reader already has. Keep.
-
-## Flags
-
-| id | quote | fails | closest example | fix |
+| id | quote | fails | closest example | fix type |
 |---|---|---|---|---|
-| L101 (optional, carried from v15) | "with his eyes still used to the sun" | Not literally true: he has been lying in one beam inside a cave, not in sunshine. | "Not so tough now, are you?" (not literally true about what's in front of him) | Replacement: "with his eyes still used to the light". |
+| (none) | | | | |
 
-No must-fix flags.
+Rest of the chapter: I re-judged every sentence, including the morphine reasoning (L7), "More confused than scared" (L15, which matches the benchmark's "more bewildered than panicked" and comes before the coffin realisation), the grin while hungry (L49), the laugh in the cold (L55), the cramp and the tail-bite test (L91 to L95), the grief beat (L97 to L99), biting the bone while starving (L107), and the skeleton fear (L111 to L113). Every reaction is literally true to what is in front of him, sized for what it means to him, and none is a composed thought made under strain. Lines the merge log says the author has already seen and that have not changed since were not re-litigated.
 
-## Checked and kept (guarding the flat side)
+Optional, not sense issues (for the shape hunter to judge): "squeak" now appears 5 times (L25, L55, L83, L99, L111). The L83 squeak is the one that matters, so L99's "thin, squeaky whine" could become "a thin whine" to keep the word fresh for the joke, which also saves a word.
 
-- L5-L9, L23-L29: flowing sentences that carry his state and reasoning, in the benchmark register. Not flat.
-- L55: laughing while freezing right after breaking out is relief, sized right, and the cold stops it.
-- L85 → L87: the swing from laughing at the belly-flop to scared by the cramp is natural.
-- L93 (parents "getting that phone call" while Lily was at the bedside) agrees with mc.md, which says he died with Lily holding his hand.
-
-sentences judged: 121, flagged: 1 (0 must-fix, 1 optional)
+sentences judged: 126, flagged: 0
 
 VERDICT: PASS
