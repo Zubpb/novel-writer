@@ -52,3 +52,11 @@ Fixed: thought "*...What?*" -> "*That's not mine!*"; grief moment no longer two 
 Kept: "Knees, wrists, chest." (the benchmark itself does "Step. Step. Another step."), "*A coffin. I'm in a coffin!*" (benchmark-style loud repeat).
 - Fresh-eyes (v6): Mum back-then/now paragraph replaced by the hunger itself; licking the goo he gagged on earlier, now without gagging; voice-examples section 3 notes that the cave-mouth passage and ending line now belong to the next chapter.
 - Sections (v6): 'went back to scraping' -> 'started scraping properly'; second 'Well, ... dream' opener dropped. Kept: coffin blurt repeat and *Am I... dead?* (benchmark-style loud blurts), skull fear without 'what killed it' (foreshadow: cause of death stays open).
+
+## Round 7 merge (v8 → v9)
+- P3 rejected stoic text had crept back in during trimming. Rewritten as flowing reasoning in the benchmark register.
+- Skeleton: he now sees it only after his eyes adjust ("As his eyes caught up with the dark").
+- "froze again" → "froze". Shell position fixed ("Back where he had come out", "Nothing else nearby was food").
+- Bite: first bite "hard", second "harder". "holding his hand" cut to two uses. "It was all neck and eyes". "any more".
+- Cut "because he was out", "as it sank in", the stock "what else might be waiting", "Wet rock" → "Damp rock", one "for a while".
+- Trimmed to 1,996 words.
