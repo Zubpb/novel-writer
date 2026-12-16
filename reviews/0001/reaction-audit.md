@@ -1,42 +1,42 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
 
-# Reaction audit, 0001 v17
+# Reaction audit, 0001 v18
 
-I read the benchmark (shadow-slave-ch2) first. Sunny's "lost his composure. 'What?! What the actual fuck?!'" is the model for a loud blurt at a bad reveal, and the new beat is the same kind of moment.
+Read fresh: CLAUDE.md, the benchmark (Shadow Slave ch2), the "Learned from the author" list including the two newest entries (fun beat; random reference blurts), voice-examples section 2, merge log, the full chapter, and r18.diff (only L85 changed since v17). L85 is the author's own line and is canon, so I did not test or flag it. I checked how it sits with what comes before and after.
 
-## Beat list (Q1 body / Q3 petty / Q4 action / Q7 textbook / Q8 paste / Q10-14 rejected shapes / Q15 size)
+## Beat list (Q1-17 summarised; "ok" = passes all)
 
-1. L3-11 waking with no pain, guesses morphine, then death. Body first (checks knees, wrists, chest). Wrong conclusion (morphine, then dead). Reasoning on the page, benchmark register. PASS.
-2. L13-15 dark, bangs head, walls. Body first. Action. "More confused than scared" is a plain feeling word, as the benchmark uses them. PASS.
-3. L17-23 memory of the monitor, then *A coffin. I'm in a coffin!* The memory is triggered by listening for the monitor. Wrong conclusion (buried alive), size fits. "went cold all over" is close to a stock body phrase but it's carried by the next sentences. PASS.
-4. L25-27 screams, squeak, waits for the burn that never comes. Body first, his noticing (the hospital kid braces for the chest ache). Strong. PASS.
-5. L29 "Of course, this was a dream." Wrong conclusion, benchmark "Of course". PASS.
-6. L33-41 claws, *What the hell...?*, scrapes, braces for exhaustion. Body first. "dreams were allowed to be weird" is his excuse in free indirect, no wink. PASS.
-7. L43-49 wakes in goo, coffin flash, hunger, grinning. The size mismatch is right (hunger is good news to him). *Since when do I get hungry?* is a calm question, but the grin after it carries it. PASS.
-8. L51-57 breaks out, laughs a squeak, crawls into the light. Needs drive him (cold, so warmth). PASS.
-9. L61-69 falls, tail, *That's not mine!*, scrambles, it comes with him. The implication is left to the reader as the author asked ("which was ridiculous" is gone). The thought is short and lopsided. PASS.
-10. L71 drinks before looking. The need overrides the plan. Good human beat. PASS.
-11. L73-79 reflection, jerks back, creeps back, *I'm a DRAGON!* Body first, he tests it (opens his mouth), a big cheer for a big moment. Justified because the next beats deflate it. PASS.
-12. L81 turns to tell Lily. Concrete, no gesture-grief. Wings fail. PASS.
-13. **L83-85 (new) roar at the pool, squeak, *The old man's dragons ate KNIGHTS!*** Body first (plants feet, roars). Petty and lopsided: he tries to out-roar his own reflection, then tries "from lower down" like that will fix it, and it gets worse. That's humour from what he does, not a quip. "no bigger than a cat... just stood there with its mouth open" lets the reader see his own gaping face without saying so. That's the implication working. The thought is literally true to canon he just recalled at L77, it's outrage rather than wit (Q12 fits: he's let down, not in danger), and the action carries on right after (L87), so it doesn't close the scene. Q8: "It came out as a squeak." is flat on its own, but it's the setup for "cracked even higher". This delivers the gap between the cat-sized dragon and the stories that the author asked for. PASS, with one risk below.
-14. L87-89 jumps off the chair-high rock, half a second of lift, belly slide, laughs until he coughs. Reasoning ("If this was a dream..."), action, size fits. PASS.
-15. L91-95 cramp like the bad mornings, doubt, bites his tail, twice. Body first, wrong-then-tested belief, petty and physical. PASS.
-16. L97-99 he really died, thinks of the phone call, whine, face in tail. Concrete grief and noise. "throat closed up" is near-stock, but it's acceptable. PASS.
-17. L103 licks the shell long after the taste is gone. Need drives action. PASS.
-18. L105-107 the pale thing; he bites the bone anyway. Hunger over sense, a great petty beat. PASS.
-19. L109-113 skeleton, "Every scale on him went flat", the noise realisation, backs into the light, crouches small. Fear for his life, sized right. No closing thought. PASS.
+1. L3-9, nothing hurts: body first (checks knees, wrists, chest), wrong conclusion (morphine), reasoning on the page, then *Am I... dead?*. ok.
+2. L13-15, darkness, banged head: body first, action (elbows, knees). "More confused than scared" is a plain feeling word, which the benchmark allows. ok.
+3. L21-25, coffin panic: wrong conclusion (buried alive), gets the size right (goes cold, kicks, screams), squeak shocks him quiet, screams again anyway. ok.
+4. L27-29, the lungs don't burn, so "it's a dream": wrong conclusion, reasoning, "Of course" as in the benchmark. ok.
+5. L33-39, claws: body first, short unfinished thought, dream logic, then he scrapes. ok.
+6. L41, no exhaustion: he waits for the catch. His own noticing (a hospital kid). ok.
+7. L43-49, wakes in goo, then hunger: coffin flash, gags. *Since when do I get hungry?* then grinning while hungry is lopsided and in character. ok.
+8. L51-55, breaks out: cold, shaking, laughs as a cracked squeak. ok.
+9. L61-69, tail: falls, the slap, *That's not mine!*, scrambles away and it comes with him. Nothing is spelled out. ok.
+10. L71, drinks before looking: drinking comes before his plan to look first, so the body wins. ok.
+11. L73-79, reflection, dragon: jerks away and sits down, creeps back, tests the mouth, tail thrashes, *I'm a DRAGON!*. The size matches the moment. ok.
+12. L81, Lily is not there, then the wings: a concrete turn of the head, no grief speech, falls over looking for the wings. ok.
+13. **L83-85, the roar and squeak, then the author's line.** Body (roar), then noise (squeak), then something petty (he tries again from lower down and it cracks higher), then what he notices (pale, dripping, cat-sized, mouth open), then the thought. The thought is earned, and his mood is outraged at a body that is right in front of him, not a callback. There is no narrator quip, and nothing spells out the gap: "no bigger than a cat" is what his eyes see, and the line does the rest. The beat ends on a thought (Q13), but the author wrote it and L87 picks it straight up with action: he goes to prove the wings work. This makes the beat read as stubbornness, not as a closer. ok.
+14. L87-89, jump off the rock: dream logic plus bargaining ("could probably fly"), "before he could think better of it", the half-second catch, then the belly slide and laughing until he coughs. It is lopsided and human, and it follows on from the outrage. ok.
+15. L91-95, cramp, then the tail bite test: body first, reasoning ("You didn't get cramps in dreams... did you?"), and the pointless, physical action of biting twice. ok.
+16. L97-99, he really died: one plain inference, then the family call. "his throat closed up" is close to a stock body phrase (nit, not must-fix). The whine he hides from is very good. ok.
+17. L103, licks the shell: hunger drives it, licking "long after the taste was gone". ok.
+18. L107, bites the bone: petty and wrong ("bit it anyway"). ok.
+19. L109-113, the skeleton: body first (scales go flat), the inference is left to the reader, and he crouches and stares. The size is right: fear, not curiosity. ok.
 
-## Flags (none must-fix)
+## Notes around the new line (not must-fix)
 
-**Should-consider, L85, the caps shape repeats.** *I'm a DRAGON!* (L79) and *The old man's dragons ate KNIGHTS!* are six lines apart, both with one word in CAPS and an exclamation mark. The author rejected *She went for my FACE!* for that look. This line isn't the same failure: it isn't a glare-then-comeback, and he isn't beaten or hurt. But the matching shape twice in a row is the kind of pattern the author spots. Replacement (same word count): *The old man's dragons ate knights!* The fun is in the content (knights vs. a squeaking cat-sized thing), so the caps aren't needed. My check: body came first, it's literally true, it's outrage not a quip, and the action continues after it. Passes 1-17. No new canon beyond the knights line already listed in the outline.
+- L83 "roared at it with everything he had" is the one stock phrase in the beat (it fails the paste test). An optional swap with the same word count: "planted all four feet, filled his chest and roared at it." (−1 word). Adds no canon.
+- "squeak" now appears 4 times, plus "squeaky" and "squeaking" (L25, 55, 83, 99, 111). The L83 squeak is the one that matters. An optional swap: L55 "a cracked little squeak" → "a cracked little noise". Adds no canon.
+- "But" opening the author's line answers *I'm a DRAGON!* two beats earlier, and the roar beat sits between them, so it still reads cleanly. No change.
 
-**Optional, L83 "roared at it".** "it" points at the pool. Swap to "roared down at the water", which adds one word. Or keep it, because "the thing in the water" in the next sentence resolves it.
+## Replacements
 
-**Optional, L111.** Now that he roared, the noise line could pay that off: "He had been kicking and squeaking and laughing" → "He had been kicking and roaring and laughing" (same count). It's honest because from his side he did roar, and the reader knows how it sounded. Only take this if it doesn't read as a narrator wink. I lean to leaving it.
+None required. No beat fails a question in a way a reader or the author would notice.
 
-Word count is 1,958. None of the swaps add words except the optional L83 one (+1).
-
-Petty or wrong beats per scene: scene 1 (box) 4 of 7; scene 2 (cave and reflection) 7 of 9; scene 3 (skeleton) 2 of 3.
+Petty or wrong beats per scene: scene 1 (L3-29): 3; scene 2 (L33-51): 2; scene 3 (L55-99): 5; scene 4 (L103-113): 2.
 
 VERDICT: PASS

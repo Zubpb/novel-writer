@@ -1,34 +1,26 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
 
-# Continuity and logic check, 0001 v17
+# Continuity check, chapter 0001 v18
 
-Read in full: the whole chapter, r17.diff, mc.md CURRENT STATE, core.md (runt look, housecat size), outline 0001 (including "New details invented"), and merge-log.
+Read in full: CLAUDE.md, STATE.md, bible/characters/mc.md (CURRENT STATE), bible/places/the-mountain-region.md, outlines/0001.md, reviews/0001/merge-log.md, the r18 diff (only L85 changed), and the whole chapter (1,961 words, under the 2,000 cap).
 
-## New beat (L81-85): checked
-- Position: he falls over twisting to see his wings (L81). In L83 he "stuck his head back over the pool, planted all four feet", which shows him getting back up at the pool. He is still at the pool for the rock jump in L87 ("stood by the pool"). Nothing jumps.
-- Reflection: the tail slapped the water in L77. The wings and the fall take a few seconds, enough for the ripples to settle, so the face can show again. Fine.
-- Size: "no bigger than a cat" matches core.md (housecat) and mc.md (about cat-sized). It also fits the chair-high rock that takes three tries (L87) and the skull's eye sockets being "bigger than he was" (L109).
-- Voice: the squeak matches L25 (scream comes out as a squeak), L55 (squeak laugh) and L99 (squeaky whine). The roar costing him no chest burn fits L25-27, where shouting stopped hurting.
-- Payoff: L111 "kicking and squeaking and laughing in here for hours" now also covers the roar, so the noise he made is backed by the scene. Good.
-- Dream logic: he still thinks it's a dream at L83 (L81 "remembered it was a dream"; L87 "If this was a dream"). Consistent.
-- The old man: L85's "The old man's dragons" depends on L77 ("the old man in the next bed told his stories") and the L17 radio. The reader has met him twice before the blurt, so it lands without explanation.
-- "pale and dripping": he is wet from the egg (L55) and has just had his face in the pool (L71, L75). Fine.
+## The changed line (L85, the author's own line; not flagged, context checked)
+*But what the hell is with that weak-looking body?* fits the physical setup. L83 has just shown him the reflection's size ("no bigger than a cat") and the squeak, and L81 has shown the wings fail, so the "weak-looking body" has a basis in what he has seen. The "But" contrasts with *I'm a DRAGON!* (L79), which is two paragraphs up and still the current beat. L87 ("If this was a dream, then he could probably fly") follows on naturally: he is still holding the dream idea from L81. No dangling reference to the removed knights line remains in the chapter. The outline note correctly records that the blurt was rejected, and no knights canon is left in the bible.
 
-## Problems
-None must-fix.
+## Walkthrough (no problems found)
+1. Position: egg → stone floor (L51) → crawls into the beam (L57) → turns, sees the tail (L63-69) → pool at the edge of the light (L71) → rock by the pool, jump, slide (L87-89) → curls up and rolls over facing away from the light (L91-99) → back to the shell (L103) → into the dim area to the bone (L105-107) → backs into the light (L113). Every move is shown, and none jump.
+2. Time: daylight from the crack throughout. Sleep in the egg (L43). "In here for hours" (L111) covers the scraping, the rest and the "long time" at L99, so it holds.
+3. Body: cat-sized (L83, matches CURRENT STATE). The squeak voice was set up at L25 and L55, so the squeak at L83 is consistent, and his second, lower try shows he half-expected it. The wings opened partway once by reflex (L87), matching CURRENT STATE. The tail is sore from biting (L95, L99). He is wet and cold after hatching, then drinks and shivers. Hunger stays present: L47, the cramps at L91 and L99, the licking at L103. Night vision adjusts at L105-109 ("as his eyes caught up").
+4. Objects: the shell pieces are curved, sticky inside and crusted outside (L59, L103), which matches the outline (stony and crusted). The skeleton runs "round behind the broken shell", curled around the nest, which matches what was proposed. The rock is kitchen-chair high, a plausible three-try climb for a cat-sized body.
+5. Physics: the brief air catch from half-open wings off a chair-height rock is plausible. The bite test, the cramps and the cold are all plausible.
+6. Canon: nothing in the chapter contradicts mc.md, secrets or the outline. The old man and the stories (T12) and Lily's jumper and line all match.
+7. Clarity: the reader can picture him at each decision point (the pool, the rock, the bone).
 
-Optional, not needed:
-1. L83 "just stood there": seen from above, a reflection is mostly the face looking up (L73, "looked back up at him"), so "stood" pictures the whole body. A reader won't trip on it, because a still pool at the edge of the light can show the whole crouched shape. Keep it.
+## Optional nit (not must-fix, carried from round 15)
+L83: "the thing in the water... just stood there". A reflection seen from directly above shows mostly a face looking up, so "stood" is a little loose. It passed in rounds 16 and 17 and reads fine, so leave it unless another role raises it.
 
-## Whole chapter re-scan
-- Time: he dies at night (monitor, corridor light, the old man's nightly radio). He wakes in the egg, sleeps, hatches in daylight, and the "hours" claim holds. The outline note (L23) saying "the death happens in the daytime here" is out of date with the chapter text; it is bookkeeping only, so fix it in the outline, not the chapter.
-- Body: tail sore from biting (L95, L99) persists. Wings open partway once by reflex (L87), matching mc.md. No fire, no flight.
-- Objects: shell pieces stay where he left them (L59, L77, L103). The skeleton runs "round behind the broken shell" (L109), which fits him going "back to the broken shell" (L103) and then past the edge of the light.
-- Word count: 1,958 words (at or under 2,000).
-
-## New canon facts
-- The old man's dragon stories had dragons that ate knights (L85). It is already listed in outline 0001 "New details invented" for the author to accept or reject.
-- The roar comes out as a squeak and cracks higher when he tries lower (this extends the existing squeak voice; no new rule).
+## New canon facts in v18
+None. The knights canon was removed, and the L85 line is the author's.
 
 VERDICT: PASS

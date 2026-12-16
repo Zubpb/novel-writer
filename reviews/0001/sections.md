@@ -1,86 +1,162 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
-# v17 section review (ROLE = sections), chapters/arc-01/0001.md
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
-Read first: CLAUDE.md, bible/reference/shadow-slave-ch2.md (benchmark), author-voice SKILL.md "Learned from the author" (including the newest two entries: spelled-out implication; no fun, only description), voice-examples.md section 2, reviews/0001/merge-log.md, r17.diff. Word count 1,958 (wc, title included): under 2,000.
+# v18 section review (ROLE = sections)
+
+Read first: CLAUDE.md, bible/reference/shadow-slave-ch2.md, author-voice "Learned from the author" (incl. knights-blurt and no-fun entries), voice-examples §2, reviews/0001/merge-log.md, r18.diff (only L85 changed). Chapter read fresh in full. 1,961 words.
 
 ## Step 0: lint
-11 hits. L21 "*A coffin. I'm in a coffin!*": fine, a panic blurt that escalates (benchmark does "Child? Child?!"). The ten long-sentence hits (L17, 23, 43, 59, 61, 71, 83, 87, 99, 103) are flowing sentences carrying his state, benchmark style. L23's "and... and..." run is panic, which suits it. L83 (new) is 36 words but it moves fast and builds to the joke, so keep it. None is must-fix.
+11 hits: 10 long sentences (L17, 23, 43, 59, 61, 71, 83, 87, 99, 103) and the L21 coffin repeat. All passed 15 prior rounds and read as benchmark-style flowing sentences carrying his state; the coffin repeat is a loud panic blurt (allowed). Only L83 is new-context; see optional split below.
 
-## Step 1: paragraph shape verdicts
-S1: "Nothing hurt." ok | "Luke lay very still" ok | "This morning, there was" ok | "That left one other" ok | *Am I... dead?* ok | "He opened his eyes." ok | "The green glow" ok | "The last time he had heard" ok (the silent monitor sets off the memory) | "You're okay, Lucky" ok | *A coffin...* ok | "He went cold all over" ok | "He kicked and shoved" ok | "It never came." ok | "Then he had it." ok
-S2: "He pressed his hands" ok | "He snatched his hand back" ok | *What the hell...?* ok | "Well, it was a dream" ok | "It was slow work." ok | "At some point he fell asleep" ok | "His stomach growled" ok | *Since when do I get hungry?* ok | "The hunger sat right under" ok | "Finally, his claws broke through." ok
-S3: "The stone was freezing" ok | "It was some kind of cave." ok | "Beyond the light" ok | "He tried to stand up" ok | "Luke looked round." ok | "There was a tail." ok | *That's not mine!* ok | "He scrambled away from it" ok (the v16 implication fix holds: no tag) | "At the edge of the light" ok | "When he finally did look" ok | "He crept back." ok | "He had pictured that face" ok (the face is the trigger) | *I'm a DRAGON!* ok | "He turned his head to tell Lily" ok | **NEW** "He stuck his head back over the pool" ok | **NEW** *The old man's dragons ate KNIGHTS!* ok (see below) | "If this was a dream" ok | "Then they folded" ok | "That was when his stomach cramped" ok | "He pulled his tail round" ok | "It hurt, a sharp sting" ok | "So he really had died." ok | "He rolled over" ok
-S4: "He crawled back to the broken shell." ok | "He got up and wobbled" ok | "He put a claw on it" ok | "As his eyes caught up" ok | "Every scale on him went flat." ok (settled in round 14, don't reopen) | "He backed into the patch" ok
+## Step 1a metronome
+Section 3 around the change: L77 para → *I'm a DRAGON!* → L81 → L83 → *But what the hell is with that weak-looking body?* → L87. Two italic blurts two paragraphs apart, both at real peaks and loud, with his reactions otherwise carried in narration (tail thrashing, falling over, laughing till he coughs). Not a metronome.
 
-Metronome (1a): none. Section 3 has three loud blurts (L65, L79, L85), but each sits at a real peak (tail, dragon, squeak) and the paragraphs between them are long, varied narration with feeling. The benchmark puts blurts closer together than this. Is he there enough (1b)? Yes in every section. No textbook reactions found.
+## Section 1 (L1-29): sentence verdicts
+- "Nothing hurt." ok
+- "Luke lay very still and waited for that to change, because it always did." ok
+- "For as long as he could remember, the pain had woken up before he did." ok
+- "It lived in his knees ... like it owned them, so every morning ... he checked on it." ok (long, flowing, benchmark register)
+- "Knees, wrists, chest." ok (his checklist, not a stacked fragment)
+- "This morning, there was nothing there." ok
+- "His joints moved without grinding ... actually scared him." ok
+- "His first sleepy guess was that the nurses had doubled the morphine." ok
+- "That made no sense, though, because morphine had never done this for him, and on a good night ..." ok (reasoning on the page)
+- "That left one other explanation, and he didn't like it." ok
+- "The doctors had said it would be soon." ok
+- "*Am I... dead?*" ok
+- "He opened his eyes." ok
+- "The green glow of the heart monitor was gone ..." ok
+- "The darkness was so complete that he blinked three times ..." ok
+- "He tried to sit up and banged his head." ok
+- "More confused than scared, he pushed out ... holding him folded up tight." ok
+- "He listened for the monitor, but all he could hear was his own breathing ..." ok
+- "The last time he had heard the monitor, it had been slowing down." ok (trigger: listening for it)
+- "The old man in the next bed had his radio on low ... holding his hand so tightly it almost hurt." ok
+- ""You're okay, Lucky," she had whispered." ok
+- "*A coffin. I'm in a coffin!*" ok (panic blurt; lint hit accepted)
+- "He went cold all over." ok
+- "They thought he was dead." ok
+- "They had put him in a box ... soon it was going to run out." ok
+- "He kicked and shoved at the walls and screamed for help." ok
+- "What came out was a high, thin squeak, and it shocked him quiet for a moment." ok
+- "Then he screamed again anyway ... bracing himself for the burn." ok
+- "Shouting always cost him a hot ache low in his chest that took an hour to fade." ok
+- "It never came." ok
+- "He breathed in, and his lungs filled all the way to the bottom without catching." ok
+- "He breathed out and did it again ... didn't seem to be running out after all." ok
+- "Then he had it." ok
+- "Of course, this was a dream." ok (his reasoning, benchmark "Of course")
+- "He was still lying in that bed ... what the good drugs did to you at the end." ok
+- "He grabbed onto that and held on until his heart calmed down." ok
+**Section 1: PASS**
 
-## Step 2: sentence-by-sentence verdicts
+## Section 2 (L31-51): sentence verdicts
+- "He pressed his hands against the wall in front of him, and froze." ok
+- "His fingertips felt wrong, hard and narrow and ending in sharp points." ok
+- "When he dragged them down, they made a dry scraping sound, and little flakes pattered onto his knees." ok
+- "He snatched his hand back and held it against his chest ..." ok
+- "They were hooked, and they grew out of the ends of his fingers where his nails should have been." ok
+- "*What the hell...?*" ok
+- "Well, it was a dream, and dreams were allowed to be weird." ok (his shrug, in narration)
+- "Whatever these things were, they worked better than fingernails, so he gritted his teeth ..." ok
+- "It was slow work." ok
+- "When his arms grew tired he stopped to rest, braced for the heavy kind of exhaustion ..." ok
+- "Instead, the ache faded." ok
+- "He flexed his arms in the dark, waiting for the catch, and when none came he went back to work." ok
+- "At some point he fell asleep ... something wet and sticky." ok
+- "He was still folded up in the same darkness ... until his claws found the dip he had scraped." ok
+- "Gagging, he wiped his face on his arm." ok
+- "His stomach growled so loudly that the sound echoed around him." ok
+- "*Since when do I get hungry?*" ok (author-approved fix)
+- "The hunger sat right under his ribs, hollow and gnawing, and he was grinning in the dark." ok
+- "He scraped faster." ok
+- "Finally, his claws broke through." ok
+- "Cold air touched the tips." ok
+- "He shoved, and a piece of the wall came away and let in a thin stream of grey light." ok
+- "He kept shoving and kicking until the whole thing split, tipped over and dumped him out onto hard stone." ok
+**Section 2: PASS**
 
-### Section 1 (L3-29): PASS
-L3 "Nothing hurt." ok (opening hook, not a landing line).
-L5 s1 "Luke lay very still and waited..." ok. s2 "For as long as he could remember..." ok. s3 "It lived in his knees..." ok. s4 "Knees, wrists, chest." ok: it's his routine checklist, not a stacked fragment.
-L7 s1 "This morning, there was nothing there." ok. s2 "His joints moved... actually scared him." ok. s3 "His first sleepy guess..." ok. s4 "That made no sense, though..." ok: his own reasoning, benchmark register.
-L9 s1 "That left one other explanation..." ok. s2 "The doctors had said it would be soon." ok: plain, not a verdict line.
-L11 *Am I... dead?* ok.
-L13 ok.
-L15 s1 "The green glow..." ok. s2 "The darkness was so complete..." ok. s3 "He tried to sit up and banged his head." ok. s4 "More confused than scared..." ok (benchmark "more bewildered than panicked"). s5 "He listened for the monitor..." ok.
-L17 s1 "The last time he had heard the monitor..." ok. s2 "The old man... Lily... holding his hand so tightly it almost hurt." ok: it passed many rounds and it sets up the old man for L77/L85.
-L19 dialogue ok.
-L21 ok.
-L23 s1 "He went cold all over." ok. s2 "They thought he was dead." ok. s3 "They had put him in a box..." ok (his panic, running on).
-L25 s1 "He kicked and shoved..." ok. s2 "What came out was a high, thin squeak..." ok. s3 "Then he screamed again anyway..." ok. s4 "Shouting always cost him..." ok.
-L27 s1 "It never came." ok. s2 "He breathed in..." ok. s3 "He breathed out and did it again..." ok.
-L29 s1 "Then he had it." ok. s2 "Of course, this was a dream." ok: this is his reasoning ("Of course" as in the benchmark), not a narrator wink. s3 "He was still lying in that bed..." ok. s4 "He grabbed onto that..." ok.
+## Section 3 (L55-99): sentence verdicts
+- "The stone was freezing, and he was wet all over." ok
+- "Luke lay there shaking ... and laughed, a cracked little squeak, until the cold made him stop." ok
+- "It was some kind of cave." ok
+- "Damp rock rose on every side ... a single beam of daylight." ok
+- "It fell on the floor a short crawl away, so he dragged himself into it ..." ok
+- "Beyond the light, everything was dark." ok
+- "Back where he had come out lay the pieces ... and all of them were curved." ok
+- "He tried to stand up and fell forward ... slapped the stone." ok
+- "Luke looked round." ok
+- "There was a tail." ok
+- "A long, thin, pale tail, and it was coming out of him." ok
+- "*That's not mine!*" ok
+- "He scrambled away from it, and it came with him, scraping over the stone." ok (implication left to the reader, as the author wanted)
+- "He tried to make it lie still ... and he felt it flick, all the way up his spine." ok
+- "At the edge of the light was a small pool." ok
+- "He crawled over to it on four legs ... with the stupid tail swinging him sideways every few steps." ok
+- "He meant to have a look first, but the moment his nose touched the water he was drinking ..." ok
+- "When he finally did look, a face looked back up at him, and he jerked away so hard that he sat down." ok
+- "He crept back." ok
+- "It was all neck and eyes, with tiny white teeth and scales so pale they hardly had any colour." ok
+- "When he opened his mouth, it opened its mouth." ok
+- "He leaned closer and closer until his nose touched the water and the face broke apart into ripples." ok
+- "He had pictured that face a hundred times ... told his stories." ok
+- "Luke looked at the curved pieces of shell, then back at the pool, and his tail started thrashing and slapped the water." ok
+- "*I'm a DRAGON!*" ok
+- "He turned his head to tell Lily ... for a second he didn't move." ok
+- "Then he remembered it was a dream, and he twisted round to look for wings so fast that he fell over." ok
+- "There they were, two little wings folded flat against his sides, crumpled and damp." ok
+- "He tried to open them and found a muscle across his shoulders that he had never had before." ok
+- "The wings shivered, barely lifted, and dropped." ok
+- "He stuck his head back over the pool, planted all four feet and roared at it with everything he had." ok (the new fun beat; physical, his idea, no narrator wink)
+- "It came out as a squeak." ok
+- "He tried again from lower down in his chest, and it cracked even higher, and the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." ok. Optional: this is the 36-word lint hit. Split with zero words added: "He tried again from lower down in his chest, and it cracked even higher. The thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." Loses nothing; the image gets its own sentence right before the blurt. Not required: it reads as one breath of mounting failure, which also works.
+- "*But what the hell is with that weak-looking body?*" AUTHOR'S LINE, canon, not reviewed. Context check: it follows directly from the image he is staring at (cat-sized, dripping, mouth hanging open), so it is literally true to what he sees and is not a callback. The narration "no bigger than a cat" sets it up without saying "weak", so the blurt does not repeat the narration. "But" connects back to *I'm a DRAGON!* two paragraphs up; it reads naturally.
+- "If this was a dream, then he could probably fly." ok. Flows well after the blurt: he refuses the bad news and tries something. No change.
+- "A rock about as high as a kitchen chair stood by the pool, and it took him three tries to scramble on top of it." ok
+- "He jumped before he could think better of it, and for half a second the wings snapped partway open on their own and the air caught under them and held him." ok
+- "Then they folded, and he landed on his belly and slid across the stone." ok
+- "He lay there and laughed until he coughed." ok
+- "That was when his stomach cramped, hard enough to double him over." ok
+- "He curled up on his side and breathed slowly through it, and even after it let go, he didn't get up." ok
+- "It had hurt the way the bad mornings used to hurt." ok
+- "You didn't get cramps in dreams... did you?" ok
+- "He pulled his tail round in front of his face and bit down on it, hard." ok
+- "It hurt, a sharp sting right up to the base of his tail." ok
+- "He yelped and let go, then bit down again, harder, until his eyes watered, and the beam of light stayed on the floor and the cave stayed where it was." ok
+- "So he really had died." ok
+- "Lily must still have been holding his hand when the monitor stopped, and Mum and Dad would know by now." ok
+- "He thought about them getting that phone call, and his throat closed up." ok
+- "He rolled over with his chin on his sore tail, facing away from the light." ok
+- "A thin, squeaky whine kept leaking out of him ... for a long time he didn't move." ok
+- "He only made himself get up when the cold crept back into him and his stomach cramped again." ok
+**Section 3: PASS.** The new beat answers the author's "no funny realization" note: the funny part comes from what happens (roar → squeak → tries harder → squeakier), the reflection gives the picture, and his own line reacts in plain words. No ", which was" tag, no narrator wink, no callback.
 
-### Section 2 (L31-49): PASS
-L31 s1-s3 ok.
-L33 s1-s2 ok.
-L35 *What the hell...?* ok.
-L37 s1 "Well, it was a dream, and dreams were allowed to be weird." ok: free indirect reasoning. s2 "Whatever these things were..." ok.
-L39 s1 "It was slow work." ok. s2 "When his arms grew tired..." ok. s3 "Instead, the ache faded." ok. s4 "He flexed his arms..." ok.
-L41 s1 "At some point he fell asleep..." ok. s2 "He was still folded up..." ok. s3 "Gagging, he wiped his face on his arm." ok.
-L43 ok. L45 *Since when do I get hungry?* ok (approved line).
-L47 s1 "The hunger sat right under his ribs..., and he was grinning in the dark." ok. s2 "He scraped faster." ok (approved).
-L49 s1-s4 ok.
+Nits (optional, not must-fix):
+- "squeak" family now 5 uses (L25, L55, L83, L99 "squeaky", L111 "squeaking"). L83's is the one that matters. If the author minds, L55 "a cracked little squeak" → "a cracked little sound" (same length), which also removes the "cracked" echo with L83's "cracked even higher".
+- "didn't move / didn't get up" three times in section 3 (L81, L91, L99); carried from earlier rounds, already listed.
 
-### Section 3 (L51-99): PASS
-L51 s1 "The stone was freezing..." ok. s2 "...and laughed, a cracked little squeak, until the cold made him stop." ok.
-L53 s1-s3 ok.
-L55 s1 "Beyond the light, everything was dark." ok. s2 "Back where he had come out... and all of them were curved." ok: a quiet hint that he doesn't read yet.
-L57 ok.
-L59 ok. L61 s1 "There was a tail." ok. s2 "A long, thin, pale tail, and it was coming out of him." ok, and funny.
-L63 *That's not mine!* ok.
-L65 s1 "He scrambled away from it, and it came with him, scraping over the stone." ok: the joke is left to the reader, as the author asked. s2 "He tried to make it lie still..." ok.
-L67 s1 "At the edge of the light was a small pool." ok. s2 "He crawled over to it on four legs that kept getting in each other's way, with the stupid tail..." ok. s3 "He meant to have a look first, but..." ok, alive.
-L69 ok.
-L71 s1 "He crept back." ok. s2 "It was all neck and eyes..." ok. s3 "When he opened his mouth, it opened its mouth." ok. s4 "...until his nose touched the water and the face broke apart into ripples." Optional nit: "his nose touched the water" is also in L67. Swap to "until his snout touched the water" (same word count, and "snout" is a small new-body detail). Not must-fix.
-L73 s1 "He had pictured that face a hundred times..." ok. s2 "Luke looked at the curved pieces of shell... tail started thrashing and slapped the water." ok.
-L75 *I'm a DRAGON!* ok.
-L77 s1 "He turned his head to tell Lily..., and for a second he didn't move." ok: plain, and fixes the "mouth open" repeat. s2 "Then he remembered it was a dream..." ok. s3 "There they were..." ok. s4 "He tried to open them and found a muscle..." ok. s5 "The wings shivered, barely lifted, and dropped." ok.
-**NEW L79** s1 "He stuck his head back over the pool, planted all four feet and roared at it with everything he had." ok: he acts, the effort is real and petty (roaring at his own reflection), and nothing explains it. s2 "It came out as a squeak." ok. It's short, but it's the punch of a real comic moment, not a paragraph-ending landing line. The reader already knows he squeaks (L25, L51), so this pays off for the reader without telling them. s3 "He tried again from lower down in his chest, and it cracked even higher, and the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." ok. This is the "weak-looking cat" realization the author asked for, shown through the picture and not stated as a verdict. "the thing in the water" shows him seeing himself from the outside. "just stood there with its mouth open" is funny because it is only his own face, gaping back. No ", which was" tag and no "because" clause.
-**NEW L81** *The old man's dragons ate KNIGHTS!* ok. I checked it against #23 (the rejected "*She went for my FACE!*" comeback). The difference is that this one is his honest outrage at the gap between the stories and the cat in the pool, at the peak of the realization. It is literally true to what he knows, because L73 set up the old man's stories. It's not a quip aimed at an object, and it's not a pun. It matches the benchmark's "No useless Aspects my ass!" right after a reveal. The FACE line was rejected because he was fleeing a beating, where a comeback doesn't fit. The risk is the caps-blurt-closes-beat shape. It is held off by the next paragraph moving straight into action ("If this was a dream, then he could probably fly"), which reads as him trying to prove the reflection wrong. Keep it.
-L83 s1 "If this was a dream, then he could probably fly." ok: reasoning on the page, and after the squeak it reads as stubbornness. s2 "A rock about as high as a kitchen chair..." ok (his own measure). s3 "He jumped before he could think better of it..." ok.
-L85 s1 "Then they folded, and he landed on his belly and slid across the stone." ok. s2 "He lay there and laughed until he coughed." ok.
-L87 s1 "That was when his stomach cramped, hard enough to double him over." ok. s2 "He curled up on his side..." ok. s3 "It had hurt the way the bad mornings used to hurt." ok. s4 "You didn't get cramps in dreams... did you?" ok.
-L89 ok. L91 s1 "It hurt, a sharp sting right up to the base of his tail." ok. s2 "He yelped and let go, then bit down again, harder..." ok.
-L93 s1 "So he really had died." ok. s2 "Lily must still have been holding his hand..." ok. s3 "He thought about them getting that phone call, and his throat closed up." ok: concrete and plain.
-L95 s1 "He rolled over..." ok. s2 "A thin, squeaky whine kept leaking out of him..." ok. s3 "He only made himself get up when..." ok.
+## Section 4 (L101-113): sentence verdicts
+- "He crawled back to the broken shell." ok
+- "One piece still had some of the sticky stuff ... long after the taste was gone." ok
+- "When he finally lifted his head ... and, just past the edge of the light, something pale." ok
+- "He got up and wobbled towards it." ok
+- "Out there everything went dim, and with his eyes still used to the sun, he had to feel his way the last few steps." ok
+- "He put a claw on it, and it was dry and ridged and cold, and it was bone." ok
+- "He sniffed it and then bit it anyway, but his teeth skidded right off, and all he got was a mouthful of grit." ok
+- "As his eyes caught up with the dark, he looked along it." ok
+- "It was a spine as thick as a tree trunk ... ribs rising off it taller than a door." ok
+- "At the near end, turned towards him, was a skull with eye sockets bigger than he was." ok
+- "Every scale on him went flat." ok
+- "He had been kicking and squeaking and laughing in here for hours." ok (listed for the author in earlier rounds; unchanged)
+- "He backed into the patch of light one step at a time." ok
+- "Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." ok
+**Section 4: PASS**
 
-### Section 4 (L101-111): PASS
-L101 s1 "He crawled back to the broken shell." ok. s2 "One piece still had some of the sticky stuff..." ok. s3 "When he finally lifted his head..." ok.
-L103 s1-s2 ok.
-L105 s1 "He put a claw on it, and it was dry and ridged and cold, and it was bone." ok. s2 "He sniffed it and then bit it anyway..." ok (in character: he's starving).
-L107 s1 "As his eyes caught up with the dark, he looked along it." ok. s2 "It was a spine as thick as a tree trunk..." ok. s3 "At the near end... a skull with eye sockets bigger than he was." ok.
-L109 s1 "Every scale on him went flat." ok. s2 "He had been kicking and squeaking and laughing in here for hours." ok (settled, don't reopen).
-L111 s1 "He backed into the patch of light one step at a time." ok. s2 "Then he crouched there..." ok.
+## Must-fix flags
+None.
 
-## Notes (none must-fix)
-1. "squeak" now appears five times (L25, L51, L79, L95 "squeaky", L109 "squeaking"). The repeats at L79 and L109 do work (the payoff, and the "he made noise for hours" fear), so I'm only noting it. If the merger wants a swap: L51 "a cracked little squeak" → "a cracked little wheeze" (no word added).
-2. L71 "nose touched the water" → "snout touched the water" (see above).
-3. Watch item for the author: three caps blurts in section 3. All are at peaks and the benchmark does more, so it passes. If the author pushes back on *KNIGHTS!* as a "closing comeback", the fallback with no words added is to move the blurt into the narration ("...just stood there with its mouth open. The old man's dragons ate knights.").
-
-Must-fix flags: none.
+## Overall
+All four sections PASS. The only change (L85, the author's own line) sits cleanly: it reacts to exactly what the reflection shows, the narration before it doesn't pre-empt "weak", and the jump-to-fly line after it follows naturally. No ", which was" tags, narrator "of course" winks, explanatory "because" clauses, or "he'd" in the narration anywhere in the chapter; no em dashes. Optional: split L83 at "higher." (no word change), and L55 "squeak" → "sound".
 
 VERDICT: PASS

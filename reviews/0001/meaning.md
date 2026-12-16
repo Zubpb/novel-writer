@@ -1,28 +1,40 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
 
-# Meaning check (CHECKER), 0001 v17
+# v18 meaning check (CHECKER), chapters/arc-01/0001.md
 
-Read fresh in full, along with the benchmark (shadow-slave-ch2), the "Learned from the author" list, voice-examples section 2, the merge log, the outline, core.md and mc.md. The chapter is 1,958 words.
+Read in full: the chapter, r18.diff, the benchmark (shadow-slave-ch2), "Learned from the author" (including the random-reference-blurt entry), merge log, outline, core.md, mc.md.
 
-## 1. Undercurrent
-The chapter is quietly about having a body that works after twenty years of one that didn't, and about how far that body falls short of the dream. Both live in actions. He braces for pain that never comes (L5-7, L25-27, L41) and grins at his first hunger (L49). The new roar beat (L83) carries the meaning without saying it. He roars "with everything he had" and tries again "from lower down in his chest", which is the chest that used to burn after one shout (L25). Nothing burns now, and the roar still comes out as a squeak. The new lungs and the cat-sized result sit in the same sentence, and nothing points at either. This is the "want" (never helpless again) meeting a body that is still small, and it's left for the reader to feel.
+## 1. Undercurrent: present, carried by actions
+The chapter is quietly about a body that works after twenty years of one that didn't, and then turns out to be small. It lives entirely in what he checks and notices:
+- L5-7 the morning pain check (knees, wrists, chest) finds nothing.
+- L25-27 he braces for the shouting burn and his lungs fill "all the way to the bottom without catching".
+- L41 he waits "for the catch" after tiring, and none comes. L47-49 hunger makes him grin.
+- L83-85 the turn: the roar squeaks, the reflection is cat-sized, and the author's line *But what the hell is with that weak-looking body?* lands on twenty years of a weak body without saying so. That's his want (never helpless again) carried by one plain blurt. Nothing explains the link, which is right.
+- L91 the cramp "hurt the way the bad mornings used to hurt" closes the loop on L5 through a concrete comparison he would really make. This is the chapter's best piece of meaning, and it stays unstated.
 
-## 2. Stated instead of felt
-I found nothing new. The added beat holds no lesson, no summary of his feelings and no narrator verdict. "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open" is what he sees, and "the thing" is his own distance from it, not a wink from the narrator. *The old man's dragons ate KNIGHTS!* is a loud, outraged blurt, the same kind as Sunny's "No useless Aspects my ass!". It's literally true to what he knows (L77 planted the stories), and it reacts to the gap rather than putting a label on it. It is not a pun, a quip aimed at an object, or a neat verdict.
+## 2. Stated instead of felt: nothing must-fix
+- No lesson, no summing-up, no deep closing line. L111 "He had been kicking and squeaking and laughing in here for hours." lets the reader do the danger math. Good.
+- L29 "Of course, this was a dream." is his own reasoning (benchmark register), not a narrator wink. Keep.
+- L97 "his throat closed up" is a plain physical feeling word, allowed by the benchmark, and the line comes after the tail-bite proof. Keep.
 
-## 3. Is the turn earned?
-Yes, and the new beat makes it stronger. The chapter climbs from "I'm a DRAGON!" through the outrage at the squeak, to the jump and the belly-flop laugh (L89), and only then drops into the cramp, the tail bite and "So he really had died" (L97). A higher point before the drop makes L97-99 land harder. The Lily beat (L81, "he didn't move") is still short and has no joke in it, which fits the rule that the humour stops when she comes up. He then escapes it by reaching for "it's a dream", and the comedy that follows reads as that escape, not as tone-deafness.
+## 3. Is the emotional turn earned? Yes
+The order is joy (L79), then the missing Lily (L81 "turned his head to tell Lily"), then the dream excuse, the weak body (L85), the jump and laugh, the cramp, the tail bite twice, and only then grief (L97-99). Every step has a physical cause. L81 does the Lily beat through an action and it doesn't need more.
 
-## 4. Fits what he has lived?
-Yes. He knows the knights from the old man's stories. He knows his squeak from L25 and L55, but now he expects a dragon's voice, so the second disappointment has a new cause. The family and death beat (L97) stays with what he could know: Lily in the room, Mum and Dad getting a call.
+## 4. Do the feelings fit what he lived? Yes
+- The weak-body outrage fits a man who was bedridden for twenty years (mc.md: stubborn, hates being helpless).
+- He pictured the dragon face from the old man's stories (L77), which matches T12.
+- The family grief is a phone call to Mum and Dad and Lily's hand, things he knows. There's no invented history.
+- The new line sits right: "But" answers *I'm a DRAGON!* (L79) after the wings and roar fail. In the transition into L87 "If this was a dream, then he could probably fly", he reacts to the insult by trying to prove the body, which is in character (petty, refuses to lose). It reads naturally and needs no bridge.
 
-## 5. Shallow spots
-None that a reader would notice. Optional nits, not must-fix:
-- "squeak" now appears at L25, L55, L83 (twice in effect) and L99 ("squeaky whine"), plus "squeaking" at L111. L111 needs it, so this is fine as a motif. If a word needs to go, L99 could become "A thin whine kept leaking out of him". That's a one-word cut.
-- L87 "If this was a dream, then he could probably fly" now comes after the roar, not straight after the wings drop, so the jump's link to the failed wings is a little looser. It still reads clearly, and I'd leave it.
+## 5. Shallow spots: none a reader would notice
+- The family beat at L97 is brief, but for chapter 1, right after proof of death, short is honest. Adding more would risk the "fake drama" ban.
+- The undercurrent continues in 0002 (skeleton), and that's fine.
 
-## Must-fix
-None.
+## Watch items (not must-fix; for other roles)
+- "squeak/squeaky/squeaking" appears five times (L25, L55, L83, L99, L111), already logged in the merge log. If anyone swaps a word, L99 "A thin, squeaky whine" → "A thin whine" is the cheapest.
+- I checked nothing around L85 for spelled-out implication. L83 ends on the image ("just stood there with its mouth open") with no narrator verdict, so the author's line carries the reaction alone. Good.
+
+Word count: 1,961. No additions proposed.
 
 VERDICT: PASS

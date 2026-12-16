@@ -1,43 +1,37 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
 
-# Stakes check, 0001 v17
+# Stakes check, 0001 v18 (1,961 words)
 
-Read: CLAUDE.md, benchmark ch2, author-voice "Learned" list (incl. "spelling out" and "no fun" entries), mc.md CURRENT STATE, merge-log, r17.diff, whole chapter fresh.
+Read: the brief, stakes-check.md, mc.md, the merge log, the r18 diff (one line changed, L85), and the whole chapter fresh.
 
-## Scene 1: waking, "coffin" (L3-29)
+## Scene 1: waking, the "coffin" (L3-29)
 - Stake: he thinks he's been buried alive and the air will run out.
-- Size: right. He goes cold, kicks, screams till his lungs empty, then grabs the dream idea to calm down. The missing chest burn is shown through his body, not stated. "More confused than scared" (L15) is before he knows it's a box, so it fits.
-- Needs: nothing skipped.
-- Carry-over: n/a (first chapter); the hospital past drives every reaction (bracing for the burn, the exhaustion).
+- Size: right. He goes cold, kicks, shoves and screams until his lungs are empty. The dream explanation calms him because he has a reason for it ("what the good drugs did to you at the end"), not because the fear just stops.
+- Needs: nothing missing. The air and the cramped space drive everything.
+- Carry-over: his whole sick life is in his body (bracing for the burn in his chest, checking his knees and wrists), so the lack of pain reads as a real shock.
 
-## Scene 2: scraping out (L33-51)
-- Stake: getting out; the claws are a first scare.
-- Size: right. He snatches his hand back, then shrugs it off as dream-weird, which fits the dream belief he just took up. The coffin panic coming back on waking (L43) carries the fear forward.
-- Needs: hunger arrives as joy for an ex-patient ("grinning"), and it makes him scrape faster. That's a need driving an action. He wipes the goo off his face rather than eating it, but that's before he knows it's food and before the hunger shows up, so it's fine.
+## Scene 2: claws, scraping out, hunger (L33-51)
+- Stake: getting out of the dark, plus the first wrong thing about his body.
+- Size: right. The claws frighten him ("snatched his hand back"), and he talks himself through it with the dream logic. The panic when he wakes up in the slime (L43) carries the coffin fear forward.
+- Needs: hunger pushes him to "scraped faster". Grinning at being hungry fits someone who was sick for years.
+- Carry-over: good.
 
-## Scene 3: cave, reflection, wings, roar, jump, cramp, grief (L55-99)
-- Stake: cold and wet, then wonder, then finding out he's real, tiny, and dead to his family.
-- Size: right throughout.
-  - Cold drives him into the light, and the water hurts his teeth.
-  - He drinks before he looks, which is thirst winning.
-  - The tail scramble has no stated verdict, so the reader gets the joke and the horror alone.
-- **New beat (L83-85):** this is sized correctly. He's just hit his biggest dream and the wings flopped, and a 20-year-old would try the roar. It squeaks, he tries again lower, and it cracks higher. He has already heard himself squeak (L25, L55), so the second try is stubborn hope, which is believable. The blurt is literally true to the story he remembers and doesn't repeat the narration. It's outrage at the gap between that dragon and the cat in the pool, not a narrator joke. Bouncing straight to "if this was a dream, then he could probably fly" fits, because he still thinks it's a dream, so the letdown can't stick yet. That's correct for the stakes.
-- After the cramp, the reaction is big where it should be: he bites his own tail twice, and his throat closes up when he thinks about the phone call. The whine and lying still for a long time are not melodrama.
-- Needs: the cold and a second cramp are what get him up (L99), so his needs push him past the grief.
-- Carry-over: the sore tail (L99) and the cramps coming back are good.
+## Scene 3: cave, tail, pool, wings, roar, fall, bite, grief (L55-99)
+- Stake: at first, a dream that is finally good. Then it turns out not to be a dream: he's dead, and his family has lost him.
+- Size: right all through. Cold makes him crawl into the sunlight before anything else. Thirst beats curiosity at the pool (L71). The new beat works: he wants the dragon from the stories, roars "with everything he had", gets a squeak, tries again from lower down and it cracks higher. Then the author's line at L85 (canon, not reviewed) lands as the plain reaction to that. Trying to fly straight afterwards (L87) is believable: he's refusing to accept the weak body, and it's still a dream to him. The grief (L97-99) is the biggest reaction in the chapter, and it should be: the whine, his face pushed into his tail, not moving until cold and hunger make him.
+- Needs: hunger drops out from L55 to L89, but the water filling his stomach (L71) covers that. The cramp at L91 brings it back hard and turns the scene. Cold comes back at L71 and L99. Good.
+- Carry-over: the bitten tail is still sore at L99.
 
 ## Scene 4: shell, bone, skeleton (L103-113)
-- Stake: food, then the discovery that something big enough to have ribs taller than a door lived and died here, and he has been loud for hours.
-- Size: right.
-  - Hunger makes him do things he wouldn't normally do: he licks bare shell long after the taste is gone, and bites bone "anyway".
-  - The fear is all body: scales flat, backing up a step at a time, crouching small, staring at the dark. The "for hours" line lets the reader reach the danger without being told.
-  - The world feels hard through what happens to him: his teeth skid on bone, and he can't see in the dark.
-- Carry-over: cold, the cramp and the tail aren't mentioned in these 10 lines, which is fine for a short beat. mc.md CURRENT STATE matches the ending.
+- Stake: food, and then the discovery that something huge lived and died in this cave, right where he's been making noise for hours.
+- Size: right. Hunger makes him do things he'd normally refuse: he licks the shell long after the taste is gone and bites the bone anyway. His fear is all in his body: scales flat, backing away one step at a time, crouching small, staring at the dark.
+- Needs: nothing missing.
+- Carry-over: the hunger from the cramp drives the whole scene. The world feels hard through what happens to him: teeth skid off bone, and the skull's eye sockets are bigger than he is.
 
 ## Fixes
-None required. The chapter's reactions match what's at stake for him, and his needs (cold, thirst, hunger) drive what he does in every scene.
+No must-fix flags.
 
-Optional, not blocking: L105 "with his eyes still used to the sun". "Light" would be truer, since he's in a beam and not out in the sun (word swap, 0 net). Already listed as an optional nit in round 15.
+Optional, not blocking: L89, "he landed on his belly and slid across the stone. He lay there and laughed until he coughed." A cat-sized newborn belly-flopping onto stone from chair height should feel the landing at least once. If you want it, use a same-length swap: "He lay there, winded, and laughed until he coughed." That's +1 word, and the chapter would still be under 2,000. Only do this if another role also wants the landing to hurt.
 
 VERDICT: PASS

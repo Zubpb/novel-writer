@@ -125,3 +125,6 @@ Watch items for the author: caps in *The old man's dragons ate KNIGHTS!* (the fa
 
 ## Author rejection: the knights blurt (v17 → v18)
 "*The old man's dragons ate KNIGHTS!*" The author: "weird and random, out of place, not very human... just like that no more no less and nothing cringe." Replaced with the author's own line, "*But what the hell is with that weak-looking body?*" The knights canon was removed from the outline. Lesson recorded, and fun-check now has a "plainest wins" rule.
+
+## Round 17 (v18): all 14 roles PASS with the author's line. Gate passed. Exported.
+Optional nits not applied: "squeak" used five times; L83 could split at "higher."

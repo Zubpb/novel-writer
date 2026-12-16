@@ -1,29 +1,26 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
 
-# Shape check, chapter 0001 v17
+# Shape check, chapter 0001 v18
 
-**Word count:** 1,958 (`wc -w`), including the title line. Under the 2,000 cap, with 42 words to spare.
+**1. Length: PASS.** `wc -w` = 1,961 (title included). The one-line swap at L85 (7 words for 6) leaves it under the 2,000 cap. No cut needed.
 
-1. **Length: PASS.** In range. The new roar beat (L83-85) adds about 60 words, and nothing else needs cutting.
+**2. Ending: PASS.** "He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It ends on a concrete action in the present, at a natural pause right after a discovery. It's not a callback, a deep line or a calm "closed his eyes".
 
-2. **Ending: PASS.** Unchanged from v16: "He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It stops on something concrete in the present, at a natural pause right after the discovery. There's no callback, no deep line and no sleep.
+**3. Payoff: PASS.** The chapter has several: nothing hurts any more, he is a dragon (L79), and the tail bite proves he really died (L97). The new beat at L83-85 gives the reflection a small comic setback (the roar comes out as a squeak, and he's cat-sized) before he tries to fly. So the reveal is no longer only description, which is what the author asked for.
 
-3. **Payoff: PASS.** The chapter has several:
-   - He learns he's a dragon (L79).
-   - He learns the body is real and he died (L95-97).
-   - He gets a small win when the wings catch air for half a second (L87).
+**4. Hook: PASS.** He has been "kicking and squeaking and laughing in here for hours" next to a skeleton whose eye sockets are bigger than he is, and the dark beyond it hasn't been checked. The reader wants to know what's out there.
 
-   The new beat adds the gap between the old man's dragons and the cat-sized squeaker (L83-85). That gives the reflection scene a funny turn instead of only description, which is what the author asked for.
+**5. Opening: PASS.** This is chapter 1. "Nothing hurt." starts cleanly from his old illness and the moment he wakes.
 
-4. **Hook: PASS.** The skeleton, with eye sockets bigger than he is, plus "He had been kicking and squeaking and laughing in here for hours." The reader wants to know whether there are more of them. The squeak now also pays off: he has been loud the whole time.
+**6. Pacing: PASS.** The new order is wings fail → roar squeaks → *But what the hell is with that weak-looking body?* → "If this was a dream, then he could probably fly" → the jump. Each step follows from the one before, and the jump reads as him refusing to take the weak body as final. Nothing repeats and nothing drags. The roar paragraph is about 60 words, and it pays for itself because it carries the joke.
 
-5. **Opening: PASS.** This is chapter 1, so there's no previous ending to follow. "Nothing hurt." starts on the outline's first beat.
+One optional nit (not must-fix, and it predates this round): L87 "If this was a dream" restates L81 "Then he remembered it was a dream", just six lines earlier, now with the new beat in between. If wanted, use a word swap that keeps the count the same: L87 "If this was a dream, then he could probably fly." → "Dream or not, he could probably fly." That saves 4 words. I'm not marking it must-fix, because the dream belief is a deliberate thread that the cramp at L91 breaks.
 
-6. **Pacing: PASS.** The new beat sits in the right place. It goes: dragon joy, then the empty space where Lily should be (a short dip), then wings, roar, squeak, KNIGHTS, the jump, and the laugh. The joke leads naturally into "If this was a dream, then he could probably fly", so it moves the scene forward. The roar is the third squeak in the chapter (L25 scream, L55 laugh, L83 roar). That is a running gag building to a punchline, not a repeated beat. Each squeak does a different job, and the last one pays off at L111. No stretch drags. The hatch-to-pool run (L55-75) is long, but he reacts to everything in it.
+Watch item from earlier rounds: "squeak" is still used five times (L25, L55, L83, L99, L111). That's a wording question for the line hunters, not a shape question.
 
-**Must-fix:** none.
+The author's line at L85 is canon and was not judged.
 
-**Optional, not shape-critical:** L83 has "mouth open" and L75 has "When he opened his mouth, it opened its mouth". These are close echoes, but the second one is the joke's setup paying off, so keep it.
+Must-fix flags: none.
 
 VERDICT: PASS

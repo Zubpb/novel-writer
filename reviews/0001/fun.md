@@ -1,34 +1,39 @@
-chapter-sha256: 3a1e456309fa43908e762b11c62fe9d25600aa2ba76849e821ffc4b9cd9fc1d6
+chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
 
-# Fun check (checker), 0001 v17
+# Fun check (CHECKER), 0001 v18
 
-Read fresh: CLAUDE.md, shadow-slave-ch2.md, the "Learned from the author" list (including the "which was ridiculous" and "no fun, only description" entries), mc.md, merge-log, the r17 diff and the whole chapter. Word count 1,954 (≤2,000). Lint: 11 hits. All are pre-existing long-sentence advisories, plus the L83 one (36 words), and the L21 coffin repeat, which has passed earlier rounds.
+Read the whole chapter fresh, plus the benchmark, the "Learned from the author" list (through the knights-blurt entry), voice-examples section 2, the merge log and the r18 diff (only L85 changed).
 
-## Big moments and what each one gets
-- Waking, no pain (L3-11): honest confusion and fear. No fun needed here.
-- Coffin (L21-27): panic, and the scream comes out as a squeak. That's the right call: he's in danger, so no joke.
-- Hunger (L45-49): *Since when do I get hungry?* and he grins in the dark. Real, and in the benchmark register.
-- Tail (L65-69): *That's not mine!*, then it comes with him and flicks on its own. Funny through action, with no narrator verdict.
-- Drinking (L71): he means to look first and gulps instead. A small comic slip.
-- Reflection and dragon (L73-79): he jerks back and sits down, then the mouth test and nose-in-the-water. *I'm a DRAGON!* and his tail thrashes. Good.
-- **New beat (L83-85):** he roars and gets a squeak. He goes lower and it cracks higher, while the reflection just stands there gaping. Then *The old man's dragons ate KNIGHTS!* This is the cat-sized gap the author asked for, and it works without help. The comedy is in what his body does (feet planted, two failed roars, the second worse than the first). The thought is an offended blurt about his own stories, the same shape as Sunny's "No useless Aspects my ass!". The reader works out "and I can't even roar" on their own. There's no narrator tag, no "of course", no "because", and the narrator doesn't comment on him.
-- Flight attempt (L87-89): the wings hold for half a second, he slides on his belly and laughs until he coughs. A good small win.
-- Tail bite, grief, skeleton (L91-113): pain, grief, then danger. Correctly no fun. The humour stops at Lily and his parents, as mc.md requires.
+## 1. Big moments: does each get a reaction, or only description?
+- Waking pain-free (L3-11): fear and the *Am I... dead?* thought. Fine.
+- The "coffin" (L21-29): panic, then the squeak shocks him quiet, then he screams anyway. That's a real reaction, and the squeak plants the payoff.
+- Claws (L33-39): *What the hell...?*, then he puts them to use. Fine.
+- Hunger (L45-49): he grins in the dark. Small, honest and good.
+- Tail (L65-69): *That's not mine!* and he scrambles, and it comes with him. Comic, shown in action, and no narrator tag. This is the version the author asked for.
+- Reflection (L73-79): jerks back, sits down, creeps back, mouths at it, *I'm a DRAGON!* Good.
+- **Cat-sized body (L83-85), the beat the author asked for.** The roar comes out as a squeak. He tries again lower and it cracks higher, and the cat-sized thing in the water just stands there with its mouth open. Then the author's own line. The gap is shown through what he does (roaring, trying again, the voice cracking). The narration never says it's funny or why. This now works.
+- Jump/fall (L87-89): it fails, he laughs until he coughs. A good, small, satisfying-and-failing beat.
+- Bite test, grief (L91-99): no humour, which is correct.
+- Skeleton (L107-113): danger, no humour, which is correct. "He had been kicking and squeaking and laughing in here for hours" lands as fear, not as a joke.
 
-## Rejected humour shapes
-None found. "which was ridiculous" and the "of course it followed him" wink are gone (L69 is clean). There's no quip aimed at an object, no polished one-liner and no "discount version" line.
+## 2. Rejected humour shapes
+None found. No ", which was X", no time-stamp narrator quip, no wordplay, no stock phrase aimed at an object, no reference blurt, no caps used for effect (DRAGON is a real peak).
 
-## Mood and stakes
-The new beat comes while he still believes it's a dream and is excited, so light outrage fits. It is one sentence after the Lily beat (L81), but the wing check sits between them and the Lily moment is shown only as "he didn't move". The tone doesn't jar.
+Watch items, not must-fix (earlier rounds passed both):
+- L39 "Well, it was a dream, and dreams were allowed to be weird." This is the closest thing in the chapter to the wry past-tense narrator tag. It reads as his reasoning and it moves the action along (he scrapes), so I'm leaving it. If the author ever names it, the plain swap is: "It was a dream anyway. Whatever these things were, they worked better than fingernails, so..."
+- L29 "Of course, this was a dream." This "of course" is his own sincere conclusion, not a wink at the reader, so it's fine. It's noted only because "of course" appeared in the rejected L69 line.
 
-## Optional (not must-fix)
-1. L83 "pale and dripping and no bigger than a cat" is the narrator giving his size inside the punchline sentence. It reads as description of the reflection rather than a verdict, because the sentence lands on "just stood there with its mouth open". Readers also need the cat size somewhere, and the author named it. Keep it. If the author ever finds it explanatory, swap the words: "the thing in the water, pale and dripping and cat-sized, just stood there gaping" (saves 3 words).
-2. L39 "Well, it was a dream, and dreams were allowed to be weird." is close to the wry past-tense tag family, but it's his rationalising and has passed 16 rounds. It's outside this role's must-fix bar.
+## 3. Mood and stakes
+The fun beat (L83-85) comes two paragraphs after the Lily moment (L81). The bridge "Then he remembered it was a dream" carries him out of it, and believing it's a dream is exactly why he's playful here, so the order holds. No jokes in pain (L91), grief (L97-99) or danger (L109-113).
 
-## The moment a reader would retell
-The roar that squeaks, then cracks higher when he tries to go deeper, while the cat-sized reflection gapes back, then *The old man's dragons ate KNIGHTS!* Runner-up: biting his own tail to check whether he's dreaming.
+The author's line sits right: "But" answers the failed roar and the cat-sized reflection directly above it. The line is canon and was not touched.
 
-## Must-fix
+## 4. The moment a reader would retell
+Finally seeing the dragon from the old man's stories, roaring at it, and getting a squeak from a wet, cat-sized thing. The tail that follows him is a close second.
+
+## Must-fix flags
 None.
+
+Note: the lint run shows 11 hits on the existing text (long sentences, and the L21 coffin thought). All of these are outside the fun scope and unchanged since v17. I suggested no new lines, so there was nothing new to lint.
 
 VERDICT: PASS
