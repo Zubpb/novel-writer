@@ -26,7 +26,7 @@ If the outline leaves a real choice open (what a creature is, how a scene ends),
 
 ## 2b. Planners (before the beat plan, in parallel)
 
-Run `foreshadow-check.md` and `meaning-check.md` in PLANNER mode as two separate agents. Their suggestions feed the beat plan; the author's outline and decisions still win.
+Run `foreshadow-check.md`, `meaning-check.md` and `fun-check.md` in PLANNER mode as three separate agents. Their suggestions feed the beat plan; the author's outline and decisions still win.
 
 ## 3. Beat plan (internal, not shown)
 
@@ -82,6 +82,7 @@ The author asked for separate agents each checking their own thing, run in paral
 | `voice-match` | `voice-match.md` | every paragraph against the Shadow Slave benchmark chapter: no point-after-point, attitude and reasoning like the benchmark |
 | `foreshadow` | `foreshadow-check.md` | lore and the future plan: plants, hints too pointed, contradictions, threads |
 | `meaning` | `meaning-check.md` | what the chapter is quietly about; depth carried by action, nothing stated |
+| `fun` | `fun-check.md` | fun beats: his honest funny or cool reactions at big moments, no AI humour, not just description |
 | `fresh-eyes` | `reviewer-prompt.md` | a reader's whole-chapter view |
 | `sections` | `reviewer-prompt.md` + one section's text (`tools/split_sections.py`) | one agent per section, all in parallel; recorded together as one report |
 

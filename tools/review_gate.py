@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANY_VERSION = ["fresh-eyes", "sections"]
-CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match"]
+CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match", "fun"]
 STEPS = ANY_VERSION + CURRENT_VERSION
 
 
