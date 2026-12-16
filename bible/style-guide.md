@@ -3,7 +3,7 @@
 ## Point of view and tense (decided)
 
 - **Close third person, past tense,** tight on one main protagonist, in the manner of Shadow Slave.
-- The protagonist's thoughts are in *italics*. The inner voice is dry and sardonic, and it is where most of the humor lives.
+- The protagonist's thoughts are in *italics*, and rare (rule 0 below). His attitude lives mostly in the narration; humour comes from what happens and how he reacts, never from narrator quips.
 - The narration knows only what the POV character knows. No hints at secrets the POV character doesn't have.
 - Occasional chapters from other characters' points of view are allowed, mainly to show the protagonist from outside or to set up dramatic irony.
 

@@ -11,3 +11,5 @@ Context: it's fiction, close third person, written in a 20-year-old's voice on p
 Flag every pattern from SKILL.md and eval.md: banned words, filler phrases, often-empty adverbs (just, really, actually, honestly, simply...), emphasis markers and intensifier tags (not once, at all, every single...), binary contrasts (not X, it's Y), negative listings, rhetorical setups, colon reveals, superficial analysis, fake-strong verbs, synonym cycling, dramatic fragments used for effect, robotic rhythm and repeated sentence shapes, interpretive metadiscourse, fake-profound kickers, em dashes.
 
 Go through eval.md item by item and answer pass or fail for each, quoting every failing line with a short fix. Keep a line if it's a real spoken-voice choice and say why. Under 900 words.
+
+Start the report with the line "chapter-sha256: <output of sha256sum on the chapter, hash only>", and write the whole report to the file you are given.

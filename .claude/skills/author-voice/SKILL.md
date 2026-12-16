@@ -50,6 +50,8 @@ The `reaction-audit.md` agent checks all of this on every chapter.
 
 ## How to use it
 
+**The current pipeline is `.claude/skills/write-chapter/SKILL.md` step 6c (one specialist agent per check). The steps below are the older summary; where they differ, write-chapter wins.**
+
 1. Write the draft.
 2. Check it against the craft engine above.
 2b. Run the `no-ai-slop` pass (the full checklist in its `eval.md`, not only a banned-word search).

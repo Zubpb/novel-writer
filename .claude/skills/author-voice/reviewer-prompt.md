@@ -29,12 +29,19 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 13. **Neat verdict thought:** an italic thought that sums up, concludes or lands like a quotable line (a measurement plus a verdict, a little logic chain). Real example the author rejected: "*A hand's width. That counts.*" Fix: rough and unsure, often a question ("*Huh. I think the first one went further?*").
 14. **Emphasis tag:** "not once", "at all", "every single", "in his life" tacked onto a sentence that already says it. Real example the author rejected: "Except morphine had never done this, not once." Fix: cut the tag.
 15. **Fake depth:** any line that is there because it sounds deep.
-15. **Forced memory:** a memory with no physical trigger in the present, or one that doesn't help what he's doing or deciding. Real example the author rejected: a sudden memory of Lily smuggling chips onto the ward right after "*I couldn't catch a sheep.*" ("random throwback, feels forced").
+16. **Forced memory:** a memory with no physical trigger in the present, or one that doesn't help what he's doing or deciding. Real example the author rejected: a sudden memory of Lily smuggling chips onto the ward right after "*I couldn't catch a sheep.*" ("random throwback, feels forced").
 16. **Vague grief beat:** a line that gestures at a feeling without anything concrete happening. Real example the author rejected: "He tried to think of the next thing she'd say, and couldn't, and stopped trying."
 17. **Stock atmosphere:** generic fantasy mood he isn't actually noticing. Real example the author rejected: "Somewhere below, something called, a long hooting note, and something further off answered it, much deeper."
 18. **Mixed paragraph:** a memory's quote, the narration and his reply all in one paragraph. Give each its own line.
 19. **Narrator explains him:** narration that works out or labels his feeling or body for the reader ("It took him a moment to work out that he was hungry, really hungry, which had not happened in years"), often followed by a tidy plan thought ("*Out first. Then food.*"). Fix: a sensation, then his real reaction ("*Since when do I get hungry?*").
 20. **Formatting:** any em dash (—), any asterisk that isn't a thought's italics.
+
+21. **Dry narrator quip:** "He had owned a tail for about half a day and he already hated it." ("SO AI"), "because apparently he was an idiot".
+22. **Wry past-tense tag:** "That was fine, probably." ("'was' makes it AI-like").
+23. **Beat closed by a thought or comeback:** "He glared up at the crack. *She went for my FACE!*" ("STOP BEING AI").
+24. **Light thoughts during misery:** "*Whose side are you on?*", "*Fair enough. I was eating her eggs.*" while freezing and beaten (author: should sound like someone having a bad time).
+25. **Composed thought in danger:** "*If I fall off here for an egg, I swear...*" flat on a cliff in the wind ("no way anyone thinks this").
+26. **Reaction too small for the stakes:** the 0002 goat bones ("easygoing... be scared for my life").
 
 Test for every paragraph: **would someone in his situation, right now, think in this shape?** A person who just nearly fell is scared, sore, and thinking about the next hold. He doesn't compose a little story with a twist.
 
@@ -45,7 +52,7 @@ Read the chapter as a whole and look at its rhythm. Flag every stretch where it 
 ## Step 1b: is he there enough? (the opposite failure)
 
 The target is Shadow Slave (`bible/style-guide.md`, "How Shadow Slave does it"). Count and report:
-- Stretches where he goes quiet for a long time (a rough alarm: well under 8 italic thoughts per 1,000 words). Suggest the plain thought he'd really have there. Also flag thoughts that feel stuffed in.
+- Stretches where he goes quiet where a real person would react (style guide rule 0: his reaction belongs in the narration; italics are rare). Don't count thoughts. Flag thoughts that feel stuffed in.
 - Moments where he should weigh options or work something out but just acts.
 - Sentences over 30 words, and "and... and... and" chains. Suggest splits.
 - Sad details that get more than one passing clause.
@@ -71,3 +78,5 @@ Then go sentence by sentence. **Scene clarity:** at every point where he sizes s
 - For a red flag from Step 1, **rewording isn't a fix.** The fix is to replace the paragraph with what he does or plainly thinks next, or to cut it. Good replacement (approved): "He stayed there until his heart slowed down. When he started again, he tested every hold twice before he put his weight on it."
 - Keep lines that are alive and plain. Don't flag flavour just for being flavour.
 - Put the Step 1 verdict list first, then the problems.
+
+Start the report with the line "chapter-sha256: <output of sha256sum on the chapter, hash only>", and write the whole report to the file you are given.

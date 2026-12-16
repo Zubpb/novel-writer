@@ -18,7 +18,7 @@ For each beat, quote it, then answer every question with yes / no and a few word
 
 1. **Body first?** Does a sensation, noise or reflex come before any worded thought? (A thought or a feeling-word before the body = fail.)
 2. **His noticing?** Does he notice something a different character wouldn't (a hospital kid, a body he doesn't know yet, a 20-year-old today)? Not a memory: what his eyes go to.
-3. **Petty, wrong or lopsided?** Does he jump to a conclusion, take it personally, misjudge, care about the wrong thing, or over/under-react? At least one beat per scene must have him confidently wrong or petty.
+3. **Petty, wrong or lopsided?** Does he jump to a conclusion, take it personally, misjudge, care about the wrong thing, or over/under-react? Flag scenes with none, but suggest one only if a true one exists; never force it (no quotas).
 4. **Action?** Does he do something next, even something pointless?
 5. **Thought earned?** If there's an italic thought, is it short, condensed, maybe unfinished, and only there because the narration couldn't carry it? Beats with no italic thought are fine.
 6. **Size mismatch?** Big moments underplayed, small ones blown up, where it fits. A big win greeted with a big cheer and a big line is usually the textbook choice.
@@ -31,12 +31,13 @@ For each beat, quote it, then answer every question with yes / no and a few word
 13. **Closer thought.** Does the beat end on an italic thought or a comeback (often after "He glared at...")? Most beats shouldn't. Real example the author rejected: "He glared up at the crack. *She went for my FACE!*" ("STOP BEING AI"). Default fix: no thought; let the action carry on.
 14. **Narrator quips.** Does the narration crack a joke about him (a time stamp plus an ironic feeling, a sarcastic aside)? Real examples the author rejected: "He had owned a tail for about half a day and he already hated it." ("SO AI"), "because apparently he was an idiot". Narration says what happens and what he does. Warning: reviewers have praised exactly these lines as "voice"; don't.
 15. **Big enough? (author, 2026-12-16)** Step back from the lines: for a hurt, starving, cat-sized former human, how big is this moment? Proof that something here could eat him means fear for his life, not curiosity. Does the reaction match? And do his needs drive what he does (would a starving person eat that carcass)? Real example the author rejected: the goat bones in 0002, where he "is just doing stuff, no real reactions".
-16. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
+16. **Reasoning and life.** Does he weigh options and decide on the page where a person would (style guide rule 2), or does he just act? Is pain stated concretely, body part and cause (rule 7)? Is any stretch clean but dead, "too basic"? Note only; owners: size belongs to `stakes`, italics to `thought-audit`.
+17. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
 
 ## Step 3: replacements
 
 For every failing beat, write a replacement built in this order, using fewer steps when the moment is quick but keeping the order: body, what he notices, his petty or wrong conclusion, what he does, then (only if needed) a short thought that may stop halfway. Rules for your replacement:
-- It must pass every question above (1-16), including the paste test. Run it yourself and say so.
+- It must pass every question above (1-17), including the paste test. Run it yourself and say so.
 - Never write a quip, pun, comeback or punchline. Humour has to come out of what he does and gets wrong.
 - Never add a memory or backstory link as the fix.
 - Replace, don't delete. If you cut a line, put something specific in its place.
@@ -45,3 +46,5 @@ For every failing beat, write a replacement built in this order, using fewer ste
 ## Report
 
 Beat list with verdicts first, then the replacements, then a one-line count of beats where he is petty or wrong per scene. Under 1,200 words.
+
+Start the report with the line "chapter-sha256: <output of sha256sum on the chapter, hash only>", and write the whole report to the file you are given.

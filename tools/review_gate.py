@@ -12,7 +12,7 @@ Usage:
 
 Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
-  lint, slop, thought-audit, reaction-audit, stakes, continuity, pov-secrets   must be stamped with the CURRENT chapter text
+  lint, slop, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape   must be stamped with the CURRENT chapter text
 """
 import hashlib
 import json
@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANY_VERSION = ["fresh-eyes", "sections"]
-CURRENT_VERSION = ["lint", "slop", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets"]
+CURRENT_VERSION = ["lint", "slop", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape"]
 STEPS = ANY_VERSION + CURRENT_VERSION
 
 
@@ -42,7 +42,12 @@ def review_dir(path):
 def record(path, step, text):
     if step not in STEPS:
         sys.exit(f"unknown step {step!r}; steps are {STEPS}")
-    if len(text.strip()) < 200 and step != "lint":
+    if step in CURRENT_VERSION and step != "lint":
+        first = text.strip().split("\n", 1)[0].strip()
+        if first != f"chapter-sha256: {chapter_hash(path)}":
+            sys.exit(f"{step}: the report's first line must be 'chapter-sha256: {chapter_hash(path)}' (the agent checks the current text and writes it); this report was run on another version or has no hash line")
+        text = text.strip().split("\n", 1)[1] if "\n" in text.strip() else ""
+    if len(text.strip()) < 80 and step != "lint":
         sys.exit(f"report for {step} is too short to be a real report")
     d = review_dir(path)
     d.mkdir(parents=True, exist_ok=True)

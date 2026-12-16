@@ -43,3 +43,5 @@ The test to use on each one: **if you heard a 20-year-old say this out loud unde
 ## Report
 
 The full per-thought list first, then the tic counts, then the fixes. Under 900 words.
+
+Start the report with the line "chapter-sha256: <output of sha256sum on the chapter, hash only>", and write the whole report to the file you are given.
