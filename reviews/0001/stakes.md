@@ -1,37 +1,36 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# Stakes check, 0001 v18 (1,961 words)
+# Stakes check, 0001 v22 (re-check after the round-21 merge)
 
-Read: the brief, stakes-check.md, mc.md, the merge log, the r18 diff (one line changed, L85), and the whole chapter fresh.
+I read the whole chapter again, plus r22.diff and my v21 report (no must-fix, PASS).
 
-## Scene 1: waking, the "coffin" (L3-29)
-- Stake: he thinks he's been buried alive and the air will run out.
-- Size: right. He goes cold, kicks, shoves and screams until his lungs are empty. The dream explanation calms him because he has a reason for it ("what the good drugs did to you at the end"), not because the fear just stops.
-- Needs: nothing missing. The air and the cramped space drive everything.
-- Carry-over: his whole sick life is in his body (bracing for the burn in his chest, checking his knees and wrists), so the lack of pain reads as a real shock.
+## Scene 1: waking in the egg (L3-29)
+- **Stake:** he thinks he has been buried alive and the air will run out.
+- **Size:** right. He goes cold, kicks, screams until his lungs are empty, and gasps. The calm-down is earned because the air keeps coming. Cutting "lay there" from L29 changes nothing about the size.
+- **Needs / carry-over:** air and fear drive it. The old illness (checking the pain each morning, the chest ache from shouting) is still what he measures against.
 
-## Scene 2: claws, scraping out, hunger (L33-51)
-- Stake: getting out of the dark, plus the first wrong thing about his body.
-- Size: right. The claws frighten him ("snatched his hand back"), and he talks himself through it with the dream logic. The panic when he wakes up in the slime (L43) carries the coffin fear forward.
-- Needs: hunger pushes him to "scraped faster". Grinning at being hungry fits someone who was sick for years.
-- Carry-over: good.
+## Scene 2: scraping out (L33-49)
+- **Stake:** get out of the box, plus the shock of having claws.
+- **Size:** right. L39 "suspicious of it" keeps the patient's distrust of a body that recovers. The coffin panic on waking in the goo and the gagging are still there. Hunger arrives and makes him scrape faster.
 
-## Scene 3: cave, tail, pool, wings, roar, fall, bite, grief (L55-99)
-- Stake: at first, a dream that is finally good. Then it turns out not to be a dream: he's dead, and his family has lost him.
-- Size: right all through. Cold makes him crawl into the sunlight before anything else. Thirst beats curiosity at the pool (L71). The new beat works: he wants the dragon from the stories, roars "with everything he had", gets a squeak, tries again from lower down and it cracks higher. Then the author's line at L85 (canon, not reviewed) lands as the plain reaction to that. Trying to fly straight afterwards (L87) is believable: he's refusing to accept the weak body, and it's still a dream to him. The grief (L97-99) is the biggest reaction in the chapter, and it should be: the whine, his face pushed into his tail, not moving until cold and hunger make him.
-- Needs: hunger drops out from L55 to L89, but the water filling his stomach (L71) covers that. The cramp at L91 brings it back hard and turns the scene. Cold comes back at L71 and L99. Good.
-- Carry-over: the bitten tail is still sore at L99.
+## Scene 3: cave, body, tail bite, grief (L53-91)
+- **Stake:** wet, freezing, stuck in a strange body, then the proof that he is really dead.
+- **Size:** right. Thirst still beats caution at the pool (L65, split into two sentences now, same content). The grief beat is unchanged. L91 now ends "so he got up" instead of "dragged himself back to the broken shell", but L95 opens "He crawled back to the broken shell", so the tiredness still carries across the break.
+- **Carry-over:** the cold comes back, the tail is sore, and the cramps repeat.
 
-## Scene 4: shell, bone, skeleton (L103-113)
-- Stake: food, and then the discovery that something huge lived and died in this cave, right where he's been making noise for hours.
-- Size: right. Hunger makes him do things he'd normally refuse: he licks the shell long after the taste is gone and bites the bone anyway. His fear is all in his body: scales flat, backing away one step at a time, crouching small, staring at the dark.
-- Needs: nothing missing.
-- Carry-over: the hunger from the cramp drives the whole scene. The world feels hard through what happens to him: teeth skid off bone, and the skull's eye sockets are bigger than he is.
+## Scene 4: food and the skeleton (L95-101)
+- **Stake:** find food, then realise he has been noisy next to something huge.
+- **Size:** right. Hunger shows in what he does: he licks the bare shell and bites a bone. The fear is in his body: scales flat, backing away one step at a time, crouching low and quiet, watching.
+- **World feels hard:** yes. Stone, cold, teeth skidding off bone, no flight, no roar.
+
+## L99, the open question
+On stakes alone, the new line is the best version so far. "Right next to that thing" ties the hours to the danger from his side, so the reader feels how exposed he was without anyone saying "it could have eaten him". The reaction is the right size.
+
+Against the rulebook (wording isn't my job, but the brief asks): it is still a separate fact sentence after the body sign, close to the shape §4 lists as a "placed hindsight line". §4's "Do instead" wants the fact said from his side, with his attitude in the wording and inside his reasoning. "That thing" gives some attitude. "Right next to" puts it in his frame. It is not the "He was [feeling] when [event]" frame that line check 6 bans. My view is that it passes. If the author wants it closer to the rule, this version would pass both the rulebook and every rejection on the list (no quip, no spelled-out danger, no verdict, same length):
+"Every scale on him went flat. All that time, he had been kicking and squeaking and laughing right next to it."
 
 ## Fixes
-No must-fix flags.
-
-Optional, not blocking: L89, "he landed on his belly and slid across the stone. He lay there and laughed until he coughed." A cat-sized newborn belly-flopping onto stone from chair height should feel the landing at least once. If you want it, use a same-length swap: "He lay there, winded, and laughed until he coughed." That's +1 word, and the chapter would still be under 2,000. Only do this if another role also wants the landing to hurt.
+No must-fix. None of the round-21 changes removes a need or makes a reaction smaller than the moment needs.
 
 VERDICT: PASS

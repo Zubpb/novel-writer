@@ -142,3 +142,6 @@ Passed: shape, pov-secrets, fun, foreshadow, stakes, thought-audit, continuity, 
 
 ## Round 21 merge (v21 → v22)
 13 of 14 passed. hunt-shape failed L99 (the rulebook lists the v18 "for hours" line as a placed hindsight line), so L99 has flipped three times: it is now "He had spent hours kicking and squeaking and laughing right next to that thing.", listed for the author. Also: L39 de-echo and joined (lint: point after point); L75 "so fast that he fell over" → "and fell over"; L29 "lay there" cut; L65 and L85 split; the scene break no longer splits an action (got up → break → crawled back), and "He got up and wobbled" became "He wobbled".
+
+## Round 22 (v22): all 14 PASS. Gate passed. Exported.
+Open for the author: L99 skeleton-fear line (flipped across rounds; current: "He had spent hours kicking and squeaking and laughing right next to that thing."). New detail: the old coughing fit after deep breaths.

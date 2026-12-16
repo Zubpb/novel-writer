@@ -1,26 +1,29 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# Shape check, chapter 0001 v18
+# Shape check, chapter 0001 v22 (re-check after round-21 merge)
 
-**1. Length: PASS.** `wc -w` = 1,961 (title included). The one-line swap at L85 (7 words for 6) leaves it under the 2,000 cap. No cut needed.
+**v21 flags:** v21 had no must-fix flags. The only minor note was on L99, and it has been reworded (see 6).
 
-**2. Ending: PASS.** "He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It ends on a concrete action in the present, at a natural pause right after a discovery. It's not a callback, a deep line or a calm "closed his eyes".
+**1. Length: PASS.** `wc -w` = 1,951 (target 1,500-2,000).
 
-**3. Payoff: PASS.** The chapter has several: nothing hurts any more, he is a dragon (L79), and the tail bite proves he really died (L97). The new beat at L83-85 gives the reflection a small comic setback (the roar comes out as a squeak, and he's cat-sized) before he tries to fly. So the reveal is no longer only description, which is what the author asked for.
+**2. Ending: PASS.** "He backed into the patch of light one step at a time and crouched there, as low and as quiet as he could make himself, watching the darkness behind the skull." It ends on a concrete action plus what he is focused on, at a natural pause right after the discovery. No callback, deep line or summary.
 
-**4. Hook: PASS.** He has been "kicking and squeaking and laughing in here for hours" next to a skeleton whose eye sockets are bigger than he is, and the dark beyond it hasn't been checked. The reader wants to know what's out there.
+**3. Payoff: PASS.** He breaks out of the shell, learns he is a dragon, gets half a second of lift, and the tail bite settles that he really died.
 
-**5. Opening: PASS.** This is chapter 1. "Nothing hurt." starts cleanly from his old illness and the moment he wakes.
+**4. Hook: PASS.** A huge skeleton is curled round his shell, and he can't see what is in the dark behind its skull.
 
-**6. Pacing: PASS.** The new order is wings fail → roar squeaks → *But what the hell is with that weak-looking body?* → "If this was a dream, then he could probably fly" → the jump. Each step follows from the one before, and the jump reads as him refusing to take the weak body as final. Nothing repeats and nothing drags. The roar paragraph is about 60 words, and it pays for itself because it carries the joke.
+**5. Opening: PASS (chapter 1).** "Nothing hurt." leads straight into the morning pain check.
 
-One optional nit (not must-fix, and it predates this round): L87 "If this was a dream" restates L81 "Then he remembered it was a dream", just six lines earlier, now with the new beat in between. If wanted, use a word swap that keeps the count the same: L87 "If this was a dream, then he could probably fly." → "Dream or not, he could probably fly." That saves 4 words. I'm not marking it must-fix, because the dream belief is a deliberate thread that the cramp at L91 breaks.
+**6. Pacing: PASS.** The r22 changes (splitting L65 and L85, "so he got up" at L91, the new section opening "He crawled back to the broken shell") keep the beat order and make the scene break cleaner. The grief stop is still short.
 
-Watch item from earlier rounds: "squeak" is still used five times (L25, L55, L83, L99, L111). That's a wording question for the line hunters, not a shape question.
+**L99 open question (minor, not must-fix at shape level):** "Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing." The wording is better than "in here for hours", but the line has the same shape: a short narrator hindsight sentence placed after the fear beat. Rulebook "Do instead" asks for the hindsight fact "from his side, with his attitude in the wording", and the narrator still states the implication for him. A version that should pass the rulebook and the author's rejections is a loud blurt in his voice, like Sunny's in the benchmark. It is not a callback, quip or caps, and it saves words:
+"Every scale on him went flat.
+*I've been squeaking my head off right next to that?!*"
+Before this goes to the author, the voice/sense checkers should confirm the blurt doesn't crowd the *?!* thoughts at L35 and L73. If it does, keep the current line.
 
-The author's line at L85 is canon and was not judged.
+Rejected shapes: none at chapter-shape level. The author's line at L79 is untouched.
 
-Must-fix flags: none.
+No must-fix flags.
 
 VERDICT: PASS

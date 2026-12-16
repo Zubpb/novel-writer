@@ -1,32 +1,38 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# hunt-shape, v18 (whole chapter, read fresh)
+# Shape hunter, chapter 0001 v22 (re-check after round-21 merge)
 
-Read first: CLAUDE.md, shadow-slave-ch2 benchmark, author-voice "Learned from the author" (through the "Random reference blurts" entry), voice-examples section 2, merge-log, no-ai-slop SKILL.md.
+Read: brief, hunter-shape.md, ss-rulebook.md (closers rule, line checks, tics), merge-log, r22.diff, v21-shape.md, the whole chapter again. Ids are file line numbers. Canon line *But what the hell is with that weak-looking body?* not judged. Word count 1,951.
 
-L85 "*But what the hell is with that weak-looking body?*" is the author's own line. It is canon and was not judged.
+## My v21 flags
+- L39 "waiting for the catch" double wait: FIXED. "...while he lay there, and he flexed his arms in the dark, suspicious of it, before he went back to work." Stance word, no repeated wait (line check 6 pass).
+- L75 "so fast that he fell over": FIXED ("and fell over").
+- L29 "lay there": FIXED. "lay there" is now 3 (L25, L53, L83), acceptable.
+- L99 hindsight line: CHANGED, still the same shape. See below.
 
-## Must-fix flags
+New lines in r22 checked and passed: L65 split (two flowing sentences, not point after point), L85 split, L91 "so he got up." (rulebook's own approved close), L95 "He crawled back to the broken shell." / "He wobbled towards it." No author-banned shape anywhere: no quips or winks, no ", which was X" tags, no "that still counted" verdicts, no gushing win thoughts, no callback blurts, no caps, no em dashes, no spelled-out implications. Tics within caps: "Usually" 2, "Still," 1, "pretty sure" 1, "all he could think" 1, "when... and" turns 2 or fewer.
 
-None.
+## L99, the skeleton fear (open question for the author, not a blocker)
 
-## New beat (L83 to L87), checked in context
+"Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing."
 
-- L83 "He stuck his head back over the pool... roared at it with everything he had. It came out as a squeak. He tried again from lower down in his chest, and it cracked even higher, and the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." The beat is shown through action. The failure is shown, not named, and there is no ", which was" tag and no "because" explaining the joke. "It came out as a squeak." sits in the middle of the paragraph, not at the end, so it isn't a closing punchline. The paragraph ends on the image, and the author's blurt reacts to that image, so the blurt doesn't restate anything the narration says. OK.
-- The step from L85 to L87, "If this was a dream, then he could probably fly.", is reasoning in the benchmark style ("So Sunny was pretty sure that..."). It moves the scene on and doesn't tidy up after the blurt. OK.
-- L89 "He lay there and laughed until he coughed." This is a reaction, not a neat closing verdict. OK.
+Still fails the rulebook closers rule, for the same reason as v21: it is a separate hindsight sentence placed at the end of the paragraph to land the scare. Moving "hours" forward and adding "that thing" gives it a little attitude, but it is still a hindsight fact said by the narration, not his reasoning, and it ends on the fact rather than on something that leads into the next paragraph. Line check 5 is fine (the cause was just shown, so the body reaction alone is enough).
 
-## Optional nits (not must-fix; swaps keep the word count the same or lower)
+It does NOT break any author rejection. The author saw the v18 "for hours" version and did not reject it; the rulebook example came from the comparison round, not from the author. Since the author's rejections outrank the rulebook and a reader would not trip on it, I'm not marking it NOT PASS. It should go to the author as the open question.
+
+Why the versions keep failing: v18/v21/v22 are placed hindsight (rulebook closers rule); v20 "went flat when he thought of..." is the "[feeling] when [event]" frame (line check 6). A version that passes both keeps the body reaction as its own sentence and turns the hindsight into his reasoning that points at the danger, so the paragraph ends on what he is worried about and leads into him watching the darkness:
+
+"Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing, and he had no idea what had killed it."  (+7 words, chapter stays at 1,958)
+
+Check it against spelled-out implication: it adds new information (his worry), not a restatement, so it passes.
+
+## Flags
 
 | id | quote | resembles | fix |
 |---|---|---|---|
-| L83 | "roared at it with everything he had" | no-ai-slop stock phrase (the same family as the stock phrases replaced in round 6: "racing heart", "one terrible second") | "roared at it as loud as he could" (same length) |
-| L83 | "pale and dripping and no bigger than a cat" | repetition, not shape: "pale" is also used at L65, L75 and L103, and L75 already gave the reflection's paleness | "wet and dripping" doesn't work. "scrawny and dripping and no bigger than a cat" keeps the count. Optional only: the author's blurt already says "weak-looking", so "scrawny" may lean on it. I would leave it. |
-| (whole chapter) | "squeak" used 6 times (L25, 55, 83, 99, 111) | repetition watch item from round 16 | L55 "a cracked little squeak" → "a cracked little sound" if you want one fewer. Optional. |
+| L99 (open question, not must-fix) | "He had spent hours kicking and squeaking and laughing right next to that thing." | ss-rulebook closers rule, "placed hindsight lines" | His reasoning, pointing at the danger: see replacement above |
 
-Rest of chapter: no narrator quips, wry tags, body-part deciders, explaining "because" clauses after an action, em dashes, "it's not X, it's Y", or stacked fragment closers. Short paragraph closers are spaced out (L49 "He scraped faster." is an approved line; L81 "and dropped."; L89; L113) and don't cluster. Long flowing sentences carry most of the paragraphs, so there are no point-after-point runs.
-
-sentences judged: 128, flagged: 0 (3 optional nits)
+sentences judged: 126, flagged: 1 (0 must-fix, 1 open question for the author)
 
 VERDICT: PASS

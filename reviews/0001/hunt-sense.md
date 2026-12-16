@@ -1,28 +1,35 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# v18 sense hunt: chapters/arc-01/0001.md (1,961 words)
+# Sense in the scene: chapter 0001 v22 (re-check after round-21 merge)
 
-Thought situations:
-- L11 *Am I... dead?* : in the dark egg, no pain, waking. Not in danger yet. ok
-- L21 *A coffin. I'm in a coffin!* : panic starts here, but it is a short blurt in panic, not composed. ok
-- L37 *What the hell...?* : claws found in the dark, he is shocked but safe. ok
-- L47 *Since when do I get hungry?* : resting in the egg, safe, hungry. ok
-- L67 *That's not mine!* : sees the tail, startled, not hurt. A loud blurt. ok
-- L79 *I'm a DRAGON!* : by the pool, cold but safe. ok
-- L85 *But what the hell is with that weak-looking body?* (author's line, canon, not judged): by the pool, wet, just squeaked at his own reflection, safe. The lines around it set it up cleanly. L83 ends on the image (cat-sized, mouth open) without naming the verdict, and the thought gives his reaction to it. "But" pushes back against the L79 high and against "roared ... with everything he had", so it reads as one person's turn of mood. L87 moves straight to what he does next (the dream-logic jump) and doesn't restate the thought. No narration around it explains the joke.
+## v21 flags
+- 91.4 / 95.1 scene break cutting one action in half: FIXED. The break now falls after "so he got up", and the new scene opens with its own action ("He crawled back to the broken shell.").
+- 41.1 dozing off with no wobble about the dream: NOT CHANGED. Optional, author's call; not a must.
 
-Flagged sentences:
+## Italic thoughts vs his physical state
+Unchanged. No italic thought falls in danger, strain or pain; the skull ending has none. All ok.
 
-| id | quote | fails | closest example | fix type |
-|---|---|---|---|---|
-| (none) | | | | |
+## L99 skeleton line (open question)
+"Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing."
+Sense: ok. It is true (the spine runs round behind the shell he spent hours in; he kicked and squeaked in the shell and laughed on the stone), it is what a scared 20-year-old's mind actually jumps to (the noise he made), and "right next to that thing" puts it on his side with his attitude, which is what rulebook rule 4 asks for ("Say a dangerous hindsight fact from his side, with his attitude in the wording"). It no longer reads as the rejected placed narrator line: that one ("in here for hours") was neutral narration closing the scene; this one names the danger his way, and it isn't the chapter's last line (L101 follows). The "when he thought of..." version fails line check 6 ("He was [feeling] when [event]"), and "for hours" alone fails rule 4, so the current wording is the one version that passes both. Keep it.
 
-Notes, not flags:
-- L83 "pale and dripping" repeats "pale" from L75 ("scales so pale"). It's minor, and a reader takes it as the same reflection seen again. If you want to swap it, "wet and dripping" doesn't work (two words for the same thing), so leave it.
-- "squeak/squeaking" appears at L25, L55, L83, L99 and L111. That's a watch item from round 16, not a sense problem.
-- I checked the implication rule across the whole chapter (", which was X" tags, "because" clauses that explain a joke, restating what the action showed). Nothing matches. L69 now lets the tail following him carry the joke. L111 "He had been kicking and squeaking and laughing in here for hours" is his own realisation of the danger, not a wink at the reader, so it's ok.
+## Flags (whole chapter re-read)
 
-sentences judged: 118, flagged: 0
+| id | quote | fails | closest example | fix type | replacement |
+|---|---|---|---|---|---|
+| 41.1 (minor, carried over, author's call) | "He must have dozed off at some point, because he woke with his cheek stuck in something wet and sticky." | Too calm for what it means: he still thinks it's a dream, sleeps, wakes still in it, and nothing in him notices. | textbook reaction | his real reaction | Optional, inside 41.3: "...until his claws found the dip he had scraped, and he was still here." |
+| 91.4 / 95.1 (nit) | "...so he got up." / --- / "He crawled back to the broken shell." | Gets up, then crawls: tiny wobble. Reads fine as "off his side, onto all fours". | n/a | none needed | Leave, or "so he rolled onto his feet." |
+
+Checked and left alone:
+- 39.3 "suspicious of it": his stance on his own body, true to an ex-patient. ok.
+- 29.3 "Feeling a bit stupid about all the screaming, he waited for his heart to calm down." ok.
+- 75.3 "twisted round to look for them and fell over": plain, fits the tail and four legs. ok.
+- 85.2-3 split into two sentences: same sense. ok.
+- 101.1 closing crouch: what a tiny hatchling would do next. ok (shape is the other hunter's call).
+
+No ", which was" tags, "that still counted" verdicts, gushing win thoughts, caps, callback blurts, quips or spelled-out implications found.
+
+sentences judged: 132, flagged: 2 (0 must-fix)
 
 VERDICT: PASS

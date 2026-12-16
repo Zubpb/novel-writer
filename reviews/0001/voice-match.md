@@ -1,63 +1,42 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# Voice match, chapter 0001 v18 (role: voice)
+# Voice match, chapter 0001 v22 (role: voice)
 
-Benchmark read in full (bible/reference/shadow-slave-ch2.md), plus the full "Learned from the author" list (including "Random reference blurts" and "Spelling out what the reader already gets"), voice-examples section 2 and the merge log. Chapter is 1,961 words. Only L85 changed since v17 (diff checked). I read the whole chapter again.
+Re-check after the round-21 merge. Whole chapter re-read, plus r22.diff, rulebook (incl. line checks and tics) and merge log. Chapter not edited. 1,947 words.
 
-## Paragraph verdicts (would it sit in the benchmark with Luke instead of Sunny?)
+## v21 nits (all optional) status
+- L39 echo "waited for the bad part / waiting for the catch": fixed ("suspicious of it").
+- L41 "stuck" twice: still there (optional).
+- L81 rock two sentences: unchanged (optional, fine).
+- L97: fine.
+No v21 must-fix flags existed.
 
-- L3 "Nothing hurt.": ok. A short opener; the benchmark opens the same way ("Sunny dreamt of a mountain.").
-- L5: ok. Flowing, with his routine and attitude ("sat on his ribs like it owned them").
-- L7: ok. Real reasoning ("That made no sense, though, because..."), the benchmark's "True... However..." move.
-- L9: ok. A plain conclusion that leads into the thought.
-- L11 *Am I... dead?*: ok.
-- L13: ok. One-line beat, as the benchmark does.
-- L15: ok. "More confused than scared" is close to "more bewildered than panicked". Concrete senses.
-- L17: ok. The memory has a trigger (the monitor he can't hear).
-- L19: ok.
-- L21 *A coffin. I'm in a coffin!*: ok. Loud and specific.
-- L23: ok. Panic carried in a run-on that builds, not in fragments.
-- L25: ok. The squeak happens and he keeps screaming; the cost of shouting is concrete.
-- L27: ok.
-- L29: ok. "Of course, this was a dream" is his reasoning, not a wink at the reader.
-- L33-35: ok. Discovery through touch, plain.
-- L37 *What the hell...?*: ok.
-- L39: ok. "Well, it was a dream, and dreams were allowed to be weird" is his reasoning and attitude.
-- L41: ok.
-- L43: ok.
-- L45-49: ok. Growl, thought, grin, "He scraped faster." The approved pattern.
-- L51: ok (borderline). "Finally, his claws broke through. Cold air touched the tips." Two short facts, but the third sentence flows and the beat is a release. Not point after point.
-- L55: ok.
-- L57-59: ok. Description goes only as far as what he sees.
-- L61: ok.
-- L63-67: ok. "*That's not mine!*" is a real blurt.
-- L69: ok. The tail joke is left to the action (the author's fix holds).
-- L71: ok. "The stupid tail" puts his attitude in the narration, as the benchmark does ("the asshole was really pretty").
-- L73-75: ok. The face appears without a verdict from the narrator.
-- L77: ok. The old man's stories are planted plainly (T12).
-- L79 *I'm a DRAGON!*: ok. A peak blurt.
-- L81: ok. The Lily beat is real; "Then he remembered it was a dream" ties back to his reasoning.
-- L83 (the roar): ok. The action carries the fun: he plants his feet and roars with everything, gets a squeak, tries lower and it cracks higher. "The thing in the water... just stood there with its mouth open" is him seeing himself gawp; it is image, not a narrator joke. No ", which was" tag, no "because" explaining the joke, and no callback.
-- L85 *But what the hell is with that weak-looking body?*: the author's line, canon, not judged. In context it lands: "But" pushes back against *I'm a DRAGON!* two paragraphs up, and the narration just before gives the fact ("no bigger than a cat") without the verdict, so the thought adds his outrage instead of repeating the narration.
-- L87: ok. "If this was a dream, then he could probably fly" moves straight from outrage to bargaining, the way Sunny moves from "useless Aspect" to "let's see how I do this". The real reasoning stays.
-- L89: ok. "He lay there and laughed until he coughed" is a short closer, but it has payoff: no cough-ache like before, and it sets up the cramp.
-- L91: ok. "You didn't get cramps in dreams... did you?" is very close to the benchmark's "Surely, he couldn't be that unlucky… right?"
-- L93-95: ok.
-- L97: ok. "So he really had died." is reasoning on the page; the grief is concrete (the phone call).
-- L99: ok.
-- L103-109: ok.
-- L111: ok (this line went back and forth before and is listed for the author; no new problem).
-- L113: ok.
+## Paragraph verdicts
+All paragraphs ok. Changed lines checked:
+- L29 "lay there" cut: ok; feeling leads, action ends the sentence.
+- L39 joined: ok, no point-after-point. "suspicious of it" sits mid-sentence as a short feeling tag; acceptable, his attitude is plain.
+- L65 split: ok. Second sentence carries attitude ("the stupid tail"), not a flat fact run.
+- L75 "and fell over": ok, plainer and funnier by itself, no wink.
+- L85 split: ok, the "because" clause is his reasoning, not explaining a joke.
+- L91 "so he got up" / L95 "He crawled back to the broken shell": ok, closes the beat on a plain action as the rulebook asks; scene break no longer splits an action.
+Banned shapes swept: no quips, ", which was" tags, "still counted" verdicts, gushing win thoughts, stoic runs, callback blurts, caps, "of course" winks, or spelled-out implications. L79 author line untouched.
 
-## Flags
+## L99 (open question for the author)
+"Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing."
+Verdict: passes. It is no longer the placed hindsight line the rulebook quotes. "right next to that thing" is his wording and his fear, so the fact is said from his side with attitude (rule 4 "Do instead"). It states a fact the reader can't see on their own (how close he was, for how long), and does not spell out the implication (nothing about what killed it or whether it could come back). It follows the body reaction, which fits "in danger: show the body", where full reasoning would be wrong.
+Residual risk: a strict reader of rule 4 may still call any stand-alone hindsight sentence after a body beat a "placed" line. If the author wants it more clearly his, the version that should pass both the rulebook and the rejections puts more of his attitude in the wording, same length:
+"Every scale on him went flat. All that time he had been kicking and squeaking and laughing his head off, and that thing had been lying right behind him."
+Not a quip, not a blurt, not spelled out. Either version is fine; current one is my pick.
 
-None must-fix.
+## Tics
+"Usually" 2, "Suddenly" 1, "Still," 1, "pretty sure" 1, "he told himself" 1, "trust it" 1. Within caps. Note: "lay there" now 4x (L25, L39, L53, L83); not a listed tic, optional swap at L83 "He lay there and laughed" -> "He stayed flat on the stone and laughed".
 
-Optional nits (word swaps only, no new words; apply only if another round happens anyway):
-1. L83 "pale and dripping and no bigger than a cat": "pale" already did the work at L75 ("scales so pale they hardly had any colour"), and the word turns up 5 times in the chapter. Swap: "the thing in the water, dripping and no bigger than a cat, just stood there with its mouth open." (2 words fewer.)
-2. "squeak/squeaking/squeaky" now appears 5 times (L25, L55, L83, L99, L111). L83 needs it most. If one goes, make it L55: "and laughed, a cracked little squeak," → "and laughed, a cracked little sound,".
+## Must-fix
+None.
 
-Checked against the rejected families, all clean around the new beat: spelled-out implication (none), narrator quips (none), reference blurts or callbacks (none, now that KNIGHTS is gone), point after point (none), body parts given the choice (none), em dashes (none).
+## Optional nits
+- L41 "cheek stuck ... breath stuck" -> "woke with his cheek in something wet and sticky".
+- L83 "lay there" repeat, as above.
 
 VERDICT: PASS

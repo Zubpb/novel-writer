@@ -1,26 +1,33 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# Continuity check, chapter 0001 v18
+# v22 continuity and logic check, chapter 0001 (re-check after round-22 merge)
 
-Read in full: CLAUDE.md, STATE.md, bible/characters/mc.md (CURRENT STATE), bible/places/the-mountain-region.md, outlines/0001.md, reviews/0001/merge-log.md, the r18 diff (only L85 changed), and the whole chapter (1,961 words, under the 2,000 cap).
+I read the whole chapter again and the r22 diff. Order still holds: egg, stone, beam, tail, pool, chair rock, cramp, tail bite, grief, back to the shell, bone at the edge of the light, back into the beam. Light (pitch dark in the egg, squinting out, "eyes still used to the sun" at the bone), cold, hunger, size, wings, no flight, the death scene and Lily all stay consistent with canon and the CURRENT STATE.
 
-## The changed line (L85, the author's own line; not flagged, context checked)
-*But what the hell is with that weak-looking body?* fits the physical setup. L83 has just shown him the reflection's size ("no bigger than a cat") and the squeak, and L81 has shown the wings fail, so the "weak-looking body" has a basis in what he has seen. The "But" contrasts with *I'm a DRAGON!* (L79), which is two paragraphs up and still the current beat. L87 ("If this was a dream, then he could probably fly") follows on naturally: he is still holding the dream idea from L81. No dangling reference to the removed knights line remains in the chapter. The outline note correctly records that the blurt was rejected, and no knights canon is left in the bible.
+## v21 flags
 
-## Walkthrough (no problems found)
-1. Position: egg → stone floor (L51) → crawls into the beam (L57) → turns, sees the tail (L63-69) → pool at the edge of the light (L71) → rock by the pool, jump, slide (L87-89) → curls up and rolls over facing away from the light (L91-99) → back to the shell (L103) → into the dim area to the bone (L105-107) → backs into the light (L113). Every move is shown, and none jump.
-2. Time: daylight from the crack throughout. Sleep in the egg (L43). "In here for hours" (L111) covers the scraping, the rest and the "long time" at L99, so it holds.
-3. Body: cat-sized (L83, matches CURRENT STATE). The squeak voice was set up at L25 and L55, so the squeak at L83 is consistent, and his second, lower try shows he half-expected it. The wings opened partway once by reflex (L87), matching CURRENT STATE. The tail is sore from biting (L95, L99). He is wet and cold after hatching, then drinks and shivers. Hunger stays present: L47, the cramps at L91 and L99, the licking at L103. Night vision adjusts at L105-109 ("as his eyes caught up").
-4. Objects: the shell pieces are curved, sticky inside and crusted outside (L59, L103), which matches the outline (stony and crusted). The skeleton runs "round behind the broken shell", curled around the nest, which matches what was proposed. The rock is kitchen-chair high, a plausible three-try climb for a cat-sized body.
-5. Physics: the brief air catch from half-open wings off a chair-height rock is plausible. The bite test, the cramps and the cold are all plausible.
-6. Canon: nothing in the chapter contradicts mc.md, secrets or the outline. The old man and the stories (T12) and Lily's jumper and line all match.
-7. Clarity: the reader can picture him at each decision point (the pool, the rock, the bone).
+1. L33 "dry flakes" against the damp inside of the egg: unchanged. Still minor and optional ("and little flakes pattered onto his knees", same count).
+2. L99 "ran right round behind the broken shell": unchanged. Readable, minor, optional.
 
-## Optional nit (not must-fix, carried from round 15)
-L83: "the thing in the water... just stood there". A reflection seen from directly above shows mostly a face looking up, so "stood" is a little loose. It passed in rounds 16 and 17 and reads fine, so leave it unless another role raises it.
+## New lines in v22
 
-## New canon facts in v18
-None. The knights canon was removed, and the L85 line is the author's.
+- L91 "so he got up" followed by L95 "He crawled back to the broken shell." He can't stand upright (L57), so "got up" reads as getting off his side onto all fours, then crawling. Consistent, and the move now sits at the top of the new section, so nothing jumps across the break.
+- L39, L65, L75, L85: wording only, no continuity effect.
+- L99 "He had spent hours kicking and squeaking and laughing right next to that thing." Logic: correct. The egg sat beside the spine (it runs right round behind the shell), the hours add up (scraping, a doze, the cave sequence, "for a long time he didn't move"), and "that thing" points back to the skull and spine just described. "Right next to" stretches a little for the laughing at the chair rock by the pool, but in a small cave that is still fair.
+
+## L99, the open question
+
+On continuity it passes. On the rulebook it still fails rule 4: it is the same placed hindsight sentence the rulebook quotes as a failure, sitting on its own as the paragraph closer. Only "right next to that thing" was added, and the attitude in that is thin. The rulebook's fix is to give the hindsight from his side, inside his reaction, and not as a separate landing line. A version that should pass the rulebook and stay clear of the author's rejections (no spelled-out "it could have eaten him", no quip, no verdict), at the same length:
+"Every scale on him went flat, because all those hours he had been kicking and squeaking and laughing, it had been lying right there."
+This folds the fact into the reason for the body reaction. It does not spell out the implication, so the reader still does the sum.
+
+## Must-fix
+
+None for continuity. (L99 goes to the author as an open voice question. The suggestion above is optional.)
+
+## New canon facts in v22
+
+None beyond those logged in v20.
 
 VERDICT: PASS

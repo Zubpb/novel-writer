@@ -1,40 +1,36 @@
-chapter-sha256: cdfcb798fb20890896916ce3bf063987e36085c3f9db39a2a6dc0319a165de37
+chapter-sha256: 784f88ba77d8f63515523fc1543a016ea467403bf0df279bd40e24581d086e7f
 
 
-# v18 meaning check (CHECKER), chapters/arc-01/0001.md
+# Meaning check (CHECKER), chapter 0001 v22
 
-Read in full: the chapter, r18.diff, the benchmark (shadow-slave-ch2), "Learned from the author" (including the random-reference-blurt entry), merge log, outline, core.md, mc.md.
+Previous report (v21): no must-fix flags, so there was nothing to fix. I re-read the whole chapter and the r22 diff.
 
-## 1. Undercurrent: present, carried by actions
-The chapter is quietly about a body that works after twenty years of one that didn't, and then turns out to be small. It lives entirely in what he checks and notices:
-- L5-7 the morning pain check (knees, wrists, chest) finds nothing.
-- L25-27 he braces for the shouting burn and his lungs fill "all the way to the bottom without catching".
-- L41 he waits "for the catch" after tiring, and none comes. L47-49 hunger makes him grin.
-- L83-85 the turn: the roar squeaks, the reflection is cat-sized, and the author's line *But what the hell is with that weak-looking body?* lands on twenty years of a weak body without saying so. That's his want (never helpless again) carried by one plain blurt. Nothing explains the link, which is right.
-- L91 the cramp "hurt the way the bad mornings used to hurt" closes the loop on L5 through a concrete comparison he would really make. This is the chapter's best piece of meaning, and it stays unstated.
+## 1. Undercurrent
+Still there, and carried by what he does: the morning pain check, the breath that "kept coming", flexing his arms "suspicious of it" (a stance, not a label, so it fits line check 6), the hunger grin, the cramp that hurt "the way the bad mornings used to hurt", and the ending, where he crouches low and quiet next to something huge. The want (never helpless again) is set up without being said.
 
-## 2. Stated instead of felt: nothing must-fix
-- No lesson, no summing-up, no deep closing line. L111 "He had been kicking and squeaking and laughing in here for hours." lets the reader do the danger math. Good.
-- L29 "Of course, this was a dream." is his own reasoning (benchmark register), not a narrator wink. Keep.
-- L97 "his throat closed up" is a plain physical feeling word, allowed by the benchmark, and the line comes after the tail-bite proof. Keep.
+## 2. Stated instead of felt
+Nothing new. "so he got up" (L91) is a plain action close and an improvement on the old tidy hand-off.
 
-## 3. Is the emotional turn earned? Yes
-The order is joy (L79), then the missing Lily (L81 "turned his head to tell Lily"), then the dream excuse, the weak body (L85), the jump and laugh, the cramp, the tail bite twice, and only then grief (L97-99). Every step has a physical cause. L81 does the Lily beat through an action and it doesn't need more.
+## 3. Emotional turn
+Still earned. The dream belief gets strained three times, the cramp turns the bad-mornings detail against it, then the bite test, then small physical grief (Mum and the phone call, the whine, not moving), and cold and hunger get him up again.
 
-## 4. Do the feelings fit what he lived? Yes
-- The weak-body outrage fits a man who was bedridden for twenty years (mc.md: stubborn, hates being helpless).
-- He pictured the dragon face from the old man's stories (L77), which matches T12.
-- The family grief is a phone call to Mum and Dad and Lily's hand, things he knows. There's no invented history.
-- The new line sits right: "But" answers *I'm a DRAGON!* (L79) after the wings and roar fail. In the transition into L87 "If this was a dream, then he could probably fly", he reacts to the insult by trying to prove the body, which is in character (petty, refuses to lose). It reads naturally and needs no bridge.
+## 4. Feelings fit what he has lived
+Yes. Every fear and relief is measured against the illness. What he knows about dragons comes from the old man's stories. His family is human. The skeleton brings fear, not grief.
 
-## 5. Shallow spots: none a reader would notice
-- The family beat at L97 is brief, but for chapter 1, right after proof of death, short is honest. Adding more would risk the "fake drama" ban.
-- The undercurrent continues in 0002 (skeleton), and that's fine.
+## 5. Shallow spots
+None that need fixing.
 
-## Watch items (not must-fix; for other roles)
-- "squeak/squeaky/squeaking" appears five times (L25, L55, L83, L99, L111), already logged in the merge log. If anyone swaps a word, L99 "A thin, squeaky whine" → "A thin whine" is the cheapest.
-- I checked nothing around L85 for spelled-out implication. L83 ends on the image ("just stood there with its mouth open") with no narrator verdict, so the author's line carries the reaction alone. Good.
+## L99 (open question for the author)
+"Every scale on him went flat. He had spent hours kicking and squeaking and laughing right next to that thing."
+- For meaning, it passes. The fear is the right one: his helpless, noisy self next to something that could have killed him. It never says what that implies (danger, a predator, a dead mother), so the reader works it out. "That thing" puts his flinch into the wording, which the v21 line ("in here for hours") didn't have.
+- Against the rulebook (section 4, "placed hindsight lines"), it is still a separate sentence that closes the paragraph, so a strict voice checker could fail it again. The rulebook asks for the fact "from his side, with his attitude, inside his reasoning". A version that should pass both the rulebook and every author rejection (no "when he thought of" frame, no quip, no spelled-out meaning, same length):
+  "Every scale on him went flat, because all those hours he had been kicking and squeaking and laughing, that thing had been lying right there."
+  This makes it his reasoning, gives the cause after the reaction, keeps "that thing", and the paragraph ends on a fact that leads into the crouch.
+- My recommendation: either version is fine for meaning. Choose the "because" version only if the voice checker fails the current one.
 
-Word count: 1,961. No additions proposed.
+## Optional (not blocking)
+- L91 "so he got up" is followed by L95 "He crawled back to the broken shell" and then "He wobbled towards it". Getting up and then crawling reads slightly odd. Possible swap: "so he crawled back to the broken shell" at L91 and "One piece still had..." to open L95. That was roughly the v21 shape, so check the merge log before changing it.
+
+No must-fix flags.
 
 VERDICT: PASS
