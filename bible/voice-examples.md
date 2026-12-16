@@ -107,6 +107,8 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "*Sit there and think about what you did.*" (to the egg) | A parent's stock line; the egg did nothing. "Makes no sense." | Something true about it: its shell beat his teeth twice. |
 | "*If I fall off here for an egg, I swear...*" (flat against the cliff, cold, hurt, wind) | A composed joke where he has no attention to spare. "No way anyone thinks this." | His head empties: he presses into the rock until the wind lets go, then goes on one claw at a time. |
 | "He glared up at the crack. *She went for my FACE!*" | Performed comeback closing the beat; "STOP BEING AI". | (Cut. He just goes, as fast as his ribs let him.) |
+| "He had owned a tail for about half a day and he already hated it." | Dry narrator quip; "SO AI". | (Cut. "His tail kept swinging out over the drop and dragging him off balance." says it.) |
+| "He went closer, because apparently he was an idiot" | Sarcastic narrator aside, same family. | "He went closer, in case the marrow wasn't all gone" |
 
 ## 3. Luke's voice (model passages from our own chapters)
 

@@ -48,6 +48,10 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "built-turn phrase (mini-essay family)"))
     if re.search(r"\b(took him a (?:moment|second|while) to (?:work out|realise|understand)|which had not happened in|he realised that)\b", nar, re.I):
         hits.append((n, "narrator explains his feeling: give the sensation and his reaction instead"))
+    if re.search(r"\bfor (?:about |only )?(?:a|an|half a|one|two|three|\w+) (?:day|days|hour|hours|minute|minutes|week|weeks)\b[^.]*\b(?:already|and he)\b", nar, re.I) or re.search(r"\balready (?:hated|loved|missed|regretted)\b", nar, re.I):
+        hits.append((n, "dry narrator quip (time-stamp irony: 'had X for half a day and already hated it'), author: 'SO AI'"))
+    if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):
+        hits.append((n, "sarcastic narrator aside about him: show what he does instead"))
     if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):
         hits.append((n, "narrator flourish the author rejected"))
     th = re.findall(r"\*([^*]+)\*", line)
