@@ -77,3 +77,9 @@ Passed in round 9: shape, continuity, stakes, pov-secrets, thought-audit, meanin
 
 ## Round 10 (v11): all 13 roles PASS. Gate passed. Exported.
 Optional nits left for the author, not applied (applying them would mean a new round): "used to the sun" vs "used to the light" (L101); "finally" used three times; the L93 "when the monitor stopped" phrasing; L107 could split after "egg".
+
+## Author rejection after round 10: "which was ridiculous" (v11 → v12)
+The author: "this is the kind of stuff AIs write because they can't make that implication happen in the reader's brain without saying it." All 13 roles had passed it. A dedicated sweep for spelled-out implications found more of the same family. Fixed:
+- L69 "and of course it followed him, which was ridiculous, because he didn't have a tail." → "and it came with him, scraping over the stone wherever he went." Cut "Humans didn't have tails, that was like the first thing about humans." (the same move, reopened by the author's rejection).
+- L29 "It was the only explanation that made sense, so" cut. L89 "Uneasy," and "to wake himself up" cut. L77 "He knew exactly what that was." → "He had seen that face a thousand times, in the books..." L103 "Desperate," cut.
+- Kept from the sweep (real reasoning or the turn): "So he really had died", "They thought he was dead", the morphine reasoning, "like an idiot".
