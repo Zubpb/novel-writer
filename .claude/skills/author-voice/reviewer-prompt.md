@@ -52,6 +52,7 @@ The target is Shadow Slave (`bible/style-guide.md`, "How Shadow Slave does it").
 - Pretty or literary wording where a plain phrase would do.
 - The opposite too: a stretch that's flat and basic, with no energy or humour (the author called one draft "too basic"). Fix the real problems; don't sand lines that are alive.
 Short plain beat lines ("He frowned.") are fine; don't flag them.
+- **Your own fixes must not drain the scene (author, 2026-12-16: "every time you fix a rule it takes away details and makes it stoic").** For each fix, say what the passage loses. If a cut leaves him quieter or flatter, it isn't a fix: give a replacement with something specific to him (an opinion, a mistake, a petty stake, a half-finished thought, a detail only a hospital kid would notice). Flag passages that are clean but dead as hard as passages that are AI-ish.
 
 ## Step 0: run the checker
 
