@@ -1,16 +1,36 @@
-chapter-sha256: 1ecfb5be6892058c3685f1b6ee8c68433070e32d2b276c270f5cf008bb93a06a
+chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
 
 
-# Stakes recheck, round 5 (0001, three changed lines only)
+# Stakes check: 0001, round 10 (v11)
 
-**Line 33** ("They were hooked, and they grew out of the ends of his fingers..."): dropping "and hard" changes nothing at stakes level. He still pulls his hand back and holds it to his chest, which is a reaction the right size for finding claws on himself in the dark. Fine.
+Read: brief, the stakes-check skill, my round-9 report, r11.diff, the merge log, then the whole chapter again.
 
-**Line 61** ("At the edge of the light was a small pool."): word order only. Thirst still drives the scene: he drinks before he looks, gulps until he sloshes and shivers. Fine.
+## Round-9 flag
+- **L107 (skeleton fear):** fixed. "if there had been one, there could be more" gives the fear a reason in his own thinking. That was the gap a reader would notice ("why is he scared of bones?"). The weakness clause now ends on "yet", which makes it his own reckoning, not just the narrator labelling him. Cutting the ribs/dark clause costs nothing, because L109 ends on "the darkness behind the skull" anyway.
 
-**Line 93** ("Nothing else in the light was food. He got up and wobbled towards the nearest of the pale shapes."): this is the one that matters, and it fixes the motive. He comes straight from licking the empty shell twice "anyway", so the line reads as a starving body checking the lit area, finding nothing, and pushing past the edge of the light because of hunger. He isn't wandering out of curiosity. The bite on the bone in the next paragraph now follows from it: he tests whether the shape can be eaten, which is what hunger makes a person do. The pale shapes were set up at line 53, so "the nearest of the pale shapes" lands. Carry-over holds: cramps from line 87 and line 89, the wobble ("wobbled", "couldn't even walk in a straight line"), and the cold all still affect him going into the bones. The fear reaction when he sees the skull (scales going flat, thinking about what else is back there) is still the right size, and it is stronger now because hunger is what pulled him out of the light.
+## Changed lines
+- **L7:** dropping the second "even" changes nothing about stakes. Right.
+- **L15:** the split is clean, and "More confused than scared" still opens the escalation that goes confusion, then memory, then coffin panic. Right.
+- **L41:** without "just", the ache fading still lands as a surprise against "braced for". Right.
+- **L55:** the laugh is the same size, and the cold still cuts it off. Right.
+- **L71:** "have a look". Thirst still beats his plan. Right.
+- **L81:** "stared into it with his mouth still open" is a body reaction, and it is better than the stock grin line. Lily's absence lands for a second before the dream belief covers it. Right.
+- **L99:** this is a stakes improvement. Hunger now drives the next move on the page: he licks until the taste is gone, then looks round *for anything else to eat*, and that look is what finds the pale thing. The false "only stone and water" is gone.
+- **L101:** "wobbled towards it" follows straight from the line before. "eyes still used to the sun" sets up "As his eyes caught up" at L105. Right.
 
-Small optional note, not blocking: "Nothing else in the light was food" is a summary. Showing him look round (the pool, the shell, the bare stone) before he gets up would make the hunger more physical. The line works as it is, though, and fixing this isn't needed for a pass.
+## Scenes (whole read)
+1. **Waking (3-29).** Stake: "I'm dead, or buried alive and the air is running out." Right size. His breathing earns the calm-down.
+2. **Scraping out (33-51).** Stake: "Get out, and I'm hungry for the first time in years." Right. The hunger makes him scrape faster.
+3. **Cave, body, bite (55-95).** Stake: "Freezing, wet, not human, and if this isn't a dream I've lost them." Right. Cold, thirst, cramps, the two bites and the grief all land in his body. Carry-over: shivering, sore tail, a second cramp gets him up.
+4. **Food and skeleton (99-109).** Stake: "Nothing to eat, and something huge lived next to my egg, and there could be more." Right size. Scales go flat, he backs away one step at a time and crouches small. Hunger drives two things he would normally refuse: licking bare shell and biting bone.
 
-No fixes required.
+Nothing resets. His needs drive his actions all the way through, and the round-10 fixes broke nothing.
 
-PASS
+## Fixes
+No must-fix flags.
+
+Optional nit, not blocking: in L107, "he couldn't even walk in a straight line yet" could be shown through his legs, for example: "...there could be more, and he was a thing whose own legs still tangled under him." It reads fine as it is.
+
+Handover for 0002 (unchanged): he is crouched in the light, damp and cold, cramping with hunger, his tail sore from two bites. All he has had is egg goo, shell-licking and water. His eyes are on the dark behind the skull.
+
+VERDICT: PASS

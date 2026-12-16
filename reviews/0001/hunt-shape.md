@@ -1,28 +1,31 @@
-chapter-sha256: 1ecfb5be6892058c3685f1b6ee8c68433070e32d2b276c270f5cf008bb93a06a
+chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
 
 
-# Hunter: shape, 0001 round 5 (recheck, v4 -> v5)
+# Hunt: shape, chapters/arc-01/0001.md (round 10, text v11)
 
-Scope: the 3 lines changed in r5.diff (file lines 33, 61, 93) plus the paragraphs either side (31-35, 59-63, 91-95). Merge-log keeps not reopened, including round 4's "Humans didn't have tails, that was like the first thing about humans." (kept on purpose, merge-log round 4).
+Read: CLAUDE.md, bible/reference/shadow-slave-ch2.md, author-voice "Learned from the author", voice-examples.md section 2, no-ai-slop SKILL.md/eval.md, reviews/0001/merge-log.md, my round-9 report (v10-shape.md), r11.diff. Whole chapter re-read once. Merge-log keeps not reopened.
 
-Round-4 flags, status:
-- 59.1 / 61.1 repeated "A [noun] lay" opener -> RESOLVED. 61.1 is now "At the edge of the light was a small pool." The back-to-back "lay" pair is gone; "Next to him lay the pieces" (53) and "A tail lay" (59) are two paragraphs apart, which reads as normal variety.
-- 59.4 "that was like the first thing about humans" -> KEPT ON PURPOSE (merge-log round 4). Not reopened.
-- 93.1 "Apart from the pool, the pale shapes were the only other things in here." -> RESOLVED. Now "Nothing else in the light was food." That's his own judgment after licking the shell. It's true (the bones are outside the light), it's short and plain, and it gives the reason for moving to the bones without a "because" tag or a narrator explanation.
-- Borderline 33.2 "hooked and hard" echoing "hard and narrow" -> RESOLVED ("hard" dropped).
+## Round-9 flags
 
-Changed lines, verdicts:
-- 33.2 "They were hooked, and they grew out of the ends of his fingers where his nails should have been." ok
-- 61.1 "At the edge of the light was a small pool." ok
-- 93.1 "Nothing else in the light was food." ok
-- 93.2 "He got up and wobbled towards the nearest of the pale shapes." ok
+- 46.2 L99 "Around him there was only stone and water." (MUST): FIXED. Now he looks round for food and sees the pool, the stone and the pale thing; the closer is gone, and the line is true.
+- 27.2 L55 laugh grammar (MUST): FIXED. "lay there shaking and gulping down the cold air, and laughed, a cracked little squeak, until the cold made him stop" reads cleanly aloud.
+- 39.1 L81 "the grin slid right off his face" (should): FIXED. "stared into it with his mouth still open" is a plain physical reaction, set up by him turning to speak to Lily.
+- 7.3 L15 comma sandwich (minor): FIXED as suggested.
+- 47.2 L101 "light" twice (minor): FIXED ("eyes still used to the sun").
 
-No flags.
+## Changed lines checked
 
-Borderline, not flagged:
-- 91.4 / 93.1: "tasted of salt and nothing" then "Nothing else in the light was food." A word echo across the paragraph break, and "light" appears twice in 93 ("in the light", "out of the light"). Mild repetition, not a rejected shape.
-- Carried over from round 4 and still fine: 53.4 "...and all of them were curved."; 81.1 / 83.1 both open on "It hurt".
+L7, L15, L41 ("Instead, the ache faded."; it's mid-paragraph and the next sentence carries on, so ok), L55, L71, L81, L99, L101, L107: all ok on shape. No em dashes, no not-X-but-Y, no quips, no body-part deciders, no new flat closers, no point-after-point runs.
 
-sentences judged: 13, flagged: 0
+## Flags in v11 (minor only, none must-fix)
 
-PASS
+| id | line | quote | resembles | fix (replacement in the benchmark register) |
+|---|---|---|---|---|
+| 46.2 (minor) | 99 | "When he finally lifted his head and looked round..." | Read-aloud repetition (eval 11): L73 is "When he finally did look", the same opener, and "Finally" also starts L51. | "When he lifted his head at last and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale." |
+| 50.2 (minor) | 107 | "...and if there had been one, there could be more, and he couldn't even walk in a straight line yet." | Slight stumble aloud (eval 11): "one" lands vaguely after "Something that big". | "Something that big had lived in here, right next to his egg, and if there had been one of those, there could be others somewhere in the dark, and he couldn't even walk in a straight line yet." |
+
+Word count roughly 2,000, unchanged by these suggestions.
+
+sentences judged: 125, flagged: 2 (0 must-fix)
+
+VERDICT: PASS

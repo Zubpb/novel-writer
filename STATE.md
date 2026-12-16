@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 "Lucky", rewritten again in the Shadow Slave benchmark register after the author rejected the stoic opening (about 1,990 words); in re-check rounds (2026-12-16). 0002 predates the rewrite and must be redone to start where 0001 now ends (in the cave, at the skeleton).
+**Last chapter written:** 0001 "Lucky", rewritten again in the Shadow Slave benchmark register after the author rejected the stoic opening (about 1,998 words); all 13 roles passed in round 10 and the gate passed (2026-12-16). Waiting on the author's read. 0002 predates the rewrite and must be redone to start where 0001 now ends (in the cave, at the skeleton).
 **Published up to:** none
 
 ## Working on now

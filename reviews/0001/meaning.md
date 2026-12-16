@@ -1,17 +1,33 @@
-chapter-sha256: 1ecfb5be6892058c3685f1b6ee8c68433070e32d2b276c270f5cf008bb93a06a
+chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
 
 
-Meaning check, CHECKER mode, round 5 recheck. Scope: only the 3 lines changed in r5.diff (chapter lines 33, 61, 93). The chapter holds the new versions.
+# Meaning check (CHECKER, round 10), chapter 0001 "Lucky", v11
 
-1. Line 33: "They were hooked, and they grew out of the ends of his fingers..."
-   Dropping "and hard" costs nothing. Line 31 already says "hard and narrow". The discovery still happens through touch in the dark, and that keeps the body-that-works undercurrent in what he does, so the scraping line just after it still lands. No stated feeling. OK.
+Read: benchmark (shadow-slave-ch2), author-voice "Learned from the author", merge log, my round-9 report, r11.diff, whole chapter.
 
-2. Line 61: "At the edge of the light was a small pool."
-   Only the word order changed. It still opens the drinking beat, which shows his want through the body (cold water, gulping until he shivers) and never says it. OK.
+## Round-9 flag
+1. L107 "while" tense clash: fixed. "Something that big had lived in here, right next to his egg, and if there had been one, there could be more, and he couldn't even walk in a straight line yet." It now reasons on the page (benchmark register), and it still ends on his weakness, which is the want (never helpless again). The "yet" quietly carries the body-that-works thread: he expects to get better. Good.
 
-3. Line 93: "Nothing else in the light was food. He got up and wobbled towards the nearest of the pale shapes."
-   This is better than the old line. It comes straight after he licks the empty shell twice, so hunger now decides where he goes, and the push to the bones comes from his body, not from the narrator listing what is in the room. That carries the "this new world is tough, he's starving" thread the author asked for, and it sets up him biting the bone. It is a plain thought from inside his head, not a lesson and not a deep line. "The pale shapes" points back to line 53 ("Pale shapes stood out there"), so the reference holds. OK.
+## Changed lines
+- L7 "and on a good night it only blurred the pain": reads cleaner; the point (no pain scares him) still lands.
+- L15 split: "He tried to sit up and banged his head. More confused than scared, he pushed out..." The state is still there, and the fear still builds in the right order (confusion, then the monitor memory, then the coffin). Fine.
+- L41 "the ache faded": still the beat of a body that doesn't fail him. Fine.
+- L55 "and laughed, a cracked little squeak": relief at being out, intact.
+- L71 "have a look": fine.
+- L81 "stared into it with his mouth still open": better than the stock "grin slid off". The open mouth is the word to Lily he never said, so the missing-her beat is shown, not named, and it stays short before the dream belief covers it. Good.
+- L99: he looks round for food and finds only the pool, the wet stone and "something pale". The hunger now drives him to the bones, so the fear at the end comes out of need, not curiosity. Good for stakes and meaning both.
+- L101 "eyes still used to the sun": fine for meaning. (Small wording note for continuity, not mine to gate: he has only seen one beam, so "used to the light" would be more exact.)
 
-None of the 3 lines states depth, overstates a feeling, or steps outside what Luke has lived. Nothing to fix.
+## Whole chapter
+The undercurrent still holds from start to end. A body that works after twenty years of one that didn't comes through in the morning check, full lungs, the ache that fades, the hunger grin, and "the way the bad mornings used to hurt". The turn is earned by the jump, the cramp and the two bites, and the grief comes through what he does (throat closes, the whine pushed into his tail, lying still until cold and hunger move him). Every feeling comes from his human life. He feels no dragon-mother grief at the skeleton, only fear of its size. The ending is concrete, with no deep closer.
 
-PASS
+## Checker questions
+1. Undercurrent carried by action: yes.
+2. Nothing stated that should be felt.
+3. The turn is earned.
+4. Every feeling fits what he has lived.
+5. Nothing shallow is left.
+
+No must-fix flags.
+
+VERDICT: PASS

@@ -1,42 +1,39 @@
-chapter-sha256: 1ecfb5be6892058c3685f1b6ee8c68433070e32d2b276c270f5cf008bb93a06a
+chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
 
 
-# Reaction audit, round 5 recheck (chapters/arc-01/0001.md)
+# Reaction audit: 0001, round 10 recheck (v11 text)
 
-Scope: only the 3 lines changed in r5.diff, read in their beats. The chapter now has the new (">") versions at lines 33, 61 and 93.
+Read: the reaction-audit template, the brief, the merge log (rounds 1-9), my round-9 report (v10-reaction.md), r11.diff, then the whole chapter once. I did not reopen the lines the merge log keeps on purpose: "Knees, wrists, chest", the coffin blurt, *Am I... dead?*, the humans-and-tails line, "Mum and Dad would know by now", and the skull without "what killed it".
 
-## Beat verdicts
+## Round-9 items: status
+In round 9 I had no must-fix flags, only three optional ones.
+- **A. L99 (look for food instead of the narrator verdict): taken.** "When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale." Hunger drives the look, and the line now leads straight into L101. It also fixes the false "only stone and water" line. Q1-17 pass.
+- **B. L55 laugh: fixed differently.** "and laughed, a cracked little squeak, until the cold made him stop." The laugh is involuntary, the cold is the body cutting it off, and the grammar is clean. Pass.
+- **C. L81: taken.** "for a second he stared into it with his mouth still open." It's a body reflex that belongs to this moment (he's mid-sentence to Lily), with no stock phrase and no label. Pass.
+- The L7 "even" nit is fixed.
 
-**1. Claws (lines 31-35).** "They were hooked, and they grew out of the ends of his fingers where his nails should have been."
-- The edit drops "and hard". That was a repeat of line 31 ("hard and narrow"), so cutting it is right and loses nothing.
-- Body first: yes. He snatches his hand back and holds it to his chest before he understands anything.
-- His noticing: yes. He feels the points with his other hand in the dark, where nails should be.
-- Action: yes. He scrapes again and makes a dip in the wall.
-- No thought, no label, no closing line. Paste test: the line is tied to this body and this scene.
-- **PASS**
+## Changed lines: beat verdicts
+- **L7.** One "even" now. The reasoning is still on the page. Pass.
+- **L15.** "He tried to sit up and banged his head." comes before the feeling, so the body is still first. "More confused than scared, he pushed out..." flows. Splitting the comma splice doesn't create a flat run, because the sentences around it are long. Pass.
+- **L41.** "the ache faded" (with "just" cut) reads the same. Pass.
+- **L55, L71, L81.** Pass (above). "have a look" fits his voice.
+- **L99 to L101.** The look-round sets up the pale thing, then "wobbled towards it". "eyes still used to the sun" matches the warm daylight beam at L57. The geography agrees with L105: the spine runs behind the shell, and he sees it past the edge of the light. Pass.
+- **L107 fear.** "Every scale on him went flat. Something that big had lived in here, right next to his egg, and if there had been one, there could be more, and he couldn't even walk in a straight line yet." The body comes first, then his reasoning on the page in one breathless chained sentence, ending on his own weakness. That's fear for his life, not curiosity (Q15), and Q16's reasoning is present. There's no label, no quip, no closing thought, and it passes the paste test (egg, the straight-line walk). Without the ribs/dark clause the line no longer echoes the last line. Pass.
+- **L109.** Unchanged: action, no closing thought. Pass.
 
-**2. Pool / thirst (line 61).** "At the edge of the light was a small pool."
-- This only changes the order of a setting sentence. The reaction itself is unchanged: he drinks before he has even looked and gulps until he is shivering. That reaction is need-driven (Q15) and lopsided (Q3).
-- It fits the beam set up on line 51.
-- The inverted word order is plain and doesn't add rhythm or false drama.
-- **PASS**
-
-**3. Hunger drives him to the shapes (line 93).** "Nothing else in the light was food. He got up and wobbled towards the nearest of the pale shapes."
-- Need-driven (Q15): yes, and this is better than the old line. The old "Apart from the pool, the pale shapes were the only other things in here" was an inventory sentence. The new line ties the move straight to his hunger right after he licks the shell clean. A starving person checks the lit patch, finds nothing, and goes into the dark for more.
-- Literal sense (Q9): true. The lit area holds the shell pieces (already licked), the pool and the rock.
-- Petty or wrong: yes, implied. He walks towards the shapes as possible food, then bites a bone and his teeth skid off (line 95). The wrong hope pays off in what he does, with no quip.
-- Reasoning (Q16): a short decision is on the page: nothing here, so he goes there.
-- Q10 check: this is his conclusion, not a neat verdict on how he feels. No emotion label.
-- Paste test: tied to this cave and this light, so it passes.
-- No italic thought and no closing line. The beat runs on into the bone discovery and his fear at line 99.
-- **PASS**
+## Full re-read
+The unchanged beats still pass: waking and the dead guess, the coffin panic and the squeak, breath without the burn, the dream grab, the claws, the rest without exhaustion, waking in goo, the hunger grin, the hatching, the tail, the drinking, the reflection, the DRAGON blurt, the jump, the cramp, the tail bite, the grief, the shell licking, the bone bite, and the skeleton.
+- No narrator quips (Q14).
+- No closing comebacks (Q13).
+- No rejected shapes (Q10).
+- No composed thoughts in pain or danger (Q11).
+- The fixes drained no beat (Q17).
+- No new runs of short flat sentences. The only short standalone lines are the approved ones: "Nothing hurt.", "He opened his eyes.", "Luke looked round.", and the italic blurts.
 
 ## Replacements
+None required. Nothing I would flag for the author.
 
-None needed.
+## Petty or wrong per scene
+Scene 1: 4. Scene 2: 3. Scene 3: 4. Scene 4: 2 (he bites a bone, and treats the light as safety).
 
-## Petty or wrong count
-
-Changed beats: 1 (line 93: he heads into the dark expecting food and bites a bone).
-
-PASS
+VERDICT: PASS

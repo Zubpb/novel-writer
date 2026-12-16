@@ -74,3 +74,6 @@ Passed in round 9: shape, continuity, stakes, pov-secrets, thought-audit, meanin
 - L99 "Around him there was only stone and water." was false, because the spine runs behind the shell (flagged by foreshadow, hunt-shape, hunt-sense, fresh-eyes and three others). He now looks round for food and sees the pool, the wet stone, and something pale past the edge; L101 "wobbled towards it", "eyes still used to the sun".
 - L107: the "while" tense clash is fixed. The fear gets its reason ("if there had been one, there could be more"), and the ribs/dark clause is cut to avoid echoing the last line.
 - L55 laugh grammar; L15 comma splice; L7 second "even" cut; L71 "have a look"; L81 stock "grin slid off" → "stared into it with his mouth still open"; two "just" cut.
+
+## Round 10 (v11): all 13 roles PASS. Gate passed. Exported.
+Optional nits left for the author, not applied (applying them would mean a new round): "used to the sun" vs "used to the light" (L101); "finally" used three times; the L93 "when the monitor stopped" phrasing; L107 could split after "egg".

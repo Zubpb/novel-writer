@@ -1,21 +1,31 @@
-chapter-sha256: 1ecfb5be6892058c3685f1b6ee8c68433070e32d2b276c270f5cf008bb93a06a
+chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
 
 
-Round 5 shape recheck, chapters/arc-01/0001.md (changed lines only)
+# Shape check, chapter 1, round 10 (v11)
 
-Length: 1,637 words (wc -w). Inside the 1,500-2,000 target. PASS.
+**Word count:** `wc -w` gives 2,005. Without the heading and the three `---` lines, that is about 1,998 words of prose. That is inside 1,500-2,000 but right at the top. Any further fix has to swap words, not add them.
 
-Changed lines (file holds the ">" side of r5.diff):
+**Round-9 flags:** I had none. My side note about "into the dark" (L107) sitting right before "the darkness behind the skull" (L109) is fixed, because the ribs/dark clause is gone from L107.
 
-1. Line 33: "They were hooked, and they grew out of the ends of his fingers where his nails should have been."
-   Dropping "and hard" removes a repeat of line 31 ("His fingertips were hard and narrow"). No shape effect; the scraping beat stays the same length and leads into the dip in the wall. OK.
+**Changed lines, checked one by one:**
+- L7, L41, L55, L71: small wording trims. They don't change the shape.
+- L15: "He tried to sit up and banged his head." is now its own sentence, but the next sentence flows on ("More confused than scared, he pushed out..."), so this is not a point-after-point run.
+- L81: "stared into it with his mouth still open" holds the Lily beat just as long as the old line did. Good.
+- L99-101: he now looks round for food and spots "something pale" past the edge of the light, and then "wobbled towards it". This makes his walk to the bones a hunger choice and moves the scene forward cleanly. It also fixes last round's false "only stone and water".
+- L107: "if there had been one, there could be more" gives the fear a reason without slowing the end.
 
-2. Line 61: "At the edge of the light was a small pool."
-   Plain scene-setting, keeps the same beat order (pool, drink, then the face in the water). No pacing change. OK.
+**1. Length: OK.** No split needed, and the four sections are still in proportion.
 
-3. Line 93: "Nothing else in the light was food. He got up and wobbled towards the nearest of the pale shapes."
-   Better than the old line. It ties straight to the licked shell just before it, so hunger is what sends him out of the light to the bones. That gives the walk to the skeleton a reason and keeps the build to the ending tight. "The pale shapes" still points back to line 53, where they were introduced, so the reader knows what he is walking to. OK.
+**2. Ending: OK.** "He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It is concrete and in the present, right after the discovery, with no callback and no deep line.
 
-Ending, payoff, hook and opening are untouched by these edits and stand as passed in earlier rounds (ends on him crouched in the light watching the space behind the skull: concrete, present, natural pause).
+**3. Payoff: OK.** No pain, full lungs, breaking out of the egg, "*I'm a DRAGON!*", the wings catching air for half a second, and the tail bite that proves he really died.
 
-PASS
+**4. Hook: OK.** A creature big enough to leave that skeleton lived "right next to his egg", "there could be more", and he is weak, cold and still hungry.
+
+**5. Opening: OK.** This is chapter 1. "Nothing hurt." leads straight into his morning pain check.
+
+**6. Pacing: OK.** Nothing drags or rushes. The grief beat (L93-95) keeps its own paragraph before the hunger pulls him up, and the new L99 look-round costs no extra beat.
+
+**Must-fix:** none. Keep the count at or under 2,000.
+
+VERDICT: PASS
