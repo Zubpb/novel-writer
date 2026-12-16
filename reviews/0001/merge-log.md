@@ -128,3 +128,14 @@ Watch items for the author: caps in *The old man's dragons ate KNIGHTS!* (the fa
 
 ## Round 17 (v18): all 14 roles PASS with the author's line. Gate passed. Exported.
 Optional nits not applied: "squeak" used five times; L83 could split at "higher."
+
+## Shadow Slave comparison system (v18 → v20)
+18 agents compared every paragraph with the benchmark and wrote rewrites, which were merged into a rulebook (`.claude/skills/author-voice/ss-rulebook.md`) and reviewed. A rules-only rewrite was then blind-judged against the direct-comparison version over 3 rounds: the rules-only version was worse on 21, then 17, then 15 of about 38 beats. The final gaps became the rulebook's line checks. v20 is the direct-comparison version, with the 6 beats where the rules-only version won.
+
+## Round 20 merge (v20 → v21)
+Passed: shape, pov-secrets, fun, foreshadow, stakes, thought-audit, continuity, meaning. Not passed: reaction-audit, hunt-shape, fresh-eyes, sections, hunt-sense, voice-match.
+- The rewrite had undone recorded fixes on the tail line ("backwards in a panic... wherever he went") → restored to "He scrambled away from it, and it came with him, scraping over the stone." A "never undo a recorded fix" rule was added to the rulebook.
+- Cut spelled-out lines: "he was badly thirsty", "hungry enough to bite it", "refusing to believe it", "to check".
+- The second "lay there... laughed until" ending was removed (L53). "It stung" was cut before the tail-bite test (it broke the cramp logic). "exactly" was cut from the cramp line.
+- Squinting and dazzled when he first sees the cave. He goes on all fours (not "four legs") before he has seen his body. He spots the pool (natural order) and the skull is "turned towards him".
+- He gets up only once (L91 → L95). "trust it" and "Bewildered" were cut (tic caps). The fear line was reverted to the v18 wording the author saw.

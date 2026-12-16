@@ -2,6 +2,8 @@
 
 ## How to use
 
+- **Never undo a recorded fix.** Before rewriting any line, check `reviews/NNNN/merge-log.md`. A rewrite of chapter 1 brought back "backwards in a panic... wherever he went" on the tail line, undoing three fixes the merge log had recorded, one of them for a line the author rejected. Lines the merge log fixed or kept on purpose stay as they are unless a checker raises a new problem with them.
+
 - **Drafter:** keep this open while you write. Before you finish each paragraph, find the "When" that fits it and write it the "Do instead" way, then run "Line checks before you finish a paragraph" on it. Read `bible/reference/shadow-slave-ch2.md` in full before the first draft of a session. This rulebook replaces comparing every paragraph to Shadow Slave again.
 - **Voice-match checker:** go through the chapter one paragraph at a time. For each paragraph, name the rules that apply and mark each pass or fail. Every fail must quote the line and give a replacement written the "Do instead" way. Then run every item of "Line checks before you finish a paragraph" on the paragraph and mark each pass or fail the same way. Replace a failing line. Don't just delete it, because that leaves a flat spot. Also check the whole chapter for overuse (see "Tics to watch" at the end). A rule applied in every paragraph becomes the same metronome the author rejected.
 - **What always wins:** the author's rejections in `.claude/skills/author-voice/SKILL.md` ("Learned from the author") and `bible/voice-examples.md` section 2 override everything here. No rule below permits any of these:
