@@ -56,6 +56,8 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "body part given the choice ('his stomach wouldn't let him stop'): author 'so AI'; show the action and stop"))
     if re.search(r"\bThat was (?:fine|okay|ok|good|great|something)\b[^.]*\b(?:probably|maybe|anyway|right)\b", nar):
         hits.append((n, "wry past-tense tag ('That was fine, probably'): narrator winking, author rejected"))
+    if re.search(r",\s*which was (?:ridiculous|absurd|stupid|insane|crazy|weird|funny|ironic|typical|perfect|great|wrong|unfair|ridiculous enough)\b", nar, re.I) or re.search(r"\band of course (?:it|he|she|they)\b", nar, re.I):
+        hits.append((n, "narrator spells out the implication (', which was ridiculous', 'and of course it'): let the action make the point"))
     if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):
         hits.append((n, "sarcastic narrator aside about him: show what he does instead"))
     if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):

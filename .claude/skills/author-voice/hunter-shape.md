@@ -6,6 +6,8 @@ Gate step `hunt-shape`. One agent sees the WHOLE chapter and gives a verdict on 
 
 **Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
 
+**Spelled-out implication (author, 2026-12-16).** Also flag the opposite of trusting the reader: narration that names what the action already showed. Bad: "and of course it followed him, which was ridiculous, because he didn't have a tail." "Of course" is fine when it is his reasoning; it is wrong when it winks at the reader about a joke the event already made. Flag ", which was [verdict]" tags, "because" clauses that explain a joke or irony, and sentences that restate what the previous action showed.
+
 You hunt for sentences this author would call AI or textbook. You judge the SHAPE of each sentence and paragraph. Don't edit files; only report.
 
 Read first, in this order:

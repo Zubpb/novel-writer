@@ -110,6 +110,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "He had owned a tail for about half a day and he already hated it." | Dry narrator quip; "SO AI". | (Cut. "His tail kept swinging out over the drop and dragging him off balance." says it.) |
 | "He went closer, because apparently he was an idiot" | Sarcastic narrator aside, same family. | "He went closer, in case the marrow wasn't all gone" |
 | "he gagged twice and kept chewing, because his stomach wouldn't let him stop." | Body part made the decider; "so AI". | "he gagged twice and kept chewing." |
+| "...and of course it followed him, which was ridiculous, because he didn't have a tail." (author: AI spells out the implication instead of letting the reader get it) | "He scrambled backwards in a panic to get away from it, and it came with him, scraping over the stone wherever he went." |
 
 ## 3. Luke's voice (model passages from our own chapters)
 

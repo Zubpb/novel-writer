@@ -16,6 +16,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 
 **Red flags.** These override "keep lines that are alive". Wording that is fine doesn't save a paragraph with a built shape.
 
+- **Spelled-out implication.** The narrator names what the reader already got from the action: "and of course it followed him, which was ridiculous, because he didn't have a tail." The author: "AIs write this because they can't make that implication happen in the reader's brain without saying it." Flag any ", which was [verdict]" tag, any narrator "of course" wink, any "because" clause that explains a joke or an irony, and any sentence that restates what the previous action showed.
+
 1. **Built mini-essay:** a memory or fact is set up, then a poignant detail placed for effect, then a contrast with now ("Tonight he..."), then a turn or self-deflating joke ("Then again..."). Real example the author rejected: "The last time anyone had tested his grip, it had been a physio with a plastic grip tester. You squeezed it as hard as you could and a needle moved. His number had been so low she'd written it down without saying it out loud. Tonight he'd held himself up on one claw. Then again, he weighed about as much as a cat now, so there hadn't been much to hold."
 2. **Explaining to the reader:** narration that explains how something works or what it meant ("You squeezed it as hard as you could and a needle moved"). He knows; he wouldn't explain it to himself.
 3. **Placed poignant detail:** a small sad detail that exists to make the reader feel something ("written it down without saying it out loud", "nobody coming").

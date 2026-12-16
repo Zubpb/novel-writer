@@ -2,6 +2,8 @@
 
 Gate step `voice-match`. One agent compares the chapter, paragraph by paragraph, with the author's benchmark chapter. Added after the author rejected a "stoic point after point" opening that every other checker passed.
 
+
+**Spelled-out implication (author, 2026-12-16).** Also flag the opposite of trusting the reader: narration that names what the action already showed. Bad: "and of course it followed him, which was ridiculous, because he didn't have a tail." "Of course" is fine when it is his reasoning; it is wrong when it winks at the reader about a joke the event already made. Flag ", which was [verdict]" tags, "because" clauses that explain a joke or irony, and sentences that restate what the previous action showed.
 ---
 
 Read `bible/reference/shadow-slave-ch2.md` in full first. That is how this author wants the book to read. Then read the chapter. Don't edit files; only report.
