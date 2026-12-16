@@ -27,12 +27,13 @@ For each beat, quote it, then answer every question with yes / no and a few word
 9. **Literal sense.** Is every joke, gloat and familiar phrase literally true about the thing in front of him? ("*Not so tough now, are you?*" to an egg that was never tough = fail.)
 10. **Rejected shapes.** Any quip addressed to an object, pun-shaped gloat, mild disbelief question ("*Wait, seriously? That worked?*"), stock phrase in the wrong place ("*Sit there and think about what you did*"), neat verdict line, emotion label, stock body phrase (heart skipped, cold sweat, wave of), or a line chosen because "he should feel X here"?
 11. **Spare attention?** Is he in danger, pain, cold or hard effort? Then he has no room for a composed thought, joke or comment on his situation. Real example the author rejected: "*If I fall off here for an egg, I swear...*" while flat against a cliff on a ledge narrower than his feet. Thoughts there are nothing, one swear, or the next move.
-12. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
+12. **Mood.** Does the thought sound like someone in his state right now? When he's cold, hungry, hurt or beaten, it should sound like someone having a bad time: outraged at the situation, sulky, bitter at his luck, hostile (Shadow Slave ch. 2). Light, witty or reasonable thoughts during misery fail. Real examples the author rejected: "*Whose side are you on?*" and "*Fair enough. I was eating her eggs.*" in chapter 2.
+13. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
 
 ## Step 3: replacements
 
 For every failing beat, write a replacement built in this order, using fewer steps when the moment is quick but keeping the order: body, what he notices, his petty or wrong conclusion, what he does, then (only if needed) a short thought that may stop halfway. Rules for your replacement:
-- It must pass every question above (1-12), including the paste test. Run it yourself and say so.
+- It must pass every question above (1-13), including the paste test. Run it yourself and say so.
 - Never write a quip, pun, comeback or punchline. Humour has to come out of what he does and gets wrong.
 - Never add a memory or backstory link as the fix.
 - Replace, don't delete. If you cut a line, put something specific in its place.
