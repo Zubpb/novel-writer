@@ -103,7 +103,8 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "Except morphine had never done this, not once." | Emphasis tag on a sentence that already says it. | "Except morphine had never done this." |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
 | "*Wait, seriously? That worked?*" (tail cracks the egg) | Mild disbelief question; "still a bit stoic". | A loud, cocky win: he gloats at the egg. |
-| "*HA! Who's the shell now?*" | Pun shape bent to fit; "makes no sense". | Plain trash talk that means something: "*Yeah. That's right. Sit there and think about what you did.*" |
+| "*HA! Who's the shell now?*" | Pun shape bent to fit; "makes no sense". | Trash talk that is literally true about the egg (see next row). |
+| "*Sit there and think about what you did.*" (to the egg) | A parent's stock line; the egg did nothing. "Makes no sense." | Something true about it: its shell beat his teeth twice. |
 
 ## 3. Luke's voice (model passages from our own chapters)
 
