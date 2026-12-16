@@ -40,3 +40,7 @@ Kept on purpose: "waited for the heavy kind of tired ... it never came" (it echo
 Passed: thought-audit, shape, continuity, meaning, stakes, foreshadow, reaction-audit, sections.
 Fixed: "Apart from the pool, the pale shapes were the only other things in here." (flagged by pov, sense, shape hunter, fresh-eyes, continuity: he can't know it, and it isn't true) -> "Nothing else in the light was food."; "A small pool lay" (repeated "lay" opener) -> "At the edge of the light was a small pool."; "hard" repeated -> dropped from the claws line.
 Kept on purpose: "Humans didn't have tails, that was like the first thing about humans." (shape hunter flagged it as a narrator joke; reaction, sense, thought and sections passed it; it is the author's own tone example from mc.md, in narration).
+
+## Author rejection after v5 -> v6 (voice rewrite)
+
+The author: the opening is "very stoic point after point"; use the Shadow Slave chapter as the example of how to write, always. Saved as `bible/reference/shadow-slave-ch2.md`. Whole chapter rewritten in that register: flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", loud blurts. Beats unchanged. Lines "kept on purpose" earlier are reopened for this round.
