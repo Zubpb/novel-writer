@@ -98,3 +98,10 @@ Passed: foreshadow, continuity, pov-secrets, shape, reaction-audit. The L77 rewr
 - L87 "he wasn't laughing any more" (a stated mood change; flagged by stakes, meaning and sections) → "and even after it let go, he didn't get up."
 - L49 "anyway" cut (third use in the chapter, pointing at the contrast). L93 "must still have been".
 Lesson for merging: a fix line can bring in the very failure it was meant to remove, so every new line goes through a full round.
+
+## Round 13 merge (v14 → v15)
+Passed in round 13: shape, thought-audit, foreshadow, pov-secrets, meaning, voice-match, fresh-eyes, hunt-shape, sections, hunt-sense. Not passed: reaction-audit, stakes, continuity.
+- L95 "He lay down" after "didn't get up" was a position error → "He rolled over".
+- L25 "that sounded nothing like a person" spelled out the squeak (reaction must-fix; the shape hunter agreed) → cut.
+- L107 "and he couldn't even walk in a straight line yet" had the narrator sum up his weakness at the final beat (stakes must-fix) → "Whatever this had been, it had lived right next to his egg, and if there had been one, there could be more." This clause went back and forth between rounds, so it is listed for the author.
+- L69 "wherever he went" cut (it repeated "came with him"). L77 third "on its own" cut.
