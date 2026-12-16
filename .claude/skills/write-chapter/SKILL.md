@@ -24,6 +24,10 @@ Record each step as it's done: `python3 tools/review_gate.py record <chapter> <s
 
 If the outline leaves a real choice open (what a creature is, how a scene ends), ask in plain chat, short, with a recommendation. Write the answers into the outline before drafting.
 
+## 2b. Planners (before the beat plan, in parallel)
+
+Run `foreshadow-check.md` and `meaning-check.md` in PLANNER mode as two separate agents. Their suggestions feed the beat plan; the author's outline and decisions still win.
+
 ## 3. Beat plan (internal, not shown)
 
 For each beat of the outline, write one line each for:
@@ -75,13 +79,16 @@ The author asked for separate agents each checking their own thing, run in paral
 | `continuity` | `continuity-check.md` | position, time, body, objects, physics, canon, clarity |
 | `pov-secrets` | `pov-canon-check.md` | only what he knows; secrets hidden; threads |
 | `shape` | `shape-check.md` | length, ending at a natural pause, payoff, hook, pacing |
+| `foreshadow` | `foreshadow-check.md` | lore and the future plan: plants, hints too pointed, contradictions, threads |
+| `meaning` | `meaning-check.md` | what the chapter is quietly about; depth carried by action, nothing stated |
 | `fresh-eyes` | `reviewer-prompt.md` | a reader's whole-chapter view |
+| `sections` | `reviewer-prompt.md` + one section's text (`tools/split_sections.py`) | one agent per section, all in parallel; recorded together as one report |
 
 Agents flag; they don't write replacement prose. Each problem has one owner (table above); others may note it but not rewrite it.
 
 **Merge once.** The main Claude merges every report in one go and writes `reviews/NNNN/merge-log.md`: each flag as fixed or rejected with a reason. Fixes replace a line with what he would actually do or think; a plain cut only when nothing goes flat (note "lost life?" for every cut). Approved lines (section 3) are never changed unless the author asks.
 
-**Round 2: re-check, then stop.** All agents again in parallel, on the changed lines only. Anything still disputed after round 2 is not reviewed again: it goes to the author as up to 5 numbered lines with the chapter.
+**Round 2+: re-check.** All agents again in parallel, on the changed lines only. Repeat until every role reports no real problems (author, 2026-12-16: "until all roles say it's good"). If two rounds in a row flip the same line back and forth, stop on that line and list it for the author instead.
 
 **Author.** Send `exports/NNNN.txt` plus `exports/NNNN.numbered.txt` (`python3 tools/number_paragraphs.py <chapter>`), so the author can answer "P14: AI". Every line the author flags goes the same day into voice-examples section 2, `tests/rejected_lines.txt`, a lint pattern if it has a shape, and the hunters' examples.
 

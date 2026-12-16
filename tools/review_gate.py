@@ -11,8 +11,8 @@ Usage:
   python3 tools/review_gate.py hook                                       PreToolUse hook (reads JSON on stdin)
 
 Steps:
-  fresh-eyes   must exist (any version of the chapter; fixes come after them)
-  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape   must be stamped with the CURRENT chapter text
+  fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
+  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning   must be stamped with the CURRENT chapter text
 """
 import hashlib
 import json
@@ -22,8 +22,8 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ANY_VERSION = ["fresh-eyes"]
-CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape"]
+ANY_VERSION = ["fresh-eyes", "sections"]
+CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning"]
 STEPS = ANY_VERSION + CURRENT_VERSION
 
 
