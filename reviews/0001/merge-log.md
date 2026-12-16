@@ -83,3 +83,12 @@ The author: "this is the kind of stuff AIs write because they can't make that im
 - L69 "and of course it followed him, which was ridiculous, because he didn't have a tail." → "and it came with him, scraping over the stone wherever he went." Cut "Humans didn't have tails, that was like the first thing about humans." (the same move, reopened by the author's rejection).
 - L29 "It was the only explanation that made sense, so" cut. L89 "Uneasy," and "to wake himself up" cut. L77 "He knew exactly what that was." → "He had seen that face a thousand times, in the books..." L103 "Desperate," cut.
 - Kept from the sweep (real reasoning or the turn): "So he really had died", "They thought he was dead", the morphine reasoning, "like an idiot".
+
+## Round 11 merge (v12 → v13)
+Passed: shape, stakes, foreshadow, meaning, pov-secrets, thought-audit. More cases of the spelled-out-implication family found and fixed:
+- L61: "He couldn't stay up on two legs" (restated the falls) cut, and the falls merged into one sentence.
+- L69: "backwards" was wrong because the tail is behind him → "scrambled away from it".
+- L77: the face can't be "seen" in stories that were told out loud → "He had pictured that face a hundred times, lying in the dark listening to the old man in the next bed, only never this small, or this wet."
+- L91: "sharp and real" gave away the test result → "a sharp sting"; "exactly" cut.
+- L99: the gag-contrast callback cut. L49: "like an idiot" (narrator verdict) → "anyway". L7: third statement of "always hurt" cut. L93: "must have still been holding".
+Kept: "So he really had died", "he wasn't laughing any more", the squeak "nothing like a person" (his perception).

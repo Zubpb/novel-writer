@@ -17,7 +17,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T09 | The night sky looks wrong (too few stars, or the same stars every season) | arc 1 crossing (open nights) | secrets #7 (the outside) |
 | T10 | Ruins built by something neither human nor dragon | mid | secrets #7 |
 | T11 | When very sick on Earth he dreamed of a cave (an ordinary memory, never explained; plant later, somewhere he isn't in a cave) | not yet | secrets #3 (his illness was the egg) |
-| T12 | The old man in the next bed: dragon stories every night, present on his last night | 0001 (radio on low at his death; "the stories the old man in the next bed told him every night") | secrets #3 (the background figure) |
+| T12 | The old man in the next bed: dragon stories every night, present on his last night | 0001 (radio on low at his death; "He had pictured that face a hundred times, lying in the dark listening to the old man in the next bed") | secrets #3 (the background figure) |
 | T14 | Things built for ten: an old star with one point chiseled off, a counting rhyme that stops at nine | mid to late | secrets #5 (the Tenth) |
 | T13 | Ancient spearhead in his mother's rib (proposed); quietly echoed by the iron arrowhead he digs out of the foster mother (arc 1 middle) | ch 1-3 | how the true dragons fell |
 | T15 | Humans give noticeably more XP than beasts of the same strength; the world has a wrong explanation for it | arc 2+ | secrets #1 |
