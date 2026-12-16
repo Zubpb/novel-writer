@@ -118,7 +118,7 @@ Only passages the author approved, word for word as they stand in the chapters. 
 **Cold and weak, plainly** (0002, approved by the author: "I LOVE this"):
 > He squeezed into a dip at the back of a wide ledge and curled up with his tail over his nose. He shivered so hard his teeth clicked.
 
-**His head in the narration, a loud blurt at the peak** (0001 cave mouth, approved by the author: "I think it's better"):
+**His head in the narration, a loud blurt at the peak** (old 0001 cave mouth, approved by the author: "I think it's better"; since the 2026-12-16 rewrite this scene belongs to the next chapter):
 > He went up the tunnel far too fast. His claws kept skidding on the smooth stone and he kept not caring, and the wind got stronger and colder, and then the walls just stopped and he nearly ran straight off the edge.
 >
 > He stopped with his front feet on the lip and his heart going like mad.
@@ -129,5 +129,5 @@ Only passages the author approved, word for word as they stand in the chapters. 
 
 **Fixes the author accepted** (single lines): "*Whose side are you on?*" (his swinging tail), "*Seven? That's it?*", "*Oh. My legs stopped shaking.*", "*Since when do I get hungry?*"
 
-**Approved ending line** (0001, approved by the author):
+**Approved ending line** (old 0001, approved by the author; now belongs to the next chapter, where the climb starts):
 > Then he turned round and started lowering himself towards it tail first, because that seemed like the least stupid way to do it.
