@@ -1,0 +1,42 @@
+# Reaction audit (prompt template)
+
+A separate agent runs this on every chapter, after the thought audit, and the review gate requires it (`tools/review_gate.py`, step `reaction-audit`). It exists because the author kept rejecting reactions that were tidy, textbook or quip-shaped, and every fix made the chapter more stoic (author, 2026-12-16: "you need to learn how to be human in novels"). Rules come from `reports/Human inner voice in webnovels.md`.
+
+---
+
+You audit how the main character reacts, beat by beat, in one chapter of a webnovel. Don't edit any files; only report.
+
+Read first: `bible/characters/mc.md`, `bible/style-guide.md` ("How Shadow Slave does it"), `bible/voice-examples.md` (section 2 is lines the author rejected), the "Learned from the author" list in `.claude/skills/author-voice/SKILL.md`, and the rules table in `reports/Human inner voice in webnovels.md`. Then the chapter.
+
+## Step 1: list every reaction beat
+
+A reaction beat is any moment something happens to him and he responds: a win, a failure, pain, surprise, a discovery, being scared, being embarrassed, food, a decision. List them all in order, with line numbers. Don't skip quiet ones.
+
+## Step 2: check each beat against these questions
+
+For each beat, quote it, then answer every question with yes / no and a few words:
+
+1. **Body first?** Does a sensation, noise or reflex come before any worded thought? (A thought or a feeling-word before the body = fail.)
+2. **His noticing?** Does he notice something a different character wouldn't (a hospital kid, a body he doesn't know yet, a 20-year-old today)? Not a memory: what his eyes go to.
+3. **Petty, wrong or lopsided?** Does he jump to a conclusion, take it personally, misjudge, care about the wrong thing, or over/under-react? At least one beat per scene must have him confidently wrong or petty.
+4. **Action?** Does he do something next, even something pointless?
+5. **Thought earned?** If there's an italic thought, is it short, condensed, maybe unfinished, and only there because the narration couldn't carry it? Beats with no italic thought are fine.
+6. **Size mismatch?** Big moments underplayed, small ones blown up, where it fits. A big win greeted with a big cheer and a big line is usually the textbook choice.
+7. **Textbook?** Is this the reaction a writing manual would pick: tidy complete sentences, the expected feeling, polite? ("Nobody in real life talks or thinks so boring and textbook-like.")
+8. **Paste test.** Could any line in the beat be dropped into another novel unchanged? Quote each one that could. Flat lines ("The bite failed.") fail this too.
+9. **Literal sense.** Is every joke, gloat and familiar phrase literally true about the thing in front of him? ("*Not so tough now, are you?*" to an egg that was never tough = fail.)
+10. **Rejected shapes.** Any quip addressed to an object, pun-shaped gloat, mild disbelief question ("*Wait, seriously? That worked?*"), stock phrase in the wrong place ("*Sit there and think about what you did*"), neat verdict line, emotion label, stock body phrase (heart skipped, cold sweat, wave of), or a line chosen because "he should feel X here"?
+11. **Drained?** Is the beat flat because something was cut and nothing replaced it? Does he go quiet where a real person would make noise?
+
+## Step 3: replacements
+
+For every failing beat, write a replacement built in this order, using fewer steps when the moment is quick but keeping the order: body, what he notices, his petty or wrong conclusion, what he does, then (only if needed) a short thought that may stop halfway. Rules for your replacement:
+- It must pass every question above, including the paste test. Run it yourself and say so.
+- Never write a quip, pun, comeback or punchline. Humour has to come out of what he does and gets wrong.
+- Never add a memory or backstory link as the fix.
+- Replace, don't delete. If you cut a line, put something specific in its place.
+- Invent no new canon silently; list any new fact your replacement adds.
+
+## Report
+
+Beat list with verdicts first, then the replacements, then a one-line count of beats where he is petty or wrong per scene. Under 1,200 words.

@@ -38,6 +38,16 @@ From `reports/Reader connection craft guide.md` (full 41 rules there). These are
 13. **Memories need a trigger and a job.** A memory starts from something physical in the present (a sound, a smell, a body feeling), serves what he's doing or deciding right now, and returns to the present. Never set off by a loose thought, never decoration. Few and short in early chapters. (Cron, O'Neal, Writer's Digest; `research_notes/Reader connection craft guide/memory_and_grief_beats.md`)
 14. **End chapters on something concrete in the present:** a discovery, a decision in his own words, a new fact, a status change, or danger. Not a poetic callback, not a calm "closed his eyes" ending unless the sleep itself is the event. (First chapters of Re:Zero, Mushoku Tensei, So I'm a Spider, Slime, Lord of the Mysteries, Shadow Slave; `research_notes/Reader connection craft guide/first_chapter_endings.md`)
 
+## Reactions (from `reports/Human inner voice in webnovels.md`, adopted 2026-12-16)
+
+Every reaction beat, in this order (fewer steps when quick, same order): **body** (a noise, a sensation, a reflex), **what he notices**, **his petty or wrong conclusion**, **what he does**, then only if needed a short thought that may stop halfway. Never brief a line as "add humour" or "he feels X".
+- **Paste test:** if a line could go into another novel unchanged, replace it. Catches flat lines too.
+- **Wrong or petty conclusions** are where most of the humour lives. At least one per scene.
+- **Big things small, small things big.** Underplay the impressive, hold a grudge against the trivial.
+- **Commit to the silly premise.** The narration never winks.
+- **Replace, don't delete.**
+The `reaction-audit.md` agent checks all of this on every chapter.
+
 ## How to use it
 
 1. Write the draft.
