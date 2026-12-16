@@ -36,4 +36,4 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After 0002: hatched, climbed down from the cave to the forested hill below it (the first plateau). About the size of a cat. Injured: front claw torn half off (others worn to stubs), cut cheek, three talon cuts on one shoulder, sore ribs. Has eaten one bird egg; thirsty, no water found. Wings open about halfway; can't fly or breathe fire. Standing by large fresh bones and a huge footprint at the forest edge; going along the forest edge away from where the footprint points, looking for water. Left the bird's other two eggs alone after losing to her.
+After 0001 (rewrite, 2026-12-16): hatched in the cave near the top of the central mountain, in daylight. About cat-sized, wet and cold, starving (only licked egg goo), drank from the pool. Tail sore from biting it. Wings opened partway once by reflex; can't fly or make fire. Accepts he died. Crouched in the beam of light, scared of the huge skeleton and the dark behind it. (Chapter 0002 is from before the rewrite and will be redone to start from here.)
