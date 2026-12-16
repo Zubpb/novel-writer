@@ -50,6 +50,8 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "narrator explains his feeling: give the sensation and his reaction instead"))
     if re.search(r"\bfor (?:about |only )?(?:a|an|half a|one|two|three|\w+) (?:day|days|hour|hours|minute|minutes|week|weeks)\b[^.]*\b(?:already|and he)\b", nar, re.I) or re.search(r"\balready (?:hated|loved|missed|regretted)\b", nar, re.I):
         hits.append((n, "dry narrator quip (time-stamp irony: 'had X for half a day and already hated it'), author: 'SO AI'"))
+    if re.search(r"\bThat was (?:fine|okay|ok|good|great|something)\b[^.]*\b(?:probably|maybe|anyway|right)\b", nar):
+        hits.append((n, "wry past-tense tag ('That was fine, probably'): narrator winking, author rejected"))
     if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):
         hits.append((n, "sarcastic narrator aside about him: show what he does instead"))
     if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):
