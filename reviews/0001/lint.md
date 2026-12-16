@@ -1,4 +1,4 @@
-chapter-sha256: 12b1e2f3c1050547d4f263fc6c547ca5273a355534b31e1c3bb768d4d78305f0
+chapter-sha256: a23ee9a239fd487381be6ad88d56bd6718e10acf01a53ab69a0b52d32edd47bc
 
 chapters/arc-01/0001.md:0: often-empty adverb "just" 5 times in narration (lines [33, 43, 69, 147, 153]): cut the ones that add nothing (no-ai-slop)
 chapters/arc-01/0001.md:53: long sentence (42 words): split it
