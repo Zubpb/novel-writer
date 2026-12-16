@@ -50,6 +50,8 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "narrator explains his feeling: give the sensation and his reaction instead"))
     if re.search(r"\bfor (?:about |only )?(?:a|an|half a|one|two|three|\w+) (?:day|days|hour|hours|minute|minutes|week|weeks)\b[^.]*\b(?:already|and he)\b", nar, re.I) or re.search(r"\balready (?:hated|loved|missed|regretted)\b", nar, re.I):
         hits.append((n, "dry narrator quip (time-stamp irony: 'had X for half a day and already hated it'), author: 'SO AI'"))
+    if re.search(r"\b(?:his|her|its)\s+(?:stomach|body|legs?|hands?|feet|claws?|mouth|brain|heart|instincts?)\s+(?:wouldn't|would not|won't|refused|decided|insisted|didn't let|did not let)\b", nar, re.I) or re.search(r"\bwouldn't let him\b", nar, re.I):
+        hits.append((n, "body part given the choice ('his stomach wouldn't let him stop'): author 'so AI'; show the action and stop"))
     if re.search(r"\bThat was (?:fine|okay|ok|good|great|something)\b[^.]*\b(?:probably|maybe|anyway|right)\b", nar):
         hits.append((n, "wry past-tense tag ('That was fine, probably'): narrator winking, author rejected"))
     if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):
