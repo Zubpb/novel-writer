@@ -105,3 +105,9 @@ Passed in round 13: shape, thought-audit, foreshadow, pov-secrets, meaning, voic
 - L25 "that sounded nothing like a person" spelled out the squeak (reaction must-fix; the shape hunter agreed) → cut.
 - L107 "and he couldn't even walk in a straight line yet" had the narrator sum up his weakness at the final beat (stakes must-fix) → "Whatever this had been, it had lived right next to his egg, and if there had been one, there could be more." This clause went back and forth between rounds, so it is listed for the author.
 - L69 "wherever he went" cut (it repeated "came with him"). L77 third "on its own" cut.
+
+## Round 14 merge (v15 → v16)
+Passed in round 14: pov-secrets, stakes, shape, foreshadow, continuity, reaction-audit, thought-audit, fresh-eyes, hunt-shape, voice-match, sections. Not passed: meaning (L69 "in a panic", which repeats the author's quoted words, and L107 working out the fear for the reader) and hunt-sense (L107's "lived right next to his egg" restates L105).
+- L69 "in a panic" cut. The scramble shows it.
+- L107 kept flipping, so it was resolved by letting the reader infer: "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours." This gives a concrete fact, not a conclusion.
+- L87 "fold him in half" → "double him over" ("fold" was used three times in a row).
