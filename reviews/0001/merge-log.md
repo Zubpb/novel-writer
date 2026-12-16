@@ -139,3 +139,6 @@ Passed: shape, pov-secrets, fun, foreshadow, stakes, thought-audit, continuity, 
 - The second "lay there... laughed until" ending was removed (L53). "It stung" was cut before the tail-bite test (it broke the cramp logic). "exactly" was cut from the cramp line.
 - Squinting and dazzled when he first sees the cave. He goes on all fours (not "four legs") before he has seen his body. He spots the pool (natural order) and the skull is "turned towards him".
 - He gets up only once (L91 → L95). "trust it" and "Bewildered" were cut (tic caps). The fear line was reverted to the v18 wording the author saw.
+
+## Round 21 merge (v21 → v22)
+13 of 14 passed. hunt-shape failed L99 (the rulebook lists the v18 "for hours" line as a placed hindsight line), so L99 has flipped three times: it is now "He had spent hours kicking and squeaking and laughing right next to that thing.", listed for the author. Also: L39 de-echo and joined (lint: point after point); L75 "so fast that he fell over" → "and fell over"; L29 "lay there" cut; L65 and L85 split; the scene break no longer splits an action (got up → break → crawled back), and "He got up and wobbled" became "He wobbled".
