@@ -10,14 +10,14 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T02 | Humans call him a sick lizard or a failed dragon | arc 2 | secrets #4 (true dragons start weak) |
 | T03 | He meets or hears of an ordinary dragon that grew fast and big, nothing like him | early to mid | secrets #4, #9 |
 | T04 | Old ruins or stories describe true dragons hatching small and colourless | late | secrets #4 reveal |
-| T05 | His dragon body reacts to humans on instinct, the way it reacts to the skeleton | arc 1-2 | secrets #1 (humans are dragons) |
+| T05 | His dragon body reacts to humans on instinct (no planted chain at the skeleton: the author rejected the body-pull hint chain) | arc 1-2 | secrets #1 (humans are dragons) |
 | T06 | Strong people who are taken by a dragon often seemed feverish or strange in their last days (heat, sharp eyes); people read it as the dragon's curse or bad luck | arc 2+ | secrets #9 then #1 |
 | T07 | Noble "good bloodlines" | arc 2+ | secrets #1 |
 | T08 | The strongest people are the ones dragons "take": they vanish and a dragon appears nearby the same night | mid | secrets #9 then #1 |
 | T09 | The night sky looks wrong (too few stars, or the same stars every season) | arc 1 crossing (open nights) | secrets #7 (the outside) |
 | T10 | Ruins built by something neither human nor dragon | mid | secrets #7 |
 | T11 | When very sick on Earth he dreamed of a cave (an ordinary memory, never explained; plant later, somewhere he isn't in a cave) | not yet | secrets #3 (his illness was the egg) |
-| T12 | The old man in the next bed: dragon stories every night, present on his last night | 0001 (radio on low at his death; "told him the rest, a new one every night") | secrets #3 (the background figure) |
+| T12 | The old man in the next bed: dragon stories every night, present on his last night | 0001 (radio on low at his death; "every night the old man in the next bed had told him a story about one") | secrets #3 (the background figure) |
 | T14 | Things built for ten: an old star with one point chiseled off, a counting rhyme that stops at nine | mid to late | secrets #5 (the Tenth) |
 | T13 | Ancient spearhead in his mother's rib (proposed); quietly echoed by the iron arrowhead he digs out of the foster mother (arc 1 middle) | ch 1-3 | how the true dragons fell |
 | T15 | Humans give noticeably more XP than beasts of the same strength; the world has a wrong explanation for it | arc 2+ | secrets #1 |
