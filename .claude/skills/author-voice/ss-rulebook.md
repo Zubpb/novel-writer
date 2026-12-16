@@ -45,6 +45,12 @@
   - Write it as narration, not as a "he remembered" report. The action follows straight from the logic.
   - No "before he could think better of it" tag. Don't let his tail react before his mind has added things up.
   - Don't build a set-up, contrast and twist arc: that is the rejected mini-essay.
+  - Keep the steps plain: "That made no sense, though." / "That left one other explanation, and it scared him." Don't hang a poetic tag on the feeling ("one explanation he was scared to look at"), and never reuse wording the author already rejected (for example "Morphine had never done this"): check "Learned from the author" before keeping a line that sounds familiar.
+  - When he works out something big about himself (what he has turned into), show the pieces he puts together and let him reach the answer himself, as a thought with the shock in it (?!). Don't have the narrator announce "he realised X" (rule 20 is only for things he sees happen). Use at most one memory fact, the one the deduction needs.
+  - When he acts on a belief, put the one step linking the belief to the action on the page (it is a dream, and a dragon in a dream would have wings). "Then he remembered it was a dream" is not a link.
+  - State his confidence once, at his level ("pretty sure"). One short hedge at most, never a stack of qualifiers trailing off the end ("if he got some air under them, a little at least"). Shadow Slave: "So Sunny was pretty sure that, to counter this abysmal start, it would reward him with something good."
+  - A rationalisation is his actual line of reasoning with a turn word: "It was only a dream, though, so it hardly mattered what was growing out of his fingers." Not a short claim plus "he told himself".
+  - Once the reader has seen the evidence for a heavy conclusion (he really died), don't restate it as if-then logic. Go straight to what it means for him: the people he left, with one concrete image, and no wry tag on the end ("however much he wanted to argue"). Shadow Slave goes straight from the event to his feeling: "Sunny watched him go with well-concealed malice."
 
 ## 2. One beat per sentence; no "and... and..." chains
 
@@ -62,6 +68,9 @@
   - Never use more than one "and" to join clauses in a sentence. A comma list of verbs with a final "and" is fine.
   - Say each failure or attempt once.
   - Write a turn (a breakthrough, a hit, a fall) as one "when..." cause-and-result sentence that carries the sensation, not as separate shots. "Suddenly" is optional and rare (see the tics list).
+  - Never chain a whole long effort and its payoff into one "when... until... and then" sentence: that reads like a report. Give the payoff its own step and mark it with his relief ("Finally"), the way Shadow Slave marks the end of a long build: "and, finally, lost his composure."
+  - Put actions and reactions in the order they would really happen, and fold a small reaction into the flowing sentence instead of a clipped stand-alone one ("He stopped, startled."). Shadow Slave: "As soon as this thought appeared in his mind, he lost the rhythm of his steps and stumbled, pulling the chain down with his weight." A squeak startles him, he screams anyway, then braces for the usual cost.
+  - Reread compound clauses: a qualifier like "hungry enough to... anyway" goes only on the verb that needs it. "He sniffed it, and he was hungry enough to bite it anyway", not "hungry enough to sniff it and bite it anyway".
   - When he finds out what something is, put the discovery in the main clause, early. Details can follow after a colon or in a participle clause: "It was bone, dry and ridged and cold under his claw." Don't build a list of adjectives with the key fact held back to the end.
   - Separate sentences must still flow with connectors and his attitude. Short sentences with no links are the rejected point-after-point run.
 
@@ -81,6 +90,8 @@
   - Give the fact that connects it to him (it is wrapped round his own shell, it is coming out of him) a clause of its own.
   - No suspense paragraph made of one look, no noun followed by an adjective fragment, no teaser at the end of a paragraph.
   - A blurt can follow only at a real peak (rule 12). Many reveals need no thought at all.
+  - Let a big thing unfold through what he does (he follows the bone along and it keeps going), not "he saw that it was X" plus a list. Shadow Slave: "Sunny looked up and down, noticing a long chain winding up the road". No inverted literary order ("lay a skull").
+  - At a shocking find on his own body, his second check or denial comes before the narration names the thing (rule 9): he holds the hand to his chest, hopes he got it wrong, looks again, and blurts. The narrator doesn't catalogue it calmly first.
 
 ## 4. Paragraph endings: no landing lines
 
@@ -100,6 +111,7 @@
   - Say a dangerous hindsight fact from his side, with his attitude in the wording, inside his reasoning.
   - End a tense scene on a plain action plus what he is focused on or trying to do, in one sentence. Not a camera shot.
   - Allow at most one short closing line per scene, and only as his own hedge or a plain fact.
+  - Don't close a beat on a tidy statement of a decision ("He decided to believe that, at least for now."). Close on a small honest reaction or action that fits (he feels a bit stupid about all the screaming; so he got up).
 
 ## 5. Measure the strange thing against his normal
 
@@ -115,6 +127,8 @@
   - Set his old body or old life against now in one sentence, and let his attitude to the gap (bewildered, suspicious, delighted) come through in it.
   - Keep it to one comparison. A "tonight" contrast with a punchline is a built mini-essay, which the author rejected.
   - Vary the connector ("Usually" is capped in the tics list).
+  - When something feels different, name the concrete thing that normally happened instead (a breath that deep usually ended in a coughing fit). Shadow Slave names the normal concretely: "Usually, freshly chosen aspirants would find themselves in a scenario that presented them with a fair amount of agency".
+  - In a discovery beat (dark, no monitor, walls), keep his head in it: one comparison of feelings ("more confused than scared") or one live question in the narration ("Where was the monitor?"), not only a list of what he finds.
 
 ## 6. Name feelings plainly, once, with no hedges or emphasis
 
@@ -133,6 +147,8 @@
   - Name one emotion per beat at most.
   - Feeling labels belong in the narration, never in italic thoughts. "*That's actually amazing*" is rejected.
   - Size the feeling to what it means for him: a threat to his life gets fear, not mild unease.
+  - At a panic peak, don't just label it ("he panicked"). Give the specific thought and the body response it is made of: "For a second all he could think was coffin, and his breath stuck in his throat." Plain feeling words are for weighing calmer states.
+  - When he panics, put the specific thing he fears will happen on the page, in his terms (the air in the box would run out sooner or later), so the stakes are clear and a later beat can pay it off. Shadow Slave names the concrete outcome and when: "The weakling will be dead by sunrise anyway."
 
 ## 7. Plain words, not writerly turns
 
@@ -147,6 +163,9 @@
   - Say it as a plain fact with its cause, and give his practical attitude to it.
   - Show a startle with a plain word or a slip in his body (he stumbles, loses his rhythm).
   - No personified pain, no figurative "back in", no images of clinging to an idea.
+  - A habit gets his own reason in the same sentence, so the reader sees what it means to him: he checked his joints every morning so he would know how bad the day was going to be. Shadow Slave gives a habit its purpose: "Usually, he didn't hesitate to use it to his advantage". Not a flat list of joints.
+  - Swap stock phrases ("a trick of the light") for what this person would actually hope, in plain words (he hoped it would be gone). Shadow Slave's denial is plain too: "maybe just seeing things" (method only, don't reuse it).
+  - Give a small action a motive in his own terms, not a neutral function word: he buries his face so he wouldn't have to hear himself, not "to muffle it". Shadow Slave: "concentrated on not falling again."
 
 ## 8. The narrator never winks, announces or explains
 
@@ -165,6 +184,7 @@
   - Move to the next event with plain time words (A moment later, Then, and rarely Suddenly).
   - Open a paragraph of effort on his situation or attitude, not on a neutral summary.
   - A free-standing narration line may only be his plain read of how bad or good things are. It must never be a joke, a verdict on him, or a past-tense "That was X" tag.
+  - Don't frame his belief with "he told himself" unless the reasoning it introduces is on the page in the same sentence. A bare "It was the dream, he told himself" adds nothing; write the reasoning itself (rule 1).
 
 ## 9. When he examines something wrong, show what he wants to be true
 
@@ -174,7 +194,8 @@
   - "They were hooked, and they grew out of the ends of his fingers where his nails should have been."
   - "He crept back. It was all neck and eyes..."
 - **Do instead:**
-  - Put his hope or his denial into the sentence where he examines the thing, as something he is doing (he tells himself the light is bad, he checks again for the fingernails).
+  - Put his hope or his denial into the sentence where he examines the thing, as something he is doing (he holds the hand to his chest, hopes he got it wrong, checks again for the fingernails).
+  - The denial or second check comes before the narration names the thing outright. Don't write "hooked claws" in a long explaining sentence and then add a reasoned question.
   - Then let one rough question in his own words come out of that mood, at most once a scene.
   - Use your own words. Don't reuse "trying to convince himself" or "Surely... right?".
   - Already right in chapter 1: "You didn't get cramps in dreams... did you?"
@@ -189,7 +210,7 @@
   - A laugh came with no cost before it: "He lay there and laughed until he coughed."
 - **Do instead:**
   - State the failure and end the sentence. Then give the result, or his stunned look, its own sentence.
-  - If he reacts against the grain, give the cost first and turn on a hinge word (Still, but).
+  - If he reacts against the grain, give the cost first and turn on a hinge word (Still, but). The cause of the reaction must be stated in the same sentence or the one before: "It hurt, and his voice cracked into a squeak, but he was out of the box." A "Still, he laughed" that points at no stated cause is wrong. Shadow Slave's "Still, he was really thirsty." works because the thing it turns against is in the sentence before.
   - No ", which was...", no "of course" wink, no "because" clause explaining the joke.
   - Plain telling must not remove his reaction. A big comedown still gets his honest, plain reaction, as `fun-check.md` plans it. Model reaction (the author's line): *But what the hell is with that weak-looking body?*
   - Model sentence: "He scrambled backwards in a panic to get away from it, and it came with him, scraping over the stone wherever he went."
@@ -199,13 +220,14 @@
 - **When:** hunger, thirst or cold overrides what he meant to do, pushes him into something odd, or gets him moving again after a low point.
 - **Shadow Slave does:** a short, plain sentence of its own names the need as the reason his plan or pride lost, then moves straight on: "Still, he was really thirsty."
 - **We did:** the need was never named, so the action looked random or simply happened to him.
-  - "He meant to have a look first, but the moment his nose touched the water he was drinking, gulping..."
   - "He sniffed it and then bit it anyway"
+  - The opposite fault: the need put up front and the intention left as a flat stand-alone sentence after it ("He meant to have a look first."), with a clause explaining the joke ("drinking instead").
   - "A thin, squeaky whine kept leaking out of him... He only made himself get up when the cold crept back into him and his stomach cramped again."
 - **Do instead:**
   - Name the need once, either as a plain state sentence ("He was really thirsty") or as one telling sign ("His stomach growled, so loud it echoed in the box."). Never both.
   - Then the action. Never explain the action afterwards.
   - No body part decides for him.
+  - Keep the order he lives it: his intention, then the need that overrides it, joined in one thought, then the action (he meant to have a look first, but he was so thirsty, and then he was gulping). Shadow Slave keeps that order: the irritation first, then "Still, he was really thirsty."
 
 ## 12. Thoughts: aimed at the exact thing, raw, never built
 
@@ -315,6 +337,7 @@
 - **Do instead:**
   - Once he knows, say it in one plain sentence, with no reasoning added after it.
   - This covers only his own conclusions. Story secrets stay hidden, and you never explain an implication for the reader.
+  - This rule is for something he watches happen. When he deduces a fact about himself from clues (scales, claws, tail, a shell), use rule 1 instead: the pieces, then his own shocked thought. Never "he realised he had hatched out of an egg".
 
 ---
 
