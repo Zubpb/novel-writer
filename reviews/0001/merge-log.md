@@ -122,3 +122,6 @@ The author: "There's no funny realization with the weak-looking cat version?? ..
 
 ## Round 16 (v17): all 14 roles PASS (fun added). Gate passed. Exported.
 Watch items for the author: caps in *The old man's dragons ate KNIGHTS!* (the fallback is lowercase); "squeak" is used five times.
+
+## Author rejection: the knights blurt (v17 → v18)
+"*The old man's dragons ate KNIGHTS!*" The author: "weird and random, out of place, not very human... just like that no more no less and nothing cringe." Replaced with the author's own line, "*But what the hell is with that weak-looking body?*" The knights canon was removed from the outline. Lesson recorded, and fun-check now has a "plainest wins" rule.
