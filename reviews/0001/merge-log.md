@@ -60,3 +60,11 @@ Kept: "Knees, wrists, chest." (the benchmark itself does "Step. Step. Another st
 - Bite: first bite "hard", second "harder". "holding his hand" cut to two uses. "It was all neck and eyes". "any more".
 - Cut "because he was out", "as it sank in", the stock "what else might be waiting", "Wet rock" → "Damp rock", one "for a while".
 - Trimmed to 1,996 words.
+
+## Round 8 merge (v9 → v10)
+Passed in round 8: shape, meaning, foreshadow, pov-secrets, continuity, thought-audit, stakes.
+- L93 grief (flagged by 7 roles): one "holding his hand" left at the beat; the parents get "that phone call". Kept "Mum and Dad would know by now".
+- L107 skeleton fear: one flowing sentence, with "as he understood what he was looking at" cut.
+- L7 "either" fixed and the line split. L15 "more confused than scared" brings back his state, and the three flat sentences are joined. L39 the dip is worn over time.
+- L49 "The hunger sat". L55 laugh wording. L81 the grin slides off when Lily isn't there. L99 "long after the taste was gone", plus "Around him there was only stone and water." L101 "something pale he could just make out", "dazzled".
+- Trims to stay ≤2,000: the tail "until he wanted to bite it", the pool look, the "pale shapes" line in L59.
