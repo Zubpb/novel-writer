@@ -14,18 +14,24 @@ Read first: `CLAUDE.md`, `bible/core.md`, `bible/characters/mc.md` (his personal
 - His honest reaction to a gap between what he expected and what he got. For example, he finally sees the dragon from the stories, and it's a pale, wet thing the size of a cat. The fun is in what he does next: outrage, disbelief, bargaining, checking again, trying to look bigger, a petty wrong conclusion.
 - Things going comically wrong for him, shown in action (falls, squeaks, a body that won't do what he means).
 - Loud, rough, real blurts at real peaks, the way a 20-year-old would actually react.
-- Cool or satisfying beats too: a small win he enjoys out loud.
+- Cool or satisfying beats too: a small win. Satisfaction shows in action or plain trash talk ("*Yeah. That's right.*"), never a gloat aimed at an object.
 
-**What is not fun (the author rejected all of these):** a narrator joke or wink ("which was ridiculous", "That was fine, probably", "He had owned a tail for about half a day and he already hated it."), a polished one-liner, forced wordplay ("Who's the shell now?"), stock phrases aimed at objects ("Sit there and think about what you did."), composed quips while he's in pain or danger, and the narrator explaining why something is funny. If a beat only works when it's explained, it isn't funny.
+**Mood.** In misery the fun is bitter, sulky or offended, the way Sunny is funny while suffering. It is never light. In danger, pain or strain he has no spare attention, so there is no fun beat at all. In grief there is none either. The humour stops near Lily, his family and his illness (`mc.md`). The gap between what he expected and what he got must never turn sad or deep.
 
-**As PLANNER (under 300 words):** list the 2-4 best moments in the outline or draft for a fun beat. For each, give where it goes, what he expects versus what he gets, and how he'd really react: body first, then his petty or loud reaction, then what he does. Give one concrete draft line for each, in the benchmark's register. Fit the mood: not in grief, not in mortal danger.
+**What is not fun (the author rejected all of these):** a narrator joke or wink ("which was ridiculous", "That was fine, probably", "He had owned a tail for about half a day and he already hated it."), a polished one-liner, forced wordplay ("Who's the shell now?"), stock phrases aimed at objects ("Sit there and think about what you did."), composed quips while he's in pain or danger, "*Of course. Twenty years waiting for a better body, and I get the discount version.*" (rejected for this very cat-sized moment; see `mc.md`), and the worst example in CLAUDE.md, "He finally got the body he dreamed about, and it's weak too." The fun beat must also work without the narrator naming it. That rules out ', which was X' tags, 'of course' winks, a 'because' clause, and stating his size as a punchline. Show what he does (puffing up, checking again) and stop. If a beat only works when it's explained, it isn't funny.
+
+**Your blind spot.** Reviewers are the same kind of model that writes the lines, so they praise quips as "voice". Only the author's rejections are reliable. If you're unsure whether a line is a quip, treat it as one.
+
+**As PLANNER (under 300 words):** pick up to 2 moments per chapter, and only where the outline has a real gap between what he expects and what he gets. For each, give where it goes, the gap, and what he physically does or gets wrong (body first, then his petty or loud reaction, then what he does). Do not write dialogue or thought lines. Picking the feeling first and writing a line to fit it is the process that produced the rejected quips, so the drafter finds the words.
 
 **As CHECKER:**
-1. Is there at least one real fun beat per scene that allows it? Name it, or name where one is missing and what it should be.
+1. Check each big moment (a reveal, a first, a discovery, a win). Flag one that gets only description. Never ask for a beat just to fill a scene.
 2. Do the big moments (a reveal, a first, a discovery) get his honest reaction, or only description?
 3. Is any of the humour AI humour from the rejected list? Quote it and fix it.
 4. Does any fun beat break the mood or the stakes (joking in grief or in danger)?
-5. Would a webnovel reader enjoy reading this chapter, beyond following it? Answer yes or no, and give the reason.
+5. Name the one moment a reader would retell to a friend. If there is none, NOT PASS.
+
+**Scope.** The wording of reaction beats belongs to `reaction-audit.md`. You judge only whether a fun moment exists and where it goes. Every fix you suggest must pass reaction-audit questions 1-17 and `tools/lint_chapter.py` (run it on your suggested lines).
 
 Every fix must fit the word limit in `bible/style-guide.md`. Swap words where you can instead of adding them.
 
