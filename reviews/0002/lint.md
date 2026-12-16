@@ -1,4 +1,4 @@
-chapter-sha256: 321740a16653c602f1fbacb77e8a69912253b93e5c8364a14c5ecb332f60c102
+chapter-sha256: 1cad07d30f55d66387108b0b06aca2e647c5fec3d0752fe3f4504501582a8fad
 
 chapters/arc-01/0002.md:3: long sentence (38 words): split it
 chapters/arc-01/0002.md:25: long sentence (36 words): split it
