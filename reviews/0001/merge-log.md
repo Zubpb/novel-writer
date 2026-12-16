@@ -114,3 +114,8 @@ Passed in round 14: pov-secrets, stakes, shape, foreshadow, continuity, reaction
 
 ## Round 15 (v16): all 13 roles PASS. Gate passed. Exported.
 Lines that went back and forth, listed for the author: L107, the skeleton fear (now "He had been kicking and squeaking and laughing in here for hours."). Optional nits not applied: "used to the sun" → "light"; "a muscle... that he had never had before" → "a new muscle"; "his nose touched the water" used twice.
+
+## Author note after round 15: no fun at the reflection (v16 → v17)
+The author: "There's no funny realization with the weak-looking cat version?? ... so it's not just descriptions." A new `fun` checker role was added and reviewed with plan-check. Its planner proposed the gap between the old man's dragons and the cat-sized reflection.
+- New beat after the wings fail: he roars at the reflection, it comes out as a squeak, and he tries again lower and it cracks higher. "the thing in the water, pale and dripping and no bigger than a cat, just stood there with its mouth open." Then *The old man's dragons ate KNIGHTS!* (new canon: listed in the outline).
+- L81 "with his mouth still open" → "he didn't move" (to avoid repeating "mouth open").
