@@ -1,0 +1,114 @@
+[
+ {
+  "iteration": 1,
+  "rules_worse": 21,
+  "rules_better": 7,
+  "equal": 10
+ },
+ {
+  "iteration": 2,
+  "rules_worse": 17,
+  "rules_better": 11,
+  "equal": 11
+ },
+ {
+  "iteration": 3,
+  "rules_worse": 15,
+  "rules_better": 6,
+  "equal": 14
+ },
+ {
+  "final_gaps": [
+   {
+    "section": 1,
+    "beat": "Waking and waiting for the usual pain",
+    "why": "A splits it into a short line followed by a colon list of where the pain sits, so it reads like his morning habit. B packs the same facts into one long chained sentence that is harder to follow.",
+    "rule": "When a sentence holds a habit plus a list plus a purpose, break it at the natural pause. Don't chain three clauses with commas and 'so'."
+   },
+   {
+    "section": 1,
+    "beat": "No pain, morphine guess, fear that he's dead",
+    "why": "'so light that he didn't trust it' gives him an attitude toward the feeling. B's 'so light that it confused him' only names a reaction. A also puts the 'one other explanation' turn in its own paragraph, so the fear lands, while B runs it into the morphine reasoning.",
+    "rule": "Give the character a stance toward a sensation, like suspicion, distrust or a bargain. Don't stop at a generic feeling word like 'confused'."
+   },
+   {
+    "section": 1,
+    "beat": "Darkness, hitting his head, finding warm walls",
+    "why": "A goes in the order he finds things out: the dark, blinking, banging his head, the walls, listening, 'too loud in the small space'. B opens with 'Luke was more confused than scared', a verdict on a state the reader hasn't seen yet, which also clashes with the fear just before it. B then jumps to the monitor question before the walls and links 'banged his head, so he pushed out' with a 'so' that doesn't follow.",
+    "rule": "Name a summary emotion after the reader has seen what causes it, never as a paragraph opener ahead of the events. Keep actions in the order he discovers them."
+   },
+   {
+    "section": 1,
+    "beat": "Coffin realisation and panic about the air",
+    "why": "'He went cold all over. They must have thought he was dead...' puts his conclusion on the page as a certainty, the way a panicking person jumps to it. B's 'If they had shut him in a box...' is hypothetical and calm, which undercuts the panic.",
+    "rule": "In panic, write the character's leap as a certainty ('they must have'). A conditional ('if they had') reads as calm analysis."
+   },
+   {
+    "section": 1,
+    "beat": "Screaming comes out as a squeak",
+    "why": "A says it plainly: 'startled him so much that he stopped', then he screams anyway and lies there gasping. B uses the stock phrase 'startled him into silence' and adds the 'the kind that took an hour to fade' tag, which makes the sentence longer without adding anything.",
+    "rule": "Avoid stock idioms like 'into silence', and don't add trailing 'the kind that...' tags to a detail that already lands."
+   },
+   {
+    "section": 1,
+    "beat": "He decides it's a dream and calms down",
+    "why": "A reasons from what he can tell ('By now it should have been running out, so this had to be a dream'), then adds 'Feeling a bit stupid about all the screaming', which is an embarrassed, human reaction. B's 'The other explanation was much better' is confusing because the earlier 'other explanation' was death. It also ends on the tidy verdict 'A dream couldn't run out of air'.",
+    "rule": "Don't reuse a phrase that already has a meaning in the chapter ('the other explanation') for something else. When a reaction resolves, end on how he feels about himself, not on a neat logical verdict."
+   },
+   {
+    "section": 2,
+    "beat": "Arms tire, he braces for the old exhaustion, it fades",
+    "why": "B keeps it in his own terms: 'waited for the bad part' and 'that kind of tired', then he flexes 'not trusting it', so his doubt is on the page. A names a feeling for him ('He was bewildered when...'), and 'nothing caught' is vague.",
+    "rule": "Put his doubt or surprise in words he would use himself and in what he does next. Don't announce it with a feeling label followed by a 'when' clause."
+   },
+   {
+    "section": 2,
+    "beat": "Wakes up in the sticky dark and panics briefly",
+    "why": "B gives the fear something specific: 'For a second all he could think was coffin.' That is a real, natural thought for someone shut in the dark. A only reports the body signs (breath stuck, groping) and has no thought behind them, so the panic feels generic.",
+    "rule": "When fear hits, give the reader the one concrete thing his mind jumps to, not only the body signs."
+   },
+   {
+    "section": 2,
+    "beat": "Breaks through the wall and tumbles out",
+    "why": "B's 'shoved, a piece came away, and suddenly there was light' has momentum, and 'kept shoving and kicking' makes sense. A says 'kept kicking' when he hadn't kicked yet, which is a small slip in the action.",
+    "rule": "In an action sequence, a 'kept doing X' line needs X to have already happened. Check that each action follows from the one before."
+   },
+   {
+    "section": 3,
+    "beat": "Reflection, mouth test, working out he is a dragon",
+    "why": "A puts his reasoning on the page the way the benchmark does: he checks with the mouth, breaks the image with his nose, then puts shell, scales, claws and tail together with the old man's stories. B's 'He knew that face... described it a hundred times..., only much bigger' is an unlikely claim (nobody described this pale cat-sized thing), and the 'only much bigger' tag reads like a built-in joke.",
+    "rule": "When he realises something, show the evidence he actually has in front of him and let him put it together. Don't claim he recognises something he could only know second-hand, and don't hang a wry qualifier on the end of the realisation."
+   },
+   {
+    "section": 3,
+    "beat": "Turning to tell Lily, then insisting it's a dream and checking for wings",
+    "why": "A's 'This was a dream, he told himself' shows him clinging to denial, which is a natural reaction right after the Lily moment. B's narrator states 'It was still a dream, though', so the denial reads as a fact from the narration instead of something he is doing to himself.",
+    "rule": "When he's in denial, mark it as his own insistence ('he told himself', or a thought). Don't let the narration state the false belief flatly as if it were true."
+   },
+   {
+    "section": 3,
+    "beat": "Reasoning that he can fly, climbing the rock, half-second glide",
+    "why": "A's 'Still, people flew in dreams all the time, so Luke was pretty sure the wings would work' is attitude and reasoning together, very close to the benchmark's 'So Sunny was pretty sure that...'. B's 'ought to be able to fly, whatever it looked like' is flatter and more reasoned-out, with less personality.",
+    "rule": "When he justifies a risky try, give his own confident, slightly flawed logic in a casual register ('pretty sure', 'Still,'). Don't give it as a neutral rule about how things ought to work."
+   },
+   {
+    "section": 3,
+    "beat": "Belly-flop landing and laughing",
+    "why": "B's 'dropping him on his belly to slide across the stone' is an awkward participle chain. A's 'he landed on his belly and slid' is plain and quick.",
+    "rule": "Write physical comedy as plain finite verbs in order. Don't chain participles and infinitives ('dropping him... to slide') that blur who does what."
+   },
+   {
+    "section": 3,
+    "beat": "Biting his tail to test if he's dreaming",
+    "why": "A's 'stung like crazy' and 'refusing to believe it, bit down again even harder, until his eyes watered' have energy and a casual voice, and the result is plain. B opens by explaining the joke ('People pinched themselves to check'), uses an appositive tag ('It hurt, a sharp sting...'), and has a dangling 'watering'.",
+    "rule": "Don't explain the joke behind an action the reader will recognise. Just have him do it. Keep reactions in casual words and avoid apposition tags that restate the verb."
+   },
+   {
+    "section": 3,
+    "beat": "Accepting it's real: Lily, parents, the phone call",
+    "why": "A puts the conclusion on the page ('It wasn't a dream, then. He really had died...'), then moves to Lily and his parents, so the grief follows from his reasoning. B skips the conclusion and jumps straight to 'Lily must have still been holding his hand when the monitor stopped', which feels abrupt and leaves the reader to fill in the step.",
+    "rule": "When a test settles a big question, have him state the result to himself before the emotional fallout. The grief should follow from a conclusion that is on the page."
+   }
+  ]
+ }
+]
