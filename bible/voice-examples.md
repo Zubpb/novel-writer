@@ -106,6 +106,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "*HA! Who's the shell now?*" | Pun shape bent to fit; "makes no sense". | Trash talk that is literally true about the egg (see next row). |
 | "*Sit there and think about what you did.*" (to the egg) | A parent's stock line; the egg did nothing. "Makes no sense." | Something true about it: its shell beat his teeth twice. |
 | "*If I fall off here for an egg, I swear...*" (flat against the cliff, cold, hurt, wind) | A composed joke where he has no attention to spare. "No way anyone thinks this." | His head empties: he presses into the rock until the wind lets go, then goes on one claw at a time. |
+| "He glared up at the crack. *She went for my FACE!*" | Performed comeback closing the beat; "STOP BEING AI". | (Cut. He just goes, as fast as his ribs let him.) |
 
 ## 3. Luke's voice (model passages from our own chapters)
 
