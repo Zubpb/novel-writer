@@ -21,7 +21,7 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 - **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
 - Use any skill freely without asking. Always apply `.claude/skills/no-ai-slop` to anything written for this project, both chapters and chat.
 - **Every chapter is written with `.claude/skills/write-chapter`** (load, beat plan, draft, checks, reviews, bookkeeping, export). The review gate (`tools/review_gate.py`) blocks export and sending until every step has run on the final text. Never work around it.
-- **Every chapter passes two checks before the author sees it:** the full `no-ai-slop` pass, the `author-voice` check (`.claude/skills/author-voice`), and a fresh-eyes review by a separate agent for sense, logic and clarity, as that skill describes. Whenever the author criticises any writing, add the lesson to `author-voice` in the same turn and commit it.
+- **Every chapter passes the specialist checkers before the author sees it**, each a separate agent with one job (write-chapter step 6c): no-ai-slop, thoughts, reactions, stakes, continuity, point of view and secrets, plus fresh-eyes reader reviews. Whenever the author criticises any writing, add the lesson to `author-voice` in the same turn and commit it.
 
 ## Writing rules (from the author's feedback)
 

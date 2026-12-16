@@ -20,7 +20,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Decisions waiting on the author
 
-- **Process restructure** (`reports/Process plan proposal.md`): fewer reviewers, no more rule-piling, author's words for rejected lines. Reviewed twice by separate agents.
+- **Process restructure** (`reports/Process plan proposal.md`): partly superseded. The author chose more specialist checker agents, one job each (2026-12-16, built). Still open from the proposal: rejection handling, lines-to-check list, gold examples.
 
 - His mother: why she stayed a dragon, how she died, who or what killed her
 - Ending details (how the offer happens, tone)
