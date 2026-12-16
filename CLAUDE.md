@@ -33,6 +33,7 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 ## Talking to the author
 
 Plain words; explain writing or AI terms briefly. The author is a software engineer, so don't explain Git or programming basics. Keep answers focused and make recommendations rather than listing every option.
+**Second pair of eyes first (author, 2026-12-16):** before asking the author to approve any plan, proposal or process change, have a separate agent review it critically and fix what it finds. Only then bring it to the author.
 
 ## Current phase
 
