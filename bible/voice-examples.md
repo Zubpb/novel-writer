@@ -102,6 +102,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | The metronome: plain paragraph, "*Is that outside?*", plain paragraph, "*How high up is this cave?*", plain paragraph, "*Is all of that forest?*" | Stoic, predictable: "like a program wrote this using a specific algorithm." | His reaction in the narration with feeling, one loud blurt at the peak (section 3, cave mouth). |
 | "Except morphine had never done this, not once." | Emphasis tag on a sentence that already says it. | "Except morphine had never done this." |
 | First chapter 2 draft: 2,300 words with three thoughts, long "and... and..." sentences. | No voice; the narration watched him from outside. | The rewrite: he grumbles, weighs options and reacts all the way down. |
+| "*Wait, seriously? That worked?*" (tail cracks the egg) | Mild disbelief question; "still a bit stoic". | A loud, cocky win: he gloats at the egg. |
 
 ## 3. Luke's voice (model passages from our own chapters)
 
