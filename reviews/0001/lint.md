@@ -1,14 +1,6 @@
-chapter-sha256: a23ee9a239fd487381be6ad88d56bd6718e10acf01a53ab69a0b52d32edd47bc
+chapter-sha256: c308b0aa3efbcaaee263855d425e74385f5e232e050d42749d0d16dd0e110673
 
-chapters/arc-01/0001.md:0: often-empty adverb "just" 5 times in narration (lines [33, 43, 69, 147, 153]): cut the ones that add nothing (no-ai-slop)
-chapters/arc-01/0001.md:53: long sentence (42 words): split it
-chapters/arc-01/0001.md:77: long sentence (46 words): split it
-chapters/arc-01/0001.md:101: long sentence (36 words): split it
-chapters/arc-01/0001.md:123: long sentence (38 words): split it
-chapters/arc-01/0001.md:131: long sentence (37 words): split it
-chapters/arc-01/0001.md:135: long sentence (35 words): split it
-chapters/arc-01/0001.md:147: book/film reference (In the books): only for dragon fantasy ideas, max once a chapter
-chapters/arc-01/0001.md:151: thought repeats a word, possible neat verdict or stacked line: *Outside. That's outside!*
-chapters/arc-01/0001.md:153: long sentence (34 words): split it
-chapters/arc-01/0001.md:165: comparison "like a": is it the clearest way to say it?
-11 hit(s)
+chapters/arc-01/0001.md:19: long sentence (33 words): split it
+chapters/arc-01/0001.md:75: long sentence (40 words): split it
+chapters/arc-01/0001.md:83: long sentence (34 words): split it
+3 hit(s)
