@@ -38,6 +38,8 @@ for n, line in enumerate(lines, 1):
         hits.append((n, f"book/film reference ({m.group(0)}): only for dragon fantasy ideas, max once a chapter"))
     for m in re.finditer(r"\b(as if|as though|the way [a-z]+ (?:used to|did|do)|like a|like an)\b", nar):
         hits.append((n, f"comparison \"{m.group(0)}\": is it the clearest way to say it?"))
+    if re.search(r",\s+\w+(?:ly)?\s+and\s+\w+ly\s*[.!?]", nar) or re.search(r"\bthe way \w+ \w+ (?:in|on) (?:videos|films|tv|the books)\b", nar, re.I):
+        hits.append((n, "tacked-on comparison or trailing adverbs ('the way cats came down trees in videos, slowly and badly')"))
     if "!" in nar:
         hits.append((n, "exclamation mark in narration"))
     for s in re.split(r"(?<=[.?!])\s+", nar):

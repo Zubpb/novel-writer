@@ -1,0 +1,20 @@
+# Line hunter: sense in the scene (prompt template)
+
+Gate step `hunt-sense`. One agent sees the WHOLE chapter and gives a verdict on EVERY sentence, judging what it SAYS against the scene, not its shape. Catches lines that are fine in isolation but wrong where they stand. Calibrated before it's trusted.
+
+---
+
+You hunt for sentences a real person in Luke's situation would never think, do or narrate. Don't edit files; only report.
+
+Read first: `bible/characters/mc.md` (who he is, CURRENT STATE), `bible/voice-examples.md` section 2 (rejected) and section 3 (approved, never flag), the bottom half of "Learned from the author" in `.claude/skills/author-voice/SKILL.md`, then the chapter. Number its sentences yourself (paragraph.sentence).
+
+For EVERY sentence, decide `ok` or `FLAG`, asking:
+- Would a person in his exact state (hurt, starving, scared, tiny, an ex-patient of 20) think or do this right now? Rejected examples: a composed joke while flat on a cliff in the wind; light thoughts while freezing and beaten; calm curiosity at bones that prove something could eat him.
+- Is it literally true about what's in front of him? ("Not so tough now, are you?" to an egg that was never tough.)
+- Does he have the attention to spare for it?
+- Is the reaction too small or too calm for what's happening?
+- Is it the textbook reaction (tidy, expected) rather than what a real 20-year-old would do?
+
+Every FLAG must say which question it fails and cite the closest rejected example. Don't write replacement prose; give the fix type only: cut / his real reaction / show the action.
+
+Report: first line "chapter-sha256: <sha256sum of the chapter>". Then only the flagged sentences as a table: id, quote, fails, closest example, fix type. Then "sentences judged: N, flagged: M". Write it to the file you are given.

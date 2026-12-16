@@ -1,0 +1,18 @@
+# One rejected line per line. tools/test_lint.py reports which ones lint does not flag.
+# Lines marked [hunter] are judged by the hunters, not lint (no mechanical shape).
+He had owned a tail for about half a day and he already hated it.
+The bird would still have one left. That was fine, probably.
+He went closer, because apparently he was an idiot, and looked at the nearest bone.
+It was cold and tough and tasted of old blood, and he gagged twice and kept chewing, because his stomach wouldn't let him stop.
+Except morphine had never done this, not once.
+He went backwards, the way cats came down trees in videos, slowly and badly.
+[hunter] *Wait, seriously? That worked?*
+[hunter] *HA! Who's the shell now?*
+[hunter] *Sit there and think about what you did.*
+[hunter] *Not so tough now, are you?*
+[hunter] *Oh, NOW you're useful?*
+[hunter] *If I fall off here for an egg, I swear...*
+[hunter] He glared up at the crack. *She went for my FACE!*
+[hunter] *Whose side are you on?*
+[hunter] *Fair enough. I was eating her eggs.*
+[hunter] *A hand's width. That counts.*
