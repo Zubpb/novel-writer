@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 "Lucky" (final, author is publishing it)
+**Last chapter written:** 0002 "Breakfast". 0001 and 0002 rewritten in the Shadow Slave voice with Luke's personality; both passed the review gate. Nothing published yet.
 **Published up to:** none
 
 ## Working on now
@@ -9,7 +9,7 @@
 Decided so far: premise (true dragon hatchling, working title *Rebirth of the True Dragon*), MC backstory, the level system, and the big secrets (`bible/secrets.md`): the humans are the dragons, he's the only one free, why his soul is in the egg, true dragons start weak, the Tenth primordial, Earth as what's left of the Tenth, and the outside.
 **Rule:** secrets are background, hinted only through ordinary details (Attack on Titan style). No dreams or lore dumps. The cosmic layer stays unknown until he leaves this world.
 **Ending direction decided** (permanence, `plot/master-plan.md`).
-**Next:** write chapter 2 (beats in `outlines/0002.md`). The system does not appear yet. Follow `.claude/skills/author-voice` for every chapter, including the review process.
+**Arc 1 plan started:** `plot/arcs/arc-01.md` (length, footprint, when she finds him, when the system appears). **Next:** plan the arc 1 beats with the author. Read `plot/arcs/arc-01.md` first: it lists the ideas the author rejected as predictable; then chapter 3. Earlier: author reads chapters 1 and 2 (rewritten with Luke's personality, `bible/characters/mc.md`) and accepts or rejects the new details listed in `outlines/0002.md`; then plan chapter 3 (what made the bones and the footprint). The system does not appear yet. Keep his weakness obvious and realistic (style guide). Follow `.claude/skills/author-voice` for every chapter, including the review process.
 
 ## Proposed by Claude, not yet confirmed by the author
 

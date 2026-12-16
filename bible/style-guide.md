@@ -17,6 +17,36 @@
 - **No AI humor.** No polished one-liner punchlines ("X, and I get the discount version"). Jokes come from honest reactions.
 - **Prose like Shadow Slave:** close third person, past tense, short paragraphs, plain sentences, dry humor in his italic thoughts. (Author, 2026-12-15.)
 
+## He is weak, and it shows (author, 2026-12-15)
+
+- Early chapters make his weakness obvious and realistic, like the first chapters of Shadow Slave. Everything costs him: climbing takes all night, small animals beat him, injuries stay. Wins are tiny and paid for.
+
+## How Shadow Slave does it (from the author's sample chapters, 2026-12-15)
+
+The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chapter) as the target. Excerpts are in `voice-examples.md` section 1b. These rules beat any older rule that seems to conflict.
+
+0. **His head lives in the narration, not in italic one-liners (author, 2026-12-15, the most important rule).** The author: "thoughts are way too stoic... something happens, quick thought... like a program wrote it using a specific algorithm... way too predictable." Sunny's thinking runs through the narration itself, in his attitude and words ("Sunny was more bewildered than panicked. True, these circumstances were not like..."; "the asshole was really pretty, too"). So:
+   - Tell what happens *through* his reactions: excitement, panic, irritation, greed, relief, in the sentences themselves ("He went up the tunnel far too fast. His claws kept skidding and he kept not caring").
+   - **Italics are rare blurts,** loud and emotional when they come: a shout, a curse, a burst of disbelief ("*Outside. That's outside!*", "*Holy shit.*", "*What the actual fuck?!*"). Not a calm question after every event.
+   - **Break the rhythm.** Never event, then one-line thought, then event, then one-line thought. Some stretches have no italics at all; sometimes he rants for three or four sentences; sometimes it's one word.
+   - **He feels things big.** Twenty years in bed and now this: he gets excited, scared, furious, giddy. Stoic, polite, calm questions are the failure mode.
+   - Swearing is fine at real peaks (author agreed, 2026-12-15). Not in every line.
+   - Model (approved by the author): the cave-mouth passage in `voice-examples.md` section 3.
+1. **He comments all the time,** mostly through the narration (rule 0) and the odd blurt. Sunny reacts to almost everything in plain, grumbling words ("So bitter!", "What a rip-off."). Never add a thought to fill a quota.
+2. **The narration follows his reasoning.** He works things out on the page: what he expected, what actually happened, the options, why he rejects one, what he decides ("crawling back... was a possibility. It was not a very good decision, though, because..."). Weighing and deciding is how the reader gets into his head.
+3. **He uses what he knows from Earth, like a normal 20-year-old.** Sunny tries "status" because of webtoons he read. Luke uses everyday knowledge (animals balance with their tails, baby birds jump, hyenas crack bones), games and videos, hospital habits. He never acts as if he doesn't know common things. "In the books" at most once a chapter, and only for dragon-specific fantasy ideas (sheep, fire), never for ordinary facts. His thoughts sound like someone his age today, not like an old man quoting his library. (Author, 2026-12-15.)
+4. **Humour comes from small situations going wrong plus his attitude.** Expensive coffee tastes awful, so he drinks it anyway to get his money's worth. He misses the bin, then walks over and puts the cup in properly. Nothing is built like a joke.
+5. **He has an edge.** Petty irritation, sarcasm about others, grudges ("the asshole was really pretty, too", "I will watch you die first"). Luke can be annoyed at the bird, the mountain, his own legs.
+6. **Sad things get one passing clause, then the story moves on.** "His little sister was called Rain... back when she still lived with them, at least." "There's no one. Don't bother." Never stop to place a sad detail.
+7. **Pain and weakness are stated directly and concretely,** body part by body part, with the cause ("His wrists were the main source of agony: badly hurt by the iron shackles..."). One clear failure shows weakness best (Kai can't draw his bow).
+8. **Short one-line paragraphs are fine for plain beats:** "Sunny frowned." "Nothing happened." "Sunny blinked a few times." What's banned is a short line that tries to sound deep or poetic.
+9. **Real emotion can be loud.** Exclamation marks and swearing in his blurts are fine at real peaks ("*What... what the hell is this?*"). What's still banned is *performed* emotion: the same word repeated ("No way, no way, no way"), little lines stacked for effect. (Author confirmed loud blurts, 2026-12-15.)
+10. **Plain wording beats pretty wording.** Shadow Slave uses everyday phrases, even clichés ("gone belly up", "a tall task"), and reads human because it isn't trying to be beautiful. Don't polish sentences into literary ones.
+11. **Plain sentences, varied length.** Mostly short to medium, few over 30 words. An "and... and..." run is fine when it carries his rush or excitement ("his claws kept skidding on the smooth stone and he kept not caring, and the wind got stronger"); not as the default way to describe things.
+12. **When something needs explaining, explain it simply,** through what he knows or works out ("So that was what it meant to..."). Clarity beats mystery for world rules he can see. Secrets still stay hidden.
+13. **Chapter endings can be his attitude.** A dry or spiteful closing thought in character ("And you, second.") works. What doesn't work is a poetic or deep-sounding ending.
+14. **No "he'd" in the narration.** Shadow Slave writes "he had", "he would", "did not". "He'd" can mean either, which makes the reader stop and work it out, and lots of it makes everything read like a flashback. Write "he had" / "he would", or better, use the simple past ("the edge he climbed over last night"). Contractions are fine inside his thoughts and in speech. (Author, 2026-12-15.)
+
 ## Length
 
 2,000-3,000 words per chapter. End most chapters on a hook.
@@ -27,7 +57,7 @@ Format to be decided once the power system exists. Every number shown in one com
 
 ## Model passages
 
-(Short passages the author wrote or approved, used to anchor the voice. To be added.)
+See `bible/voice-examples.md`: Shadow Slave snippets, before/after pairs from the author's rejections, and model passages in Luke's voice.
 
 ## Banned or overused phrases
 

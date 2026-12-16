@@ -19,10 +19,21 @@ A true dragon hatchling with a human soul. He believes he's a runt, a defective 
 - **Wants:** never to be helpless again.
 - **Needs:** to accept help and let people close.
 
+## Personality and way of thinking (decided by the author, 2026-12-15)
+
+Built from twenty years in a hospital bed. These decide how he reacts to anything.
+
+1. **Impatient.** He waited twenty years to live, so he acts before he thinks: jumps first, climbs in the dark, grabs the egg without checking for the parent. A real flaw that gets him hurt.
+2. **Stubborn and petty.** He hated being pitied and helped. He refuses to lose, even to a bird, holds grudges, and turns things into a contest. (Feeds his want: never helpless again.)
+3. **Casual about pain and death.** Twenty years around both, so he jokes about them the way nurses do ("*Death number two, then.*"). It's how he copes, not edginess.
+4. **Gamer brain.** Stuck in bed, he gamed and watched videos a lot, so he thinks in game terms without trying (tutorial area, boss, respawn). **An occasional reflex, not a habit,** especially once the system appears, so it never turns into a generic game-story.
+5. **Lily is the one thing he's never sarcastic about.** The humour stops when she comes up.
+6. **Kind and righteous, as a stance.** Not a daily personality trait or speeches. It shows in how he judges what happens: he feels for others (the mother bird defending her eggs is in the right; he feels bad taking them), he thinks it's fair when it's fair, even against him, and cruelty bothers him. He can be petty and kind at once ("*Fair enough. I was eating her eggs.*" then "*You didn't have to go for the face, though.*").
+
 ## Voice
 
 A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, "I'm a DRAGON", testing if it's a dream by biting his tail), rambles a little, jokes the way people actually joke when scared. Humor is how he copes. No neat one-liner quips (the author called "I get the discount version" AI humor). Example of the tone: *Nope. No. That's not mine. I don't have a tail. Humans don't have tails, that's like, the first thing about humans.*
 
 ## CURRENT STATE
 
-Not born yet (pre-chapter 1).
+After 0002: hatched, climbed down from the cave to the forested hill below it (the first plateau). About the size of a cat. Injured: front claw torn half off (others worn to stubs), cut cheek, three talon cuts on one shoulder, sore ribs. Has eaten one bird egg; thirsty, no water found. Wings open about halfway; can't fly or breathe fire. Standing by large fresh bones and a huge footprint at the forest edge; going along the forest edge away from where the footprint points, looking for water. Left the bird's other two eggs alone after losing to her.
