@@ -1,9 +1,12 @@
-chapter-sha256: 0cc6e93edc90e10e44327782737dc065c3c476c0148c18c9cb1c124ac2c5b644
+chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
 
-chapter-sha256: 0cc6e93edc90e10e44327782737dc065c3c476c0148c18c9cb1c124ac2c5b644
-RECHECK w
+chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
+RECHECK goat 2
 
-- w.diff changes only narration (lines 11, 109, 163). No italic line changed.
-- Thought list matches: `--thoughts` gives the same output for the current file and the pre-diff version (diff reversed on a scratch copy). 8 thoughts: lines 9, 23, 53, 65, 95, 107, 121, 167.
-- Rhythm passes: the thoughts are spaced out, loud blurts (23, 65, 121) break them up, and there's no metronome run of 3+.
-- No new lint hits on the changed lines. The 7 existing hits are on other lines.
+Thoughts: PASS. `--thoughts` lists the same 8 thoughts (lines 9, 23, 53, 65, 95, 107, 121, 171), unchanged. The diff touches narration only.
+
+Rhythm: PASS. No metronome. The goat section has one thought (171, a trailing-off denial), and the narration carries the rest.
+
+Goat section: not flat. Hunger shows in spit, gagging and "his stomach wouldn't let him stop". Fear builds through flat scales, freezing, his heart in the torn toe and his foot not filling a toe mark. His legs failing on the first try shows he's weak. The ending stays concrete.
+
+Minor: "couldn't move" (175), then "tried to get up" (179). He moved to nudge the skin, so it's unclear whether he's sitting. "Crouched" at 175 fixes it. The linter flags 179 as a 44-word sentence but exits 0.

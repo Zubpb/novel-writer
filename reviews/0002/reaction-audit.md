@@ -1,12 +1,16 @@
-chapter-sha256: 0cc6e93edc90e10e44327782737dc065c3c476c0148c18c9cb1c124ac2c5b644
+chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
 
-chapter-sha256: 0cc6e93edc90e10e44327782737dc065c3c476c0148c18c9cb1c124ac2c5b644
-RECHECK w
+chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
+RECHECK goat 2
 
-1. Line 11, tail quip cut: PASS. The paragraph now ends on the action ("dragging him off balance"), and the next paragraph has plenty of body, so nothing feels drained (Q15). No quip is left (Q14).
+Verdict: passes. No changes needed.
 
-2. Line 109, "That was fine, probably." cut: PASS. The wink is gone. "The bird would still have one left." is his excuse in plain narration, not a joke, and the next line ("lining his tail up at the second egg") shows the greed through action. Nit: the paragraph still ends on a short landing line. Acceptable.
+Q15 Big enough: yes. The fear now builds on his body and gets worse at each step: scales go flat, he spits the meat out and falls over backing away, then the half-finished denial thought, the skin still wet, he can't move, his heart beats in his toe, his foot sits inside one toe mark, his back legs won't push on the first try, he runs until his chest gives out, and he keeps looking back. That is fear for his life.
 
-3. Line 163, "because apparently he was an idiot" replaced with "in case the marrow wasn't all gone": PASS. This is the replacement the audit wants: a hungry, wrong hope that makes him act, with no narrator joke. It's literally possible, since "all" leaves room for scraps. Nit: "gone" repeats the end of the previous sentence ("the insides were gone"). Consider "in case there was some marrow left".
+Q16 Drained: no. Each cut line ("bitten through a bone thicker than his body", the "couldn't fly / couldn't make fire" list, "would be hungry again", "nothing about that made it better") has a body beat doing its job now. The snout-in-groove and foot-in-toe-mark beats carry the size, and the wet skin carries "recent".
 
-No new canon.
+Hunger: still drives him ("mouth filled with spit anyway", "stomach wouldn't let him stop"). Losing "one egg since he hatched" costs nothing.
+
+Ending: action, no closer. Good.
+
+Optional, leave unless the author objects: the footprint's size shows up twice ("lain down in it" and then the toe mark). It reads as escalation.
