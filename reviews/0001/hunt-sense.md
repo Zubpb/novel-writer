@@ -1,32 +1,59 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
 
-# hunt-sense round 10 recheck: chapters/arc-01/0001.md (v11)
+# Hunt: sense in the scene, v16 (whole chapter, read fresh)
 
-Read first: CLAUDE.md, the benchmark (bible/reference/shadow-slave-ch2.md), the merge log, my round-9 report (v10-sense.md) and r11.diff. Then I read the whole chapter again. IDs are paragraph.sentence, with each paragraph numbered by its line in the file.
+Read first: CLAUDE.md, the benchmark (bible/reference/shadow-slave-ch2.md, in full), "Learned from the author" (newest: spelling out what the reader already gets), voice-examples section 2, merge-log (rounds 10-14), mc.md. Word count: 1,896 (under 2,000).
 
-## Round-9 flags
+## My v15 flags
 
-- 99.3 "Around him there was only stone and water." (MUST FIX): FIXED. The new sentence says "When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale." It no longer claims nothing else is there. The pale thing is in the same look, so the hunger leads him straight to the bones and 101's "wobbled towards it" has something to point at. It flows and isn't a flat closer.
-- Note 107.2 ("while" tense clash, fear with no reason): FIXED. "and if there had been one, there could be more, and he couldn't even walk in a straight line yet." His reasoning is on the page in one sentence, without saying what killed it. Cutting the ribs/dark clause means it no longer echoes 109.
-- Note 55.2 laugh grammar: FIXED ("and laughed, a cracked little squeak, until the cold made him stop").
-- Note 71.3: "He meant to have a look first" now has an object in the reader's mind (the water). It's fine.
-- Note 101.2: "dazzled" is now "eyes still used to the sun". That's accurate enough. He spent a while out of the beam at the shell, but the cave there is only grey-lit and the skeleton area is darker still, so a reader won't snag on it.
+- L107 (must-fix, "lived right next to his egg" restating L105): FIXED. The restatement is gone. New line judged below.
+- L101 (optional, "eyes still used to the sun"): not changed. Still optional; a reader won't trip on it.
 
-## Italic thoughts and his physical situation
+## Italic thoughts against his physical state
 
-No thought changed. 11.1 (lying still, no pain), 21.1 (folded in the dark box, panic: a loud blurt), 37.1 (in the box, just found claws), 47.1 (in the box, hungry, not in danger), 67.1 (on the cave floor, panic at the tail), 79.1 (at the pool, elated): all ok. No composed thought comes during the cramp (87), the tail bites (89-91) or the skeleton (103-109).
+| Thought | State | Verdict |
+|---|---|---|
+| *Am I... dead?* | lying still, no pain, has just reasoned it out | ok |
+| *A coffin. I'm in a coffin!* | dark, folded tight, panic starting | ok (loud blurt) |
+| *What the hell...?* | feeling claws in the dark | ok (swear) |
+| *Since when do I get hungry?* | in the egg, no danger | ok (approved line) |
+| *That's not mine!* | has just found the tail | ok (blurt) |
+| *I'm a DRAGON!* | at the pool, the high point | ok (blurt) |
+| "You didn't get cramps in dreams... did you?" (narration, L87) | curled up after the cramp let go | ok (his reasoning, like the benchmark's "Surely... right?") |
 
-## Changed lines checked
+No thought during the skeleton danger at the end. Correct: he has no attention to spare for one.
 
-7 (the second "even" cut, and the reasoning still flows), 15 ("He tried to sit up and banged his head." stands alone, then "More confused than scared, he pushed out..." This is one short action, not a run, and it matches the benchmark's "Sunny was more bewildered than panicked"), 41 ("the ache faded": ok), 55, 71, 81 ("stared into it with his mouth still open" is a true, physical beat when Lily isn't there, and it leads back into the dream belief), 99, 101, 107. All ok.
+## Sweep for spelled-out implications (every paragraph)
 
-Whole-chapter read: the fixes broke nothing. The order still holds: shell, then pool/stone/pale thing, then the dim walk, the bone, the eyes adjusting, the spine behind the shell, then the fear and the retreat into the light.
+- ", which was X" tags: none in the chapter.
+- "of course": only L29 "Of course, this was a dream", which is his reasoning (the benchmark uses it this way). Keep.
+- "because": L5 "because it always did" and L7 the morphine reasoning. Both are his reasoning, not a joke being explained. Keep.
+- L69 (changed): "He scrambled away from it, and it came with him, scraping over the stone." The event makes the joke and nothing names it. With "in a panic" cut, the scramble still carries the panic. Good.
+- L87 (changed): "double him over" is fine. The cramp, then "It had hurt the way the bad mornings used to hurt", gives a new link to his old life rather than restating the cramp.
+- L107 (changed): "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours." Judged on its own merits, it works. The first sentence is his body reacting. The second states no conclusion: it brings back a fact the reader already has (his noise) at the moment it becomes dangerous, and the reader joins the steps on their own (something that size lived here, there could be others, and he has been loud). L109's stare "at the darkness behind the skull" confirms the fear without naming it. The reaction fits a cat-sized, starving newborn who can barely walk: body first, then he makes himself small, and no composed thought. It doesn't restate L105, and it isn't a narrator quip or verdict. Not flat: it sits between a physical reaction and action, and it isn't a run of one-fact statements.
+- L27 "the stale air didn't seem to be running out after all": his own inference from breathing, not a wink. Keep.
+- L81 "stared into it with his mouth still open": the grief for Lily is left to the reader. Good.
+- L91 "the beam of light stayed on the floor and the cave stayed where it was": the test result is shown. Good.
+- L93 "So he really had died": a further step in his reasoning, not a restatement of the bite. Keep.
+- L95 "so he wouldn't have to hear it": his motive, not obvious from the action. Keep.
+- L103 "and then bit it anyway": "anyway" carries the hunger; it explains nothing the reader already has. Keep.
 
-## Flagged sentences
+## Flags
 
-None.
+| id | quote | fails | closest example | fix |
+|---|---|---|---|---|
+| L101 (optional, carried from v15) | "with his eyes still used to the sun" | Not literally true: he has been lying in one beam inside a cave, not in sunshine. | "Not so tough now, are you?" (not literally true about what's in front of him) | Replacement: "with his eyes still used to the light". |
 
-sentences judged: 125, flagged: 0
+No must-fix flags.
+
+## Checked and kept (guarding the flat side)
+
+- L5-L9, L23-L29: flowing sentences that carry his state and reasoning, in the benchmark register. Not flat.
+- L55: laughing while freezing right after breaking out is relief, sized right, and the cold stops it.
+- L85 → L87: the swing from laughing at the belly-flop to scared by the cramp is natural.
+- L93 (parents "getting that phone call" while Lily was at the bedside) agrees with mc.md, which says he died with Lily holding his hand.
+
+sentences judged: 121, flagged: 1 (0 must-fix, 1 optional)
 
 VERDICT: PASS

@@ -111,3 +111,6 @@ Passed in round 14: pov-secrets, stakes, shape, foreshadow, continuity, reaction
 - L69 "in a panic" cut. The scramble shows it.
 - L107 kept flipping, so it was resolved by letting the reader infer: "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours." This gives a concrete fact, not a conclusion.
 - L87 "fold him in half" → "double him over" ("fold" was used three times in a row).
+
+## Round 15 (v16): all 13 roles PASS. Gate passed. Exported.
+Lines that went back and forth, listed for the author: L107, the skeleton fear (now "He had been kicking and squeaking and laughing in here for hours."). Optional nits not applied: "used to the sun" → "light"; "a muscle... that he had never had before" → "a new muscle"; "his nose touched the water" used twice.

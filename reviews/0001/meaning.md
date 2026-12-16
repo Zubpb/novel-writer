@@ -1,33 +1,31 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
 
-# Meaning check (CHECKER, round 10), chapter 0001 "Lucky", v11
+# Meaning check, v16 (checker mode, whole chapter re-read fresh)
 
-Read: benchmark (shadow-slave-ch2), author-voice "Learned from the author", merge log, my round-9 report, r11.diff, whole chapter.
+## My round-14 flags
+1. L69 "in a panic": cut. Now "He scrambled away from it, and it came with him, scraping over the stone." The joke and the horror are left to the reader. Fixed.
+2. L107 "and if there had been one, there could be more": gone. Fixed (judged below).
 
-## Round-9 flag
-1. L107 "while" tense clash: fixed. "Something that big had lived in here, right next to his egg, and if there had been one, there could be more, and he couldn't even walk in a straight line yet." It now reasons on the page (benchmark register), and it still ends on his weakness, which is the want (never helpless again). The "yet" quietly carries the body-that-works thread: he expects to get better. Good.
+## L107 on its own merits
+"Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours."
+This works. The second sentence is a concrete fact he remembers, not a conclusion. The reader does the sum: something big lived here, and he has been making a racket next to it. It also carries the chapter's undercurrent without saying it. The kicking, squeaking and laughing are the joy of a body that finally works (L25, L55, L85), and in one line that joy becomes a danger. Every item is true to the page: kicking L25/L51, squeak L25/L55/L95, laughing L55/L85. "For hours" fits the scraping, the sleep and the time spent grieving. It isn't point-after-point flat, because L109 flows straight on from it ("He backed into the patch of light one step at a time. Then he crouched there..."). It also doesn't call the bones a predator, so the next chapter's whimper at the skeleton stays open. Keep.
 
-## Changed lines
-- L7 "and on a good night it only blurred the pain": reads cleaner; the point (no pain scares him) still lands.
-- L15 split: "He tried to sit up and banged his head. More confused than scared, he pushed out..." The state is still there, and the fear still builds in the right order (confusion, then the monitor memory, then the coffin). Fine.
-- L41 "the ache faded": still the beat of a body that doesn't fail him. Fine.
-- L55 "and laughed, a cracked little squeak": relief at being out, intact.
-- L71 "have a look": fine.
-- L81 "stared into it with his mouth still open": better than the stock "grin slid off". The open mouth is the word to Lily he never said, so the missing-her beat is shown, not named, and it stays short before the dream belief covers it. Good.
-- L99: he looks round for food and finds only the pool, the wet stone and "something pale". The hunger now drives him to the bones, so the fear at the end comes out of need, not curiosity. Good for stakes and meaning both.
-- L101 "eyes still used to the sun": fine for meaning. (Small wording note for continuity, not mine to gate: he has only seen one beam, so "used to the light" would be more exact.)
+## Sweep for narration that spells out the point (whole chapter)
+I found no ", which was X" tags, and no "because" clauses explaining a joke or a feeling. Checked and kept:
+- L5 "because it always did", L7 the morphine reasoning, L9 "he didn't like it", L15 "More confused than scared" (the benchmark's "more bewildered than panicked"), L29 "Of course, this was a dream" (his own reasoning, the benchmark's use, not a wink at the reader), L39, L83, L87 "You didn't get cramps in dreams... did you?", L93 "So he really had died" (his step from "not a dream" to "dead", which the grief needs).
+- L59 "and all of them were curved", L77 "looked at the curved pieces of shell, then back at the pool": the egg is never named, and the reader puts it together. Good.
+- L49 "he was grinning in the dark" while hungry, L81 turning to tell Lily, L91 "the cave stayed where it was", L99 "long after the taste was gone": all shown, nothing stated.
+- L87 "It had hurt the way the bad mornings used to hurt": this is his perception and it is what drives the bite test. It isn't a summary from the narrator.
 
-## Whole chapter
-The undercurrent still holds from start to end. A body that works after twenty years of one that didn't comes through in the morning check, full lungs, the ache that fades, the hunger grin, and "the way the bad mornings used to hurt". The turn is earned by the jump, the cramp and the two bites, and the grief comes through what he does (throat closes, the whine pushed into his tail, lying still until cold and hunger move him). Every feeling comes from his human life. He feels no dragon-mother grief at the skeleton, only fear of its size. The ending is concrete, with no deep closer.
+## Undercurrent, turn, fit
+- Undercurrent: a body that works after years of one that didn't, carried by the morning check finding nothing, the lungs filling, the ache fading, the grin while hungry. The cramp and the skeleton then turn that body into something that can hurt and be hunted. It is never stated.
+- Turn: the grief at L93-95 is earned by Lily's hand (L17), the bite test, and turning to tell her (L81). It is sized to what he lived through (Lily, the phone call to Mum and Dad, the whine he hides). Nothing in it is felt that he hasn't lived.
+- Flatness: none. The paragraphs flow and keep his attitude ("the stupid tail", "Well, it was a dream", "laughed until he coughed").
 
-## Checker questions
-1. Undercurrent carried by action: yes.
-2. Nothing stated that should be felt.
-3. The turn is earned.
-4. Every feeling fits what he has lived.
-5. Nothing shallow is left.
+## Optional (not must-fix)
+- L95 "so he wouldn't have to hear it": this is his motive, not a verdict from the narrator. Could go if anyone wants it tighter: "...and he pushed his face into his tail, and for a long time he didn't move." (-6 words). I'd keep it.
 
-No must-fix flags.
+Word count: 1,896 (wc). Under 2,000.
 
 VERDICT: PASS

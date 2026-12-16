@@ -1,39 +1,55 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
 
-# Reaction audit: 0001, round 10 recheck (v11 text)
+# Reaction audit, 0001 v16 (full chapter, fresh read)
 
-Read: the reaction-audit template, the brief, the merge log (rounds 1-9), my round-9 report (v10-reaction.md), r11.diff, then the whole chapter once. I did not reopen the lines the merge log keeps on purpose: "Knees, wrists, chest", the coffin blurt, *Am I... dead?*, the humans-and-tails line, "Mum and Dad would know by now", and the skull without "what killed it".
+Read: brief16, reaction-audit.md, CLAUDE.md, the author-voice "Learned" list (newest entry: spelling out what the reader already gets), merge-log rounds 11-14, r16.diff, my v15 report, and the full chapter. Word count by wc: 1,896.
 
-## Round-9 items: status
-In round 9 I had no must-fix flags, only three optional ones.
-- **A. L99 (look for food instead of the narrator verdict): taken.** "When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale." Hunger drives the look, and the line now leads straight into L101. It also fixes the false "only stone and water" line. Q1-17 pass.
-- **B. L55 laugh: fixed differently.** "and laughed, a cracked little squeak, until the cold made him stop." The laugh is involuntary, the cold is the body cutting it off, and the grammar is clean. Pass.
-- **C. L81: taken.** "for a second he stared into it with his mouth still open." It's a body reflex that belongs to this moment (he's mid-sentence to Lily), with no stock phrase and no label. Pass.
-- The L7 "even" nit is fixed.
+## My v15 flags
+v15 had no must-fix flags. The two optional nits (L81 "that he had never had before", L83 "before he could think better of it") are still in the text and still optional. r16 changes:
+- L69: "in a panic" is cut. It's fixed: the scramble shows the panic and "it came with him" lands the joke. Nothing names it.
+- L87: "double him over". Fine.
+- L107: see beat 18.
 
-## Changed lines: beat verdicts
-- **L7.** One "even" now. The reasoning is still on the page. Pass.
-- **L15.** "He tried to sit up and banged his head." comes before the feeling, so the body is still first. "More confused than scared, he pushed out..." flows. Splitting the comma splice doesn't create a flat run, because the sentences around it are long. Pass.
-- **L41.** "the ache faded" (with "just" cut) reads the same. Pass.
-- **L55, L71, L81.** Pass (above). "have a look" fits his voice.
-- **L99 to L101.** The look-round sets up the pale thing, then "wobbled towards it". "eyes still used to the sun" matches the warm daylight beam at L57. The geography agrees with L105: the spine runs behind the shell, and he sees it past the edge of the light. Pass.
-- **L107 fear.** "Every scale on him went flat. Something that big had lived in here, right next to his egg, and if there had been one, there could be more, and he couldn't even walk in a straight line yet." The body comes first, then his reasoning on the page in one breathless chained sentence, ending on his own weakness. That's fear for his life, not curiosity (Q15), and Q16's reasoning is present. There's no label, no quip, no closing thought, and it passes the paste test (egg, the straight-line walk). Without the ribs/dark clause the line no longer echoes the last line. Pass.
-- **L109.** Unchanged: action, no closing thought. Pass.
+## Beat list
 
-## Full re-read
-The unchanged beats still pass: waking and the dead guess, the coffin panic and the squeak, breath without the burn, the dream grab, the claws, the rest without exhaustion, waking in goo, the hunger grin, the hatching, the tail, the drinking, the reflection, the DRAGON blurt, the jump, the cramp, the tail bite, the grief, the shell licking, the bone bite, and the skeleton.
-- No narrator quips (Q14).
-- No closing comebacks (Q13).
-- No rejected shapes (Q10).
-- No composed thoughts in pain or danger (Q11).
-- The fixes drained no beat (Q17).
-- No new runs of short flat sentences. The only short standalone lines are the approved ones: "Nothing hurt.", "He opened his eyes.", "Luke looked round.", and the italic blurts.
+| # | Line | Beat | Verdict |
+|---|---|---|---|
+| 1 | L3-11 | Nothing hurts; morphine reasoning; "dead?" | PASS. Body check first; the "because" clauses are his reasoning (benchmark), not a joke explained. |
+| 2 | L13-15 | Dark, bangs head, walls | PASS. |
+| 3 | L17-23 | Monitor memory; coffin panic | PASS. Wrong conclusion, sized to the fear. |
+| 4 | L25-27 | Squeak; screams anyway; no burn | PASS. "after all" answers his own fear from L23; it isn't a wink. |
+| 5 | L29 | Dream conclusion | PASS. "Of course" is his relief (benchmark use), not a nudge at the reader. |
+| 6 | L33-39 | Claws; "What the hell"; scrapes | PASS. |
+| 7 | L41-43 | Tiredness fades; wakes in goo | PASS. |
+| 8 | L45-51 | Hunger, grin, breaks out | PASS. The grin isn't explained. |
+| 9 | L55-59 | Cold, laugh, light, curved pieces | PASS. The egg is left for the reader to work out. |
+| 10 | L61-69 | Falls; tail; "That's not mine!"; it follows him | PASS. No tag, "of course" or "because". "he felt it flick, all the way up his spine" is sensation, not a verdict. |
+| 11 | L71-75 | Drinks before looking; reflection | PASS. "stupid tail" is his attitude (benchmark). |
+| 12 | L77-79 | Recognition; "I'm a DRAGON!" | PASS. Shell, then pool: the reader makes the link. |
+| 13 | L81 | Turns to tell Lily; wings | PASS. Optional nit as in v14/v15. |
+| 14 | L83-85 | Jump, flop, laugh | PASS. Optional nit as in v15. |
+| 15 | L87-91 | Cramp; bites his tail to test | PASS. The cave staying put gives the result without stating it. |
+| 16 | L93-95 | Dead; family; whine | PASS. "So he really had died" goes one step past the bite (not a dream, so the hospital ending was real), and it is the turn into grief. "so he wouldn't have to hear it" is his motive, and a petty human one. |
+| 17 | L99-103 | Licks shell; bites bone | PASS. "bit it anyway" shows the hunger. |
+| 18 | L105-109 | Skeleton; fear; hides | PASS. "Every scale on him went flat" is body first. "He had been kicking and squeaking and laughing in here for hours" is his own realization given as a fact, with self-blame built in. The reader does the leap (something this size lived here, and he has been loud), and L109 "stared at the darkness behind the skull" confirms it without stating it. The fear is sized to his life. It isn't flat: the list of his own noises carries his dismay, and it is not a narrator verdict. It sits naturally next to the benchmark's reasoning-in-narration. |
+
+## Hunt for this round's failure (whole chapter)
+- ", which was X" tags: none (grep: no "which" in the chapter).
+- "of course": L29 only, his own reasoning.
+- "because": L5 and L7 only, both his morphine and pain reasoning. Neither explains a joke.
+- Sentences that restate the one before: none must-fix. The closest are the optional L81 clause and "and it was coming out of him" at L65. L65 is the setup for "That's not mine!", so keep it.
+- Narrator quips, body parts making the choice, wry past-tense tags: none.
+- The other side (flatness): no point-after-point runs. L107 is two short sentences, but it is framed by a long sentence on each side (L105, L109), so it reads as a held breath, not a report.
 
 ## Replacements
-None required. Nothing I would flag for the author.
+No must-fix flags. Optional only. Each passes Q1-17, adds no canon and shortens the chapter:
+- L81: "He tried to open them and found a new muscle across his shoulders."
+- L83: "He jumped straight away, and for half a second the wings snapped partway open on their own..."
 
 ## Petty or wrong per scene
-Scene 1: 4. Scene 2: 3. Scene 3: 4. Scene 4: 2 (he bites a bone, and treats the light as safety).
+Coffin: 2. Cave: 3. Skeleton: 1.
+
+Must-fix flags: none.
 
 VERDICT: PASS

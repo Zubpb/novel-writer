@@ -1,36 +1,45 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
 
-# Foreshadow CHECKER: chapter 0001 (round 10, v11)
+# Foreshadow CHECKER: chapter 0001 (round 16, v16)
 
-My round-9 must-fix (L99 "Around him there was only stone and water.") is fixed. I checked every line in r11.diff against secrets.md, master-plan, arc-01, threads-open, the place and character files and the outlines for 0001 and 0002, then read the whole chapter again.
+I read the whole chapter fresh (1,892 words) against secrets.md, mother.md, outline 0001, threads-open, the benchmark and the newest author-voice entries. I also hunted for narration that tells the reader the point.
 
-## 1. Contradictions with secrets or the future plan
-None.
+## Round-15 flags
+I had none. I checked the three lines changed since v12:
+- L69: "in a panic" is gone, and with it the rejected ", which was ridiculous". "it came with him, scraping over the stone" lets the reader see the joke without being told. No thread hangs on it.
+- L87: "double him over" makes no lore difference. "It had hurt the way the bad mornings used to hurt" still ties his new body to the old illness (#3).
+- L107: "He had been kicking and squeaking and laughing in here for hours." This works. It gives one concrete fact and leaves the reader to work out the danger (that something alive might have heard him). For lore, it contradicts nothing. The skeleton is his mother (mother.md), and his fear points at "the darkness behind the skull", so the line doesn't suggest the skeleton itself is alive. It loses the v15 reread payoff ("it had lived right next to his egg"), but mother.md already puts the "whatever laid the egg" thought in chapter 2's skeleton scene, so nothing is lost for good. Note for 0002, not a fix here: the fear of something out in the dark is now a stake the reader carries over. Chapter 2 should settle it on the page (nothing comes, or his body walking to the skull overrides the fear), so it doesn't just disappear.
 
-- **L99** now: "When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale." It's true to what he can see, it doesn't deny the skeleton, and it's his reasoning (looking for food). The plant of the mother's body round the egg (secret #3) is intact again.
-- **L101** "with his eyes still used to the sun": the light is daylight through the ceiling crack (L57), so this is consistent and gives nothing about chapter 2's daylight reveal away.
-- **L107** "Something that big had lived in here, right next to his egg, and if there had been one, there could be more": the fear is still about size, his weakness and other big things, with no killer implied, so the open question of how she died (secrets "Still open") stays open. On a reread it quietly sets up arc-01's foster mother, the big dragon who turns out to be the thing he fears (arc-01 line 6; 0002's footprint). It's his own reasoning and doesn't read as a hint. Cutting the ribs-into-the-dark clause loses nothing, because L105 and the last line still carry the dark.
-- L7, L15, L41, L55, L71, L81: voice changes only, no effect on lore. L81 still has Lily as if she's alive (T18, #3b).
+## 1. Contradictions with secrets or plan
+None. Nothing names what killed him (#3). Lily stays alive in his head (L81, L93; T18). The old man is only a kind storyteller with a radio. The skeleton "running round behind the broken shell" matches "curled around his egg". The chapter ends in daylight with him crouched and watching, as the outline requires.
 
 ## 2. Hints too pointed
-None.
+None. L59 "dark and crusted on the outside like old stone" (#3b) and L105 "turned towards him" read as plain description.
 
-## 3. Planned plants on the page, reading as ordinary
-- Nothing hurts (#3, the illness was the egg): L5-7, L25, L41, L87.
-- Lily as if alive (T18, #3b): L81, L93.
-- Old man (T12): L17, L77.
-- Old egg (#3b, a thousand years): L59 "like old stone", L103 the bone is "dry".
-- Weak start for a true dragon (#4): L61, L75, L81, L103, L107.
-- The skeleton beside the egg (#3): L99-107, now clean.
+## 3. Plants on the page
+- Nothing hurts / the illness was the egg (#3): L5-7, L25-27, L41, L87.
+- T18 (Lily as if alive): L81, L93.
+- T12 (the old man's stories): L17, L77.
+- #3b (old egg): L59.
+- #4 (weak hatchling): L25, L61, L71, L75, L81, L85.
+- Mother's skeleton (#3): L99-107.
+All of these read as ordinary details.
 
-## 4. Missed chances
-None.
+## 4. Telling the point (my area, fresh pass)
+None to flag. I grepped for ", which was" (no hits) and "of course" (only L29).
+- L29 "Of course, this was a dream.": Luke reaching his own conclusion in the benchmark's register, not a wink to the reader. Keep.
+- L7 "because morphine had never done this for him": his reasoning on the page, and it plants #3. Keep.
+- L77: shell, then pool, then the blurt. The narrator never says "egg" or "dragon" before he does. Good.
+- L91 "the beam of light stayed on the floor and the cave stayed where it was": shows he didn't wake up without saying so. L93 "So he really had died." is his conclusion and the turn of the scene, not a restatement for the reader. Keep.
+- L107: see above. Good.
+None of the cuts left a lore beat flat.
 
-## 5. Threads planted or touched
-- T12 planted. T18 planted.
-- Secrets #3, #3b and #4 are seeded without thread IDs. T05, T13 and T16 are correctly not planted.
-- Canon to log: unchanged (he died at night, the parents heard by phone, her bones are too hard for him to bite). Optional: "there could be more" as a setup for the foster mother, with no ID needed.
+## 5. Missed chances
+None. T11 (fever dreams) and T20 (chips) are correctly held back.
+
+## 6. Threads touched
+T12 and T18 are planted. Secrets #3, #3b and #4 are seeded. T05, T11, T13, T16 and T20 are not planted, which is correct. No new canon in the changed lines.
 
 Must-fix flags: none.
 

@@ -2,7 +2,7 @@ P1: Nothing hurt.
 
 P2: Luke lay very still and waited for that to change, because it always did. For as long as he could remember, the pain had woken up before he did. It lived in his knees and his wrists and sat on his ribs like it owned them, so every morning, before he moved, he checked on it. Knees, wrists, chest.
 
-P3: This morning, there was nothing there. His joints moved without grinding, his ribs didn't ache, and his chest felt so light that for a moment it actually scared him. Even on the best days something had always hurt, so his first sleepy guess was that the nurses had doubled the morphine. That made no sense, though, because morphine had never done this for him, and on a good night it only blurred the pain enough to let him sleep.
+P3: This morning, there was nothing there. His joints moved without grinding, his ribs didn't ache, and his chest felt so light that for a moment it actually scared him. His first sleepy guess was that the nurses had doubled the morphine. That made no sense, though, because morphine had never done this for him, and on a good night it only blurred the pain enough to let him sleep.
 
 P4: That left one other explanation, and he didn't like it. The doctors had said it would be soon.
 
@@ -20,11 +20,11 @@ P10: A coffin. I'm in a coffin!
 
 P11: He went cold all over. They thought he was dead. They had put him in a box and shut it while he was still breathing, and the air in here was already warm and stale, and soon it was going to run out.
 
-P12: He kicked and shoved at the walls and screamed for help. What came out was a high, thin squeak that sounded nothing like a person, and it shocked him quiet for a moment. Then he screamed again anyway, until his lungs were empty, and lay there gasping, bracing himself for the burn. Shouting always cost him a hot ache low in his chest that took an hour to fade.
+P12: He kicked and shoved at the walls and screamed for help. What came out was a high, thin squeak, and it shocked him quiet for a moment. Then he screamed again anyway, until his lungs were empty, and lay there gasping, bracing himself for the burn. Shouting always cost him a hot ache low in his chest that took an hour to fade.
 
 P13: It never came. He breathed in, and his lungs filled all the way to the bottom without catching. He breathed out and did it again, and then a third time, and the stale air didn't seem to be running out after all.
 
-P14: Then he had it. Of course, this was a dream. He was still lying in that bed with Lily next to him, and this was what the good drugs did to you at the end. It was the only explanation that made sense, so he grabbed onto it and held on until his heart calmed down.
+P14: Then he had it. Of course, this was a dream. He was still lying in that bed with Lily next to him, and this was what the good drugs did to you at the end. He grabbed onto that and held on until his heart calmed down.
 
 ***
 
@@ -44,7 +44,7 @@ P21: His stomach growled so loudly that the sound echoed around him.
 
 P22: Since when do I get hungry?
 
-P23: The hunger sat right under his ribs, hollow and gnawing, and he was grinning in the dark like an idiot. He scraped faster.
+P23: The hunger sat right under his ribs, hollow and gnawing, and he was grinning in the dark. He scraped faster.
 
 P24: Finally, his claws broke through. Cold air touched the tips. He shoved, and a piece of the wall came away and let in a thin stream of grey light. He kept shoving and kicking until the whole thing split, tipped over and dumped him out onto hard stone.
 
@@ -56,7 +56,7 @@ P26: It was some kind of cave. Damp rock rose on every side of him and high over
 
 P27: Beyond the light, everything was dark. Back where he had come out lay the pieces of whatever he had been trapped in, smooth and wet on the inside, dark and crusted on the outside like old stone, and all of them were curved.
 
-P28: He tried to stand up and fell forward onto his hands, and when he tried again, the same thing happened. He couldn't stay up on two legs, and every time he fell, something behind him swung out and slapped the stone.
+P28: He tried to stand up and fell forward onto his hands, and when he tried again, the same thing happened, and both times something behind him swung out and slapped the stone.
 
 P29: Luke looked round.
 
@@ -64,7 +64,7 @@ P30: There was a tail. A long, thin, pale tail, and it was coming out of him.
 
 P31: That's not mine!
 
-P32: He scrambled away from it in a panic, and of course it followed him, which was ridiculous, because he didn't have a tail. Humans didn't have tails, that was like the first thing about humans. He tried to make it lie still, and instead the tip curled up on its own and flicked, and he felt it flick, all the way up his spine.
+P32: He scrambled away from it, and it came with him, scraping over the stone. He tried to make it lie still, and instead the tip curled up on its own and flicked, and he felt it flick, all the way up his spine.
 
 P33: At the edge of the light was a small pool. He crawled over to it on four legs that kept getting in each other's way, with the stupid tail swinging him sideways every few steps. He meant to have a look first, but the moment his nose touched the water he was drinking, gulping water cold enough to hurt his teeth until his stomach sloshed and he was shivering again.
 
@@ -72,7 +72,7 @@ P34: When he finally did look, a face looked back up at him, and he jerked away 
 
 P35: He crept back. It was all neck and eyes, with tiny white teeth and scales so pale they hardly had any colour. When he opened his mouth, it opened its mouth. He leaned closer and closer until his nose touched the water and the face broke apart into ripples.
 
-P36: He knew exactly what that was. He had read about them his whole life, and every night the old man in the next bed had told him a story about one. Luke looked at the curved pieces of shell, then back at the pool, and his tail started thrashing on its own and slapped the water.
+P36: He had pictured that face a hundred times, lying awake in the dark while the old man in the next bed told his stories. Luke looked at the curved pieces of shell, then back at the pool, and his tail started thrashing and slapped the water.
 
 P37: I'm a DRAGON!
 
@@ -82,26 +82,26 @@ P39: If this was a dream, then he could probably fly. A rock about as high as a 
 
 P40: Then they folded, and he landed on his belly and slid across the stone. He lay there and laughed until he coughed.
 
-P41: That was when his stomach cramped, hard enough to fold him in half. He curled up on his side and breathed slowly through it, and when it let go, he wasn't laughing any more. It had hurt the way the bad mornings used to hurt. You didn't get cramps in dreams... did you?
+P41: That was when his stomach cramped, hard enough to double him over. He curled up on his side and breathed slowly through it, and even after it let go, he didn't get up. It had hurt the way the bad mornings used to hurt. You didn't get cramps in dreams... did you?
 
-P42: Uneasy, he pulled his tail round in front of his face and bit down on it, hard, to wake himself up.
+P42: He pulled his tail round in front of his face and bit down on it, hard.
 
-P43: It hurt, sharp and real, right up to the base of his tail. He yelped and let go, then bit down again, harder, until his eyes watered, and the beam of light stayed on the floor and the cave stayed exactly where it was.
+P43: It hurt, a sharp sting right up to the base of his tail. He yelped and let go, then bit down again, harder, until his eyes watered, and the beam of light stayed on the floor and the cave stayed where it was.
 
-P44: So he really had died. Lily had still been holding his hand when the monitor stopped, and Mum and Dad would know by now. He thought about them getting that phone call, and his throat closed up.
+P44: So he really had died. Lily must still have been holding his hand when the monitor stopped, and Mum and Dad would know by now. He thought about them getting that phone call, and his throat closed up.
 
-P45: He lay down with his chin on his sore tail, facing away from the light. A thin, squeaky whine kept leaking out of him, and he pushed his face into his tail so he wouldn't have to hear it, and for a long time he didn't move. He only made himself get up when the cold crept back into him and his stomach cramped again.
+P45: He rolled over with his chin on his sore tail, facing away from the light. A thin, squeaky whine kept leaking out of him, and he pushed his face into his tail so he wouldn't have to hear it, and for a long time he didn't move. He only made himself get up when the cold crept back into him and his stomach cramped again.
 
 ***
 
-P46: He crawled back to the broken shell. One piece still had some of the sticky stuff on the inside, the same goo he had gagged on in the dark, and this time he licked it clean without gagging, then kept licking the bare shell long after the taste was gone. When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale.
+P46: He crawled back to the broken shell. One piece still had some of the sticky stuff on the inside, and he licked it clean, then kept licking the bare shell long after the taste was gone. When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and, just past the edge of the light, something pale.
 
 P47: He got up and wobbled towards it. Out there everything went dim, and with his eyes still used to the sun, he had to feel his way the last few steps.
 
-P48: He put a claw on it, and it was dry and ridged and cold, and it was bone. Desperate, he sniffed it and then bit it anyway, but his teeth skidded right off, and all he got was a mouthful of grit.
+P48: He put a claw on it, and it was dry and ridged and cold, and it was bone. He sniffed it and then bit it anyway, but his teeth skidded right off, and all he got was a mouthful of grit.
 
 P49: As his eyes caught up with the dark, he looked along it. It was a spine as thick as a tree trunk, running round behind the broken shell, with ribs rising off it taller than a door. At the near end, turned towards him, was a skull with eye sockets bigger than he was.
 
-P50: Every scale on him went flat. Something that big had lived in here, right next to his egg, and if there had been one, there could be more, and he couldn't even walk in a straight line yet.
+P50: Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours.
 
 P51: He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull.

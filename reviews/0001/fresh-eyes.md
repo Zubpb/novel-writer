@@ -1,108 +1,80 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
-# Fresh-eyes review, round 10: chapters/arc-01/0001.md (v11)
+# v16 fresh-eyes review, chapter 0001 (whole chapter, read cold)
 
-Read: CLAUDE.md, reviewer prompt, merge log (rounds 1 to 9), my round-9 report, r11.diff. Every changed line checked; whole chapter read once.
+Round-14 (v15) flags: none were must-fix. Optional L27 "didn't seem to be running out after all" is unchanged. On a re-read it is needed: it takes apart the coffin fear (air running out) before L29 reaches "dream", so I withdraw it. Optional L81 "that he had never had before" is unchanged and still optional. "In the dark" x4 is a note only.
 
-## Round-9 flags: status
+Diff since v15: L69 "in a panic" cut. Good: the scramble and "it came with him" make the panic and the joke without help. L87 "double him over" is fine. L107 is judged below.
 
-1. P99 "only stone and water" contradicting the bones: FIXED. He now looks round for food and sees the pool, the wet stone and something pale past the edge of the light, which leads straight into P101. No contradiction left.
-2. P107 "while" tense clash: FIXED. The fear now has its reason ("if there had been one, there could be more") and "yet" keeps a little hope in it. The paragraph no longer ends on the ribs tag.
-3. P15 splice: FIXED (split into two sentences; "More confused than scared" now opens the second, and it reads naturally).
-4. Small wording: P7 second "even" gone, P55 laugh grammar fixed, P101 "light" repeat gone ("eyes still used to the sun"). All FIXED.
+Lint: the long-sentence hits are flowing "and" sentences in the benchmark register, and each reads cleanly in one breath. "*A coffin. I'm in a coffin!*" is a loud panic blurt at a real peak, so it is fine. No "he'd", no em dashes. 1,896 words (wc), under 2,000.
 
-Other changes: P41 "the ache faded" fine; P71 "have a look" fine (and "When he finally did look" in P73 picks it up naturally); P81 "stared into it with his mouth still open" works, because he had just turned to speak to Lily, so the open mouth is real, not acted.
+## Step 1: paragraph verdicts (main hunt: narration that names what the action already showed)
+- "Nothing hurt." ok
+- "Luke lay very still..." ok ("because it always did" is his expectation, not an explained joke)
+- "This morning, there was nothing there..." ok (the morphine "because" is his own reasoning on the page, not the narrator explaining an irony)
+- "That left one other explanation..." ok (leaves "dying" unsaid; good)
+- "*Am I... dead?*" ok
+- "He opened his eyes." ok
+- "The green glow..." ok ("More confused than scared" matches the benchmark's "more bewildered than panicked")
+- "The last time he had heard the monitor..." ok (triggered by listening for it)
+- "You're okay, Lucky" ok
+- "*A coffin...*" ok
+- "He went cold all over..." ok
+- "He kicked and shoved..." ok
+- "It never came..." ok
+- "Then he had it. Of course, this was a dream." ok. This "Of course" is his own relief logic, as in the benchmark, not a wink at the reader.
+- "He pressed his hands..." ok
+- "He snatched his hand back..." ok
+- "*What the hell...?*" ok
+- "Well, it was a dream..." ok (his attitude, free indirect)
+- "It was slow work..." ok (see note 1)
+- "At some point he fell asleep..." ok
+- "His stomach growled..." ok
+- "*Since when do I get hungry?*" ok
+- "The hunger sat..." ok. "He was grinning in the dark" leaves the reader to work out why. This is the pro move the author asked for.
+- "Finally, his claws broke through..." ok
+- "The stone was freezing..." ok
+- "It was some kind of cave..." ok
+- "Beyond the light..." ok ("all of them were curved" never says "egg")
+- "He tried to stand up..." ok
+- "Luke looked round." ok
+- "There was a tail..." ok
+- "*That's not mine!*" ok
+- "He scrambled away from it..." ok. The rejected line is gone, and nothing names the joke.
+- "At the edge of the light..." ok
+- "When he finally did look..." ok
+- "He crept back..." ok ("When he opened his mouth, it opened its mouth" shows it and nothing names it)
+- "He had pictured that face..." ok
+- "*I'm a DRAGON!*" ok (a loud peak)
+- "He turned his head to tell Lily..." ok (the grief is shown, a beat with his mouth open, then he dodges back into "dream")
+- "If this was a dream..." ok
+- "Then they folded..." ok
+- "That was when his stomach cramped..." ok
+- "He pulled his tail round..." ok
+- "It hurt, a sharp sting..." ok ("the beam of light stayed on the floor and the cave stayed where it was" gives the result without saying "not a dream")
+- "So he really had died..." ok. Checked hard: the bite proves "not a dream", and this line takes the next step, which the reader needs said once, then turns straight to Lily and his parents. It is reasoning, as in the benchmark's "So Sunny was pretty sure that...". It does not restate the bite.
+- "He rolled over..." ok
+- "He crawled back to the broken shell..." ok ("long after the taste was gone" shows the hunger)
+- "He got up and wobbled..." ok
+- "He put a claw on it..." ok ("bit it anyway" is hunger, shown)
+- "As his eyes caught up..." ok
+- "Every scale on him went flat..." ok (see L107 below)
+- "He backed into the patch..." ok. The ending is an action and a stare, not a closing line.
 
-## Step 0: lint
+## L107 judged on its own
+"Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours."
+This works, and it is the best version so far. The body reaction comes first. Then comes a concrete fact the reader turns into the danger on their own: whatever killed something that size, or another one like it, could have heard him the whole time. The narrator draws no conclusion, and the line does not restate L105. The list covers his whole time in here (egg, cave, the laughing at L55 and L85), so it is earned and not just there for rhythm. It also points straight into L109's stare at "the darkness behind the skull", so the ending holds. It is not flat: the three verbs carry real dread looking back. Keep it.
 
-- L17, L23, L43, L59, L71, L83, L91, L95, L107 (31 to 38 words): flowing and-chains carrying panic, the jump, the bite and the fear. Benchmark register; fine read aloud.
-- L99 (43 words): the new sentence. Readable, but it repeats the ", and, X," splice I flagged in P15 last round (optional fix below).
-- L21 coffin blurt: kept on purpose (merge log).
-- L25 "nothing like a person", L49 "like an idiot": plain idioms, fine.
-No em dashes, no stray asterisks, no "he'd" in narration. About 1,998 words of prose.
+## Metronome and flatness
+No event, thought, event, thought stretch. Italics are few and loud. No point-after-point run: the sentences flow and carry his state, as in the benchmark. Nothing this round drained a scene.
 
-## Step 1: paragraph verdicts
+## Must-fix
+None.
 
-- P3 "Nothing hurt." ok
-- P5 "Luke lay very still..." ok
-- P7 "This morning, there was nothing there..." ok
-- P9 "That left one other explanation..." ok
-- P11 *Am I... dead?* ok (kept)
-- P13 "He opened his eyes." ok
-- P15 "The green glow..." ok
-- P17 "The last time he had heard the monitor..." ok
-- P19 "You're okay, Lucky" ok
-- P21 coffin blurt ok (kept)
-- P23 "He went cold all over..." ok
-- P25 "He kicked and shoved..." ok
-- P27 "It never came..." ok
-- P29 "Then he had it..." ok
-- P33 "He pressed his hands..." ok
-- P35 "He snatched his hand back..." ok
-- P37 *What the hell...?* ok
-- P39 "Well, it was a dream..." ok
-- P41 "It was slow work..." ok
-- P43 "At some point he fell asleep..." ok
-- P45 "His stomach growled..." ok
-- P47 *Since when do I get hungry?* ok
-- P49 "The hunger sat..." ok
-- P51 "Finally, his claws broke through..." ok
-- P55 "The stone was freezing..." ok
-- P57 "It was some kind of cave..." ok
-- P59 "Beyond the light..." ok
-- P61 "He tried to stand up..." ok
-- P63 "Luke looked round." ok
-- P65 "There was a tail..." ok
-- P67 *That's not mine!* ok
-- P69 "He scrambled away..." ok (kept line on humans and tails)
-- P71 "At the edge of the light was a small pool..." ok
-- P73 "When he finally did look..." ok
-- P75 "He crept back..." ok
-- P77 "He knew exactly what that was..." ok
-- P79 *I'm a DRAGON!* ok
-- P81 "He turned his head to tell Lily..." ok
-- P83 "If this was a dream..." ok
-- P85 "Then they folded..." ok
-- P87 "That was when his stomach cramped..." ok
-- P89 "Uneasy, he pulled his tail..." ok
-- P91 "It hurt, sharp and real..." ok
-- P93 "So he really had died..." ok (kept)
-- P95 "He lay down with his chin..." ok
-- P99 "He crawled back to the broken shell..." ok, small splice (optional 1)
-- P101 "He got up and wobbled towards it..." ok
-- P103 "He put a claw on it..." ok
-- P105 "As his eyes caught up with the dark..." ok
-- P107 "Every scale on him went flat..." ok (optional 2)
-- P109 "He backed into the patch of light..." ok
-
-## Step 1a: metronome
-
-Unchanged: six thoughts (P11, P21, P37, P47, P67, P79), well spaced, with long narration stretches carrying his reactions between them. Pass.
-
-## Step 1b: is he there enough?
-
-Yes. This round's changes added rather than drained: P99 now shows him actively looking for food, and P107 gives his fear an actual reason. The one small loss is P81, where "the grin slid right off his face" became "stared into it with his mouth still open"; the new line is less stock and still shows the jolt, so it is a fair trade. Nothing reads dead or textbook.
-
-## Problems
-
-No must-fix problems.
-
-Optional, both small:
-
-1. **P99 splice.** "...there was only the pool and the wet stone, and, just past the edge of the light, something pale." Same ", and, X," shape fixed in P15 last round, at the end of a 43-word sentence. Smoother, and it loses nothing:
-   "When he finally lifted his head and looked round for anything else to eat, there was only the pool and the wet stone, and something pale just past the edge of the light."
-
-2. **P107 reasoning is a bit tidy.** "if there had been one, there could be more" is a correct little logic step rather than a scared one. Most readers won't notice. If touched, make it rougher and let it end on what he can't do:
-   - (a) "...right next to his egg, and if there was one, there could easily be another somewhere back in the dark, and he couldn't even walk in a straight line yet, never mind run."
-   - (b) Leave as is.
-   I'd lean (b); this is taste, not a fault.
-
-Not reopened (merge log): coffin blurt, *Am I... dead?*, "Knees, wrists, chest.", "Humans didn't have tails...", "Mum and Dad would know by now", skull fear without "what killed it", night/day of death.
-
-## Verdict
-
-All round-9 flags are fixed, and the fixes broke nothing: the bones are now set up honestly in P99, the closing fear reads clearly, and the voice holds across the whole chapter. Two optional polish notes only.
+## Optional (not blocking; any change means another round)
+1. Repeated pattern: L25 to L27 ("bracing himself for the burn... It never came") and L41 ("braced for the heavy kind of exhaustion... waiting for the catch, and when none came") make the same move twice in a short span: brace for the old pain, then it doesn't arrive. The second one is slightly less fresh. If wanted, L41: "It was slow work. When his arms grew tired he stopped to rest, and after a minute the ache was gone, so he went back to work." He loses the "braced for exhaustion" detail, but L25 already did that job.
+2. L81 "found a muscle across his shoulders that he had never had before" could be "found a new muscle across his shoulders" (carried over from earlier rounds).
 
 VERDICT: PASS

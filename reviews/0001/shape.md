@@ -1,31 +1,24 @@
-chapter-sha256: b6ea2e75d67ba999b9c8f0a983531d0cbf3b1d4278a4670112478eded1c0a1f3
+chapter-sha256: 3e1db60730c752e59d9205f68bc2418d35ec1959c3c151e5c3285ebbafb9016d
 
 
-# Shape check, chapter 1, round 10 (v11)
+# Shape check, chapter 0001, v16 (full fresh read)
 
-**Word count:** `wc -w` gives 2,005. Without the heading and the three `---` lines, that is about 1,998 words of prose. That is inside 1,500-2,000 but right at the top. Any further fix has to swap words, not add them.
+**Word count:** 1,896 (`wc -w`), under the 2,000 cap.
 
-**Round-9 flags:** I had none. My side note about "into the dark" (L107) sitting right before "the darkness behind the skull" (L109) is fixed, because the ribs/dark clause is gone from L107.
+**Round-15 flags:** none were must-fix. My should-fix at L5 ("because it always did") is still in the text, so it is repeated below. The v15-to-v16 changes (L69 "in a panic" cut, L87 "double him over", L107) don't hurt the shape.
 
-**Changed lines, checked one by one:**
-- L7, L41, L55, L71: small wording trims. They don't change the shape.
-- L15: "He tried to sit up and banged his head." is now its own sentence, but the next sentence flows on ("More confused than scared, he pushed out..."), so this is not a point-after-point run.
-- L81: "stared into it with his mouth still open" holds the Lily beat just as long as the old line did. Good.
-- L99-101: he now looks round for food and spots "something pale" past the edge of the light, and then "wobbled towards it". This makes his walk to the bones a hunger choice and moves the scene forward cleanly. It also fixes last round's false "only stone and water".
-- L107: "if there had been one, there could be more" gives the fear a reason without slowing the end.
+1. **Length: PASS.** 1,896 words.
+2. **Ending: PASS.** L107-109: "Every scale on him went flat. He had been kicking and squeaking and laughing in here for hours. / He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It ends on a concrete action in the present with live danger. No callback, no deep line, no summary. The new L107 is stronger for the ending than the earlier versions. It gives one fact (all the noise he made), and the reader works out that whatever killed this thing, or another one like it, could have heard him. "stared at the darkness behind the skull" then points the reader at where that thing would be. The fear is not stated, and "Every scale on him went flat" keeps it physical, so it doesn't go flat.
+3. **Payoff: PASS.** He hatches, learns he's a dragon, the wings catch air for half a second, and the bite proves he died.
+4. **Hook: PASS.** A skeleton bigger than a house is wrapped round his egg, he has been loud for hours, and he can't walk properly yet (the reader sees that from the falls).
+5. **Opening: PASS.** This is chapter 1. "Nothing hurt." starts the pain check cleanly. (Known, outside this round: the current 0002 opens on the ledges, so the bridging chapter planned in the outline is still needed.)
+6. **Pacing: PASS.** Coffin panic, dream, scraping, hatch, tail, pool, flying test, cramp, bite, grief, food, bones. Nothing drags, and the grief beat gets room.
 
-**1. Length: OK.** No split needed, and the four sections are still in proportion.
+**Hunt for spelled-out implications (whole chapter):**
+- Should-fix, not blocking. L5: "Luke lay very still and waited for that to change, because it always did." The next sentence ("the pain had woken up before he did") already shows that it always did, so this is a "because" clause explaining the obvious. Replace with: "Luke lay very still and waited for that to change. For as long as he could remember, the pain had woken up before he did..." This saves 4 words and the paragraph still flows.
+- Checked and fine. These are his own reasoning, written the way the benchmark writes it, not the narrator nudging the reader: the morphine reasoning (L7), "More confused than scared" (the benchmark's "more bewildered than panicked"), "Of course, this was a dream" (his conclusion, not a wink at the reader), "dreams were allowed to be weird", "If this was a dream, then he could probably fly", "You didn't get cramps in dreams... did you?", and "So he really had died" (his step from "not a dream" to "dead"). "*I'm a DRAGON!*" is the one loud blurt at the peak, which the benchmark wants. Several lines leave the inference to the reader and work: "all of them were curved" (the egg is never named), "it came with him, scraping over the stone", "he felt it flick, all the way up his spine", "the cave stayed where it was", "long after the taste was gone", "found only the dark past the light", and the new L107.
+- Flatness guard: there are no point-after-point runs. The L69 cut left one flowing sentence. L107 is two sentences, but the second one is a long, loaded one, so the pair doesn't read as a punchy stack.
 
-**2. Ending: OK.** "He backed into the patch of light one step at a time. Then he crouched there, making himself as small as he could, and stared at the darkness behind the skull." It is concrete and in the present, right after the discovery, with no callback and no deep line.
-
-**3. Payoff: OK.** No pain, full lungs, breaking out of the egg, "*I'm a DRAGON!*", the wings catching air for half a second, and the tail bite that proves he really died.
-
-**4. Hook: OK.** A creature big enough to leave that skeleton lived "right next to his egg", "there could be more", and he is weak, cold and still hungry.
-
-**5. Opening: OK.** This is chapter 1. "Nothing hurt." leads straight into his morning pain check.
-
-**6. Pacing: OK.** Nothing drags or rushes. The grief beat (L93-95) keeps its own paragraph before the hunger pulls him up, and the new L99 look-round costs no extra beat.
-
-**Must-fix:** none. Keep the count at or under 2,000.
+No must-fix flags.
 
 VERDICT: PASS
