@@ -765,6 +765,8 @@ class PlannedBatch(unittest.TestCase):
         w = E.replay(PLAN, D)
         self.assertTrue(any("carry limit" in x for x in w.records[self.idx("0007", "gain_item")]["warnings"]))
         self.assertEqual([x for r in w.records for x in r["warnings"] if "carry limit" not in x], [])
+        # natural check (0008): his numb jaw drops the marmot before he bites her toe, so his jaws are free
+        self.assertLess(self.idx("0008", "move_item"), self.idx("0008", "use_skill", note="her toe"))
 
 
 class ArcTrajectory(unittest.TestCase):
