@@ -34,7 +34,7 @@ print(f"hunter-only lines: {len(hunter)} (checked by hunter calibration)")
 bad = []
 plan = samples.planned_ch01_11()
 w = E.replay(plan, E.Data(), upto=E.index_after_chapter(plan, "0011"))
-good = ("He woke, and it was there.\n\n" + E.render_sheet(w) + "\n\nHe read it twice.\n\n【Bite: 2】\n\n"
+good = ("He woke, and it was there.\n\n" + E.render_sheet(w) + "\n\nHe read it twice.\n\n【Bite Lv. 2】\n\n"
         "He let it go.\n\n" + E.render_sheet(w, only=["Strength", "Toughness"]) + "\n\nThen he got up.\n")
 r = lint(good)
 if r.returncode != 0 or "0 hit(s)" not in r.stdout:

@@ -148,7 +148,7 @@ check(rc == 0 and out.startswith("valid"), "stats.py validate: data and log are 
 BAR = "━" * 14
 SHEET_0004 = E.render_sheet(E.replay(fx, D, upto=E.index_after_chapter(fx, "0004"))) + "\n"
 check(SHEET_0004 == BAR + "\nName: --\nRace: ???\nClass: --\nLevel: --\nEXP: 155\nStorage: --\n\nStrength: 270\n"
-      "Toughness: 294\nSpeed: 300\nEndurance: 246\nSenses: 600\n\nClimbing: 1\n" + BAR + "\n", "the 0004 sheet in the house format")
+      "Toughness: 294\nSpeed: 300\nEndurance: 246\nSenses: 600\n\nSkills:\nClimbing Lv. 1\n" + BAR + "\n", "the 0004 sheet in the house format")
 
 
 def win(*lines):
@@ -171,8 +171,8 @@ cases = [
     ("0004", SHEET_0004.replace("Race: ???", "Race: Unreadable"), False, "'Unreadable' fails"),
     ("0004", SHEET_0004.replace("Name: --", "Name:"), False, "an empty field shown blank fails"),
     ("0004", SHEET_0004.replace("Storage: --", "Storage: 0 of 3"), False, "his Storage must be --"),
-    ("0004", SHEET_0004.replace("Climbing: 1", "Climbing: 2"), False, "a wrong skill rank fails"),
-    ("0004", SHEET_0004.replace("Climbing: 1", "Climbing: 1\nKick: 1"), False, "an unknown skill line fails"),
+    ("0004", SHEET_0004.replace("Climbing Lv. 1", "Climbing Lv. 2"), False, "a wrong skill rank fails"),
+    ("0004", SHEET_0004.replace("Climbing Lv. 1", "Climbing Lv. 1\nKick Lv. 1"), False, "an unknown skill line fails"),
     ("0004", SHEET_0004.replace(BAR + "\n", "", 1), False, "a missing bar fails"),
     ("0004", SHEET_0004.replace(BAR, "━" * 12, 1), False, "a bar of the wrong length fails"),
     ("0004", SHEET_0004.replace("\n\nStrength", "\nStrength"), False, "a missing gap between groups fails"),
@@ -185,11 +185,14 @@ cases = [
     ("0010", win("EXP: 292", "", "Strength: 376") + "\nlater\n\n" + win("EXP: 380", "", "Strength: --", "Toughness: --"), True,
      "mid-chapter sheet, then -- stat lines in the molt window"),
     ("0009", win("EXP: 289", "", "Strength: --"), False, "-- stat lines outside a molt window fail"),
-    ("0010", "【EXP +3】\n\nx\n\n【EXP +42】\n\nx\n\n【Bite: 1】\n\nx\n\n【Hold Fast: 1】\n\nx\n\n【EXP +46】\n", True, "the 0010 notices in order"),
-    ("0010", "【Bite: 1】\n\nx\n\n【EXP +42】\n", False, "notices out of order fail"),
+    ("0010", "【EXP +3】\n\nx\n\n【EXP +42】\n\nx\n\n【Bite Lv. 1】\n\nx\n\n【Lockjaw Lv. 1】\n\nx\n\n【EXP +46】\n", True, "the 0010 notices in order"),
+    ("0010", "【Bite Lv. 1】\n\nx\n\n【EXP +42】\n", False, "notices out of order fail"),
     ("0010", "【EXP +42】\n\nx\n\n【Stage 1】\n", False, "a stage notice fails (nothing shows at a molt)"),
     ("0005", "【EXP +0】\n", False, "a zero-EXP notice fails (silence)"),
-    ("0011", win("EXP: 380", "", "Strength: 525", "", "Climbing: 2", "Bite: 1", "Hold Fast: 1"), True, "the after-molt sheet with skills and the combo"),
+    ("0011", win("EXP: 380", "", "Strength: 525", "", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "Lockjaw Lv. 1"), True, "the after-molt sheet with skills and the combo"),
+    ("0011", win("EXP: 380", "", "Strength: 525", "", "Climbing Lv. 2", "Bite Lv. 1"), False, "skill lines without the Skills: heading fail"),
+    ("0011", win("Skills:", "Bite Lv. 1"), True, "a partial sheet with one skill line, under the heading"),
+    ("0011", win("Skills:", "Bite Lv. 2"), False, "a wrong rank under the heading still fails"),
     ("0011", win("Name: Bren", "", "Level: 14"), False, "a person not in people.json fails"),
     ("0003", "He looked at it: nothing.\nSo: fine.\n\nSpeed: that was all he had.\n", True, "prose with colons is not a system line"),
 ]
@@ -210,13 +213,13 @@ def cnp(chapter, text):
 
 
 plan_cases = [
-    ("0007", "x\n\n【Bite: 1】\n\nx\n", True, "0007: 【Bite: 1】 at the lump"),
+    ("0007", "x\n\n【Bite Lv. 1】\n\nx\n", True, "0007: 【Bite Lv. 1】 at the lump"),
     ("0008", "【EXP +8】\n\nx\n\n" + win("Strength: 276"), True, "0008: the notice and the Strength line"),
     ("0009", "【EXP +80】\n\nx\n\n" + win("Strength: 340", "Toughness: 343", "Endurance: 301"), True, "0009: the notice and the three changed lines"),
-    ("0010", "【Bite: 2】\n\nx\n\n【Hold Fast: 1】\n\nx\n\n【EXP +44】\n\nx\n\n【EXP +57】\n\nx\n\n"
+    ("0010", "【Bite Lv. 2】\n\nx\n\n【Lockjaw Lv. 1】\n\nx\n\n【EXP +44】\n\nx\n\n【EXP +57】\n\nx\n\n"
              + win("Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 348", "Storage: --", "",
                    "Strength: --", "Toughness: --", "Speed: --", "Endurance: --", "Senses: --", "",
-                   "Climbing: 2", "Bite: 2", "Hold Fast: 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
+                   "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
     ("0011", win("Strength: 495", "Toughness: 432", "Speed: 438", "Endurance: 351", "Senses: 752"), True, "0011: the stats after the molt"),
 ]
 for chap, text, want, label in plan_cases:

@@ -710,7 +710,7 @@ class World:
         if r > before:
             if k not in a.order:
                 a.order.append(k)
-            rec["notices"].append({"who": a.key, "text": F.notice(f"{d.display_name(k)}: {r}"), "skill": k, "rank": r})
+            rec["notices"].append({"who": a.key, "text": F.notice(F.skill_line(d.display_name(k), r)), "skill": k, "rank": r})
 
     def _take_uses(self, a, key, count, rec):
         cap = self.data.rules["skills"]["uses_per_day"]
@@ -964,20 +964,22 @@ def sheet_lines(world, who="him"):
         out["Storage"] = f"{used} of {slots}" if a.level >= 1 else E_
         for s, v in a.sheet_stats(d).items():
             out[s] = fmt_stat(v)
-    out["_skills"] = [(d.display_name(k), str(a.rank(d, k))) for k in a.order]
+    out["_skills"] = [(d.display_name(k) or F.SKILL_UNNAMED, str(a.rank(d, k))) for k in a.order]   # name as shown: ??? if none
     return out
 
 
 def sheet_body(world, who="him", only=None):
     """The sheet's lines without the bars, with an empty line between the head, stat and skill groups.
+    The skill group, when there is one, starts with the heading line "Skills:" (sysfmt.SKILLS_HEADING).
     only: field names (and skill display names) to keep, for a partial sheet; the sheet's order is kept."""
     d = world.data
     L = sheet_lines(world, who)
     lab = d.rules["display"]["exp_label"]
     keep = (lambda k: True) if only is None else (lambda k: k in only)
+    skills = [F.skill_line(n, r) for n, r in L["_skills"] if keep(n)]
     groups = [[f"{k}: {L[k]}" for k in ("Name", "Race", "Class", "Level", lab, "Storage") if keep(k)],
               [f"{s}: {L[s]}" for s in d.STATS if keep(s)],
-              [f"{n}: {r}" for n, r in L["_skills"] if keep(n)]]
+              ([F.SKILLS_HEADING] + skills) if skills else []]
     out = []
     for g in groups:
         if g:

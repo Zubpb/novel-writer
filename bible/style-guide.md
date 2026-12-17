@@ -56,7 +56,7 @@ End most chapters on a hook.
 
 ## System messages
 
-The house format is `bible/system-format.md` (author and Claude's calls, 2026-12-17), checked by `tools/sysfmt.py` through lint and `check_numbers.py`. In short: a sheet, full or partial, sits between two bars of 14 `━`, each on its own line; a notice is one line in 【】 (`【EXP +80】`, `【Climbing: 2】`); an empty field shows `--` and his race `???`; stats are whole numbers (the engine value ×100), everything with commas from 1,000. Every system line is its own paragraph, never inside speech or a thought, never in italics. Every sheet and notice is copied from `tools/stats.py` (`sheet`, `log`), never typed by hand. System text doesn't count toward the length (`tools/wordcount.py`).
+The house format is `bible/system-format.md` (author and Claude's calls, 2026-12-17), checked by `tools/sysfmt.py` through lint and `check_numbers.py`. In short: a sheet, full or partial, sits between two bars of 14 `━`, each on its own line; a notice is one line in 【】 (`【EXP +80】`, `【Climbing Lv. 2】`); an empty field shows `--` and his race `???`; stats are whole numbers (the engine value ×100), everything with commas from 1,000. Every system line is its own paragraph, never inside speech or a thought, never in italics. Every sheet and notice is copied from `tools/stats.py` (`sheet`, `log`), never typed by hand. System text doesn't count toward the length (`tools/wordcount.py`).
 
 ## Model passages
 

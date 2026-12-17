@@ -2,7 +2,13 @@
 
 > **Window decision (author asked for "more of a window", 2026-12-17; Claude's call, rendered at phone width in `reviews/format/window-options.png`):** a full box (╔═╗ ║) breaks on phones, because proportional fonts misalign the right edge and narrow screens wrap it. Use a **half-window** instead:
 > - a full or partial sheet sits between two bars of 14 `━` (U+2501), each bar on its own line, with nothing on the sides;
-> - one-line notices use Webnovel-style lenticular brackets: `【EXP +80】`, `【Climbing: 2】`, `【Bite: 2】`, `【Level 15】`. Readers of translated novels on Webnovel know this look.
+> - one-line notices use Webnovel-style lenticular brackets: `【EXP +80】`, `【Climbing Lv. 2】`, `【Bite Lv. 2】`, `【Level 15】`. Readers of translated novels on Webnovel know this look.
+>
+> **Skills heading (author, 2026-12-17: "that's fine if it's down beneath a skill: tab"):** in a window, the skill lines sit under a heading line `Skills:` (nothing after the colon), the first line of the skill group. No skills, no heading. A partial sheet that shows any skill line keeps the heading above it. `Skills:` is valid only there: a skill line without it fails, and `Skills:` outside a window fails.
+>
+> **Skill ranks with "Lv." (author, 2026-12-17: "it makes more sense with lvl"):** a skill or combo is `Name Lv. N` everywhere, on the sheet (`Climbing Lv. 2`) and in its notice (`【Climbing Lv. 2】`). The skill the system can't name is `??? Lv. 1`, the same `???` as his Race. EXP and a human's level notice don't change (`【EXP +80】`, `【Level 15】`). The old `Climbing: 2` and `【: 1】` shapes fail.
+>
+> **Combo name (2026-12-17):** the author called "Hold Fast" mid and leaves skill names to Claude. Bite + Climbing is now **Lockjaw** (`tools/game/data/combos.json`).
 >
 > **Empty and unreadable fields (author, 2026-12-17: "unreadable should probably be like -- or something good"):** an empty field (Name, Class, Level, Storage) shows `--`, so it never looks like a bug. Race shows `???` (Claude's call), because the system tries to read it and fails, which is the hook. Phone readers know `???` as "hidden", and it marks the mystery. This replaces "Unreadable" everywhere.
 >
@@ -48,9 +54,9 @@ What fits our book (`power-system.md`, `system-math.md` 2.5): his system is a pr
 "MD" is the chapter markdown; "Export" is `exports/NNNN.txt` as pasted into the Webnovel app. The two are identical for system lines. Values are examples.
 
 General rules for every system line:
-- Plain characters only: letters, digits, `: + , -` and spaces, plus `【】` around a notice, `━` in the bars and `???` for his race. No arrows, other box characters, emoji or other brackets.
+- Plain characters only: letters, digits, `: + , - .` and spaces, plus `【】` around a notice, `━` in the bars and `???` for his race and the nameless skill. No arrows, other box characters, emoji or other brackets.
 - One space after a colon, none before, no trailing spaces.
-- Every number is a whole number with commas from 1,000: `80`, `1,250`, `340`, `3,800`. Skill ranks 1 to 10.
+- Every number is a whole number with commas from 1,000: `80`, `1,250`, `340`, `3,800`. Skill ranks 1 to 10, written `Name Lv. N` (one space, `Lv.` with a capital L and a full stop, one space).
 - Field and skill names exactly as `rules.json`, `skills.json` and `combos.json` spell them, Title Case.
 - No markdown on or around a system line (no `*`, `_`, backticks, `>`, quotes). A notice in italics would export as ‘【EXP +80】’, a thought.
 - Never inside speech or a thought. He doesn't quote the system aloud or in his head; he reacts to it.
@@ -69,12 +75,12 @@ Large: `【EXP +1,250】`. Never `[+80 EXP]`, `[EXP: +80]`, `[EXP + 80]`, `[Gain
 The line is exactly the sheet line, in brackets.
 
 ```
-【Climbing: 1】
-【Bite: 2】
-【Hold Fast: 1】
+【Climbing Lv. 1】
+【Bite Lv. 2】
+【Lockjaw Lv. 1】
 ```
 - A combo looks exactly like a skill. The reader learns it's a combo from the scene (it lands the moment two things he was doing become one move). No `[Combo: ...]`, no `[New skill: ...]`, no `+`.
-- **The nameless skill `【: 1】`** never debuts as a notice: on a phone it reads as a typo, and readers who skim a flash go to the comments to say so. Its first appearance is on a **full sheet**, where the pattern is right there on screen: the nameless line sits among the skills, a few lines below `Name: --`, and he links the two missing names. The narration says it plainly once, in his voice (the line had a rank and nothing in front of the colon; his own name was missing too). Only after that may `【: 2】` appear as a notice. If the engine gives the skill as a notice first, leave that notice off the page (allowed: `check_numbers.py` accepts omitted notices) and show it on the next full sheet.
+- **The nameless skill `【??? Lv. 1】`** never debuts as a notice: in a flash it reads as a glitch with nothing to anchor it, and readers who skim a flash go to the comments to say so. Its first appearance is on a **full sheet**, where the pattern is right there on screen: the `??? Lv. 1` line sits under `Skills:`, a few lines below `Name: --` and `Race: ???`, and he links the missing names. The narration says it plainly once, in his voice (the system couldn't name the skill any more than it could name him). Only after that may `【??? Lv. 2】` appear as a notice. If the engine gives the skill as a notice first, leave that notice off the page (allowed: `check_numbers.py` accepts omitted notices) and show it on the next full sheet.
 
 ### 2.3 Stage change / molt
 
@@ -82,7 +88,7 @@ The line is exactly the sheet line, in brackets.
 
 ### 2.4 The full sheet (his)
 
-Order and grouping are fixed by `render_sheet`: top bar, six head lines, empty line, five stat lines, empty line, skills and combos in the order he got them, bottom bar. An empty field shows `--`. Every sheet below is printed by the engine (`python3 tools/stats.py sheet --after NNNN`, `--only` for a partial one).
+Order and grouping are fixed by `render_sheet`: top bar, six head lines, empty line, five stat lines, empty line, the heading `Skills:` and then skills and combos as `Name Lv. N` in the order he got them, bottom bar. No skills, no `Skills:` line and no third group. An empty field shows `--`. Every sheet below is printed by the engine (`python3 tools/stats.py sheet --after NNNN`, `--only` for a partial one).
 
 After 0004 (values from `system-math.md` 8, shown ×100):
 ```
@@ -100,7 +106,8 @@ Speed: 300
 Endurance: 246
 Senses: 600
 
-Climbing: 1
+Skills:
+Climbing Lv. 1
 ━━━━━━━━━━━━━━
 ```
 - Empty is `--`, never a bare colon, `-`, `[blank]` or `N/A`. His Race is `???`. The emptiness is still the clue.
@@ -123,9 +130,10 @@ Speed: --
 Endurance: --
 Senses: --
 
-Climbing: 2
-Bite: 2
-Hold Fast: 1
+Skills:
+Climbing Lv. 2
+Bite Lv. 2
+Lockjaw Lv. 1
 ━━━━━━━━━━━━━━
 ```
 
@@ -141,7 +149,14 @@ Endurance: 301
 ━━━━━━━━━━━━━━
 ```
 - Current values only. No old value, no arrow, no `(+64)`. Change is shown by his memory (3.5).
-- Usual partial blocks: the stat lines that moved after a meal; `EXP:` alone; one skill line; the five stat lines coming back after a molt.
+- Usual partial blocks: the stat lines that moved after a meal; `EXP:` alone; one skill line (under its `Skills:` heading); the five stat lines coming back after a molt.
+- A partial block with any skill line keeps `Skills:` above them (`python3 tools/stats.py sheet --after 0003 --only Climbing` prints it):
+```
+━━━━━━━━━━━━━━
+Skills:
+Climbing Lv. 1
+━━━━━━━━━━━━━━
+```
 
 ### 2.6 Another person's sheet (humans)
 
@@ -163,10 +178,11 @@ Speed: 4,150
 Endurance: 3,450
 Senses: 4,150
 
-Tracking: 5
-Spear: 5
-Lunge: 5
-Snare: 4
+Skills:
+Tracking Lv. 5
+Spear Lv. 5
+Lunge Lv. 5
+Snare Lv. 4
 ━━━━━━━━━━━━━━
 ```
 (Name invented for the example only; not canon.)
@@ -212,7 +228,7 @@ EXP: 74 of 25,600
 | `EXP:` | number, nothing after | `X of Y` |
 | `Storage:` | always `--` | `--` at level 0, else `X of Y` |
 | stats | `--` only in a molt window | always filled |
-| skill name | empty (`: 1`) when no human action fits: the one place an empty value stays empty, because the pattern is the clue | always filled |
+| skill name | `???` (`??? Lv. 1`) when no human action fits, the same `???` as his Race, because the pattern is the clue | always filled |
 
 ## 3. Placement rules
 
@@ -233,10 +249,10 @@ Done (2026-12-17): `export_chapter.py` keeps every system line on its own line, 
 ### 3.3 How many in a row
 
 - Default: one notice, then at least one beat of his reaction or action, then the next (`system-math.md` 2.5).
-- Exception: two or three notices from **one event** may stand together, in the engine's order (an eat that gives `【EXP +12】` and `【Bite: 2】`; a human's `【Level 15】` plus a class skill, in that human's POV). Never more than three. `system-math.md` 2.5 gets this exception written in (section 9).
+- Exception: two or three notices from **one event** may stand together, in the engine's order (an eat that gives `【EXP +12】` and `【Bite Lv. 2】`; a human's `【Level 15】` plus a class skill, in that human's POV). Never more than three. `system-math.md` 2.5 gets this exception written in (section 9).
 - A notice is never directly next to a sheet block. He reacts to the flash first, then calls up the sheet.
 - Between two sheet blocks: at least one narration paragraph of three or more lines, so two blocks never share one phone screen.
-- Notices land after their physical cause (`【Bite: 2】` as the hawk tears free, not before). The beat after can be "he had no attention for it".
+- Notices land after their physical cause (`【Bite Lv. 2】` as the hawk tears free, not before). The beat after can be "he had no attention for it".
 - Per chapter: a full sheet at most every 2-3 chapters, plus at every molt. At most two blocks of his sheet in one chapter.
 - **Before a molt's return sheet**, a full sheet must have appeared within the previous 5 chapters, so a reader can scroll back and compare.
 
@@ -270,9 +286,9 @@ One concrete reaction per first appearance, never a narrator paragraph explainin
 | EXP notice | 0004 at the goat | Right after the meal, nothing else around; he blinks, it's gone, he blames dizziness. Every LitRPG reader knows "EXP". |
 | Full sheet, `--` fields | 0004 end / 0005 | He stops on Name and Level by name (2.4). He reads it like a blood-test printout. |
 | "Only real growth counts" | 0005 beetle | The kill gives nothing; eating it gives `【EXP +1】`. |
-| Skill rank notice | 0006 `【Climbing: 2】` | `Climbing: 1` was on the sheet in 0005, so the bracketed line reads as "that line went up". |
+| Skill rank notice | 0006 `【Climbing Lv. 2】` | `Climbing Lv. 1` was on the sheet in 0005, so the bracketed line reads as "that line went up". |
 | Partial sheet | 0005 or 0009 | The lead-in says he looked for what moved. |
-| Combo | 0010 `【Hold Fast: 1】` | Lands after the move where bite and grip become one. |
+| Combo | 0010 `【Lockjaw Lv. 1】` | Lands after the move where bite and grip become one. |
 | `--` stat lines | 0010 end | He knows the old numbers; the lines are empty like his name. |
 | Nameless skill | later (tail strike) | First on a full sheet, never as a notice (2.2). |
 | Human sheet | arc end | The new parts are `of 22,500` and filled fields; the scene is about the size of the numbers. |
@@ -293,19 +309,19 @@ One concrete reaction per first appearance, never a narrator paragraph explainin
 - Every system line under 30 characters (the longest planned, `EXP: 21,900 of 22,500`, is 21).
 - No tables, side borders, columns or space alignment (proportional font, spaces collapse). The bars are 14 `━`, short enough not to wrap on a narrow phone.
 - Group with empty lines, not indentation (and check they survive the paste, 3.2).
-- Partial blocks 1-5 lines; full sheets 12-20 lines, only at big moments.
+- Partial blocks 1-6 lines; full sheets 12-21 lines, only at big moments.
 - Never a notice inside quotes or a quote inside brackets.
 
 ## 5. Checks a script can run (built, 2026-12-17)
 
 `tools/sysfmt.py` is the one definition: what a system line is (a bar, any line inside a window, a 【】 notice) and the strict shape of each (`FIELD_RE`, `STAT_RE`, `SKILL_RE`, `NOTICE_RE`; whole numbers with commas from 1,000, ranks 1-10, `--`, `???`). The engine renders with it, and `check_numbers.py`, `lint_chapter.py`, `export_chapter.py` and `wordcount.py` all read text through it, so they can never disagree. `sysfmt.format_problems(text)` fails, with the line number:
 
-1. **Brackets:** `[EXP +80]` or any other bracket style around a notice; 【】 inside a sentence; a 【】 line that isn't `【EXP +N】`, `【Skill: rank】`, `【: rank】` or `【Level N】` (stage, molt or evolution notices, `【EXP +0】`, decimals, `【Level: 15】`).
+1. **Brackets:** `[EXP +80]` or any other bracket style around a notice; 【】 inside a sentence; a 【】 line that isn't `【EXP +N】`, `【Skill Lv. N】`, `【??? Lv. N】` or `【Level N】` (the old `【Climbing: 2】` shape fails too) (stage, molt or evolution notices, `【EXP +0】`, decimals, `【Level: 15】`).
 2. **Bars:** a bar that isn't exactly 14 `━` (other box characters, other lengths, anything else on the line); a window opened and never closed or closed and never opened (a missing bar); sheet lines outside a window.
 3. **Values:** a value with decimals (`Strength: 3.40`), a number of 1,000 or more without commas, `Race: Unreadable`, an empty field shown blank (`Name:`), `-` or `N/A` for an empty field, `Growth:` for EXP, spaces around the colon.
 4. **Markup:** `*`, `_`, quotes or `>` on or around a system line (an italic notice exports as a thought).
 5. **Isolation:** an empty line before and after every notice and every window; no notice right next to a window; at most 3 notices in a row.
-6. **Window shape:** fields in sheet order, skills last; one empty line between groups, none inside a group, none at the window's edges.
+6. **Window shape:** fields in sheet order, skills last; the skill group starts with `Skills:` (a skill line without it fails, `Skills:` with no skill under it fails, `Skills:` outside a window fails); skill lines are `Name Lv. N` (`Climbing: 2`, `Climbing Lv 2`, `[Climbing Lv. 2]` fail); one empty line between groups, none inside a group, none at the window's edges.
 7. **His sheet:** `Name: --` goes with `Race: ???`, his EXP has no `of`, his Storage is `--`.
 
 `check_numbers.py` runs these first, then compares every window with the engine's sheet at one point of the chapter's events and every notice with the engine's notices, in order. `lint_chapter.py` skips system lines for every prose rule and reports the format problems as `SYSTEM FORMAT` hits with exit code 1, so `review_gate.py lint` won't record it. Not built yet (judgement or cross-chapter, for the shape checker): restated values in the next paragraph, invented numbers in narration, how many sheets a chapter or a stretch of chapters has, and the nameless skill's debut on a full sheet before any `【: N】` notice.
@@ -381,7 +397,7 @@ What it shows: the notice lands after its cause with no lead-in; the sheet has a
 
 1. **Stats as whole numbers (×100)** instead of two decimals. Alternative: keep `3.40` and translate gains in words every time.
 2. 【】 for notices, a half-window (two bars of 14 ━) for the sheet (author asked for more of a window; Claude's call on the shape). Alternative: a full box, which breaks on phones.
-3. Empty fields show `--` (author), his race `???` (Claude's call); the nameless skill keeps its empty name (`: 1`), because the matching emptiness is the clue.
+3. Empty fields show `--` (author), his race `???` (Claude's call); the nameless skill shows `??? Lv. 1` (Claude's call on the author's "Lv."), because the matching `???` is the clue.
 4. Only new values on the page; the old one in his memory, at big gains only, one line per block.
 5. He never sees other people's notices; a human level-up reaches him as a re-read.
 6. Partial sheets are a narration choice; the lead-in says where his eyes went.

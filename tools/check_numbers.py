@@ -3,7 +3,8 @@ format (bible/system-format.md; tools/sysfmt.py decides what is a system line an
 
 What counts as a system line (tools/sysfmt.py):
   - a window: a sheet, full or partial, between two bars of 14 ━; every line inside it, empty ones too;
-  - a notice: a line that is only 【...】: 【EXP +150】, 【Climbing: 2】, 【: 1】, 【Level 15】.
+  - a notice: a line that is only 【...】: 【EXP +150】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】.
+  Inside a window the skill group starts with the heading "Skills:", then "Name Lv. N" lines (??? for the nameless one).
 
 Rules:
   - FORMAT first, strictly: wrong brackets ([EXP +80]), a missing or wrong bar, a value with decimals
@@ -80,11 +81,11 @@ def block_problems(block, world, data):
             if val != want[field]:
                 bad.append(f"line {no}: {field}: chapter shows {val!r}, engine shows {want[field]!r}")
         else:
-            label = field or "(blank-name skill)"
             if field not in skills:
-                bad.append(f"line {no}: {label}: {val} is not on the engine's sheet (no such skill noticed yet)")
+                bad.append(f"line {no}: {F.skill_line(field, val)} is not on the engine's sheet (no such skill noticed yet)")
             elif val not in skills[field]:
-                bad.append(f"line {no}: {label}: chapter shows {val}, engine shows {' or '.join(skills[field])}")
+                bad.append(f"line {no}: {field or F.SKILL_UNNAMED}: chapter shows {F.skill_line(field, val)}, "
+                           f"engine shows {' or '.join(F.skill_line(field, r) for r in skills[field])}")
     # skills in the order he got them (system-format 2.4): the window's skill lines follow the engine's order
     order = {}
     for n, _ in want["_skills"]:
@@ -93,7 +94,7 @@ def block_problems(block, world, data):
     for no, field, val in block:
         if field in order and field not in want:
             if last is not None and order[field] < order[last[1]]:
-                bad.append(f"line {no}: {field or '(blank-name skill)'} comes before {last[1] or '(blank-name skill)'} "
+                bad.append(f"line {no}: {field or '??? (the nameless skill)'} comes before {last[1] or '??? (the nameless skill)'} "
                            f"on the sheet (skills in the order he got them)")
             last = (no, field)
     return bad

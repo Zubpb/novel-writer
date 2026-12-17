@@ -2,9 +2,12 @@
 
 House format (bible/system-format.md, the decisions at the top):
   - a sheet, full or partial, sits between two bars of 14 ━ (U+2501), each bar on its own line;
-  - a one-line notice is in lenticular brackets on its own line: 【EXP +80】, 【Climbing: 2】, 【: 1】, 【Level 15】;
+  - a one-line notice is in lenticular brackets on its own line: 【EXP +80】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】;
+  - a skill or combo is "Name Lv. N" (rank 1-10), on the sheet and in its notice; the nameless skill is "??? Lv. N";
   - an empty field shows --, his Race shows ???; stats are whole numbers (the engine value x100),
-    every number has commas from 1,000.
+    every number has commas from 1,000;
+  - inside a window, the skill group starts with the heading line "Skills:" (nothing after the colon), full or
+    partial sheet; no skill lines, no heading. "Skills:" is valid only there.
 
 A system line is: a bar, any line inside a window (empty lines included), or a notice line.
 Everything else is story text. wordcount.py, export_chapter.py, lint_chapter.py, check_numbers.py and the engine
@@ -31,12 +34,16 @@ EXP_LABEL = "EXP"
 HEAD = ["Name", "Race", "Class", "Level", EXP_LABEL, "Storage"]
 STATS = ["Strength", "Toughness", "Speed", "Endurance", "Senses"]
 FIELDS = HEAD + STATS
+SKILLS_HEADING = "Skills:"                                 # first line of the skill group inside a window
+HEADING = ("heading", "Skills")                            # field_of() for the heading line
+SKILL_UNNAMED = "???"                                      # the nameless skill's name (the system can't name it)
+LV = "Lv."                                                 # "Climbing Lv. 2"
 MAX_NOTICE_RUN = 3
 
 N = r"(?:0|[1-9]\d{0,2}(?:,\d{3})*)"                       # whole number, commas from 1,000
 NPOS = r"(?:[1-9]\d{0,2}(?:,\d{3})*)"                       # same, at least 1
 WORD = r"[A-Z][A-Za-z'-]*"
-SK = rf"(?:{WORD}(?: {WORD})*)?"                            # skill or combo name; empty for a skill nobody can name
+SK = rf"(?:{WORD}(?: {WORD})*|\?\?\?)"                       # skill or combo name; ??? for the skill nobody can name
 R = r"(?:10|[1-9])"                                         # rank
 
 FIELD_RE = {
@@ -48,10 +55,10 @@ FIELD_RE = {
     "Storage": re.compile(rf"^Storage: (?:{EMPTY}|{N} of {N})$"),
 }
 STAT_RE = re.compile(rf"^(?:{'|'.join(STATS)}): (?:{EMPTY}|{N})$")
-SKILL_RE = re.compile(rf"^({SK}): ({R})$")
+SKILL_RE = re.compile(rf"^({SK}) Lv\. ({R})$")
 NOTICE_RE = [
     ("exp", re.compile(rf"^{OPEN}{EXP_LABEL} \+{NPOS}{CLOSE}$")),
-    ("skill", re.compile(rf"^{OPEN}({SK}): ({R}){CLOSE}$")),
+    ("skill", re.compile(rf"^{OPEN}({SK}) Lv\. ({R}){CLOSE}$")),
     ("level", re.compile(rf"^{OPEN}Level [1-9]\d*{CLOSE}$")),
 ]
 
@@ -61,6 +68,8 @@ BARLIKE_RE = re.compile(rf"^\s*[{_BOXY}=]{{3,}}\s*$")
 LOOSE_FIELD_RE = re.compile(r"^([A-Z][A-Za-z' -]{0,25}|)\s*:\s*(.{0,30})$")
 _FIELDLIKE_VALUE = r"(?:|--|-|\?\?\?|Unreadable|Human|\d[\d,.]*(?: of [\d,.]+)?|[A-Z][A-Za-z' -]{0,25})"
 OUTSIDE_FIELD_RE = re.compile(rf"^(?:{'|'.join(FIELDS)}|Growth)\s*:\s*{_FIELDLIKE_VALUE}$")
+SKILLS_LOOSE_RE = re.compile(r"^skills?\s*:\s*(.{0,30})$", re.I)   # a heading-ish line, any spelling
+LOOSE_SKILL_RE = re.compile(r"^((?:[A-Za-z][A-Za-z' -]{0,25}?|\?\?\?|))\s*\b[Ll][Vv][Ll]?\.?\s*(\d{1,2})$")  # any Lv-ish skill line
 OUTSIDE_SKILL_RE = re.compile(r"^([A-Z][A-Za-z' -]{0,25})?\s*:\s*\d{1,2}$")
 _DATA = __import__("pathlib").Path(__file__).resolve().parent / "game" / "data"
 _KNOWN = None
@@ -83,10 +92,21 @@ def known_skill_names():
 
 
 def stray_skill_line(s):
+    """A skill line outside a window: "Climbing Lv. 2" (any spelling of Lv), "??? Lv. 1", or the old "Climbing: 2"
+    for a known skill name ("Day: 4" or "He counted the eggs: 3" is prose)."""
+    m = LOOSE_SKILL_RE.match(s)
+    if m and (m.group(1).strip() in ("", SKILL_UNNAMED) or m.group(1)[:1].isupper()):
+        return True
     m = OUTSIDE_SKILL_RE.match(s)
     return bool(m) and (not m.group(1) or m.group(1).strip().lower() in known_skill_names())
+
+
+def skill_line(name, rank):
+    """The one shape of a skill or combo: skill_line('Climbing', 2) -> 'Climbing Lv. 2'; a nameless one is ???."""
+    return f"{name or SKILL_UNNAMED} {LV} {rank}"
 WRONG_BRACKETS_RE = re.compile(
-    r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d+|:\s*\d+)\s*[\]\)>}」』〕］〗]$",
+    r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d+|:\s*\d+"
+    r"|(?:[A-Z][A-Za-z' -]{0,25}|\?\?\?)\s*Lv\.?\s*\d+)\s*[\]\)>}」』〕］〗]$",
     re.I)
 MARKUP = " \t>*_‘’'\"“”`"
 
@@ -115,19 +135,23 @@ def is_notice(line):
 
 def field_of(line):
     """The field a well-formed window line belongs to: a HEAD or STATS name, ('skill', name) for a skill line,
-    or None if the line isn't a valid window line."""
+    HEADING for the "Skills:" heading, or None if the line isn't a valid window line."""
+    if line == SKILLS_HEADING:
+        return HEADING
     for f, rx in FIELD_RE.items():
         if rx.match(line):
             return f
     if STAT_RE.match(line):
         return line.split(":", 1)[0]
     m = SKILL_RE.match(line)
-    if m and m.group(1) not in FIELDS:
+    if m and m.group(1) not in FIELDS and m.group(1) != "Skills":
         return ("skill", m.group(1))
     return None
 
 
 def is_sheet_line(line):
+    """A well-formed window line. The "Skills:" heading counts (it's only valid inside a window, which
+    format_problems checks)."""
     return field_of(line) is not None
 
 
@@ -168,7 +192,7 @@ def _windowish(line):
 
 def _fieldlike(line):
     s = strip_markup(line)
-    return len(s) <= 40 and bool(LOOSE_FIELD_RE.match(s)) and not re.search(r"[.!,;]$", s)
+    return len(s) <= 40 and bool(LOOSE_FIELD_RE.match(s) or LOOSE_SKILL_RE.match(s)) and not re.search(r"[.!,;]$", s)
 
 
 def scan(text):
@@ -252,12 +276,16 @@ def split_story(text):
 
 def window_fields(numbered_lines):
     """[(line number, field, value)] for the non-empty lines of one window, read loosely so check_numbers can
-    name near-miss typos. field: a HEAD/STATS name, a skill name ('' for the nameless skill), or '?Text' for a
+    name near-miss typos. field: a HEAD/STATS name, a skill name (??? for the nameless skill), or '?Text' for a
     line that isn't any field."""
     out = []
     for no, raw in numbered_lines:
         line = strip_markup(raw)
-        if not line:
+        if not line or line == SKILLS_HEADING:
+            continue
+        m = LOOSE_SKILL_RE.match(line)
+        if m:
+            out.append((no, m.group(1).strip(), m.group(2)))
             continue
         m = LOOSE_FIELD_RE.match(line)
         if not m:
@@ -276,6 +304,10 @@ def _why_bad_window_line(line):
         return "no markup or quotes on a system line"
     if line != line.strip():
         return "no spaces before or after a system line"
+    if SKILLS_LOOSE_RE.match(s):
+        return f"the skill group's heading is exactly {SKILLS_HEADING} (capital S, nothing after the colon)"
+    if _skillish(s):
+        return f"a skill line is exactly Name Lv. N, rank 1-10 ({skill_line('Climbing', 2)}, {skill_line('', 1)} for the nameless skill)"
     m = LOOSE_FIELD_RE.match(s)
     if not m:
         return "not a sheet line (Field: value)"
@@ -300,7 +332,15 @@ def _why_bad_window_line(line):
         return f"Race is {RACE_UNKNOWN} (his) or Human"
     if name in FIELDS:
         return f"bad value for {name}"
-    return "not a valid skill line (Name: rank 1-10) or an unknown field"
+    return "not a valid sheet line (Field: value, or a skill as Name Lv. N) or an unknown field"
+
+
+def _skillish(s):
+    """A line meant as a skill line, in any shape: "Climbing Lv 2", "Climbing: 2" (the old shape), ": 1"."""
+    if LOOSE_SKILL_RE.match(s):
+        return True
+    m = re.match(r"^([A-Za-z?][A-Za-z' ?-]{0,25}|)\s*:\s*(\d{1,2})$", s)
+    return bool(m) and m.group(1).strip() not in FIELDS
 
 
 def format_problems(text):
@@ -334,6 +374,7 @@ def format_problems(text):
         if body and blank(body[-1]):
             out.append((body[-1] + 1, "no empty line right before the bottom bar"))
         seen, prev_field, prev_i, gap, fields = [], None, None, 0, {}
+        heading_at, skills_under, no_heading_said = None, 0, False
         for i in body:
             line = lines[i]
             if not line.strip():
@@ -346,7 +387,13 @@ def format_problems(text):
                 out.append((i + 1, _why_bad_window_line(line)))
                 label = line.split(":", 1)[0].strip()
                 # a bad line still holds its place: judge the next line's grouping against it, not past it
-                if label in FIELDS:
+                if SKILLS_LOOSE_RE.match(strip_markup(line)):
+                    heading_at = i if heading_at is None else heading_at
+                    prev_field, prev_i = HEADING, i
+                elif _skillish(strip_markup(line)):
+                    skills_under += 1
+                    prev_field, prev_i = ("skill", None), i
+                elif label in FIELDS:
                     if prev_field is not None and gap and group(prev_field) == group(label):
                         out.append((prev_i + 2, f"no empty line inside the {group(label)} group"))
                     prev_field, prev_i = label, i
@@ -355,9 +402,20 @@ def format_problems(text):
                 gap = 0
                 continue
             g = group(f)
-            key = f if not isinstance(f, tuple) else ("skill", f[1])
+            key = f
             if key in seen:
-                out.append((i + 1, f"{f if isinstance(f, str) else f[1] or '(nameless skill)'} twice in one window"))
+                what = SKILLS_HEADING if f == HEADING else (f if isinstance(f, str) else f[1] or '(nameless skill)')
+                out.append((i + 1, f"{what} twice in one window"))
+            if f == HEADING:
+                if heading_at is None:
+                    heading_at = i
+                if isinstance(prev_field, tuple) and prev_field[0] == "skill":
+                    out.append((i + 1, f"{SKILLS_HEADING} is the first line of the skill group, above every skill line"))
+            elif isinstance(f, tuple):
+                if heading_at is None and not no_heading_said:
+                    out.append((i + 1, f"skill lines sit under the heading {SKILLS_HEADING} (the skill group's first line)"))
+                    no_heading_said = True
+                skills_under += heading_at is not None
             if isinstance(f, str):
                 fields[f] = line.split(": ", 1)[1]
                 if prev_field is not None and isinstance(prev_field, str) and FIELDS.index(f) < FIELDS.index(prev_field):
@@ -372,6 +430,8 @@ def format_problems(text):
                     out.append((prev_i + 2, f"no empty line inside the {g} group"))
             seen.append(key)
             prev_field, prev_i, gap = f, i, 0
+        if heading_at is not None and not skills_under:
+            out.append((heading_at + 1, f"{SKILLS_HEADING} with no skill lines under it (no skills, no heading)"))
         # his sheet vs a person's
         name = fields.get("Name")
         if name == EMPTY or fields.get("Race") == RACE_UNKNOWN:
@@ -391,7 +451,7 @@ def format_problems(text):
                 out.append((i + 1, "no spaces before or after a notice"))
             if not is_notice(s):
                 inner = s[1:-1]
-                why = "not a notice the system gives (【EXP +N】, 【Skill: rank】, 【: rank】, 【Level N】)"
+                why = f"not a notice the system gives (【EXP +N】, 【{skill_line('Skill', 'N')}】, 【{skill_line('', 'N')}】, 【Level N】)"
                 if re.match(r"^\s*(stage|molt|evolution)", inner, re.I):
                     why = "the system shows nothing at a molt (no stage or molt notice)"
                 elif re.search(r"\d\.\d", inner):
@@ -400,6 +460,8 @@ def format_problems(text):
                     why = "numbers from 1,000 need commas"
                 elif re.match(r"^EXP\s*\+\s*0$", inner):
                     why = "no notice for 0 EXP (silence)"
+                elif _skillish(inner.strip()):
+                    why = f"a skill notice is 【Name Lv. N】, rank 1-10 (【{skill_line('Climbing', 2)}】, 【{skill_line('', 1)}】)"
                 out.append((i + 1, why))
             if not blank(i - 1) or not blank(i + 1):
                 out.append((i + 1, "a notice is its own paragraph: an empty line before and after"))
@@ -432,6 +494,8 @@ def format_problems(text):
             out.append((i + 1, f"wrong brackets: a notice is {OPEN}...{CLOSE} (e.g. 【EXP +80】)"))
         elif BAR_CHAR in line:
             out.append((i + 1, f"━ is only for the bars of a window ({BAR_LEN} ━ on a line of their own), never in a sentence"))
+        elif SKILLS_LOOSE_RE.match(s) and not SKILLS_LOOSE_RE.match(s).group(1).strip(".!?, "):
+            out.append((i + 1, f"{SKILLS_HEADING} outside a window: the heading goes only inside a sheet, between two bars of {BAR_LEN} ━"))
         elif OUTSIDE_FIELD_RE.match(s) or stray_skill_line(s):
             out.append((i + 1, f"a sheet line outside a window (a missing bar): a sheet sits between two bars of {BAR_LEN} ━"))
         elif re.search(r"Race:\s*Unreadable", line):

@@ -37,14 +37,18 @@ class Lines(unittest.TestCase):
     GOOD_SHEET = ["Name: --", "Name: Bren Hollis", "Race: ???", "Race: Human", "Class: --", "Class: Hunter",
                   "Level: --", "Level: 0", "Level: 14", "EXP: 155", "EXP: 1,250", "EXP: 21,900 of 22,500",
                   "Storage: --", "Storage: 3 of 16", "Strength: 340", "Strength: 3,800", "Senses: --",
-                  "Strength: 12,345", "Climbing: 1", "Hold Fast: 10", ": 1", "Bite: 2"]
+                  "Strength: 12,345", "Climbing Lv. 1", "Lockjaw Lv. 10", "??? Lv. 1", "Bite Lv. 2", "Skills:"]
     BAD_SHEET = ["Name:", "Race: Unreadable", "Race:", "Class:", "Level:", "Storage:", "Strength:", "Strength: 3.40",
                  "Strength: 1250", "EXP: 1250", "EXP: +80", "Strength : 340", "Strength:340", "Strength:  340",
-                 "Climbing: 11", "Climbing: 0", "climbing: 1", "Speed: that was all he had.", "*Strength: 340*",
-                 "Storage: 0 of 3 kg", "Level: -", "Race: N/A", "Strength: 340 "]
-    GOOD_NOTICE = ["【EXP +80】", "【EXP +1,250】", "【Climbing: 2】", "【Bite: 10】", "【Hold Fast: 1】", "【: 1】", "【Level 15】"]
-    BAD_NOTICE = ["[EXP +80]", "【EXP + 80】", "【EXP: +80】", "【+80 EXP】", "【EXP +0】", "【EXP +1250】", "【Level: 15】",
-                  "【Level Up!】", "【Stage 1】", "【Molt】", "【Climbing: 0】", "【Climbing:2】", " 【EXP +80】", "【EXP +80】."]
+                 "Climbing Lv. 11", "Climbing Lv. 0", "climbing: 1", "Speed: that was all he had.", "*Strength: 340*",
+                 "Storage: 0 of 3 kg", "Level: -", "Race: N/A", "Strength: 340 ",
+                 "Skills: --", "Skills: 3", "skills:", "Skills :", "Skill:", "SKILLS:", "Skills: Climbing",
+                 "Climbing: 2", ": 1", "Climbing Lv 2", "Climbing lv. 2", "Climbing Lv.2", "Climbing LV. 2", "Climbing Lvl. 2",
+                 "Climbing Lv. 2 ", "? Lv. 1", "Climbing: Lv. 2", "Lv. 2"]
+    GOOD_NOTICE = ["【EXP +80】", "【EXP +1,250】", "【Climbing Lv. 2】", "【Bite Lv. 10】", "【Lockjaw Lv. 1】", "【??? Lv. 1】", "【Level 15】"]
+    BAD_NOTICE = ["[EXP +80]", "【EXP + 80】", "【EXP: +80】", "【+80 EXP】", "【EXP +0】", "【EXP +1250】", "【Level: 15】", "【Level Lv. 15】",
+                  "【Level Up!】", "【Stage 1】", "【Molt】", "【Climbing Lv. 0】", "【Climbing:2】", " 【EXP +80】", "【EXP +80】.",
+                  "【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Lockjaw Lv.1】", "【climbing Lv. 2】", "【Climbing Lv. 11】"]
 
     def test_sheet_lines(self):
         for x in self.GOOD_SHEET:
@@ -153,8 +157,58 @@ class Format(unittest.TestCase):
     def test_prose_with_a_colon_number_is_prose(self):
         for x in ("He counted the eggs: 3", "The answer was simple: 12", "Day: 4", "Time: 10"):
             self.assertEqual(self.problems("x\n\n" + x + "\n\ny\n"), [], x)
-        for x in ("Climbing: 2", "Hold Fast: 1", ": 1", "Strength: 340"):
+        for x in ("Climbing Lv. 2", "Lockjaw Lv. 1", "??? Lv. 1", "Strength: 340"):
             self.assertFails("x\n\n" + x + "\n\ny\n", "outside a window")
+
+    def test_skills_heading(self):
+        head = ["Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 380", "Storage: --"]
+        stats = ["Strength: 525", "Toughness: 466", "Speed: 411", "Endurance: 382", "Senses: 728"]
+        ok = lambda *ls: self.assertEqual(self.problems("x\n\n" + win(*ls) + "\n\ny\n"), [], ls)
+        bad = lambda words, *ls: self.assertFails("x\n\n" + win(*ls) + "\n\ny\n", words)
+        ok(*head, "", *stats, "", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "??? Lv. 1")       # full sheet
+        ok(*head, "", *stats)                                                       # no skills, no heading
+        ok("Skills:", "Bite Lv. 1")                                                    # partial: one skill line
+        ok("EXP: 380", "", "Strength: 525", "", "Skills:", "Climbing Lv. 2")           # partial across groups
+        ok("Skills:", "??? Lv. 2")                                                        # the nameless skill
+        bad("sit under the heading Skills:", *head, "", *stats, "", "Climbing Lv. 2", "Bite Lv. 1")
+        bad("sit under the heading Skills:", "Bite Lv. 1")
+        bad("sit under the heading Skills:", "Strength: 525", "", "Bite Lv. 1")
+        bad("first line of the skill group", *stats, "", "Skills:", "Climbing Lv. 2", "Skills:", "Bite Lv. 1")
+        bad("first line of the skill group", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "Skills:")
+        bad("first line of the skill group", "Climbing Lv. 2", "Skills:", "Bite Lv. 1")
+        bad("no skill lines under it", *head, "", *stats, "", "Skills:")
+        bad("no empty line inside the skills group", *stats, "", "Skills:", "", "Climbing Lv. 2")
+        bad("an empty line between the stats and skills groups", *stats, "Skills:", "Climbing Lv. 2")
+        bad("skills come after every head and stat line", "Skills:", "Climbing Lv. 2", "", "Strength: 525")
+        bad("skills come after every head and stat line", "Skills:", "", "Strength: 525")
+        for wrong in ("Skills: --", "skills:", "Skills :", "SKILLS:", "Skill:", "Skills: none"):
+            got = self.problems("x\n\n" + win(*stats, "", wrong, "Climbing Lv. 2") + "\n\ny\n")
+            self.assertEqual(len(got), 1, (wrong, got))
+            self.assertIn("heading is exactly Skills:", got[0], wrong)
+        # outside a window it fails, in prose or as a stray line; prose that only mentions skills is fine
+        self.assertFails("x\n\nSkills:\n\ny\n", "Skills: outside a window")
+        self.assertFails("x\n\nHe looked.\nSkills:\n\ny\n", "Skills: outside a window")
+        self.assertFails("x\n\nSkills:\nClimbing Lv. 2\n\ny\n", "outside a window")
+        for x in ("Skills: he had two of them.", "Skills he had: two.", "His skills: climbing and biting."):
+            self.assertEqual(self.problems("x\n\n" + x + "\n\ny\n"), [], x)
+        # check_numbers reads the heading as no field
+        self.assertEqual(F.window_fields([(1, "Skills:"), (2, "Bite Lv. 1")]), [(2, "Bite", "1")])
+
+    def test_old_skill_shape_fails(self):
+        """Skill ranks are "Name Lv. N" (author, 2026-12-17); the old "Climbing: 2" shape fails everywhere."""
+        stats = ["Strength: 525", "Toughness: 466", "Speed: 411", "Endurance: 382", "Senses: 728"]
+        for old in ("Climbing: 2", ": 1", "Climbing Lv 2", "Climbing lv. 2", "Climbing Lv.2", "Climbing Lvl 2"):
+            got = self.problems("x\n\n" + win(*stats, "", "Skills:", old) + "\n\ny\n")
+            self.assertEqual(len(got), 1, (old, got))
+            self.assertIn("a skill line is exactly Name Lv. N", got[0], old)
+        for old in ("【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Lockjaw Lv.1】"):
+            self.assertFails("x\n\n" + old + "\n\ny\n", "a skill notice is 【Name Lv. N】")
+        for old in ("[Climbing Lv. 2]", "(Bite Lv. 1)", "[??? Lv. 1]", "[Climbing Lv 2]", "[Climbing: 2]"):
+            self.assertFails("x\n\n" + old + "\n\ny\n", "wrong brackets")
+        for stray in ("Climbing: 2", "Climbing Lv. 2", "??? Lv. 1", "Lockjaw Lv. 3"):
+            self.assertFails("x\n\n" + stray + "\n\ny\n", "outside a window")
+        # a full window of Lv lines is still a window (skill lines count as sheet lines)
+        self.assertEqual(self.problems("x\n\n" + win("Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1", "??? Lv. 1") + "\n\ny\n"), [])
 
     def test_blank_stat_gives_one_message(self):
         got = self.problems("x\n\n" + win("EXP: 348", "", "Strength:", "Toughness: --") + "\n\ny\n")
@@ -184,7 +238,7 @@ class Format(unittest.TestCase):
         world = E.replay(PLAN, D)
         notes = [n["text"] for r in world.records for n in r["notices"]]
         self.assertIn("【EXP +150】", notes)
-        self.assertIn("【Hold Fast: 1】", notes)
+        self.assertIn("【Lockjaw Lv. 1】", notes)
         for n in notes:
             self.assertTrue(F.is_notice(n), n)
         d = E.Data()
@@ -206,7 +260,7 @@ class Format(unittest.TestCase):
 class Export(unittest.TestCase):
     def chapter(self):
         sheet = E.render_sheet(after("0010"))
-        return ("# Chapter 10: The Crack\n\nHe climbed. *Easy now.*\nStill climbing.\n\n【Bite: 2】\n\nShe tore free.\n\n---\n\n"
+        return ("# Chapter 10: The Crack\n\nHe climbed. *Easy now.*\nStill climbing.\n\n【Bite Lv. 2】\n\nShe tore free.\n\n---\n\n"
                 "Night. He checked again.\n\n" + sheet + "\n\nThe claw came away.\n")
 
     def test_txt_keeps_system_lines(self):
@@ -215,12 +269,12 @@ class Export(unittest.TestCase):
         sheet = E.render_sheet(after("0010"))
         self.assertIn("\n\n" + sheet + "\n\n", out)                     # every line, both bars, the group gaps
         self.assertEqual(out.count("\n\n" + B), 1)
-        self.assertIn("\n\n【Bite: 2】\n\n", out)
+        self.assertIn("\n\n【Bite Lv. 2】\n\n", out)
         self.assertIn("He climbed. \u2018Easy now.\u2019 Still climbing.", out)
         self.assertIn("\n\n***\n\n", out)
         self.assertNotIn("Crack", out)
         body = sheet.split("\n")
-        self.assertEqual(len(body), 18)                                 # 2 bars + 6 head + 5 stats + 3 skills + 2 gaps
+        self.assertEqual(len(body), 19)                                 # 2 bars + 6 head + 5 stats + Skills: + 3 skills + 2 gaps
         self.assertIn("Strength: --", out)
 
     def test_partial_sheet_three_lines_out(self):
@@ -229,7 +283,7 @@ class Export(unittest.TestCase):
 
     def test_html_one_line_each(self):
         h = X.render_html(self.chapter())
-        self.assertIn('<p class="sys">【Bite: 2】</p>', h)
+        self.assertIn('<p class="sys">【Bite Lv. 2】</p>', h)
         self.assertIn('<p class="sys">' + B + "</p>", h)
         self.assertIn('<p class="sys">&nbsp;</p>', h)                    # the empty lines between groups
         self.assertIn("<i>Easy now.</i>", h)
@@ -287,7 +341,7 @@ class Lint(unittest.TestCase):
 
     def test_system_lines_exempt_from_prose_rules(self):
         sheet = E.render_sheet(after("0011"))
-        r = self.lint("He woke.\n\n" + sheet + "\n\nHe blinked at it.\n\n【Bite: 2】\n\nHe got up.\n")
+        r = self.lint("He woke.\n\n" + sheet + "\n\nHe blinked at it.\n\n【Bite Lv. 2】\n\nHe got up.\n")
         self.assertEqual(r.returncode, 0, r.stdout)
         self.assertIn("0 hit(s)", r.stdout)
 

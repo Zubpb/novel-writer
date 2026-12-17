@@ -9,7 +9,10 @@ The outlines (0004-0010) and bible/system-math.md quote what his sheet shows. Wh
   - every stat value quoted after a stat's name ("Strength 2.70", "Toughness 2.94 to 2.95", "Speed still says
     3.00") is replaced by the engine's display string, but only if the engine really showed that stat with that
     value at some point of the planned log (so a Power or a hardness in the same sentence is never touched);
-  - notices in square brackets in backticks (`[EXP +80]`) become the engine's 【】 form.
+  - notices in square brackets in backticks (`[EXP +80]`) become the engine's 【】 form;
+  - skill ranks in the old shape become "Name Lv. N" (2026-12-17): notices 【Climbing: 2】 -> 【Climbing Lv. 2】,
+    【: 1】 -> 【??? Lv. 1】, and sheet lines quoted in backticks (`Climbing: 2` -> `Climbing Lv. 2`);
+  - renamed skills and combos get their new name (RENAMED: Hold Fast -> Lockjaw).
 
 `check` also fails, anywhere in the text, on the retired race value ("Race: Unreadable", "race unreadable")
 and on a stat quoted sheet-style with decimals ("Strength: 3.4"); those are fixed by hand.
@@ -32,6 +35,35 @@ import sysfmt as F  # noqa: E402
 
 STAT_NAMES = "|".join(F.STATS)
 OLD_FIELD = re.compile(r"^(Name|Race|Class|Level|EXP|Storage|" + STAT_NAMES + r"|[A-Z][A-Za-z ]*|):\s*(.*)$")
+RENAMED = {"Hold Fast": "Lockjaw"}                         # old display name -> new (data/combos.json, skills.json)
+RENAMED_RE = re.compile(r"\b(" + "|".join(map(re.escape, RENAMED)) + r")\b")
+SKILL_NOTICE_OLD = re.compile(r"【([A-Z][A-Za-z ]*|): (\d{1,2})】")
+BT_SKILL_OLD = re.compile(r"`([A-Z][A-Za-z ]*|): (\d{1,2})`")
+
+
+def skill_name(name):
+    """A skill's name as the sheet shows it now: ??? for the nameless one, renamed ones under their new name."""
+    name = name.strip()
+    return F.SKILL_UNNAMED if name in ("", F.SKILL_UNNAMED) else RENAMED.get(name, name)
+
+
+def is_skill_name(name):
+    name = name.strip()
+    return name in ("", F.SKILL_UNNAMED) or name in RENAMED or name.lower() in F.known_skill_names()
+
+
+def parse_line(line):
+    """(field, value) for a sheet line in any shape, old or new; skills as (name as shown now, rank). None if not one."""
+    s = line.strip()
+    m = F.LOOSE_SKILL_RE.match(s)
+    if m:
+        return skill_name(m.group(1)), m.group(2)
+    m = OLD_FIELD.match(s)
+    if not m:
+        return None
+    if m.group(1) not in F.FIELDS and re.fullmatch(r"\d{1,2}", m.group(2).strip()):
+        return skill_name(m.group(1)), m.group(2).strip()
+    return m.group(1), m.group(2).strip()
 
 
 def old_stat(x):
@@ -74,12 +106,12 @@ def regen_block(lines, worlds):
     """New lines for one fenced sheet block, or None if it isn't a sheet block or matches no point."""
     fields = []
     for line in lines:
-        if not line.strip():
+        if not line.strip() or line.strip() in (F.SKILLS_HEADING, F.BAR):     # bars and heading: the engine adds them
             continue
-        m = OLD_FIELD.match(line.strip())
-        if not m:
+        got = parse_line(line)
+        if got is None:
             return None
-        fields.append((m.group(1), m.group(2).strip()))
+        fields.append(got)
     if len(fields) < 2 and not any(f in F.FIELDS for f, _ in fields):
         return None
     for w in reversed(worlds):
@@ -152,10 +184,34 @@ def regen_text(text, worlds):
     text = "```".join(parts)
 
     # 3. notices
+    def inner(t):
+        m = re.fullmatch(r"([A-Z][A-Za-z ]*|): (\d+)", t)
+        return F.skill_line(skill_name(m.group(1)), m.group(2)) if m else t
+
     def note(m):
-        changes.append(f"[{m.group(1)}] -> {F.notice(m.group(1))}")
-        return "`" + F.notice(m.group(1)) + "`"
+        changes.append(f"[{m.group(1)}] -> {F.notice(inner(m.group(1)))}")
+        return "`" + F.notice(inner(m.group(1))) + "`"
     text = NOTICE_OLD.sub(note, text)
+
+    def skill_note(m):
+        new = F.notice(F.skill_line(skill_name(m.group(1)), m.group(2)))
+        changes.append(f"{m.group(0)} -> {new}")
+        return new
+    text = SKILL_NOTICE_OLD.sub(skill_note, text)
+
+    # 4. sheet skill lines quoted in backticks, and renamed skills
+    def bt(m):
+        if not is_skill_name(m.group(1)):
+            return m.group(0)
+        new = "`" + F.skill_line(skill_name(m.group(1)), m.group(2)) + "`"
+        changes.append(f"{m.group(0)} -> {new}")
+        return new
+    text = BT_SKILL_OLD.sub(bt, text)
+
+    def ren(m):
+        changes.append(f"{m.group(1)} -> {RENAMED[m.group(1)]}")
+        return RENAMED[m.group(1)]
+    text = RENAMED_RE.sub(ren, text)
     return text, changes
 
 
@@ -171,8 +227,12 @@ def old_values_left(text, worlds):
             for line in part.split("\n"):
                 s = line.strip()
                 m = OLD_FIELD.match(s)
-                if m and (re.search(r"\d\.\d\d$", s) or s.endswith(":") or "Unreadable" in s):
+                if m and s != F.SKILLS_HEADING and (re.search(r"\d\.\d\d$", s) or s.endswith(":") or "Unreadable" in s):
                     left.append(s)
+                elif m and m.group(1) not in F.FIELDS and is_skill_name(m.group(1)) and re.fullmatch(r"\d{1,2}", m.group(2)):
+                    left.append(s)                                  # a skill line in the old "Climbing: 2" shape
+            left += [m.group(0) for m in SKILL_NOTICE_OLD.finditer(part)]
+            left += [m.group(0) for m in RENAMED_RE.finditer(part)]
             continue
         for m in re.finditer(rf"\b({STAT_NAMES}):? (\d+\.\d\d)\b", part):
             if m.group(2) in table[m.group(1)]:
@@ -183,6 +243,9 @@ def old_values_left(text, worlds):
         # the retired race value, quoted or described: "Race: Unreadable", race unreadable, "race: unreadable"
         left += [m.group(0) for m in RACE_OLD.finditer(part)]
         left += [m.group(0) for m in NOTICE_OLD.finditer(part)]
+        left += [m.group(0) for m in SKILL_NOTICE_OLD.finditer(part)]
+        left += [m.group(0) for m in BT_SKILL_OLD.finditer(part) if is_skill_name(m.group(1))]
+        left += [m.group(0) for m in RENAMED_RE.finditer(part)]
     return left
 
 

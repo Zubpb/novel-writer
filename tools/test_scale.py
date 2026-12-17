@@ -203,7 +203,7 @@ class Scale(unittest.TestCase):
         self.run_tool("tools/stats.py", "sheet", "--after", "0990")
         self.assertLess(time.time() - t, 3)
         ch = self.root / "chapters/arc-10/0990.md"
-        ch.write_text(ch.read_text() + "\n【Climbing: 9】\n")
+        ch.write_text(ch.read_text() + "\n【Climbing Lv. 9】\n")
         t = time.time()
         self.run_tool("tools/check_numbers.py", "0990", ok=False)
         self.assertLess(time.time() - t, 3)

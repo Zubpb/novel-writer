@@ -205,7 +205,7 @@ class WorkedExample(unittest.TestCase):
 
     def test_notices_at_the_kill(self):
         w = run(CH[:21])
-        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +42】", "【Bite: 1】", "【Hold Fast: 1】"])
+        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +42】", "【Bite Lv. 1】", "【Lockjaw Lv. 1】"])
         self.assertEqual(w.records[8]["notices"], [])              # beetle kill gave 0: silence
 
     def test_proximity_after_0009(self):
@@ -391,7 +391,7 @@ class Chain(unittest.TestCase):
         v, f = E.resolve(D, "power", st * 1.0, ranks={"bite": 1, "climbing": 2, "hold_fast": 1}, named=["bite", "climbing"],
                          attack=BITE, traits=stage_traits(1))
         self.assertAlmostEqual(v, st * 1.10 * 1.30, places=12)
-        self.assertEqual(f["C"], 1.0)                       # Hold Fast never adds to Power
+        self.assertEqual(f["C"], 1.0)                       # Lockjaw never adds to Power
         self.assertEqual(f"{v:.4f}", "7.5069")
 
     def test_A2_hold_braced_and_unbraced(self):
@@ -401,7 +401,7 @@ class Chain(unittest.TestCase):
         v, _ = E.resolve(D, "hold", st, conditions=["braced"], **kw)
         self.assertAlmostEqual(v, st * 1.20 * 1.15 * 1.20, places=12)
         self.assertEqual(f"{v:.4f}", "8.6933")
-        v, f = E.resolve(D, "hold", st, **kw)               # not braced: no Climbing, no Hold Fast, no grip trait
+        v, f = E.resolve(D, "hold", st, **kw)               # not braced: no Climbing, no Lockjaw, no grip trait
         self.assertEqual((f["K"], f["C"], f["B"]), (1.0, 1.0, 1.0))
 
     def test_B_hunter_spear(self):
@@ -591,14 +591,14 @@ class Skills(unittest.TestCase):
         evs = [HATCH] + [ev("0002", d, "use_skill", skill="tail_strike", strain="limit", count=3) for d in (1, 2)]
         w = run(evs)
         self.assertEqual(w.records[1]["notices"], [])
-        self.assertEqual([n["text"] for n in w.records[2]["notices"]], ["【: 1】"])
-        self.assertIn(": 1", E.render_sheet(w).splitlines())
+        self.assertEqual([n["text"] for n in w.records[2]["notices"]], ["【??? Lv. 1】"])
+        self.assertIn("??? Lv. 1", E.render_sheet(w).splitlines())
 
     def test_rank_up_notices_climbing_2_in_0006(self):
         w = run(CH[:11])
         self.assertEqual(w.him.practice["climbing"], 21)
-        self.assertEqual([n["text"] for n in w.records[10]["notices"]], ["【Climbing: 2】"])
-        self.assertEqual([n["text"] for n in run(CH[:3]).records[2]["notices"]], ["【Climbing: 1】"])
+        self.assertEqual([n["text"] for n in w.records[10]["notices"]], ["【Climbing Lv. 2】"])
+        self.assertEqual([n["text"] for n in run(CH[:3]).records[2]["notices"]], ["【Climbing Lv. 1】"])
 
     def test_kill_credit_one_rank_one_use(self):
         w = run(CH[:21])
@@ -630,7 +630,7 @@ class Skills(unittest.TestCase):
         self.assertEqual(w.him.rank(w.data, "hold_fast"), 0)
         w = run(evs + [ev("0002", 3, "use_skill", skill=["bite", "climbing"], strain="hard")])
         self.assertEqual(w.him.rank(w.data, "hold_fast"), 1)
-        self.assertEqual([n["text"] for n in w.records[4]["notices"]], ["【Hold Fast: 1】"])
+        self.assertEqual([n["text"] for n in w.records[4]["notices"]], ["【Lockjaw Lv. 1】"])
         # one skill alone never feeds the combo
         w = run(evs[:3] + [ev("0002", 2, "use_skill", skill="bite", strain="limit", count=3)])
         self.assertNotIn("hold_fast", w.him.practice)

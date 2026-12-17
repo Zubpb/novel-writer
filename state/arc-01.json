@@ -1,4 +1,11 @@
 [
   {"chapter": "0001", "day": 1, "event": "hatch"},
-  {"chapter": "0003", "day": 2, "event": "eat", "thing": "hawk egg", "carcass": "egg-1", "portion": 1, "kg": 0.06}
+  {"chapter": "0002", "day": 1, "event": "use_skill", "skill": "climbing", "strain": "limit", "count": 3, "note": "out of the cave and down the ledges, the torn claw"},
+  {"chapter": "0003", "day": 2, "event": "use_skill", "skill": "climbing", "strain": "hard", "count": 3, "note": "the lip to the crack, the gust"},
+  {"chapter": "0003", "day": 2, "event": "use_skill", "skill": "bite", "strain": "hard", "result": "fail", "note": "teeth skid off the egg"},
+  {"chapter": "0003", "day": 2, "event": "use_skill", "skill": "tail_strike", "strain": "hard", "note": "tail whip cracks the egg"},
+  {"chapter": "0003", "day": 2, "event": "eat", "thing": "hawk egg", "carcass": "egg-1", "portion": 1, "kg": 0.06},
+  {"chapter": "0003", "day": 2, "event": "use_skill", "skill": "bite", "strain": "limit", "result": "fail", "note": "the hawk: teeth stop on the feathers"},
+  {"chapter": "0004", "day": 2, "event": "use_skill", "skill": "bite", "strain": "hard", "result": "fail", "note": "goat hide skids"},
+  {"chapter": "0004", "day": 2, "event": "eat", "thing": "mountain goat", "carcass": "goat-0004", "portion": 0.25, "kg": 0.214, "note": "inside the opened ribs: the heart and blood"}
 ]
