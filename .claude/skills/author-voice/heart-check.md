@@ -36,7 +36,7 @@ Two modes. **PLANNER** (before drafting): find where this chapter's heart beat i
 7. **Aftermath:** he does something afterwards that shows it landed (quiet, alone, small), and the chapter doesn't rush past it into a joke.
 8. **Reader pull:** would a reader feel it in the chest and want him to be okay?
 
-Total out of 16. Small beat: needs 8 or more, and items 1, 5 and 6 can't be 0. Big beat: needs 13 or more.
+Total out of 18. Small beat: needs 9 or more, and items 1, 5 and 6 can't be 0. Big beat: needs 14 or more.
 
 ## Ensemble scoring (our "machine learning")
 
