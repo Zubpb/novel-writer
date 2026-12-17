@@ -483,7 +483,7 @@ His EXP and stats from the reference script. **Ch 3-11 are the planned events wi
 | 0004 | 155 | 0 | 2.7 | 2.9 | 3.0 | 2.5 | 6.0 | 3.42 | 0.34 | Climbing 1 |
 | 0006 | 156 | 0 | | | | | | 3.42 | 0.34 | **Climbing 2** (the chase up the cliff) |
 | 0009 | 289 | 0 | 3.8 | 3.7 | 3.0 | 3.3 | 6.0 | 3.96 | 0.40 | Climbing 2 |
-| 0010 | 380 | **1** | 5.3 | 4.7 | 4.1 | 3.8 | 7.3 | 5.02 | 0.50 | Climbing 2, **Bite 1, Hold Fast 1** at the kill |
+| 0010 | 380 | **1** | 5.2 | 4.7 | 4.1 | 3.8 | 7.3 | 5.02 | 0.50 | Climbing 2, **Bite 1, Hold Fast 1** at the kill |
 | 0015 | 613 | 1 | 6.6 | 5.6 | 4.2 | 4.9 | 7.4 | 5.73 | 0.57 | + tail strike `: 1` |
 | 0020 | 782 | **2** | 8.7 | 8.2 | 4.8 | 6.5 | 8.9 | 7.43 | 0.74 | Climbing 3, Bite 2 |
 | 0030 | 1,195 | 2 | 10.4 | 9.2 | 6.0 | 6.8 | 9.3 | 8.34 | 0.83 | Tracking 1 |
