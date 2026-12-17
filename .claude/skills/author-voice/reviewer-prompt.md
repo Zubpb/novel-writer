@@ -16,6 +16,8 @@ Go paragraph by paragraph. For **each** one, write the paragraph's first few wor
 
 **Red flags.** These override "keep lines that are alive". Wording that is fine doesn't save a paragraph with a built shape.
 
+- **Boring paragraph.** It re-describes what the last chapter showed, or he only watches, waits or walks and nothing changes. The author on the start of chapter 2: "so boring I can't even make my ADHD ass read it."
+
 - **No fun at a big moment.** A reveal or a first (seeing himself as a dragon) that gets only description, with no honest funny or loud reaction from him. The author: "There's no funny realization with the weak-looking cat version?? ... so it's not just descriptions."
 
 - **Spelled-out implication.** The narrator names what the reader already got from the action: "and of course it followed him, which was ridiculous, because he didn't have a tail." The author: "AIs write this because they can't make that implication happen in the reader's brain without saying it." Flag any ", which was [verdict]" tag, any narrator "of course" wink, any "because" clause that explains a joke or an irony, and any sentence that restates what the previous action showed.
