@@ -39,3 +39,5 @@ The rib scene was rebuilt with a reason he could give: the night draft, dry moss
 - The belly check was mid-climb with his legs shaking (no free foot) → it now happens on the wide ledge; "in case it was slow" cut (too light while freezing); the second scene break and the time stamp were removed.
 - Carry-over: he climbs with the torn toe curled up off the rock.
 - "That was when..." drum-roll line joined; "shifted" twice → "edged"; "it had probably laid him" cut from the shelter reasoning (it pointed at the mother theme); "the only thing big enough to hide behind" → "the only thing that could keep the draft off him"; the tail beat gets his fear.
+
+## Round 8 (c2v8): 14 of 16 passed. shape and slop: "draft" used 3 times in L11 → one ("wind"); "next wide ledge" read as a second ledge before the approved "a wide ledge" → "the next ledge", and the comma splice and "every hold" echo fixed; second "In the end" cut.
