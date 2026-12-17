@@ -7,5 +7,8 @@
   {"chapter": "0003", "day": 2, "event": "eat", "thing": "hawk egg", "carcass": "egg-1", "portion": 1, "kg": 0.06},
   {"chapter": "0003", "day": 2, "event": "use_skill", "skill": "bite", "strain": "limit", "result": "fail", "note": "the hawk: teeth stop on the feathers"},
   {"chapter": "0004", "day": 2, "event": "use_skill", "skill": "bite", "strain": "hard", "result": "fail", "note": "goat hide skids"},
-  {"chapter": "0004", "day": 2, "event": "eat", "thing": "mountain goat", "carcass": "goat-0004", "portion": 0.25, "kg": 0.214, "note": "inside the opened ribs: the heart and blood"}
+  {"chapter": "0004", "day": 2, "event": "eat", "thing": "mountain goat", "carcass": "goat-0004", "portion": 0.25, "kg": 0.214, "note": "inside the opened ribs: the heart and blood"},
+  {"chapter": "0005", "day": 3, "event": "use_skill", "skill": "bite", "strain": "hard", "note": "the beetle fight: teeth slip off the shell twice"},
+  {"chapter": "0005", "day": 3, "event": "kill", "thing": "beetle", "with": ["bite"], "strain": "hard", "note": "flipped, bitten through the soft underside"},
+  {"chapter": "0005", "day": 3, "event": "eat", "thing": "beetle", "carcass": "beetle-0005", "portion": 1, "kg": 0.005}
 ]
