@@ -79,9 +79,12 @@ def problems(path):
         if not f.exists():
             out.append(f"{step}: missing")
             continue
-        first = f.read_text(encoding="utf-8").split("\n", 1)[0]
+        body = f.read_text(encoding="utf-8")
+        first = body.split("\n", 1)[0]
         if step in CURRENT_VERSION and first != f"chapter-sha256: {h}":
             out.append(f"{step}: run on an older version of the chapter; run it again on the final text")
+        elif step == "lint" and not re.search(r"^\d+ hit\(s\)$", body, re.M):
+            out.append("lint: the saved report has no result line (the lint run crashed); run review_gate.py lint again")
     return out
 
 
@@ -107,6 +110,10 @@ def main():
     elif cmd == "lint":
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "lint_chapter.py"), sys.argv[2]],
                            capture_output=True, text=True)
+        # A lint run that crashed or printed no summary line checked nothing: never record it.
+        if r.returncode != 0 or r.stderr.strip() or not re.search(r"^\d+ hit\(s\)$", r.stdout, re.M):
+            sys.exit(f"lint did not run cleanly on {number(sys.argv[2])} (exit {r.returncode}); nothing recorded\n"
+                     + r.stdout[-2000:] + r.stderr[-2000:])
         record(sys.argv[2], "lint", r.stdout)
     elif cmd == "numbers":
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "check_numbers.py"), sys.argv[2]],

@@ -8,7 +8,9 @@ log split over two arc files) in a temp folder with a copy of tools/, and checks
   - tools/make_summaries.py: finds missing L1/L2 and missing arc summaries, checks formats;
   - tools/series_lint.py: compares the first chapter of an arc with the end of the last one;
   - the engine: chapter order with inserts and 5-digit numbers, arc logs in numeric order, and a ~20k-event
-    replay plus a check_numbers run each well under 2 s.
+    replay plus a check_numbers run each well under 2 s;
+  - the 1,200-chapter stress-test findings: chapter numbers for lint/split, bad --after values fail, log --chapter,
+    a crashed lint is never recorded, arc summaries due only once over, no chapter dropped silently, packed lists.
 Usage: python3 tools/test_scale.py
 """
 import json
@@ -203,6 +205,58 @@ class Scale(unittest.TestCase):
         t = time.time()
         self.run_tool("tools/check_numbers.py", "0990", ok=False)
         self.assertLess(time.time() - t, 3)
+
+
+    # --- stress-test regressions (1,200-chapter run, 2026-12-17)
+    def test_number_args_and_bad_input(self):
+        r = lambda *a: subprocess.run([sys.executable, *a], cwd=self.root, capture_output=True, text=True)
+        self.assertIn("hit(s)", self.run_tool("tools/lint_chapter.py", "1000"))
+        self.assertIn("1:", self.run_tool("tools/split_sections.py", "154a"))
+        x = r("tools/split_sections.py", "1000", "9")
+        self.assertNotEqual(x.returncode, 0)
+        self.assertNotIn("Traceback", x.stderr)
+        for bad in ("abc", "0154c", "9999"):
+            x = r("tools/stats.py", "sheet", "--after", bad)
+            self.assertNotEqual(x.returncode, 0, bad)
+            self.assertIn("error:", x.stderr)
+        one = self.run_tool("tools/stats.py", "log", "--chapter", "1000")
+        self.assertTrue(one.strip())
+        self.assertTrue(all(" 1000 day" in line for line in one.splitlines() if line.startswith("#")))
+        self.assertLess(len(one), 5000)
+        self.assertEqual(len(self.run_tool("tools/stats.py", "log", "--from", "0999").split("\n#")),
+                         len([e for e in self.events if e["chapter"] >= "0999"]))
+        # a lint run that crashes must not be recorded by the gate
+        f = self.root / "chapters/arc-10/0999.md"
+        keep = f.read_bytes()
+        try:
+            f.write_bytes(keep + b"\xff\xfe")
+            x = r("tools/review_gate.py", "lint", "0999")
+            self.assertNotEqual(x.returncode, 0)
+            self.assertFalse((self.root / "reviews/0999/lint.md").exists())
+        finally:
+            f.write_bytes(keep)
+        self.run_tool("tools/review_gate.py", "lint", "0999")
+        # arc summaries are only due once their arc is over by --upto
+        x = r("tools/make_summaries.py", "missing", "--upto", "0250")
+        self.assertNotIn("arc-03/_arc.md", x.stdout)       # arc 03 is 0201-0300: not over at 0250
+        x = r("tools/make_summaries.py", "missing", "--upto", "0350")
+        self.assertIn("arc-03/_arc.md", x.stdout)
+        self.assertNotIn("arc-10/_arc.md", x.stdout)
+
+    def test_context_never_drops_silently_and_packs(self):
+        r = json.loads(self.run_tool("tools/context.py", "1001", "--role", "drafter", "--format", "json"))
+        listed = {pathlib.Path(x["path"]).name.split(".")[0] for x in r["items"]}
+        warned = " ".join(r["warnings"])
+        for n in ("0007", "0014", "0700"):         # no summaries (every 7th chapter)
+            self.assertTrue(n in listed or n in warned, n)
+        out = self.run_tool("tools/context.py", "1001", "--role", "drafter")
+        files = [l for l in out.splitlines() if l and not l.startswith("#")]
+        self.assertLess(len(files), 200)
+        self.assertTrue(any(".cache/context/" in l for l in files))
+        rd = [l for l in self.run_tool("tools/context.py", "1000", "--role", "reader").splitlines() if l and not l.startswith("#")]
+        self.assertLess(len(rd), 30)
+        bundle = self.run_tool("tools/context.py", "1000", "--role", "reader", "--format", "bundle")
+        self.assertIn("===== chapters/arc-10/1000.md", bundle)
 
 
 if __name__ == "__main__":

@@ -62,6 +62,11 @@ def missing(upto=None):
             if not p.exists():
                 out.append(p)
     for a in ended_arcs():
+        if upto:
+            chs = C.in_arc(a)
+            # Only arcs that are over by chapter `upto`: its last chapter is at or before it.
+            if not chs or C.key(chs[-1].num) > C.key(upto):
+                continue
         p = ROOT / "summaries" / f"arc-{a}" / "_arc.md"
         if not p.exists():
             out.append(p)
@@ -158,9 +163,17 @@ def prompt(num):
         sys.exit(f"no chapter {n}")
     l1, l2 = C.summary_paths(n)
     before = C.previous(n, 1)
-    prev = [C.rel(p) for p in C.summary_paths(before[0].num) if p.exists()] if before else []
+    if not before:
+        prev = "none (this is the first chapter)"
+    else:
+        have = [C.rel(p) for p in C.summary_paths(before[0].num) if p.exists()]
+        if have:
+            prev = ", ".join(have)
+        else:
+            prev = (f"MISSING: chapter {before[0].num} has no summaries yet; read {C.rel(before[0].path)} instead "
+                    f"(and its summaries should be written first: make_summaries.py prompt {before[0].num})")
     return f"""Write the summaries of chapter {n} from its final text, {C.rel(ch)} (read it in full; nothing else is needed
-except the summaries of the chapter before it, for continuity of names: {', '.join(prev) or 'none'}).
+except the summaries of the chapter before it, for continuity of names: {prev}).
 Summarise only what is on the page: no plans, no secrets the chapter doesn't show, no judgement of the writing.
 Use the names exactly as bible/glossary.md spells them. Plain words, past tense.
 

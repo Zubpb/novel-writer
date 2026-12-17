@@ -31,11 +31,15 @@ READER mode (reader-sim, blind readers): no plot, bible, outline or state files.
 (plot/synopsis.md, the part after the --- line), summaries/ files for older chapters, and full chapters
 for the last ~5 only. Listed in reading order. A missing summary is reported, never replaced by a full chapter.
 
+Output: list (default), brief and paths pack every run of 6+ consecutive summary files into one file in
+.cache/context/ (so an agent at chapter 1000 reads a handful of files, not a thousand; --no-pack turns it off);
+json lists every file; bundle prints the whole list as one text.
 Missing summaries are listed at the end: write them with tools/make_summaries.py (see its docstring).
 """
 import argparse
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -286,14 +290,22 @@ def build(num, role="drafter", budget=200_000, full=None, arc=None):
         if not l2.exists():
             missing.append(rel(l2))
     earlier = [a for a in arcs if int(a) < int(arc)]
+    gaps = []
     for a in reversed(earlier):                        # newest earlier arc first
         chs = [c for c in read if c.arc == a and c.num not in pulled]
+        # A chapter with no L2 can't be read through its arc's L2 list: it gets its own slot (L1, else the full
+        # chapter for drafters and checkers; readers never get a full chapter in place of a summary), and it is
+        # always named in the warnings, so it never vanishes from the list unnoticed.
+        for c in [c for c in chs if not C.summary_paths(c.num, a)[1].exists()]:
+            gaps.append(Slot("gap", c.num, chapter_levels(c.num, a, allow_full=not reader), 1, up_fallback=not reader))
+        chs = [c for c in chs if C.summary_paths(c.num, a)[1].exists()]
         l1s = [C.summary_paths(c.num, a)[0] for c in chs]
         l2s = [C.summary_paths(c.num, a)[1] for c in chs]
         if chs and not (ROOT / "summaries" / f"arc-{a}" / "_arc.md").exists():
             missing.append(f"summaries/arc-{a}/_arc.md")
         slots.append(Slot("earlier", f"arc-{a}", [("L1", [p for p in l1s if p.exists()]),
                                                   ("L2", [p for p in l2s if p.exists()])], 1, up_fallback=False))
+    slots += gaps
     # 7. arc and volume summaries: last in the fill order, but cheap and the only view of a whole old arc,
     # so earlier arcs' L2s may not eat the room they need
     summaries = [ROOT / "summaries" / f"arc-{a}" / "_arc.md" for a in arcs if int(a) <= int(arc)]
@@ -306,12 +318,16 @@ def build(num, role="drafter", budget=200_000, full=None, arc=None):
         if s.up_fallback:
             order += list(range(min(s.base, len(s.levels)) - 1, -1, -1))
         for i in order:
-            if used + s.cost(i) + (reserve if s.tier == "earlier" else 0) <= budget:
+            if used + s.cost(i) + (reserve if s.tier in ("earlier", "gap") else 0) <= budget:
                 s.pick = i
                 used += s.cost(i)
                 break
         if s.pick is None:
             warn.append(f"{s.num}: left out ({'over budget' if s.levels else 'no summary to read it at'})")
+        elif s.tier in ("arc", "gap") and not any(n in ("L1", "L2") for n, _ in s.levels):
+            warn.append(f"{s.num}: has no summary, so it is listed in full (write its summaries: make_summaries.py prompt {s.num})")
+        elif s.tier == "gap":
+            warn.append(f"{s.num}: has no L2 summary, so it is listed at {s.levels[s.pick][0]}")
     sum_items = []
     for p in summaries:
         t = tokens_of(p)
@@ -346,13 +362,90 @@ def build(num, role="drafter", budget=200_000, full=None, arc=None):
             return (order.get(x["tier"], 2), x.get("_key", (0, "")))
         out.sort(key=rk)
     else:
-        tier_order = {"fixed": 0, "entity": 1, "recent": 2, "pull": 3, "arc": 4, "earlier": 5, "summary": 6}
+        tier_order = {"fixed": 0, "entity": 1, "recent": 2, "pull": 3, "arc": 4, "earlier": 5, "gap": 5, "summary": 6}
         out.sort(key=lambda x: (tier_order[x["tier"]], x.get("_key", (0, ""))))
     for x in out:
         x.pop("_key", None)
     missing = sorted(set(missing))
+    warn = group_warnings(warn)
     return {"chapter": num, "role": role, "arc": arc, "budget": budget, "tokens": used, "items": out,
             "warnings": warn, "missing_summaries": missing}
+
+
+BUNDLES = ROOT / ".cache" / "context"
+PACK_MIN = 6      # a run of this many summary files or more is packed into one file
+
+
+def bundle_text(items):
+    """The files of `items` as one text, each under a '===== path =====' header, in order."""
+    parts = []
+    for x in items:
+        p = ROOT / x["path"]
+        body = p.read_text(encoding="utf-8") if p.exists() else "(missing)"
+        parts.append(f"===== {x['path']} [{x['level']}] =====\n{body.rstrip()}\n")
+    return "\n".join(parts)
+
+
+def pack(r):
+    """Replace each run of PACK_MIN+ consecutive summary items (L1/L2) with one bundle file in .cache/context/,
+    so an agent at chapter 1000 reads a handful of files, not a thousand. Order and content are unchanged."""
+    out, run, nb = [], [], 0
+
+    def flush():
+        nonlocal run, nb
+        if len(run) >= PACK_MIN:
+            nb += 1
+            BUNDLES.mkdir(parents=True, exist_ok=True)
+            f = BUNDLES / f"{r['chapter']}-{r['role']}-{nb}.md"
+            text = bundle_text(run)
+            tmp = f.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(text, encoding="utf-8")
+            os.replace(tmp, f)
+            levels = sorted({x["level"] for x in run})
+            out.append({"tier": run[0]["tier"], "path": rel(f), "level": "+".join(levels),
+                        "tokens": sum(x["tokens"] for x in run),
+                        "note": f"{len(run)} summaries in one file ({run[0]['path']} ... {run[-1]['path']}); "
+                                f"read all of it, in parts if it is long"})
+        else:
+            out.extend(run)
+        run = []
+
+    for x in r["items"]:
+        if x["level"] in ("L1", "L2"):
+            run.append(x)
+        else:
+            flush()
+            out.append(x)
+    flush()
+    return dict(r, items=out)
+
+
+def group_warnings(warn):
+    """Per-chapter warnings of the same kind become one line (at chapter 1000 there can be hundreds)."""
+    kinds = [(r"^(\S+): has no summary, so it is listed in full", "no summary, listed in full instead (write them: make_summaries.py missing)"),
+             (r"^(\S+): has no L2 summary, so it is listed at (\S+)$", "no L2 summary, listed at L1 or in full"),
+             (r"^(\S+): left out \(no summary to read it at\)$", "left out: no summary to read it at (write them: make_summaries.py missing)"),
+             (r"^(\S+): left out \(over budget\)$", "left out: over budget")]
+    groups, out = {}, []
+    for w in warn:
+        for i, (rx, _) in enumerate(kinds):
+            m = re.match(rx, w)
+            if m:
+                if i not in groups:
+                    groups[i] = []
+                    out.append(i)
+                groups[i].append(m.group(1))
+                break
+        else:
+            out.append(w)
+    res = []
+    for x in out:
+        if isinstance(x, int):
+            nums = sorted(groups[x], key=lambda n: (0, C.key(n)) if not n.startswith("arc-") else (1, (int(n[4:]), "")))
+            res.append(f"{len(nums)} chapter(s) {kinds[x][1]}: " + ", ".join(nums))
+        else:
+            res.append(x)
+    return res
 
 
 def main(argv=None):
@@ -366,10 +459,18 @@ def main(argv=None):
     ap.add_argument("--deep", action="store_true", help="600k budget")
     ap.add_argument("--full", type=int, help="recent chapters in full (default 10; reader 5)")
     ap.add_argument("--arc", help="the chapter's arc, for the first chapter of a new arc (else: its folder, the outline's 'Arc: NN' line, or the arc before it)")
-    ap.add_argument("--format", default="list", choices=["list", "paths", "json", "brief"])
+    ap.add_argument("--format", default="list", choices=["list", "paths", "json", "brief", "bundle"],
+                    help="bundle: the whole reading list as one text on stdout")
+    ap.add_argument("--no-pack", action="store_true",
+                    help="list/brief/paths: list every summary file on its own line (default: long runs are packed into one file)")
     a = ap.parse_args(argv)
     budget = 600_000 if a.deep else a.budget
     r = build(a.num, a.role, budget, a.full, a.arc)
+    if a.format == "bundle":
+        sys.stdout.write(bundle_text(r["items"]))
+        return
+    if a.format in ("list", "brief", "paths") and not a.no_pack:
+        r = pack(r)
     if a.format == "json":
         print(json.dumps(r, indent=1))
         return

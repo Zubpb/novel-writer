@@ -3,6 +3,8 @@
 Usage (python3 tools/game/cli.py <command> ...; tools/stats.py passes everything through):
   sheet [--after NNNN] [--at I] [--who KEY]   a sheet exactly as the system shows it (him, or a person in people.json)
   log [--after NNNN] [--who KEY]              every event with its index, EXP, notices, molts, warnings
+  log --chapter NNNN | --from NNNN            only one chapter's events / events from NNNN on (use these at
+                                              chapter 1000+: plain `log` prints the whole book)
   next [--after NNNN] [--at I]                PLANNERS ONLY: stage, and how close the next molt is (band)
   preview EVENT [--after NNNN] [--at I] [options]
                                               what one more event would do (writes nothing). EVENT is JSON
@@ -54,13 +56,31 @@ def load_events(paths=None):
     return out
 
 
+def norm_chapter(ch, events, flag="--after"):
+    """A chapter number given on the command line, checked: it must be a chapter that exists (a file in
+    chapters/arc-NN/, an outline, or events in the log). A typo must never silently give the final sheet."""
+    s = str(ch).strip()
+    m = re.match(r"^(\d+)([a-z]*)$", s)
+    if not m:
+        raise E.GameError(f"{flag} {ch!r} is not a chapter number (like 0005 or 0154a)")
+    n = m.group(1).zfill(4) + m.group(2)
+    k = E.chapter_key(n)
+    if any(E.chapter_key(e["chapter"]) == k for e in events):
+        return n
+    if (E.ROOT / "outlines" / f"{n}.md").exists():
+        return n
+    if any((E.ROOT / "chapters").glob(f"arc-*/{n}.md")):
+        return n
+    raise E.GameError(f"{flag} {n}: no such chapter (no chapter file, no outline, no events in the log)")
+
+
 def upto(events, after=None, at=None):
     if at is not None:
         if not 0 <= at < len(events):
             raise E.GameError(f"--at {at}: the log has events 0-{len(events) - 1}")
         return at + 1
     if after:
-        return E.index_after_chapter(events, after.zfill(4) if after.isdigit() else after)
+        return E.index_after_chapter(events, norm_chapter(after, events))
     return len(events)
 
 
@@ -93,17 +113,31 @@ def describe(ev):
 
 def cmd_log(a):
     events = load_events(a.log)
-    n = upto(events, a.after, None)
+    lo = hi = None
+    if a.chapter:
+        if a.after or a.from_:
+            raise E.GameError("--chapter can't be combined with --after or --from")
+        c = norm_chapter(a.chapter, events, "--chapter")
+        lo = hi = E.chapter_key(c)
+    else:
+        if a.from_:
+            lo = E.chapter_key(norm_chapter(a.from_, events, "--from"))
+        if a.after:
+            hi = E.chapter_key(norm_chapter(a.after, events))
+    n = sum(1 for e in events if hi is None or E.chapter_key(e["chapter"]) <= hi)
     w = E.replay(events, E.Data(), upto=n)
     total = {}
     for r in w.records:
         ev = r["event"]
         who = ev.get("who", "him")
+        if r["exp"] is not None:
+            total[who] = total.get(who, 0) + r["exp"]
         if a.who and who != a.who:
+            continue
+        if lo is not None and E.chapter_key(ev["chapter"]) < lo:
             continue
         line = f"#{r['index']:<3} {ev['chapter']} day {ev['day']:<3} {('[' + who + '] ') if who != 'him' else ''}{describe(ev)}"
         if r["exp"] is not None:
-            total[who] = total.get(who, 0) + r["exp"]
             line += f"   EXP +{r['exp']}"
             if who == "him":
                 line += f" = {E.fmt_int(total[who])}"
@@ -339,6 +373,8 @@ def main(argv=None):
 
     p = sub.add_parser("sheet"); point(p); p.add_argument("--who", default="him")
     p = sub.add_parser("log"); p.add_argument("--after"); p.add_argument("--who"); p.add_argument("--log", nargs="*", help=argparse.SUPPRESS)
+    p.add_argument("--chapter", help="only this chapter's events (running EXP totals still count everything before)")
+    p.add_argument("--from", dest="from_", help="only events from this chapter on")
     p = sub.add_parser("next"); point(p)
     p = sub.add_parser("preview"); point(p); p.add_argument("what", nargs="+")
     for o in ("day", "count"):

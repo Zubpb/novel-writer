@@ -1,14 +1,27 @@
 """Mechanical checks for a chapter, from the author's rejected patterns.
 
-Usage: python3 tools/lint_chapter.py chapters/arc-01/0002.md
+Usage: python3 tools/lint_chapter.py chapters/arc-01/0002.md    (or a chapter number: 0002, 154a)
        python3 tools/lint_chapter.py chapters/arc-01/0002.md --thoughts   (list every thought)
 Prints each hit with its line number. Judgement calls stay with the reviewers.
 """
+import pathlib
 import re
 import sys
 
-path = sys.argv[1]
-lines = open(path, encoding="utf-8").read().split("\n")
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import chapters as C  # noqa: E402
+
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+if not args:
+    sys.exit(__doc__)
+found = C.resolve(args[0])
+if found is None:
+    sys.exit(f"no chapter {args[0]!r} (give chapters/arc-NN/NNNN.md or a number like 0154)")
+path = str(found)
+try:
+    lines = pathlib.Path(path).read_text(encoding="utf-8").split("\n")
+except UnicodeDecodeError as e:
+    sys.exit(f"{path}: not valid UTF-8 ({e}); fix the file's encoding before linting")
 hits = []
 
 if "--thoughts" in sys.argv:

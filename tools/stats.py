@@ -6,6 +6,8 @@ computation; this file only keeps the old commands working. Every number in a ch
 Old commands (still work):
   python3 tools/stats.py sheet --after NNNN [--at I]   his sheet as the system shows it after chapter NNNN
   python3 tools/stats.py log [--after NNNN]            every event with its EXP, notices and molts
+  python3 tools/stats.py log --chapter NNNN            only that chapter's events (use this at chapter 1000+)
+  python3 tools/stats.py log --from NNNN               events from chapter NNNN on
   python3 tools/stats.py next [--after NNNN]           PLANNERS ONLY: stage and how close the next molt is
   python3 tools/stats.py human [--level N] [--class C] a human sheet (level 1+ needs a class; default hunter)
   python3 tools/stats.py preview eat|kill THING [--after NNNN] [...]
