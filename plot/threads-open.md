@@ -6,7 +6,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 
 | ID | Hint | Planted | Pays off |
 |---|---|---|---|
-| T01 | The system shows "race: unreadable" and blank fields; he assumes a glitch | arc 1 | secrets #1, #2 |
+| T01 | The system shows `Race: ???` and `--` fields; he assumes a glitch | arc 1 | secrets #1, #2 |
 | T02 | Humans call him a sick lizard or a failed dragon | arc 2 | secrets #4 (true dragons start weak) |
 | T03 | He meets or hears of an ordinary dragon that grew fast and big, nothing like him | early to mid | secrets #4, #9 |
 | T04 | Old ruins or stories describe true dragons hatching small and colourless | late | secrets #4 reveal |

@@ -85,6 +85,17 @@ def block_problems(block, world, data):
                 bad.append(f"line {no}: {label}: {val} is not on the engine's sheet (no such skill noticed yet)")
             elif val not in skills[field]:
                 bad.append(f"line {no}: {label}: chapter shows {val}, engine shows {' or '.join(skills[field])}")
+    # skills in the order he got them (system-format 2.4): the window's skill lines follow the engine's order
+    order = {}
+    for n, _ in want["_skills"]:
+        order.setdefault(n, len(order))
+    last = None
+    for no, field, val in block:
+        if field in order and field not in want:
+            if last is not None and order[field] < order[last[1]]:
+                bad.append(f"line {no}: {field or '(blank-name skill)'} comes before {last[1] or '(blank-name skill)'} "
+                           f"on the sheet (skills in the order he got them)")
+            last = (no, field)
     return bad
 
 

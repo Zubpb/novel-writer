@@ -11,6 +11,9 @@ The outlines (0004-0010) and bible/system-math.md quote what his sheet shows. Wh
     value at some point of the planned log (so a Power or a hardness in the same sentence is never touched);
   - notices in square brackets in backticks (`[EXP +80]`) become the engine's 【】 form.
 
+`check` also fails, anywhere in the text, on the retired race value ("Race: Unreadable", "race unreadable")
+and on a stat quoted sheet-style with decimals ("Strength: 3.4"); those are fixed by hand.
+
 Engine values in formulas (Power, hardness, means, kg, multipliers) are not display values and stay as they are.
 
 Usage: python3 tools/game/regen_display.py check  FILE...   exit 1 if a file quotes an old-format display value
@@ -156,6 +159,9 @@ def regen_text(text, worlds):
     return text, changes
 
 
+RACE_OLD = re.compile(r"\brace\W{0,3}unreadable\b", re.I)
+
+
 def old_values_left(text, worlds):
     """Old-format display quotes still in the text (for `check`)."""
     left = []
@@ -171,6 +177,11 @@ def old_values_left(text, worlds):
         for m in re.finditer(rf"\b({STAT_NAMES}):? (\d+\.\d\d)\b", part):
             if m.group(2) in table[m.group(1)]:
                 left.append(m.group(0))
+        # display-style stat with decimals anywhere ("Strength: 3.4"); engine values in prose have no colon
+        left += [m.group(0) for m in re.finditer(rf"\b(?:{STAT_NAMES}): \d+\.\d+\b", part)
+                 if m.group(0) not in left]
+        # the retired race value, quoted or described: "Race: Unreadable", race unreadable, "race: unreadable"
+        left += [m.group(0) for m in RACE_OLD.finditer(part)]
         left += [m.group(0) for m in NOTICE_OLD.finditer(part)]
     return left
 

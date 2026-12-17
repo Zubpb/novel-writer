@@ -8,7 +8,7 @@
   - **What he believes:** he sees it because his soul is human.
   - **The truth (secret):** he sees it because he's a dragon. The system was made by dragons, and his body is the one thing it was never built to disguise. See `secrets.md`.
 - **He cannot interact with it at all.** No skill picks, no level-up choices, no menu. He just sees numbers.
-- **The system reads him badly:** name blank, race unreadable, no class, no level. His stats are real numbers on the human scale, so progress is measurable and comparable with humans. The broken fields are a clue to the system's mystery.
+- **The system reads him badly:** `Name: --`, `Race: ???`, no class, no level (`--`). His stats are real numbers on the human scale, so progress is measurable and comparable with humans. The broken fields are a clue to the system's mystery.
 - The official history: humans getting the system is why dragons were nearly wiped out, because humans levelled fast and out-scaled them. **This history is a lie** (see `secrets.md`).
 - The author wants **real math**: proper formulas, designed number curves, computed by scripts and never by hand. See `system-math.md`.
 
@@ -41,8 +41,8 @@ A true dragon growing stronger can be noticed from outside the world. The strong
 - The system is a complete, consistent game: EXP, levels, classes, stats, skills with ranks, skill combinations and multipliers, items and inventories. All of it lives in code (`tools/game/`). Every number in a chapter comes from the engine, and every event (meal, kill, skill use, item gained or lost) is saved to the event log. Nothing is computed by hand.
 - **Claude's calls to fit the decided rules (author can overrule):**
   - He still can't interact with it: no picks, no menu, no shop. But the system **records** him. Every meal and kill adds EXP. When he does something real (bites, tail strikes, climbs), the system notices, gives it a skill name and ranks it up with use. Combos and multipliers come from the engine.
-  - Level and class stay blank for him (the mystery). His EXP counts up with nothing to fill toward. Evolution stages happen at EXP thresholds that only the engine knows.
-  - The system inventory is a human perk tied to level. On his sheet it shows as locked or blank, so he can't use it. He keeps a real hoard of things he carries or stashes, and code tracks that too.
+  - Level and class stay `--` for him (the mystery). His EXP counts up with nothing to fill toward. Evolution stages happen at EXP thresholds that only the engine knows.
+  - The system inventory is a human perk tied to level. On his sheet it shows as `Storage: --`, so he can't use it. He keeps a real hoard of things he carries or stashes, and code tracks that too.
 
 ## Avoid
 

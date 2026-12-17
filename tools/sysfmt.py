@@ -61,7 +61,30 @@ BARLIKE_RE = re.compile(rf"^\s*[{_BOXY}=]{{3,}}\s*$")
 LOOSE_FIELD_RE = re.compile(r"^([A-Z][A-Za-z' -]{0,25}|)\s*:\s*(.{0,30})$")
 _FIELDLIKE_VALUE = r"(?:|--|-|\?\?\?|Unreadable|Human|\d[\d,.]*(?: of [\d,.]+)?|[A-Z][A-Za-z' -]{0,25})"
 OUTSIDE_FIELD_RE = re.compile(rf"^(?:{'|'.join(FIELDS)}|Growth)\s*:\s*{_FIELDLIKE_VALUE}$")
-OUTSIDE_SKILL_RE = re.compile(r"^(?:[A-Z][A-Za-z' -]{0,25})?\s*:\s*\d{1,2}$")
+OUTSIDE_SKILL_RE = re.compile(r"^([A-Z][A-Za-z' -]{0,25})?\s*:\s*\d{1,2}$")
+_DATA = __import__("pathlib").Path(__file__).resolve().parent / "game" / "data"
+_KNOWN = None
+
+
+def known_skill_names():
+    """Display names of every skill and combo in tools/game/data (lowercase), for the outside-a-window test:
+    a stray "Climbing: 2" is a sheet line, "Day: 4" or "He counted the eggs: 3" is prose."""
+    global _KNOWN
+    if _KNOWN is None:
+        import json
+        _KNOWN = set()
+        for f in ("skills.json", "combos.json"):
+            try:
+                d = json.loads((_DATA / f).read_text(encoding="utf-8"))
+            except OSError:
+                continue
+            _KNOWN |= {v["name"].lower() for k, v in d.items() if isinstance(v, dict) and v.get("name")}
+    return _KNOWN
+
+
+def stray_skill_line(s):
+    m = OUTSIDE_SKILL_RE.match(s)
+    return bool(m) and (not m.group(1) or m.group(1).strip().lower() in known_skill_names())
 WRONG_BRACKETS_RE = re.compile(
     r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d+|:\s*\d+)\s*[\]\)>}」』〕］〗]$",
     re.I)
@@ -321,6 +344,14 @@ def format_problems(text):
             f = field_of(line)
             if f is None:
                 out.append((i + 1, _why_bad_window_line(line)))
+                label = line.split(":", 1)[0].strip()
+                # a bad line still holds its place: judge the next line's grouping against it, not past it
+                if label in FIELDS:
+                    if prev_field is not None and gap and group(prev_field) == group(label):
+                        out.append((prev_i + 2, f"no empty line inside the {group(label)} group"))
+                    prev_field, prev_i = label, i
+                else:
+                    prev_field = None
                 gap = 0
                 continue
             g = group(f)
@@ -399,7 +430,9 @@ def format_problems(text):
                 out.append((i + 1, "【】 only around a whole notice on its own line (never inside a sentence)"))
         elif WRONG_BRACKETS_RE.match(s):
             out.append((i + 1, f"wrong brackets: a notice is {OPEN}...{CLOSE} (e.g. 【EXP +80】)"))
-        elif OUTSIDE_FIELD_RE.match(s) or OUTSIDE_SKILL_RE.match(s):
+        elif BAR_CHAR in line:
+            out.append((i + 1, f"━ is only for the bars of a window ({BAR_LEN} ━ on a line of their own), never in a sentence"))
+        elif OUTSIDE_FIELD_RE.match(s) or stray_skill_line(s):
             out.append((i + 1, f"a sheet line outside a window (a missing bar): a sheet sits between two bars of {BAR_LEN} ━"))
         elif re.search(r"Race:\s*Unreadable", line):
             out.append((i + 1, "Race shows ??? (\"Unreadable\" is retired)"))

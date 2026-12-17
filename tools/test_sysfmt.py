@@ -146,6 +146,34 @@ class Format(unittest.TestCase):
         self.assertFails("x\n\n" + win("Name: --", "Storage: 0 of 3") + "\n", "Storage is always --")
         self.assertFails("x\n\n" + win("EXP: 5", "Growth: 5") + "\n", "")
 
+    def test_bar_char_only_in_bars(self):
+        self.assertFails("He read " + B + " twice.\n", "never in a sentence")
+        self.assertFails("x\n\nThe line was ━ long.\n", "never in a sentence")
+
+    def test_prose_with_a_colon_number_is_prose(self):
+        for x in ("He counted the eggs: 3", "The answer was simple: 12", "Day: 4", "Time: 10"):
+            self.assertEqual(self.problems("x\n\n" + x + "\n\ny\n"), [], x)
+        for x in ("Climbing: 2", "Hold Fast: 1", ": 1", "Strength: 340"):
+            self.assertFails("x\n\n" + x + "\n\ny\n", "outside a window")
+
+    def test_blank_stat_gives_one_message(self):
+        got = self.problems("x\n\n" + win("EXP: 348", "", "Strength:", "Toughness: --") + "\n\ny\n")
+        self.assertEqual(len(got), 1, got)
+        self.assertIn("empty field shows --", got[0])
+
+    def test_skill_order_checked_against_engine(self):
+        import check_numbers as CN
+        w = after("0011")
+        sheet = E.render_sheet(w).split("\n")[1:-1]
+        block = F.window_fields(list(enumerate(sheet, 1)))
+        self.assertEqual(CN.block_problems(block, w, D), [])
+        sk = [k for k, (_, f, _) in enumerate(block) if f not in F.FIELDS]
+        self.assertGreaterEqual(len(sk), 2)
+        swapped = list(block)
+        a, b = sk[0], sk[1]
+        swapped[a], swapped[b] = (block[a][0], block[b][1], block[b][2]), (block[b][0], block[a][1], block[a][2])
+        self.assertTrue(any("order he got them" in m for m in CN.block_problems(swapped, w, D)))
+
     def test_engine_output_is_clean(self):
         """Everything the engine prints is already in the house format."""
         pages = []
@@ -224,12 +252,23 @@ class Export(unittest.TestCase):
 
 class PlanningDocs(unittest.TestCase):
     """Outlines 0004-0010, system-math.md and the arc plan quote display values regenerated from the engine."""
-    FILES = [*(f"outlines/{n:04d}.md" for n in range(4, 11)), "bible/system-math.md", "plot/arcs/arc-01.md"]
+    FILES = [*(f"outlines/{n:04d}.md" for n in range(4, 11)), "bible/system-math.md", "plot/arcs/arc-01.md",
+             "plot/threads-open.md", "bible/power-system.md", "STATE.md"]
 
     def test_no_old_format_left(self):
         r = subprocess.run([sys.executable, str(TOOLS / "game" / "regen_display.py"), "check", *self.FILES],
                            cwd=TOOLS.parent, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_check_sees_old_values_in_plain_text(self):
+        for bad in ('stops on "Race: Unreadable" first', "name blank, race unreadable, no class",
+                    'shows "race: unreadable" and', "Strength: 3.4 in prose", "notice `[EXP +3]` here"):
+            with tempfile.TemporaryDirectory() as t:
+                p = pathlib.Path(t) / "x.md"
+                p.write_text("Plan.\n\n" + bad + "\n", encoding="utf-8")
+                r = subprocess.run([sys.executable, str(TOOLS / "game" / "regen_display.py"), "check", str(p)],
+                                   capture_output=True, text=True)
+                self.assertEqual(r.returncode, 1, bad)
 
     def test_sheet_blocks_are_house_format(self):
         for f in self.FILES:
