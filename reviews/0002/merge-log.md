@@ -57,3 +57,5 @@ Optional nit not applied: "keep the wind off him" (several roles: "draft"); it w
 - "The pain was unreal: ..." (composed colon reveal in pain) → "Everything he weighed was hanging off that one claw".
 - The hindsight landing line on the draft → "No wonder he was frozen, because...".
 - *I can't even keep moss down?* → *Moss? I can't keep down moss?!*
+
+## Round 11 (c2v11): 15 of 16 passed. The belly-check thought flipped (round 10: shape failed "Are you kidding me? Nothing?"; round 11: thought failed "What kind of dragon is cold inside?!") → cut; the narration carries it. Also "No wonder he was frozen. He had been..." (clunky "because").
