@@ -20,12 +20,21 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Decisions waiting on the author
 
+- **Fixes for chapters 4-13 from the blind-reader test (2026-12-17, `reviews/plot/`).** The big twists went unguessed. The next 10 chapters are the weak spot: ch 6-7 and 10-13 have no beats yet and would turn into an eat-get-hurt loop, which all 3 readers named as where they'd drop the book. Proposed (Claude recommends all three):
+  1. He reads the system sheet the way he read his hospital blood results for 20 years: the blank name is a wristband nobody filled in, and he checks it after every meal. Numbers going up for once, and he doesn't trust it.
+  2. Ch 6-7: the footprint thing (the foster mother) drives him back up into the cave, where she can't fit, and she waits outside. Stuck there, he picks the lump off the rib thinking "loot": a rusty sharp chunk of junk that cuts his foot, so he throws it away. It kills the readers' "power core" guess, and on a reread it's the spearhead (T13).
+  3. Ch 9-13: she smothers him instead of training him: she carries him by the scruff, chews his food, drags him back whenever he wanders. His want (never helpless) runs against her care. The hawk payoff: she flattens it without even noticing it was a problem.
+
 - **Process restructure** (`reports/Process plan proposal.md`): partly superseded. The author chose more specialist checker agents, one job each (2026-12-16, built). Still open from the proposal: rejection handling, lines-to-check list, gold examples.
 
 - His mother: why she stayed a dragon, how she died, who or what killed her
 - Ending details (how the offer happens, tone)
 - Setting details
 - Romance: **slow burn** (decided 2026-12-15); who with is open
+
+## Autopilot run
+
+None running. (See `.claude/skills/autopilot/SKILL.md`.)
 
 ## Phase 0 checklist
 
