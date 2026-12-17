@@ -72,3 +72,5 @@ Rejected:
 - Stakes B (ending "as fast as his ribs and the torn shoulder would let him, which was not fast at all"): rejected; the ending is a round 1 fix and "which was not fast at all" is a narrator tag.
 - Shape-ch nit "She hadn't even been that big" after "twice his length": kept, it is his sulk (shape-ch agrees).
 - Slop's "His heart was slamming" wording and shape's "waited for his heart to stop slamming" disagreed on line 15: took slop's, because shape's keeps an "until"-style wait and slop's keeps the fear in the body.
+
+## Round 3 (c3v3): 16 of 16 passed. Gate recorded on c3v3, exported.
