@@ -31,7 +31,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-None running. (See `.claude/skills/autopilot/SKILL.md`.)
+Batch 0004-0010 (author, 2026-12-17: "work on the rest of the book... until chapter 10 at least"). Step: planning (`tools/workflows/plan-batch.js`). Then each chapter via `tools/workflows/chapter.js`. (See `.claude/skills/autopilot/SKILL.md`.)
 
 ## Phase 0 checklist
 
