@@ -32,3 +32,10 @@ Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his 
 
 ## Author rejection: the unexplained rib scene ("somehow he ended up rubbing...") + "closer to the word target" → c2v7
 The rib scene was rebuilt with a reason he could give: the night draft, dry moss, "it's dead, it can't mind". Only the whimper is involuntary. The chapter now continues into the first ledges (the old 0002 climb, tightened per the pace planner) and ends on the approved cold passage, at about 1,640 words. Planner notes applied: the tunnel floor is "smooth as glass" (not "worn"); *Shit!* is kept raw at the hanging claw; the belly check is held "in case it was slow".
+
+## Round 7 (c2v7): 7 of 16 passed. Fixes:
+- "His stomach got him up in the end." (a body part choosing; flagged by 6 roles) → "In the end he was too hungry to lie there any longer".
+- "went straight through his thin scales" was repeated from the cave mouth, and "steady push" used twice → reworded in the draft and cold paragraphs.
+- The belly check was mid-climb with his legs shaking (no free foot) → it now happens on the wide ledge; "in case it was slow" cut (too light while freezing); the second scene break and the time stamp were removed.
+- Carry-over: he climbs with the torn toe curled up off the rock.
+- "That was when..." drum-roll line joined; "shifted" twice → "edged"; "it had probably laid him" cut from the shelter reasoning (it pointed at the mother theme); "the only thing big enough to hide behind" → "the only thing that could keep the draft off him"; the tail beat gets his fear.
