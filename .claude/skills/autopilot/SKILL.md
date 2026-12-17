@@ -7,11 +7,15 @@ description: Write several chapters in a row without the author watching (author
 
 The author wants Claude to keep writing chapters while they are away. They get a phone notification for each finished chapter, and a question only when a choice really needs a human's taste.
 
+## Methods to use
+
+Every method we've built is listed in `.claude/skills/autopilot/METHODS.md`. Read it at the start of every run and use every method that applies. When you invent a new test or method, add it there in the same turn.
+
 ## 1. Plan the batch before writing any of it
 
 1. Read `STATE.md`, the arc file, `plot/master-plan.md`, `bible/secrets.md`, and the outlines that already exist.
 2. Write a short outline for every chapter in the batch (`outlines/NNNN.md`: the beats, plus a "Claude's calls" list), using the planners from write-chapter step 2b.
-3. **Predictability test (blind readers).** Three agents read only what a real reader has: the written chapters and the book page (`plot/synopsis.md`, the part after `---`). They never see plot, bible or outline files. Use three reader types: a heavy reader of this genre, a casual fan who drops samey stories, and a cynic who likes to say "I called it". Each writes what they expect in the coming chapters and in the arc.
+3. **Predictability test (blind readers, `.claude/skills/author-voice/blind-readers.md`).** Three agents read only what a real reader has: the written chapters and the book page (`plot/synopsis.md`, the part after `---`). They never see plot, bible or outline files. Use three reader types: a heavy reader of this genre, a casual fan who drops samey stories, and a cynic who likes to say "I called it". Each writes what they expect in the coming chapters and in the arc.
    A separate judge agent compares the guesses with the outlines and writes `reviews/batch-NNNN-MMMM/predictability.md`: each beat, who guessed it, whether it was kept or changed, and why.
    - Two or more readers guessed a beat: change the beat or how it lands. If it's a fixed beat in the arc file, raise it as a taste call instead.
    - A guessed beat can stay when readers *want* it and the surprise is in how it happens. Write that reason down.
@@ -22,7 +26,7 @@ The author wants Claude to keep writing chapters while they are away. They get a
 
 ## 2. Write each chapter
 
-Each chapter goes through the full write-chapter pipeline, in order. Never start chapter N+1 before chapter N has passed the gate.
+Each chapter goes through the full write-chapter pipeline, in order: `Workflow({scriptPath: 'tools/workflows/chapter.js', args: {num: 'NNNN'}})`, then record every report from `reviews/NNNN/rounds/` in the gate, check, export. Never start chapter N+1 before chapter N has passed the gate.
 
 **Resume state.** Before each chapter and after each gate step, update the "Autopilot run" section of `STATE.md`: the batch range, the current chapter, the last finished step, and any open taste calls. A fresh chat picks up from there, never from memory.
 
@@ -45,11 +49,11 @@ Ask only for a **taste call**: a choice where what readers enjoy decides it, the
 
 A line the checkers keep flipping is not a taste call. Pick the better version, ship it, and list the line in the chapter-done message. Everything else is Claude's call too: list it under "Claude's calls" in the outline and mention it in the chapter-done message.
 
-**How to ask:**
+**How to ask (author, 2026-12-17: "don't ask me if I tell you stuff", but "notify me when you genuinely don't know"):**
 1. Write the question in `STATE.md` under "Decisions waiting on the author": the situation in 2 lines, 2-3 options with what each leads to, and Claude's recommendation first.
-2. PushNotification, under 200 characters: `Need you: <question>. I recommend <X>. Options in chat.`
+2. PushNotification, under 200 characters: `Need you: <question>. Going with <X> unless you say otherwise. Options in chat.`
 3. Post the options in chat.
-4. Keep working on whatever doesn't depend on the answer: bookkeeping, outlines further ahead, re-checks. Never write a chapter that depends on an unanswered taste call.
+4. **Keep going with the recommended option.** Mark it "provisional (taste call)" in the outline and in STATE. If the author picks something else later, rewrite the chapters it touched (they aren't published yet) before writing more.
 
 ## 4. Limits
 

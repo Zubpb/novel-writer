@@ -12,7 +12,8 @@ Usage:
 
 Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
-  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match   must be stamped with the CURRENT chapter text
+  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match, fun, pace   must be stamped with the CURRENT chapter text
+  slop, series, reader-sim   same, required from chapter 0004 on
 """
 import hashlib
 import json
@@ -24,7 +25,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANY_VERSION = ["fresh-eyes", "sections"]
 CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match", "fun", "pace"]
+# Steps added later (author, 2026-12-17): required from this chapter number on, so finished chapters keep passing.
+FROM_CHAPTER = {"slop": 4, "series": 4, "reader-sim": 4}
+CURRENT_VERSION += list(FROM_CHAPTER)
 STEPS = ANY_VERSION + CURRENT_VERSION
+
+
+def required(path):
+    m = re.match(r"(\d+)", number(path))
+    n = int(m.group(1)) if m else 0
+    return [s for s in STEPS if n >= FROM_CHAPTER.get(s, 0)]
 
 
 def chapter_hash(path):
@@ -59,7 +69,7 @@ def problems(path):
     out = []
     h = chapter_hash(path)
     d = review_dir(path)
-    for step in STEPS:
+    for step in required(path):
         f = d / f"{step}.md"
         if not f.exists():
             out.append(f"{step}: missing")
