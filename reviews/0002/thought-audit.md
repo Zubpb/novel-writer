@@ -1,12 +1,31 @@
-chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
+chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
 
-chapter-sha256: f9a92d444bbd5ca2d1fda16a46832df04aa3fdf1eda234bbea66930ea340ed46
-RECHECK goat 2
 
-Thoughts: PASS. `--thoughts` lists the same 8 thoughts (lines 9, 23, 53, 65, 95, 107, 121, 171), unchanged. The diff touches narration only.
+# Thought audit, chapters/arc-01/0002.md (c2v3, re-check)
 
-Rhythm: PASS. No metronome. The goat section has one thought (171, a trailing-off denial), and the narration carries the rest.
+## Previous flags
 
-Goat section: not flat. Hunger shows in spit, gagging and "his stomach wouldn't let him stop". Fear builds through flat scales, freezing, his heart in the torn toe and his foot not filling a toe mark. His legs failing on the first try shows he's weak. The ending stays concrete.
+- c2v2 l.19 *What the hell was that?* (MUST FIX): fixed. Cut. l.17 now runs straight from "That frightened him more than the skull had" into him lying with his jaw clamped and his heart thumping, waiting for it to start again, so the narration carries the fear and the beat is not flat.
+- Optional note on l.35 (outside): not taken; still fine, the benchmark-style reasoning passes.
 
-Minor: "couldn't move" (175), then "tried to get up" (179). He moved to nudge the skin, so it's unclear whether he's sitting. "Crouched" at 175 fixes it. The linter flags 179 as a 44-word sentence but exits 0.
+## Shape of the whole chapter
+
+Italic thoughts in order (lint --thoughts):
+- l.45 *above* (stress inside narration, not a thought)
+- l.47 *Holy shit.* (approved passage, untouched)
+
+No metronome. One blurt in about 1,500 words, at the chapter's peak. Feeling elsewhere sits in narration: the whimpering (l.13-17), the neck prickle at night vision (l.27, new, plain and physical, good), the hunger reasoning at l.29 ("What did dragons even eat?" is unitalicised free reasoning, benchmark register). Nowhere stoic where he should be scared or excited.
+
+## Per thought
+
+- l.47 *Holy shit.* : keep (approved, word for word).
+
+## Tic counts
+
+Okay 0, Huh 0, Wait 0, Hang on 0, Come on 0, Great 0, Fine 0, actually 0, literally 0, seriously 0.
+
+## Fixes
+
+None.
+
+VERDICT: PASS

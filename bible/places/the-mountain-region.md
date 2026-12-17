@@ -8,7 +8,7 @@
 - At the very centre: the tallest mountain, higher than everything around it. The cave with the egg is near the top.
 - **It looks grown, not made** (author, 2026-12-15): as if her power naturally shaped the land this way. No walls, nothing artificial.
 - **It's real ground, reachable.** The land is mostly just above the clouds: plateaus, ridges, forests, lakes, with cloud drifting between them like slow rivers. Below the cave mouth the mountain falls away in steps and broken shelves he can climb down. The further from the starter mountain, the lower the land sits, until it's half sunk into the cloud. There are real places to hunt; it's scattered, and much easier if you can fly.
-- **Full daylight description in chapter 2**, so the reader gets a complete picture of what the area looks like. Make it beautiful.
+- **Full daylight description in chapter 3** (moved: 0002 now ends at night at the cave mouth, above the cloud by moonlight), so the reader gets a complete picture of what the area looks like. Make it beautiful.
 - Almost impossible to travel through. Later it may be revealed as the most unique and mysterious area in the world, home to the strongest beings.
 
 ## Humans can't get in (author, 2026-12-16)

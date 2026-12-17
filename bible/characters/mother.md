@@ -17,7 +17,7 @@
 - She chose the MC's soul: reached to Earth, picked a sick child who dreamed of dragons, and sent a disguised dragon there to bring him (`secrets.md` #3).
 - The MC never knew her and doesn't grieve her. His feelings about her come late, when he learns she took his human life to save her species.
 
-## In chapter 1 (draft)
+## In chapters 1-2 (0001 shows the skeleton; 0002 has the one-time curl-up and whimper)
 
 - Her skeleton lies curled around the nest, grey, dusty and mossed over, ancient. His dragon body goes to it on its own, rubs against the skull and curls up between the ribs, whimpering; he feels like a passenger in his body. He doesn't grieve; he thinks of it as "whatever laid the egg".
 

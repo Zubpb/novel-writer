@@ -36,4 +36,4 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After 0001 (rewrite, 2026-12-16): hatched in the cave near the top of the central mountain, in daylight. About cat-sized, wet and cold, starving (only licked egg goo), drank from the pool. Tail sore from biting it. Wings opened partway once by reflex; can't fly or make fire. Accepts he died. Crouched in the beam of light, scared of the huge skeleton and the dark behind it. (Chapter 0002 is from before the rewrite and will be redone to start from here.)
+After 0002 (redo, 2026-12-17): night. He has left the hatching cave through the tunnel and is at the cave mouth near the top of the central mountain, above the cloud sea, starting down the first ledge tail first. Cat-sized, cold, starving (only egg goo; gagged on moss), tail still sore. He can see in the dark. Wings: one reflex half-second in 0001; can't fly or make fire. Scared and unsettled by the whimper at the skeleton (his body went to it once, on its own). Accepts he died; thinks of the skeleton only as "whatever laid the egg".

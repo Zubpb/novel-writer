@@ -15,3 +15,6 @@
 - *What the hell was that?* cut (thought audit: portable, and it repeated the narration).
 - L9: ", which was about the size of one of its teeth" (a which-was tag) → "Any one of those teeth was bigger than the whole foot". The double "so" removed.
 - Night vision gets a reaction (he looks round the cave, the back of his neck prickles). Moss echo, "cold/cold", "could see" twice, and the third stomach growl all fixed.
+
+## Round 3 (c2v3): all 15 PASS. Gate passed. Exported.
+Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his reasoning); he crept back into the ribs with no stated reason.

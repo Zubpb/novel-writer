@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 "Lucky", rewritten again in the Shadow Slave benchmark register after the author rejected the stoic opening (about 1,950 words); after the author rejected "which was ridiculous", the whole chapter was swept for spelled-out implications, and all 13 roles passed again in round 15. The author then asked for fun, so a 14th role (fun) was added and the roar-squeak beat written; all 14 passed in round 16. The author then replaced the knights blurt with their own line, and all 14 passed again in round 17. It was then rewritten paragraph by paragraph against the Shadow Slave benchmark (18-agent comparison, a rulebook in author-voice/ss-rulebook.md, and a rules-only validation), and all 14 passed in round 22 (v22, about 1,950 words). Gate passed (2026-12-16). Waiting on the author's read. 0002 predates the rewrite and must be redone to start where 0001 now ends (in the cave, at the skeleton).
+**Last chapter written:** 0002 "Outside" (redone 2026-12-17 to follow the rewritten 0001: skeleton, night, tunnel, cave mouth, first step down; about 1,500 words; drafted with the ss-rulebook; all 15 checks passed in round 3, gate passed). 0001 "Lucky" final (v22). The old 0002 (climb, dawn, eggs, hawk, goat bones) is archived in `reviews/0002/history/` and becomes chapters 3-4.
 **Published up to:** none
 
 ## Working on now
