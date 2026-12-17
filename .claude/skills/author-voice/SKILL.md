@@ -79,7 +79,7 @@ For every paragraph, ask:
 
 ## Learned from the author
 
-- **Skill names (2026-12-17):** "Hold Fast is obviously mid as hell." Skill and combo names must sound good to a progression reader: short, punchy, specific to what the move is, never a generic idiom or a bland phrase. Every new skill or combo name is a taste call. Offer the author 3 options with a recommendation, and the placeholder stays marked "proposed" in `tools/game/data/` until the author picks one.
+- **Skill names (2026-12-17):** "Hold Fast is obviously mid as hell... I don't want to choose skill names, you just need to use better AI to review and choose. Use your brain." Skill and combo names must sound good to a progression reader: short, punchy, specific to the move, never a bland idiom. **Claude picks them, not the author,** using the naming panel in `naming-panel.md`. They are not taste calls.
 
 - **Nothing forced (2026-12-17):** "Nothing should feel forced just because I said something. It should be written so it happens naturally." A requested beat needs a cause in the scene. If it can't happen naturally here, move it or drop it. Meaning should make progress feel "double as good", and it comes from his life, never bolted on.
 

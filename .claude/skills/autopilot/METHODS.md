@@ -50,6 +50,10 @@ Then a merge and re-check loop until every check passes (chapter.js, up to 5 rou
 | Summaries | Every chapter's bookkeeping; every arc end | L1 (~400 words, quotes) and L2 (fact block + 2-3 sentences) per chapter, `_arc.md` per arc; the loader reads older chapters only through these | `tools/make_summaries.py` (`missing`, `check`, `prompt`, `prompt-arc`) | chapter.js bookkeeping; autopilot checks `missing` before a batch |
 | Scale test | After changing any of these tools or the engine | A fake 1000-chapter, 10-arc book with a 20k-event log: order, budgets, reader mode, cross-arc series lint, engine speed (< 2 s) | `python3 tools/test_scale.py` | run with the other tests |
 
+## Names
+
+Every new skill, combo, item, place or creature name goes through `author-voice/naming-panel.md`: 3 proposers, then 3 reader judges rank them. Claude picks, not the author (author, 2026-12-17).
+
 ## Numbers and the game system
 
 The whole game system (EXP, levels, stats, skills, combos, multipliers, inventory, evolution stages, combat sim) lives in code in `tools/game/` (spec: `bible/system-math.md`; author, 2026-12-17). Every system line in a chapter comes from the engine, every meal, kill, skill use and item goes into `state/arc-NN.json` (the chapter's arc; the engine reads every arc's log in order) before drafting, and the `numbers` gate step checks every system line. Planners check fights with the engine's fight sim (`python3 tools/stats.py fight ...` or `tools/game/cli.py fight`). Never do the arithmetic by hand.
