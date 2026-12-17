@@ -43,3 +43,30 @@ Rejected:
 - Heart optional "breathed in as deep as he could" under the roots: not added; with series M2 the cough wait is already at its limit.
 - Continuity 7 (glossary rows for EXP and the sheet fields) and 8 (goat mass in `creatures.json` vs "bigger than a horse"): bookkeeping, not chapter text; left for the bookkeeping step.
 - Stakes nit 4 as written (a cramp at the water): the hunger carry-over went into the ribs beat instead, where it drives the choice.
+
+## Round 2 merge (c0004v2 to c0004v3)
+
+Length 1,677 to 1,669 story words. Every outline beat kept; no canon line touched; no round 1 fix undone. Lint: only long flowing sentences (lines 3, 5, 7, 11, 13, 15, 35, 37, 41 x2, 43, 45); the one stacked new sentence at l.7 was split.
+
+Must-fix:
+- l.13, the stomach "dragged his eyes back to the hole" (body part decides; voice-match 1, hunt-shape 13.3, hunt-sense L13.3, reaction-audit, sections 1; progression nit) and "ready to bolt" twice (l.7, l.13): FIXED. "He dropped flat and stared up the slope and along the trees, ready to bolt, but nothing moved out there. Then his stomach cramped hard enough to curl him up, and he looked back at the hole." Fear first, then the need, and he does the looking (round 1's order kept). Reports split on which "ready to bolt" goes (voice-match cut it at l.13; series, pace, slop, hunt-sense cut it at l.7): cut at l.7, kept at l.13 where the fear is bigger, which satisfies the repeat complaint for all of them.
+- l.17, the irony explained ("that turned his stomach worse than the smell had") and then said again by the thought (voice-match 2): FIXED. "The taste came through a second later, salty and rich, and he liked it. He gagged with flies still crawling on his eyelids." Round 1's changed beat (it tastes good, and that is what gets him) stays; the thought is now the first place it is said. Also takes hunt-shape 17.4-17.5 (drumroll "The taste hit him a second later." merged into one sentence) and thought-audit's nit ("good" echoed in narration and thought: "he liked it").
+
+Should-fix taken:
+- "held his breath" at l.15 and l.17 (voice-match nit, fresh-eyes B, pace, series S2, slop, sections; hunt-sense doubt): l.15 "so he shut his nose slits", sections' version, using what he learned in 0003 (not new canon); l.17's held breath now stands alone and the mouth-gulp follows from the shut slits.
+- l.45 "in the ribs" read as his own ribs (voice-match 3, continuity 1, meaning, reader-sim): "stronger than it had been while he was eating" (no third "goat" near l.43).
+- l.65 "the top was as far as he got" turned line (voice-match 4, hunt-shape 65.4, sections, slop nit, reaction-audit note) and "in case the rest was slow" (fresh-eyes D): "In the end he started reading from the top. Next to Name there were two dashes and nothing else, so he waited in case it was still loading, but nothing came up after them." His own gamer word, and the narration still doesn't say "name" before *Where's my name?!*.
+- l.7 creeping toward the blood smell with no reason (hunt-sense) and the cheek-blood logic (sections): "A raw, coppery smell was coming down the slope on the wind. It was the same as the blood in his mouth from his split cheek, only far stronger, and his stomach clenched at it."
+- l.13 "He could already smell what it was going to taste like, and he was drooling anyway" ("anyway" turns against no stated cost; hunt-shape 13.5): "It stank and crawled with flies, and he was drooling anyway." Still by smell, so the pov fix from round 1 holds.
+- l.11 "He let go" when his teeth had skidded off (hunt-sense): "He backed off". "limped along the goat" (fresh-eyes C): "limped down the length of the goat".
+- l.5 "shoved his whole face in" a trickle (sections): "shoved his face into it".
+- l.31 "from one end to the other" repeats 0003 (series S4): "cracked it open lengthways" ("whole length" avoided, slop's "whole" count). "with more like it beside it" (voice-match nit): "and there were more like it alongside".
+- l.35 "where it was now" pronoun (voice-match nit): "where the thing was now".
+
+Rejected:
+- Series S1, cut the second cough wait under the roots: kept. Round 1 kept it on purpose as the heart beat's aftermath; heart (a patient's distrust) and meaning count on it, and no other checker flags it.
+- Hunt-shape 11.2 "the same... the same" (nit): kept. Its replacement ("something clicked in his jaw again") brings back 0003's wording, which round 1 changed on purpose (series); sections calls the pair acceptable as the one skid callback.
+- Series S5, vary *Where's my name?!*: kept; a note only, and eight checkers pass it as the ending.
+- Stakes nit, "like the start of a fever" at l.45: not added. A tacked-on comparison, and a fever theory would compete with "He wasn't dizzy any more, so it couldn't be that" two lines later.
+- Reader-sim, trim the goat-regret paragraph (l.43) and cut the egg callback at l.5: kept; the grudge is round 1's fix and reaction-audit's best petty beat, and the egg ache is the evidence for his healing guess (natural, pov). Natural's optional l.5 reorder: not taken; expectation then test is the order he lives it.
+- Hunt-sense doubt "the way a tooth would" at l.31: not added (spelling out; the snout test and *Oh, shit.* carry it).
