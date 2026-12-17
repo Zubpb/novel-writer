@@ -46,7 +46,8 @@ This is where his reasoning and thoughts come from. A beat without a thought or 
 
 ## 4. Draft
 
-- Close third, past tense, British spelling, 1,500-2,000 words (shorter chapters from chapter 3, see the style guide).
+- Close third, past tense, British spelling, 1,500-2,000 story words (shorter chapters from chapter 3, see the style guide). Measure with `python3 tools/wordcount.py <chapter>` only: it leaves out system text (windows and 【】 notices), which doesn't count (author, 2026-12-17). Never `wc -w`.
+- System text exactly as `bible/system-format.md` and the engine print it: copy sheets from `python3 tools/stats.py sheet --after NNNN` (`--only Strength,Toughness` for a partial one; the bars come with it) and notices from `tools/stats.py log --chapter NNNN`. Never type a system line by hand.
 - Write his thoughts as he'd really have them, plainly, all the way through. Never add one to fill space.
 - Short to medium sentences. Plain words. One passing clause for anything sad.
 - Right before drafting, read the whole benchmark chapter `bible/reference/shadow-slave-ch2.md` and write in its way (author, 2026-12-16: "always"). Then apply `.claude/skills/author-voice/ss-rulebook.md` paragraph by paragraph while drafting: it holds the rules learned by comparing every paragraph of chapter 1 with the benchmark, so drafts don't need a fresh comparison each time. Then `voice-examples.md` sections 1, 1b and 3 (what to sound like) and the section 2 pairs (what never to write). Examples beat rules.
@@ -98,7 +99,7 @@ The author asked for separate agents each checking their own thing, run in paral
 | `progression` (from 0004) | `progression-check.md` | he grows or gets closer; the growth is earned, felt, seen and used; evolution beats; numbers fit the script |
 | `heart` (from 0004) | `heart-check.md` | an emotional pull in every chapter (his real wounds; big ones planned per arc); an ensemble score of 3 readers |
 | `natural` (from 0004) | `forced-check.md` | nothing feels forced: every requested beat has a cause in the scene, the right timing and size, and no seams; it gets moved or cut rather than forced |
-| `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system line (sheet fields, EXP, skill and combo lines, notices, storage) matches the engine (`tools/game/`, via `tools/stats.py`) at some point of the chapter's logged events |
+| `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system line is in the house format (`bible/system-format.md`, checked by `tools/sysfmt.py`: bars, 【】, `--`, `???`, whole numbers) and matches the engine (`tools/game/`, via `tools/stats.py`) at some point of the chapter's logged events |
 
 Agents flag; they don't write replacement prose. Each problem has one owner (table above); others may note it but not rewrite it.
 

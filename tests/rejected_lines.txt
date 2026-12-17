@@ -21,3 +21,10 @@ He scrambled away from it in a panic, and of course it followed him, which was r
 [hunter] *The old man's dragons ate KNIGHTS!*
 He flew for about as long as it takes to blink, and that still counted.
 [hunter] He only meant to get a closer look at the skull, and somehow he ended up rubbing the side of his head along the old jawbone.
+# System text in the wrong shape (bible/system-format.md; lint's SYSTEM FORMAT hits, from tools/sysfmt.py):
+[EXP +80]
+*【EXP +80】*
+He blinked, and 【EXP +80】 hung there.
+Strength: 3.40
+Race: Unreadable
+【Stage 1】

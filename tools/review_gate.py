@@ -16,7 +16,9 @@ Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
   lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match, fun, pace   must be stamped with the CURRENT chapter text
   slop, series, reader-sim, progression, heart, natural   same, required from chapter 0004 on
-  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (every system line: sheet fields, EXP, skills, notices, storage, vs the engine in tools/game/) and records only if they match
+  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (every system line: the house format from
+            tools/sysfmt.py, then sheet fields, EXP, skills, notices, storage vs the engine in tools/game/) and records only if all pass
+  lint      `review_gate.py lint <chapter>` records lint_chapter.py's report; it refuses while lint finds a SYSTEM FORMAT error
 """
 import hashlib
 import json
@@ -110,6 +112,9 @@ def main():
     elif cmd == "lint":
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "lint_chapter.py"), sys.argv[2]],
                            capture_output=True, text=True)
+        if r.returncode == 1 and not r.stderr.strip() and "system-format error(s)" in r.stdout:
+            sys.exit(f"lint found system text that breaks the house format in {number(sys.argv[2])}; nothing recorded\n"
+                     + "\n".join(x for x in r.stdout.splitlines() if "SYSTEM FORMAT" in x))
         # A lint run that crashed or printed no summary line checked nothing: never record it.
         if r.returncode != 0 or r.stderr.strip() or not re.search(r"^\d+ hit\(s\)$", r.stdout, re.M):
             sys.exit(f"lint did not run cleanly on {number(sys.argv[2])} (exit {r.returncode}); nothing recorded\n"

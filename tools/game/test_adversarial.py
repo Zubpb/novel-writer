@@ -46,6 +46,11 @@ def two(x):
     return str(r9(x).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
 
 
+def shown(x):
+    """system-format.md: a sheet shows a stat rounded as in 7.3, then x100 as a whole number, commas from 1,000."""
+    return f"{int(Decimal(two(x)) * 100):,}"
+
+
 def hand_exp(G, P, M, action, portion=1.0, party=1.0, n=0):
     share = 0.4 if action == "kill" else 0.6
     rel = min(2.5, max(0.25, P / M))
@@ -132,10 +137,12 @@ class Rounding(unittest.TestCase):
         self.assertEqual(E.exp_round(2.4999999), 2)           # a real 2.4999999 stays below half
 
     def test_fmt_stat(self):
-        self.assertEqual(E.fmt_stat(2.675), "2.68")           # format(2.675, ".2f") gives 2.67
-        self.assertEqual(E.fmt_stat(1.005), "1.01")
-        self.assertEqual(E.fmt_stat(2.674999), "2.67")
-        self.assertEqual(E.fmt_stat(5), "5.00")
+        self.assertEqual(E.fmt_stat(2.675), "268")            # 2.68 x100 (format(2.675, ".2f") gives 2.67)
+        self.assertEqual(E.fmt_stat(1.005), "101")
+        self.assertEqual(E.fmt_stat(2.674999), "267")
+        self.assertEqual(E.fmt_stat(5), "500")
+        self.assertEqual(E.fmt_stat(41.5), "4,150")           # commas from 1,000
+        self.assertEqual(E.fmt_stat(0.004999), "0")
         self.assertEqual(E.fmt_int(999), "999")
         self.assertEqual(E.fmt_int(1000), "1,000")
         self.assertEqual(E.fmt_int(2671), "2,671")
@@ -143,7 +150,7 @@ class Rounding(unittest.TestCase):
     def test_stats_kept_unrounded_inside(self):
         w = run(CH[:14])                                    # through the marmot (Senses +0.032)
         self.assertAlmostEqual(w.him.stats["Senses"], 6.032, places=12)
-        self.assertEqual(E.sheet_lines(w)["Senses"], "6.03")
+        self.assertEqual(E.sheet_lines(w)["Senses"], "603")
 
     def test_exp_rounded_once_per_event_not_cumulative(self):
         # beetle kill 0.4 -> 0 and beetle eat 0.6 -> 1: total 1, not round(1.0)=1 by luck; check each event
@@ -176,14 +183,14 @@ class WorkedExample(unittest.TestCase):
             self.assertAlmostEqual(w.him.stats[s], h.s[s], places=9)
         # 0011, after the molt window: 5.25 / 4.66 / 4.11 / 3.82 / 7.28
         w2 = run(CH + [ev("0011", 7, "expect", what="stage", value=1)])
-        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
-        self.assertEqual([two(h.s[s]) for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
+        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["525", "466", "411", "382", "728"])
+        self.assertEqual([shown(h.s[s]) for s in STATS], ["525", "466", "411", "382", "728"])
 
     def test_sheet_after_0004_and_0009(self):
         w = run(CH[:8])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["2.70", "2.94", "3.00", "2.46", "6.00"])
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["270", "294", "300", "246", "600"])
         w = run(CH[:16])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["3.76", "3.70", "3.00", "3.28", "6.03"])
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["376", "370", "300", "328", "603"])
         self.assertEqual(E.sheet_lines(w)["EXP"], "289")
 
     def test_kill_crossing_uses_old_rate_then_multiplies(self):
@@ -194,11 +201,11 @@ class WorkedExample(unittest.TestCase):
             self.assertAlmostEqual(w.him.stats[s], (pre[s] + gain) * MULT[1][s], places=9)
         self.assertEqual(w.him.stage, 1)
         self.assertTrue(w.him.molting())
-        self.assertEqual(E.sheet_lines(w)["Strength"], "")
+        self.assertEqual(E.sheet_lines(w)["Strength"], "--")
 
     def test_notices_at_the_kill(self):
         w = run(CH[:21])
-        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["[EXP +42]", "[Bite: 1]", "[Hold Fast: 1]"])
+        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +42】", "【Bite: 1】", "【Hold Fast: 1】"])
         self.assertEqual(w.records[8]["notices"], [])              # beetle kill gave 0: silence
 
     def test_proximity_after_0009(self):
@@ -311,8 +318,8 @@ class Levels(unittest.TestCase):
         w = run([HATCH, ev("0002", 1, "eat", who="p", thing="big", carcass="b", portion=1, kg=0.3)], D)
         p = w.actors["p"]
         self.assertEqual((p.level, p.exp), (4, 0))
-        self.assertEqual([n["text"] for n in w.records[1]["notices"] if n["text"].startswith("[Level")],
-                         ["[Level 1]", "[Level 2]", "[Level 3]", "[Level 4]"])
+        self.assertEqual([n["text"] for n in w.records[1]["notices"] if n["text"].startswith("【Level")],
+                         ["【Level 1】", "【Level 2】", "【Level 3】", "【Level 4】"])
         self.assertEqual(E.sheet_lines(w, "p")["EXP"], "0 of 2,500")
 
     def test_heart_eater(self):
@@ -506,7 +513,7 @@ class BigMeals(unittest.TestCase):
         self.assertEqual(w.him.stage, 1)
         self.assertAlmostEqual(w.him.stats["Strength"], (1.5 + 330 * 0.02) * 1.3)
         self.assertAlmostEqual(w.him.stats["Strength"], h.s["Strength"])
-        self.assertEqual(w.records[1]["notices"], [{"who": "him", "text": "[EXP +330]"}])   # nothing at a molt
+        self.assertEqual(w.records[1]["notices"], [{"who": "him", "text": "【EXP +330】"}])   # nothing at a molt
         self.assertTrue(w.him.molting())
         # the stomach that day is still the hatchling's (0.75 kg): 0.4 kg more doesn't fit
         with self.assertRaises(E.GameError):
@@ -518,7 +525,7 @@ class BigMeals(unittest.TestCase):
         # window ends at the start of day 3 + 1
         w = run([HATCH, ev("0002", 3, "eat", thing="titan", carcass="t", portion=1, kg=0.4),
                  ev("0003", 4, "expect", what="molting", value=False)], D)
-        self.assertEqual(E.sheet_lines(w)["Strength"], two((1.5 + 6.6) * 1.3))
+        self.assertEqual(E.sheet_lines(w)["Strength"], shown((1.5 + 6.6) * 1.3))
         self.assertAlmostEqual(w.him.stomach_room, 0.3 * 5)
 
     def test_three_stages_in_one_meal(self):
@@ -533,7 +540,7 @@ class BigMeals(unittest.TestCase):
             w = run(evs, D)
             self.assertEqual((day, w.him.stage, w.him.molting()), (day, stage, molting))
             self.assertAlmostEqual(w.him.stats["Strength"], st, places=9)
-            self.assertEqual(E.sheet_lines(w)["Speed"], "" if molting else two(3.0 * 1.15 * 1.15 * 1.30))
+            self.assertEqual(E.sheet_lines(w)["Speed"], "--" if molting else shown(3.0 * 1.15 * 1.15 * 1.30))
         # jumping straight to a far day closes all three windows in order
         w = run(base + [ev("0003", 40, "expect", what="stage", value=3)], D)
         self.assertFalse(w.him.molting())
@@ -584,14 +591,14 @@ class Skills(unittest.TestCase):
         evs = [HATCH] + [ev("0002", d, "use_skill", skill="tail_strike", strain="limit", count=3) for d in (1, 2)]
         w = run(evs)
         self.assertEqual(w.records[1]["notices"], [])
-        self.assertEqual([n["text"] for n in w.records[2]["notices"]], ["[: 1]"])
+        self.assertEqual([n["text"] for n in w.records[2]["notices"]], ["【: 1】"])
         self.assertIn(": 1", E.render_sheet(w).splitlines())
 
     def test_rank_up_notices_climbing_2_in_0006(self):
         w = run(CH[:11])
         self.assertEqual(w.him.practice["climbing"], 21)
-        self.assertEqual([n["text"] for n in w.records[10]["notices"]], ["[Climbing: 2]"])
-        self.assertEqual([n["text"] for n in run(CH[:3]).records[2]["notices"]], ["[Climbing: 1]"])
+        self.assertEqual([n["text"] for n in w.records[10]["notices"]], ["【Climbing: 2】"])
+        self.assertEqual([n["text"] for n in run(CH[:3]).records[2]["notices"]], ["【Climbing: 1】"])
 
     def test_kill_credit_one_rank_one_use(self):
         w = run(CH[:21])
@@ -623,7 +630,7 @@ class Skills(unittest.TestCase):
         self.assertEqual(w.him.rank(w.data, "hold_fast"), 0)
         w = run(evs + [ev("0002", 3, "use_skill", skill=["bite", "climbing"], strain="hard")])
         self.assertEqual(w.him.rank(w.data, "hold_fast"), 1)
-        self.assertEqual([n["text"] for n in w.records[4]["notices"]], ["[Hold Fast: 1]"])
+        self.assertEqual([n["text"] for n in w.records[4]["notices"]], ["【Hold Fast: 1】"])
         # one skill alone never feeds the combo
         w = run(evs[:3] + [ev("0002", 2, "use_skill", skill="bite", strain="limit", count=3)])
         self.assertNotIn("hold_fast", w.him.practice)

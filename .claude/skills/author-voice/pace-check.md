@@ -39,7 +39,7 @@ Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to k
 3. Rate the first 150 words: would a skimming reader keep going? If not, say what in the chapter should open it instead (a beat already in the outline, moved up).
 4. Find dead runs: paragraphs in a row where nothing changes, meaning no new event, no new information, no new decision, and no new reaction. More than two in a row is a flag.
 5. Check your own fixes against the other rules: no stoic point-after-point runs (if your cuts leave three or more short flat statements in a row, the cut is wrong), no spelled-out lines, nothing from the "Never cut" list above. Run `tools/lint_chapter.py` on any replacement lines you give.
-6. Length: chapters aim for 1,500-2,000 words (`bible/style-guide.md`), but never keep a boring paragraph to reach the count. If cuts take it short, say which story-relevant beat already in the outline could grow instead, without new canon.
+6. Length: chapters aim for 1,500-2,000 story words (`bible/style-guide.md`), measured with `python3 tools/wordcount.py <chapter>` (system windows and 【】 notices don't count), but never keep a boring paragraph to reach the count. If cuts take it short, say which story-relevant beat already in the outline could grow instead, without new canon.
 
 **Verdict.** NOT PASS if any of these: the opening fails step 3; there is a dead run of three or more paragraphs; more than a quarter of the paragraphs are SQUASH or CUT; or a "Never cut" item was found squashed flat in the draft. Otherwise PASS, with the remaining squashes listed as suggestions.
 

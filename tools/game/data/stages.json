@@ -1,5 +1,16 @@
 {
- "_doc": "His evolution stages (system-math 3.3). at = EXP threshold (engine only, never shown). Traits are category B, one value per line; a later stage replaces the line. Stages 5+ are sketches: not tuned; molt days and mass for 5+ are Claude's placeholders.",
+ "_doc": "His evolution stages (system-math 3.3). at = EXP threshold (engine only, never shown). Traits are category B, one value per line; a later stage replaces the line. Stages 5+ are sketches: not tuned; molt days and mass for 5+ are Claude's placeholders. Past the last listed stage, 'beyond' generates every further stage (engine.generate_stage): there is no last stage.",
+ "beyond": {
+  "_doc": "Open-ended evolution (system-math 3.3): stage n+1 from stage n. Threshold x at_factor (rounded to at_sig_digits significant figures), per_point x per_point_factor, every stat x mult, mass x mass_factor, one more molt day every molt_day_every stages, the trait_line body trait + trait_step. The gap between thresholds grows x2.2 while per_point falls x0.75, so the stat points one stage's worth of EXP buys grow x1.65 a stage, and each molt is a flat 20% on numbers that keep growing.",
+  "at_factor": 2.2,
+  "at_sig_digits": 2,
+  "per_point_factor": 0.75,
+  "mult": 1.2,
+  "mass_factor": 1.5,
+  "molt_day_every": 2,
+  "trait_line": "bite",
+  "trait_step": 0.4
+ },
  "stages": [
   {
    "n": 0,

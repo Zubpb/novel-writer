@@ -3,6 +3,10 @@
 Usage: python3 tools/lint_chapter.py chapters/arc-01/0002.md    (or a chapter number: 0002, 154a)
        python3 tools/lint_chapter.py chapters/arc-01/0002.md --thoughts   (list every thought)
 Prints each hit with its line number. Judgement calls stay with the reviewers.
+
+System text (windows between two bars of 14 ━, and 【...】 notices; tools/sysfmt.py decides) is exempt from the
+prose checks, but its shape is checked strictly (sysfmt.format_problems): those hits are marked
+"SYSTEM FORMAT" and make the exit code 1, so the review gate won't record the lint until they're fixed.
 """
 import pathlib
 import re
@@ -10,6 +14,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import chapters as C  # noqa: E402
+import sysfmt as F  # noqa: E402
 
 args = [a for a in sys.argv[1:] if not a.startswith("--")]
 if not args:
@@ -23,6 +28,12 @@ try:
 except UnicodeDecodeError as e:
     sys.exit(f"{path}: not valid UTF-8 ({e}); fix the file's encoding before linting")
 hits = []
+
+# System lines: checked for format here, then blanked so no prose rule ever fires on them.
+_text = "\n".join(lines)
+format_hits = F.format_problems(_text)
+_system = F.scan(_text).system_indexes()
+lines = ["" if i in _system else line for i, line in enumerate(lines)]
 
 if "--thoughts" in sys.argv:
     for n, line in enumerate(lines, 1):
@@ -160,6 +171,10 @@ for k, ns in tics.items():
 if books > 1:
     hits.append((0, f"{books} book/film references in the chapter (max 1)"))
 
+hits += [(n, f"SYSTEM FORMAT: {msg} (bible/system-format.md)") for n, msg in format_hits]
 for n, msg in sorted(hits):
     print(f"{path}:{n}: {msg}")
 print(f"{len(hits)} hit(s)")
+if format_hits:
+    print(f"{len(format_hits)} system-format error(s): fix them before the gate records this lint")
+    sys.exit(1)

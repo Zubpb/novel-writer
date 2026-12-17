@@ -1,7 +1,7 @@
 {
   "_doc": "Every constant of bible/system-math.md, so nothing is hard-coded twice. The engine (tools/game/engine.py) reads only this and the other data files.",
   "stats": ["Strength", "Toughness", "Speed", "Endurance", "Senses"],
-  "display": {"stat_decimals": 2, "pre_round_decimals": 9, "exp_label": "EXP"},
+  "display": {"stat_decimals": 2, "pre_round_decimals": 9, "exp_label": "EXP", "_note": "stats are rounded to stat_decimals, then shown x100 as whole numbers; brackets, bars, -- and ??? live in tools/sysfmt.py"},
 
   "exp": {
     "kill_share": 0.4,
@@ -23,7 +23,7 @@
 
   "him": {
     "name": "",
-    "race": "Unreadable",
+    "race": "???",
     "hatchling": {"Strength": 1.5, "Toughness": 2.0, "Speed": 3.0, "Endurance": 1.5, "Senses": 6.0},
     "attacks": [{"name": "bite", "W": 1.0, "tags": ["natural", "tooth"], "hold": true}],
     "carry_per_strength": 2.5,

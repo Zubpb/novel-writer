@@ -1,7 +1,10 @@
 """Command line for the game engine (tools/game/engine.py; spec bible/system-math.md).
 
 Usage (python3 tools/game/cli.py <command> ...; tools/stats.py passes everything through):
-  sheet [--after NNNN] [--at I] [--who KEY]   a sheet exactly as the system shows it (him, or a person in people.json)
+  sheet [--after NNNN] [--at I] [--who KEY] [--only F,F]
+                                              a sheet exactly as it goes on the page, bars included (him, or a
+                                              person in people.json); --only keeps just those lines (a partial
+                                              sheet: "Strength,Toughness" or "EXP,Climbing"), in the sheet's order
   log [--after NNNN] [--who KEY]              every event with its index, EXP, notices, molts, warnings
   log --chapter NNNN | --from NNNN            only one chapter's events / events from NNNN on (use these at
                                               chapter 1000+: plain `log` prints the whole book)
@@ -98,7 +101,7 @@ def cmd_sheet(a):
     w, _, _ = world_at(a)
     if a.who not in w.actors:
         sys.exit("not hatched yet at that point" if a.who == "him" else f"unknown person {a.who!r}")
-    print(E.render_sheet(w, a.who))
+    print(E.render_sheet(w, a.who, only=csv(a.only) or None))
 
 
 def describe(ev):
@@ -232,7 +235,7 @@ def cmd_preview(a):
         old, new = E.sheet_lines(before, who), E.sheet_lines(w, who)
         for k in [w.data.rules["display"]["exp_label"]] + w.data.STATS:
             mark = "" if old[k] == new[k] else "   (changed)"
-            print(f"  {k}: {old[k] or '(blank)'} -> {new[k] or '(blank)'}{mark}")
+            print(f"  {k}: {old[k]} -> {new[k]}{mark}")
 
 
 def make_fighter(spec, side, a, w, data):
@@ -371,7 +374,7 @@ def main(argv=None):
         p.add_argument("--at", type=int, help="global event index from `log` (state just after it)")
         p.add_argument("--log", nargs="*", help=argparse.SUPPRESS)
 
-    p = sub.add_parser("sheet"); point(p); p.add_argument("--who", default="him")
+    p = sub.add_parser("sheet"); point(p); p.add_argument("--who", default="him"); p.add_argument("--only")
     p = sub.add_parser("log"); p.add_argument("--after"); p.add_argument("--who"); p.add_argument("--log", nargs="*", help=argparse.SUPPRESS)
     p.add_argument("--chapter", help="only this chapter's events (running EXP totals still count everything before)")
     p.add_argument("--from", dest="from_", help="only events from this chapter on")

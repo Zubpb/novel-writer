@@ -9,6 +9,8 @@ log split over two arc files) in a temp folder with a copy of tools/, and checks
   - tools/series_lint.py: compares the first chapter of an arc with the end of the last one;
   - the engine: chapter order with inserts and 5-digit numbers, arc logs in numeric order, and a ~20k-event
     replay plus a check_numbers run each well under 2 s;
+  - the house format at chapter 1,000 (tools/sysfmt.py) through check_numbers, lint, wordcount and the export, and
+    evolution stages that never run out (the "beyond" rule);
   - the 1,200-chapter stress-test findings: chapter numbers for lint/split, bad --after values fail, log --chapter,
     a crashed lint is never recorded, arc summaries due only once over, no chapter dropped silently, packed lists.
 Usage: python3 tools/test_scale.py
@@ -201,11 +203,48 @@ class Scale(unittest.TestCase):
         self.run_tool("tools/stats.py", "sheet", "--after", "0990")
         self.assertLess(time.time() - t, 3)
         ch = self.root / "chapters/arc-10/0990.md"
-        ch.write_text(ch.read_text() + "\n[Climbing: 9]\n")
+        ch.write_text(ch.read_text() + "\n【Climbing: 9】\n")
         t = time.time()
         self.run_tool("tools/check_numbers.py", "0990", ok=False)
         self.assertLess(time.time() - t, 3)
 
+
+    def test_system_text_at_chapter_1000(self):
+        """The house format at chapter 1,000: a sheet copied from the CLI passes check_numbers, lint skips it,
+        wordcount leaves it out, the export keeps every line, and a decimal or a missing bar still fails."""
+        sheet = self.run_tool("tools/stats.py", "sheet", "--after", "0995").strip("\n")
+        self.assertTrue(sheet.startswith("━" * 14) and sheet.endswith("━" * 14))
+        self.assertIn("Race: ???", sheet)
+        ch = self.root / "chapters/arc-10/0995.md"
+        keep = ch.read_text()
+        try:
+            ch.write_text(keep + "\nHe called it up.\n\n" + sheet + "\n\nNothing new.\n")
+            out = self.run_tool("tools/check_numbers.py", "0995")
+            self.assertIn("all match the engine and the house format", out)
+            self.assertNotIn("SYSTEM FORMAT", self.run_tool("tools/lint_chapter.py", "0995"))   # exit 0 too
+            wc = self.run_tool("tools/wordcount.py", "0995")
+            self.assertIn(f"{len(sheet.splitlines())} system lines not counted", wc)
+            txt = subprocess.run([sys.executable, "-c", "import sys; sys.path.insert(0, 'tools'); import export_chapter as X; "
+                                  "print(X.render_txt(open('chapters/arc-10/0995.md').read()), end='')"],
+                                 cwd=self.root, capture_output=True, text=True).stdout
+            self.assertIn("\n\n" + sheet + "\n\n", txt)
+            ch.write_text(keep + "\nHe called it up.\n\n" + sheet.replace("━" * 14 + "\n", "", 1) + "\n\nNothing new.\n")
+            self.run_tool("tools/check_numbers.py", "0995", ok=False)
+            self.assertEqual(subprocess.run([sys.executable, "tools/lint_chapter.py", "0995"], cwd=self.root,
+                                            capture_output=True).returncode, 1)
+        finally:
+            ch.write_text(keep)
+
+    def test_evolution_never_runs_out(self):
+        """Ten thousand chapters' worth of molts: stages keep coming from the rule, thresholds keep growing."""
+        D = E.Data()
+        ats = [D.stage(n)["at"] for n in range(0, 200)]
+        self.assertTrue(all(b > a for a, b in zip(ats, ats[1:])))
+        w = E.replay([{"chapter": "0001", "day": 1, "event": "hatch"}], D)
+        w.him.exp = ats[60]
+        w._cross(w.him, {"derived": []})
+        self.assertEqual(w.him.queue[-1], 60)
+        self.assertIsNotNone(E.proximity(w))
 
     # --- stress-test regressions (1,200-chapter run, 2026-12-17)
     def test_number_args_and_bad_input(self):

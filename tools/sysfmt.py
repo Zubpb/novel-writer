@@ -1,0 +1,416 @@
+"""System text: the one place that says what is a system line and what shape it must have.
+
+House format (bible/system-format.md, the decisions at the top):
+  - a sheet, full or partial, sits between two bars of 14 ━ (U+2501), each bar on its own line;
+  - a one-line notice is in lenticular brackets on its own line: 【EXP +80】, 【Climbing: 2】, 【: 1】, 【Level 15】;
+  - an empty field shows --, his Race shows ???; stats are whole numbers (the engine value x100),
+    every number has commas from 1,000.
+
+A system line is: a bar, any line inside a window (empty lines included), or a notice line.
+Everything else is story text. wordcount.py, export_chapter.py, lint_chapter.py, check_numbers.py and the engine
+all import this module, so they can never disagree.
+
+Main entry points:
+  scan(text)             -> Scan: per-line kinds, the windows, the notices
+  split_story(text)      -> (story text, [system lines])           (word count)
+  format_problems(text)  -> [(line number, message)]               (lint and check_numbers; empty = clean)
+  window_fields(lines)   -> [(line number, field, value)]          (check_numbers compares these with the engine)
+"""
+import re
+
+# ---------------------------------------------------------------- the format's constants
+
+BAR_CHAR = "━"
+BAR_LEN = 14
+BAR = BAR_CHAR * BAR_LEN
+OPEN, CLOSE = "【", "】"
+EMPTY = "--"
+RACE_UNKNOWN = "???"
+STAT_SCALE = 100            # a sheet shows the engine value x100 as a whole number (display only)
+EXP_LABEL = "EXP"
+HEAD = ["Name", "Race", "Class", "Level", EXP_LABEL, "Storage"]
+STATS = ["Strength", "Toughness", "Speed", "Endurance", "Senses"]
+FIELDS = HEAD + STATS
+MAX_NOTICE_RUN = 3
+
+N = r"(?:0|[1-9]\d{0,2}(?:,\d{3})*)"                       # whole number, commas from 1,000
+NPOS = r"(?:[1-9]\d{0,2}(?:,\d{3})*)"                       # same, at least 1
+WORD = r"[A-Z][A-Za-z'-]*"
+SK = rf"(?:{WORD}(?: {WORD})*)?"                            # skill or combo name; empty for a skill nobody can name
+R = r"(?:10|[1-9])"                                         # rank
+
+FIELD_RE = {
+    "Name": re.compile(rf"^Name: (?:{EMPTY}|{WORD}(?: {WORD})*)$"),
+    "Race": re.compile(rf"^Race: (?:{re.escape(RACE_UNKNOWN)}|Human)$"),
+    "Class": re.compile(rf"^Class: (?:{EMPTY}|{WORD}(?: {WORD})*)$"),
+    "Level": re.compile(rf"^Level: (?:{EMPTY}|{N})$"),
+    EXP_LABEL: re.compile(rf"^{EXP_LABEL}: {N}(?: of {N})?$"),
+    "Storage": re.compile(rf"^Storage: (?:{EMPTY}|{N} of {N})$"),
+}
+STAT_RE = re.compile(rf"^(?:{'|'.join(STATS)}): (?:{EMPTY}|{N})$")
+SKILL_RE = re.compile(rf"^({SK}): ({R})$")
+NOTICE_RE = [
+    ("exp", re.compile(rf"^{OPEN}{EXP_LABEL} \+{NPOS}{CLOSE}$")),
+    ("skill", re.compile(rf"^{OPEN}({SK}): ({R}){CLOSE}$")),
+    ("level", re.compile(rf"^{OPEN}Level [1-9]\d*{CLOSE}$")),
+]
+
+# Near misses: things that look like system text in the wrong shape.
+_BOXY = "━─═▬■▀▄█╍╌┅┄"
+BARLIKE_RE = re.compile(rf"^\s*[{_BOXY}=]{{3,}}\s*$")
+LOOSE_FIELD_RE = re.compile(r"^([A-Z][A-Za-z' -]{0,25}|)\s*:\s*(.{0,30})$")
+_FIELDLIKE_VALUE = r"(?:|--|-|\?\?\?|Unreadable|Human|\d[\d,.]*(?: of [\d,.]+)?|[A-Z][A-Za-z' -]{0,25})"
+OUTSIDE_FIELD_RE = re.compile(rf"^(?:{'|'.join(FIELDS)}|Growth)\s*:\s*{_FIELDLIKE_VALUE}$")
+OUTSIDE_SKILL_RE = re.compile(r"^(?:[A-Z][A-Za-z' -]{0,25})?\s*:\s*\d{1,2}$")
+WRONG_BRACKETS_RE = re.compile(
+    r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d+|:\s*\d+)\s*[\]\)>}」』〕］〗]$",
+    re.I)
+MARKUP = " \t>*_‘’'\"“”`"
+
+
+def strip_markup(line):
+    return line.strip().strip(MARKUP).strip()
+
+
+# ---------------------------------------------------------------- single lines
+
+def is_bar(line):
+    return line == BAR
+
+
+def notice_kind(line):
+    """'exp', 'skill' or 'level' for a well-formed notice line, else None. The line must be exact (no spaces)."""
+    for kind, rx in NOTICE_RE:
+        if rx.match(line):
+            return kind
+    return None
+
+
+def is_notice(line):
+    return notice_kind(line) is not None
+
+
+def field_of(line):
+    """The field a well-formed window line belongs to: a HEAD or STATS name, ('skill', name) for a skill line,
+    or None if the line isn't a valid window line."""
+    for f, rx in FIELD_RE.items():
+        if rx.match(line):
+            return f
+    if STAT_RE.match(line):
+        return line.split(":", 1)[0]
+    m = SKILL_RE.match(line)
+    if m and m.group(1) not in FIELDS:
+        return ("skill", m.group(1))
+    return None
+
+
+def is_sheet_line(line):
+    return field_of(line) is not None
+
+
+def is_system_line(line):
+    """Context-free test: a bar, a notice, or a well-formed sheet line. Lines inside a window (empty ones too)
+    are system lines by position; use scan() for a whole text."""
+    return is_bar(line) or is_notice(line) or is_sheet_line(line)
+
+
+def group(field):
+    if isinstance(field, tuple):
+        return "skills"
+    return "head" if field in HEAD else "stats"
+
+
+# ---------------------------------------------------------------- whole texts
+
+class Scan:
+    """kinds[i] for line i (0-based): 'bar', 'window' (a line inside a window, empty or not), 'notice',
+    'prose', 'blank'. windows: [(top bar index, bottom bar index or None if it never closes)]."""
+
+    def __init__(self, lines, kinds, windows, problems):
+        self.lines, self.kinds, self.windows, self.problems = lines, kinds, windows, problems
+
+    def system_indexes(self):
+        return {i for i, k in enumerate(self.kinds) if k in ("bar", "window", "notice")}
+
+
+def _barlike(line):
+    return bool(BARLIKE_RE.match(line)) and line.strip() not in ("---", "***")
+
+
+def _windowish(line):
+    """Could this line be inside a window? Empty, or short and not a sentence (sheet lines are short)."""
+    s = line.strip()
+    return not s or (len(s) <= 40 and (s.endswith(RACE_UNKNOWN) or not re.search(r"[.!?,;]$", s)))
+
+
+def _fieldlike(line):
+    s = strip_markup(line)
+    return len(s) <= 40 and bool(LOOSE_FIELD_RE.match(s)) and not re.search(r"[.!,;]$", s)
+
+
+def scan(text):
+    lines = text.split("\n")
+    kinds = []
+    for line in lines:
+        s = line.strip()
+        if not s:
+            kinds.append("blank")
+        elif _barlike(line):
+            kinds.append("bar")
+        elif s.startswith(OPEN) and s.endswith(CLOSE) and s.count(OPEN) == 1:
+            kinds.append("notice")
+        else:
+            kinds.append("prose")
+    windows, problems = [], []
+    i = 0
+    while i < len(lines):
+        if kinds[i] != "bar":
+            i += 1
+            continue
+        j = i + 1
+        while j < len(lines) and kinds[j] != "bar" and kinds[j] != "notice" and _windowish(lines[j]):
+            j += 1
+        inner = [lines[k] for k in range(i + 1, j) if lines[k].strip()]
+        if j < len(lines) and kinds[j] == "bar" and inner and 2 * sum(map(_fieldlike, inner)) >= len(inner):
+            windows.append((i, j))
+            for k in range(i + 1, j):
+                kinds[k] = "window"
+            i = j + 1
+            continue
+        # a bar with no partner: it opens the sheet lines right after it, or closes the ones right before it
+        def run(k, step):
+            got, gaps = [], 0
+            while 0 <= k < len(lines) and kinds[k] in ("prose", "blank"):
+                if kinds[k] == "blank":
+                    gaps += 1
+                    if gaps > 1:
+                        break
+                elif _fieldlike(lines[k]):
+                    gaps = 0
+                    got.append(k)
+                else:
+                    break
+                k += step
+            return got
+        fwd, back = run(i + 1, 1), run(i - 1, -1)
+        if fwd:
+            windows.append((i, None))
+            for k in range(i + 1, fwd[-1] + 1):
+                kinds[k] = "window"
+            problems.append((i + 1, "a window is opened by a bar but never closed: add the bottom bar (14 ━) on its own line"))
+            i = fwd[-1] + 1
+            continue
+        elif back:
+            windows.append((None, i))
+            for k in range(back[-1], i):
+                kinds[k] = "window"
+            problems.append((i + 1, "a window is closed by a bar but never opened: add the top bar (14 ━) on its own line"))
+        else:
+            problems.append((i + 1, "a bar with no sheet lines: bars go only around a sheet"))
+            i = j
+            continue
+        i += 1
+    return Scan(lines, kinds, windows, problems)
+
+
+def split_story(text):
+    """(story text, system lines): the title line and scene breaks are dropped from the story text."""
+    sc = scan(text)
+    story, system = [], []
+    for line, kind in zip(sc.lines, sc.kinds):
+        if kind in ("bar", "window", "notice"):
+            system.append(line)
+        elif line.startswith("# ") or line.strip() in ("---", "***"):
+            continue
+        else:
+            story.append(line)
+    return "\n".join(story), system
+
+
+def window_fields(numbered_lines):
+    """[(line number, field, value)] for the non-empty lines of one window, read loosely so check_numbers can
+    name near-miss typos. field: a HEAD/STATS name, a skill name ('' for the nameless skill), or '?Text' for a
+    line that isn't any field."""
+    out = []
+    for no, raw in numbered_lines:
+        line = strip_markup(raw)
+        if not line:
+            continue
+        m = LOOSE_FIELD_RE.match(line)
+        if not m:
+            out.append((no, "?" + line[:30], ""))
+            continue
+        name, val = m.group(1).strip(), m.group(2).strip()
+        out.append((no, name, val))
+    return out
+
+
+# ---------------------------------------------------------------- the strict format checks
+
+def _why_bad_window_line(line):
+    s = strip_markup(line)
+    if s != line.strip():
+        return "no markup or quotes on a system line"
+    if line != line.strip():
+        return "no spaces before or after a system line"
+    m = LOOSE_FIELD_RE.match(s)
+    if not m:
+        return "not a sheet line (Field: value)"
+    name, val = m.group(1).strip(), m.group(2)
+    if val.strip() == "" and name != "":
+        return f"an empty field shows {EMPTY}, never a blank"
+    if re.search(r"\s:|:(?! )|:  ", s):
+        return "one space after the colon, none before"
+    if name == "Growth":
+        return "the counter's label is EXP, not Growth"
+    if "Unreadable" in val:
+        return "Race shows ??? (\"Unreadable\" is retired)"
+    if val == "":
+        return f"an empty field shows {EMPTY}, never a blank"
+    if re.search(r"\d\.\d", val):
+        return "a value with decimals: stats show as whole numbers (the engine value x100)"
+    if re.search(r"\d{4,}", val):
+        return "numbers from 1,000 need commas"
+    if val in ("-", "—", "N/A", "none", "None", "[blank]"):
+        return f"an empty field shows {EMPTY}"
+    if name == "Race" and val not in (RACE_UNKNOWN, "Human"):
+        return f"Race is {RACE_UNKNOWN} (his) or Human"
+    if name in FIELDS:
+        return f"bad value for {name}"
+    return "not a valid skill line (Name: rank 1-10) or an unknown field"
+
+
+def format_problems(text):
+    """Every way the system text in `text` breaks the house format. [(line number, message)], sorted."""
+    sc = scan(text)
+    lines, kinds = sc.lines, sc.kinds
+    out = list(sc.problems)
+
+    def blank(i):
+        return i < 0 or i >= len(lines) or not lines[i].strip()
+
+    # bars
+    for i, k in enumerate(kinds):
+        if k == "bar" and lines[i] != BAR:
+            s = lines[i].strip()
+            if set(s) == {BAR_CHAR} and s == lines[i]:
+                out.append((i + 1, f"a bar is exactly {BAR_LEN} ━ (this one has {len(s)})"))
+            else:
+                out.append((i + 1, f"a bar is exactly {BAR_LEN} ━ (U+2501) and nothing else on the line"))
+    # windows
+    for top, bot in sc.windows:
+        if top is not None and not blank(top - 1):
+            out.append((top + 1, "a window needs an empty line before its top bar"))
+        if bot is not None and not blank(bot + 1):
+            out.append((bot + 1, "a window needs an empty line after its bottom bar"))
+        lo = (top + 1) if top is not None else min(i for i in range(len(lines)) if kinds[i] == "window" and i < bot)
+        hi = bot if bot is not None else max(i for i in range(len(lines)) if kinds[i] == "window" and i > top) + 1
+        body = list(range(lo, hi))
+        if body and blank(body[0]):
+            out.append((body[0] + 1, "no empty line right after the top bar"))
+        if body and blank(body[-1]):
+            out.append((body[-1] + 1, "no empty line right before the bottom bar"))
+        seen, prev_field, prev_i, gap, fields = [], None, None, 0, {}
+        for i in body:
+            line = lines[i]
+            if not line.strip():
+                gap += 1
+                if gap == 2:
+                    out.append((i + 1, "one empty line at most between groups in a window"))
+                continue
+            f = field_of(line)
+            if f is None:
+                out.append((i + 1, _why_bad_window_line(line)))
+                gap = 0
+                continue
+            g = group(f)
+            key = f if not isinstance(f, tuple) else ("skill", f[1])
+            if key in seen:
+                out.append((i + 1, f"{f if isinstance(f, str) else f[1] or '(nameless skill)'} twice in one window"))
+            if isinstance(f, str):
+                fields[f] = line.split(": ", 1)[1]
+                if prev_field is not None and isinstance(prev_field, str) and FIELDS.index(f) < FIELDS.index(prev_field):
+                    out.append((i + 1, f"field order is {', '.join(FIELDS)}, then skills ({f} after {prev_field})"))
+                if prev_field is not None and isinstance(prev_field, tuple):
+                    out.append((i + 1, f"skills come after every head and stat line ({f} after a skill)"))
+            if prev_field is not None:
+                pg = group(prev_field)
+                if pg != g and gap == 0:
+                    out.append((i + 1, f"an empty line between the {pg} and {g} groups"))
+                if pg == g and gap:
+                    out.append((prev_i + 2, f"no empty line inside the {g} group"))
+            seen.append(key)
+            prev_field, prev_i, gap = f, i, 0
+        # his sheet vs a person's
+        name = fields.get("Name")
+        if name == EMPTY or fields.get("Race") == RACE_UNKNOWN:
+            if fields.get("Race", RACE_UNKNOWN) != RACE_UNKNOWN or (name not in (None, EMPTY)):
+                out.append(((top if top is not None else bot) + 1, f"his sheet: Name {EMPTY} and Race {RACE_UNKNOWN} go together"))
+            if " of " in fields.get(EXP_LABEL, ""):
+                out.append(((top if top is not None else bot) + 1, "his EXP has nothing after the number (no 'of')"))
+            if fields.get("Storage", EMPTY) != EMPTY:
+                out.append(((top if top is not None else bot) + 1, f"his Storage is always {EMPTY}"))
+    # notices and prose
+    run, run_start = 0, None
+    for i, k in enumerate(kinds):
+        line = lines[i]
+        if k == "notice":
+            s = line.strip()
+            if s != line:
+                out.append((i + 1, "no spaces before or after a notice"))
+            if not is_notice(s):
+                inner = s[1:-1]
+                why = "not a notice the system gives (【EXP +N】, 【Skill: rank】, 【: rank】, 【Level N】)"
+                if re.match(r"^\s*(stage|molt|evolution)", inner, re.I):
+                    why = "the system shows nothing at a molt (no stage or molt notice)"
+                elif re.search(r"\d\.\d", inner):
+                    why = "a value with decimals in a notice"
+                elif re.search(r"\d{4,}", inner):
+                    why = "numbers from 1,000 need commas"
+                elif re.match(r"^EXP\s*\+\s*0$", inner):
+                    why = "no notice for 0 EXP (silence)"
+                out.append((i + 1, why))
+            if not blank(i - 1) or not blank(i + 1):
+                out.append((i + 1, "a notice is its own paragraph: an empty line before and after"))
+            # next to a window?
+            for step in (-1, 1):
+                j = i + step
+                while 0 <= j < len(lines) and blank(j) and kinds[j] == "blank":
+                    j += step
+                if 0 <= j < len(lines) and kinds[j] == "bar":
+                    out.append((i + 1, "a notice never sits right next to a window: his reaction comes between"))
+                    break
+            if run == 0:
+                run_start = i
+            run += 1
+            if run == MAX_NOTICE_RUN + 1:
+                out.append((run_start + 1, f"more than {MAX_NOTICE_RUN} notices in a row with nothing between"))
+            continue
+        if k == "blank":
+            continue
+        run = 0
+        if k != "prose":
+            continue
+        s = strip_markup(line)
+        if OPEN in line or CLOSE in line:
+            if s.startswith(OPEN) and s.endswith(CLOSE) and s.count(OPEN) == 1:
+                out.append((i + 1, "no markup or quotes around a notice (a notice in italics exports as a thought)"))
+            else:
+                out.append((i + 1, "【】 only around a whole notice on its own line (never inside a sentence)"))
+        elif WRONG_BRACKETS_RE.match(s):
+            out.append((i + 1, f"wrong brackets: a notice is {OPEN}...{CLOSE} (e.g. 【EXP +80】)"))
+        elif OUTSIDE_FIELD_RE.match(s) or OUTSIDE_SKILL_RE.match(s):
+            out.append((i + 1, f"a sheet line outside a window (a missing bar): a sheet sits between two bars of {BAR_LEN} ━"))
+        elif re.search(r"Race:\s*Unreadable", line):
+            out.append((i + 1, "Race shows ??? (\"Unreadable\" is retired)"))
+    return sorted(set(out))
+
+
+def render_window(lines):
+    """A list of sheet lines (empty strings for group gaps) between the two bars."""
+    return "\n".join([BAR] + list(lines) + [BAR])
+
+
+def notice(text):
+    """The notice for its inner text: notice('EXP +80') -> '【EXP +80】'."""
+    return f"{OPEN}{text}{CLOSE}"
