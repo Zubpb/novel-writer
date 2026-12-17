@@ -51,7 +51,7 @@ When the Growth total reaches a threshold, he molts: every stat is multiplied (a
 | Stage | At Growth | per point | Body | What it lets him do | Sample arc 1 lands |
 |---|---|---|---|---|---|
 | 0 hatchling | 0 | 0.020 | cat-sized, grey baby scales, wings open halfway | | ch 1 |
-| 1 first molt | 320 | 0.015 | grey baby scales flake off like sunburnt skin, new ones thicker, still colourless; about a third longer; milk teeth fall out and a sharper set comes in; the torn claw sheds and a new one grows (the molt replaces, it doesn't heal cuts) | bites through feathers and goat hide himself (against 0003's hawk and 0009's chewed meat); all claws grip rock | **0010**, the night after he eats the hawk that beat him |
+| 1 first molt | 320 | 0.015 | grey baby scales flake off like sunburnt skin, new ones thicker, still colourless; about a third longer; milk teeth fall out and a sharper set comes in; the torn claw sheds and a new one grows (the molt replaces, it doesn't heal cuts) | bites through goat hide himself (in 0009 his teeth skid off her goat's hide and he's fed chewed meat; used in 0011); all claws grip rock | **0010**: the kill of the hawk that beat him crosses 320; his body starts changing that night in her nest |
 | 2 second molt | 720 | 0.011 | fox-sized; scales harden (a thorn or talon skids off); first hint of colour, a sheen in the grey in sunlight (which colour: author); nose follows a day-old trail | hunts alone properly in her first absence; survives hits and falls that would have killed him | ch ~19-22 |
 | 3 third molt | 1,500 | 0.008 | dog-sized; wings open fully for the first time, wider than he is long; still can't lift off (heavy, weak flight muscles) | runs down fast prey; breaks a fall or a jump off a ledge with his wings | ch ~35-40 |
 | 4 fourth molt | 2,600 | 0.006 | wolf-sized; jaw and neck thicken | cracks a goat's leg bone for the marrow, like the bones in 0004; strong enough to cling to her back for the crossing | ch ~50-55, off his first mountain goat kill (the arc's step-up) |
@@ -82,17 +82,17 @@ He never flies in arc 1. Stages 5+ are not tuned.
 |---|---|---|---|---|---|---|---|---|
 | 0003 | 5 | 0 | 1.5 | 2.0 | 3.0 | 1.6 | 6.0 | 2.82 |
 | 0004 | 155 | 0 | 2.7 | 2.9 | 3.0 | 2.5 | 6.0 | 3.42 |
-| 0009 | 281 | 0 | 3.7 | 3.7 | 3.0 | 3.2 | 6.0 | 3.92 |
-| 0010 | 348 | 1 | 5.1 | 4.6 | 4.0 | 3.7 | 7.2 | 4.94 |
-| 0020 | 748 | 2 | 8.6 | 8.1 | 4.7 | 6.4 | 8.7 | 7.32 |
-| 0030 | 1,180 | 2 | 10.3 | 9.2 | 6.0 | 6.7 | 9.2 | 8.27 |
-| 0040 | 1,548 | 3 | 13.5 | 11.7 | 8.9 | 8.6 | 10.4 | 10.62 |
-| 0050 | 1,990 | 3 | 14.9 | 12.7 | 9.7 | 8.8 | 10.4 | 11.32 |
-| 0060 (arc end) | 3,043 | 4 | 21.9 | 18.2 | 11.7 | 13.0 | 12.0 | 15.37 |
+| 0009 | 295 | 0 | 3.8 | 3.7 | 3.0 | 3.3 | 6.1 | 3.98 |
+| 0010 | 391 | 1 | 5.3 | 4.7 | 4.1 | 3.9 | 7.3 | 5.07 |
+| 0020 | 785 | 2 | 8.8 | 8.2 | 4.8 | 6.6 | 8.9 | 7.45 |
+| 0030 | 1,197 | 2 | 10.4 | 9.2 | 6.0 | 6.9 | 9.3 | 8.35 |
+| 0040 | 1,560 | 3 | 13.6 | 11.7 | 8.9 | 8.7 | 10.5 | 10.70 |
+| 0050 | 1,999 | 3 | 15.0 | 12.7 | 9.8 | 9.0 | 10.5 | 11.40 |
+| 0060 (arc end) | 3,046 | 4 | 22.0 | 18.2 | 11.8 | 13.2 | 12.1 | 15.45 |
 
 - 100 lizards killed and eaten: Growth 105, mean 3.22, no molt. One goat portion: 150.
 - His Strength passes an untrained adult's 10 around ch 30 (he has no human to compare with, so only the reader can know, and only once human sheets appear).
-- **The arc-1 ending:** over 5x where he hatched, but the hunters' sheets (placeholder: level 10 reads 30, level 20 reads 50) are two to three times his best stat, and the weakest of them is about where he is. Their counters say things like `Growth: 1,450 of 2,100`; his says `3,043` with nothing after it, and he can't tell whether that is a lot.
+- **The arc-1 ending:** over 5x where he hatched, but the hunters' sheets (placeholder: level 10 reads 30, level 20 reads 50) are two to three times his best stat, and the weakest of them is about where he is. Their counters say things like `Growth: 1,450 of 2,100`; his says `3,046` with nothing after it, and he can't tell whether that is a lot.
 
 ## Event log and tools
 

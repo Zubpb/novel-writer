@@ -29,9 +29,10 @@ def replay(events):
 
 
 # The planned batch 0004-0010 (outlines; only 0003 is in the log so far).
+# Reworked 2026-12-17: he keeps the bait marmot (eaten 0008) and kills the hawk himself in 0010.
 BATCH = [("0003", "eat", "hawk egg"), ("0004", "eat", "goat scraps"), ("0005", "kill", "beetle"),
-         ("0005", "eat", "beetle"), ("0009", "eat", "goat scraps"), ("0010", "eat", "hawk"),
-         ("0010", "eat", "hawk egg")]
+         ("0005", "eat", "beetle"), ("0008", "eat", "marmot"), ("0009", "eat", "goat scraps"),
+         ("0010", "eat", "hawk egg"), ("0010", "kill", "hawk"), ("0010", "eat", "hawk")]
 
 
 def sample_arc1():
@@ -82,7 +83,7 @@ check(one_goat > grind.growth / 4, "one goat portion is worth more than a quarte
 # The planned batch.
 st, snaps, molts = replay(BATCH)
 check(snaps["0004"][0] >= 100, "the goat scraps in 0004 are a big, visible jump (100+ Growth)")
-check(molts.get(1) == "0010", "first molt lands in 0010, when he eats the hawk that beat him")
+check(molts.get(1) == "0010", "first molt lands in 0010, set off by killing the hawk that beat him")
 check(snaps["0009"][2] == 0, "no molt before 0010")
 
 # The sample arc 1.
