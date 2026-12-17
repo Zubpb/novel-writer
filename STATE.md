@@ -38,7 +38,7 @@ Batch 0004-0010 (author, 2026-12-17: "work on the rest of the book... until chap
 - [x] Premise and hook
 - [x] Protagonist (Luke, "Lucky")
 - [~] World and tone (foundation: a world that eats dragons, dragons almost gone from human lands; details open)
-- [~] Power system (core decided; math not designed yet)
+- [~] Power system (core decided; provisional math in `bible/system-math.md`, `tools/stats.py`, taste call)
 - [~] The 3-5 big mysteries **with their answers** (decided; details open, see `secrets.md`)
 - [x] Rough ending
 - [ ] Arcs 1-3 planned, with hints 1-2 arcs ahead
