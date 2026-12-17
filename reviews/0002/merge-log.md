@@ -46,3 +46,14 @@ The rib scene was rebuilt with a reason he could give: the night draft, dry moss
 Optional nit not applied: "keep the wind off him" (several roles: "draft"); it was changed from "draft" to cut a triple repeat.
 
 ## Author: "Is this really like the Shadow Slave example??" (2 thoughts vs 13) → per-paragraph Shadow Slave voice pass (10 agents + writer) → c2v10: 8 thoughts and more of his attitude, about 1,940 words.
+
+## Round 10 (c2v10, voice pass): 6 of 16 passed; all roles agree his voice is now there. Fixes:
+- "even" tic (5 in 17 lines) → down to 2. "for even him to catch" → "for him to catch".
+- The whimper was explained twice ("hadn't even been thinking about home" + *Shut up, I'm not even sad.*): that named the grief hint (pov) → "the same noise... and he clamped his jaw shut." + *Shut up. Shut up!*
+- *Fuck!* doubled the squeak-swearing right after it and made a blurt metronome → cut, merged.
+- "the way his own useless little ones..." (tacked-on "the way" comparison) → "His own were useless little things next to those."
+- "The sensible thing was to wait... he lasted until" (dry narrator quip shape) → "He tried to wait for morning, but the next cramp came".
+- *Are you kidding me? Nothing?* (portable, repeated the narration) → *What kind of dragon is cold inside?!*
+- "The pain was unreal: ..." (composed colon reveal in pain) → "Everything he weighed was hanging off that one claw".
+- The hindsight landing line on the draft → "No wonder he was frozen, because...".
+- *I can't even keep moss down?* → *Moss? I can't keep down moss?!*
