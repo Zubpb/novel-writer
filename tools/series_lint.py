@@ -1,16 +1,27 @@
 """Mechanical repetition evidence across chapters, for the series check.
 
 Counts paragraph openers, thought lines, swears and 4-word phrases in a chapter that also appear
-in the previous three chapters.
-Usage: python3 tools/series_lint.py chapters/arc-01/NNNN.md
+in the previous chapters (default 3), found with tools/chapters.py, so it works across arc boundaries and
+with inserts like 0154a.
+Usage: python3 tools/series_lint.py <chapter path or number> [-k 3]
 """
 import collections, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import chapters as C  # noqa: E402
 
 def words(t): return re.findall(r"[a-z']+", t.lower())
 
 def main():
-    p = pathlib.Path(sys.argv[1]); n = int(p.stem[:4])
-    prev = [p.parent / f"{k:04d}.md" for k in range(n - 3, n) if k >= 1 and (p.parent / f"{k:04d}.md").exists()]
+    args = sys.argv[1:]
+    k = 3
+    if "-k" in args:
+        i = args.index("-k"); k = int(args[i + 1]); del args[i:i + 2]
+    if not args:
+        sys.exit(__doc__)
+    p = C.resolve(args[0])
+    if p is None:
+        sys.exit(f"no chapter {args[0]}")
+    prev = [c.path for c in C.previous(C.norm(p.stem), k)]
     cur = p.read_text(encoding="utf-8")
     def grams(t, k=4):
         w = words(t); return collections.Counter(" ".join(w[i:i+k]) for i in range(len(w) - k + 1))

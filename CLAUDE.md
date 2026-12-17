@@ -64,17 +64,20 @@ The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and 
 | `chapters/arc-NN/NNNN.md` | L0: the chapters. 4-digit numbers, never renumbered (use `0154a` to insert). |
 | `outlines/NNNN.md` | The author's direction for each chapter |
 | `state/` | Stat and item change log per chapter (JSON) and the entity list |
-| `tools/` | Scripts: context loader, state calculator and checker, growth simulation |
+| `tools/` | Scripts: `chapters.py` (find chapters across arcs), `context.py` (budgeted reading lists), `make_summaries.py` (missing summaries, format check), the review gate, lint, the game engine (`tools/game/`), exports. `test_scale.py` tests them at 1000 chapters. |
 | `ideas/inbox.md` | Not canon until the author approves |
 
-## Context loading (used once chapters exist)
+## Context loading (implemented: `tools/context.py`)
 
-Default budget about 200k tokens; "deep" mode about 600k for finales, reveals, and retcons (changes to things already written).
+Nothing ever reads "every chapter": the book will pass 1000 chapters. Every agent reads the list `python3 tools/context.py NNNN --role drafter|checker|planner|reader` prints, in its order.
+Default budget about 200k tokens; `--deep` about 600k for finales, reveals, and retcons (changes to things already written). Tokens are estimated at 4 characters per token.
 Fill order: fixed files → entities in the outline → last ~10 chapters in full → chapters pulled in for relevance (thread setups being paid off, a returning character's last appearance) → the rest of the current arc at L1 → previous arcs at L2 → arc and volume summaries. Leftover budget upgrades the most recent material first.
+**Reader mode** (`--role reader`, for reader-sim and the blind readers): the book page, summaries of older chapters and the last ~5 chapters in full; never plot, bible, outline or state files.
+Chapters are found with `tools/chapters.py` (any arc folder, inserts like 0154a, previous chapters across arc boundaries). The first chapter of a new arc gets an `Arc: NN` line in its outline (or `--arc NN`). Summaries are required for this to work: `tools/make_summaries.py` lists missing ones and checks their format; the agent doing a chapter's bookkeeping writes them. `python3 tools/test_scale.py` checks all of this on a fake 1000-chapter book.
 
 ## Publishing to Webnovel
 
-Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md` and give the author `exports/NNNN.txt`. The app drops italics when pasting, so in that file his thoughts are in single quotes (‘like this’) and scene breaks are `***`. The chapter title is typed separately in the app (just the title, no "Chapter N").
+Webnovel's editor doesn't read markdown. After every finished chapter, run `python3 tools/export_chapter.py NNNN` (or the chapter's path) and give the author `exports/NNNN.txt`. The app drops italics when pasting, so in that file his thoughts are in single quotes (‘like this’) and scene breaks are `***`. The chapter title is typed separately in the app (just the title, no "Chapter N").
 
 ## Git
 

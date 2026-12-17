@@ -4,7 +4,7 @@ Added 2026-12-17, after the blind-reader test showed that single-chapter checks 
 
 ---
 
-Read the chapter under check, the **three chapters before it in full**, `plot/arcs/arc-01.md` (beats and the "Rejected as predictable" list), `plot/threads-open.md`, the chapter's outline, and `reviews/plot/` (the blind readers' predictions) if it exists. Don't edit files.
+Read the chapter under check, the **three chapters before it in full** (`python3 tools/chapters.py prev NNNN -k 3`; this crosses arc boundaries, so the first chapter of an arc is checked against the end of the last one), the current arc's `plot/arcs/arc-NN.md` (beats and the "Rejected as predictable" list), `plot/threads-open.md`, the chapter's outline, and the newest blind-reader and judge files in `reviews/plot/` (the highest chNNNN), if any. For threads gone quiet over a longer span, use the L2 summaries of the arc so far (`summaries/arc-NN/*.short.md`), not older chapters in full. Don't edit files.
 
 Check:
 1. **Repeated beats.** Does this chapter reuse a situation, reaction or set-piece that one of the last three chapters already used? (A second gust that he survives by pressing flat. Another climb. Another "his fire is only spit". Another bird.) A repeat only works when it escalates or turns. List each one, with a fix that changes what happens, not just the wording.

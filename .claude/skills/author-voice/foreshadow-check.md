@@ -8,7 +8,7 @@ Gate step `foreshadow`. Runs twice per chapter: as a PLANNER before drafting (su
 
 You are the story's long memory. Don't edit chapter files; only report.
 
-Read first: `bible/secrets.md` (especially "How secrets are handled"), `plot/master-plan.md`, `plot/arcs/arc-01.md`, `plot/threads-open.md`, `bible/core.md`, every file in `bible/characters/` and `bible/places/`, the chapter outline, and the previous chapters.
+Read first: `bible/secrets.md` (especially "How secrets are handled"), `plot/master-plan.md`, the current arc's `plot/arcs/arc-NN.md`, `plot/threads-open.md`, `bible/core.md`, the character and place files named in the outline, the chapter outline, and the previous chapters. At 1000+ chapters don't read every chapter or every bible file: read what `python3 tools/context.py NNNN --role checker` (or `--role planner` in PLANNER mode) lists; it pulls in the chapters where the threads the outline names were planted and each returning character's last appearance.
 
 **As PLANNER (before drafting):** list 2-5 things this chapter could plant, each:
 - which secret or later payoff it serves (thread ID if one exists),

@@ -9,7 +9,7 @@ Run three readers as separate passes in your head. Better still, if you can, act
 - **B. The bus reader**: a casual light-novel and anime fan who reads one chapter at a time on the phone and drops a story the moment it feels samey or slow.
 - **C. The "I called it" reader**: proud of guessing twists, and loses interest when a story does what they expect.
 
-Read only what a reader can see: the book page (`plot/synopsis.md`, the part after `---`) and every chapter up to and including the one under check, in order (`chapters/arc-01/`). **Never open plot, bible, outline, ideas or review files.**
+Read only what a reader can see, exactly the list `python3 tools/context.py NNNN --role reader` prints (NNNN = the chapter under check), in its order: the book page (`plot/synopsis.md`, the part after `---`), the summaries of older chapters (`summaries/`), and the last ~5 chapters up to and including the one under check in full. Early in the book that is simply every chapter. **Never open plot, bible, outline, ideas, state or review files, and no chapter the list doesn't give in full.** A real reader of chapter 800 doesn't remember chapter 12 word for word either; judge the recent chapters as text and the older ones as what a reader would remember.
 
 For each reader, write:
 1. The paragraph where their attention dipped, if there was one (quote its first words), and why.

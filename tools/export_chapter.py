@@ -3,7 +3,7 @@
 *text* becomes real italics, "---" becomes a centred scene break, and the
 "# Chapter N: Title" heading becomes just the title (Webnovel numbers chapters itself).
 
-Usage: python3 tools/export_chapter.py chapters/arc-01/0001.md
+Usage: python3 tools/export_chapter.py chapters/arc-NN/NNNN.md   (or just the number: 0154, 154a)
 Writes exports/<number>.txt (paste this into the Webnovel app; thoughts in single quotes) and exports/<number>.html.
 """
 import html
@@ -11,7 +11,14 @@ import pathlib
 import re
 import sys
 
-src = pathlib.Path(sys.argv[1])
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import chapters as _C  # noqa: E402
+
+if len(sys.argv) != 2:
+    sys.exit(__doc__)
+src = _C.resolve(sys.argv[1])
+if src is None:
+    sys.exit(f"no chapter {sys.argv[1]} in chapters/arc-*/")
 
 # The review gate: no export until every review step has run on this exact text.
 import hashlib
@@ -25,7 +32,7 @@ lines = src.read_text(encoding="utf-8").split("\n")
 
 title = ""
 if lines and lines[0].startswith("# "):
-    title = re.sub(r"^#\s*Chapter\s*\d+\s*:\s*", "", lines[0][2:].strip()) or lines[0][2:].strip()
+    title = re.sub(r"^#\s*Chapter\s*\d+[a-z]?\s*:\s*", "", lines[0][2:].strip()) or lines[0][2:].strip()
     lines = lines[1:]
 
 paragraphs = [p.strip() for p in "\n".join(lines).split("\n\n") if p.strip()]

@@ -316,7 +316,13 @@ EVENT_KEYS = {
     "expect": {"what", "value", "skill", "stat", "item", "where"},
 }
 COMMON_KEYS = {"chapter", "event", "day", "who", "note"}
-CHAPTER_RE = re.compile(r"^\d{4}[a-z]?$")
+CHAPTER_RE = re.compile(r"^\d{4,}[a-z]?$")
+
+
+def chapter_key(ch):
+    """Sort key for a chapter number: "0154" < "0154a" < "0154b" < "0155" < "10000" (inserts sort after their base)."""
+    m = re.match(r"^(\d+)([a-z]*)$", str(ch))
+    return (int(m.group(1)), m.group(2)) if m else (float("inf"), str(ch))
 
 
 class World:
@@ -336,7 +342,12 @@ class World:
         new = World.__new__(World)
         memo[id(self)] = new
         for k, v in self.__dict__.items():
-            setattr(new, k, copy.deepcopy(v, memo))
+            if k == "records":
+                # records are append-only and never changed after apply(): share them (a full log of
+                # ~20k events would otherwise make every copy slow)
+                new.records = list(v)
+            else:
+                setattr(new, k, copy.deepcopy(v, memo))
         return new
 
     # --- people from character data
@@ -403,7 +414,7 @@ class World:
             raise GameError("every event needs a chapter like \"0003\" (or \"0154a\")")
         if isinstance(ev.get("day"), bool) or not isinstance(ev.get("day"), int) or ev["day"] < 1:
             raise GameError("every event needs a whole in-story \"day\" (1 = the hatching day)")
-        if self.records and ev["chapter"] < self.records[-1]["event"]["chapter"]:
+        if self.records and chapter_key(ev["chapter"]) < chapter_key(self.records[-1]["event"]["chapter"]):
             raise GameError(f"out of chapter order (after {self.records[-1]['event']['chapter']})")
         if self.day is not None and ev["day"] < self.day:
             raise GameError(f"out of day order (day {ev['day']} after day {self.day})")
@@ -865,8 +876,9 @@ def replay(events, data=None, upto=None, snapshots=False):
 
 
 def index_after_chapter(events, chapter):
-    """Number of events up to and including chapter NNNN."""
-    return sum(1 for e in events if e["chapter"] <= chapter)
+    """Number of events up to and including chapter NNNN (inserts like 0154a count as after 0154)."""
+    k = chapter_key(chapter)
+    return sum(1 for e in events if chapter_key(e["chapter"]) <= k)
 
 
 # ---------------------------------------------------------------- sheets

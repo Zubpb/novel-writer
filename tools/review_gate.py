@@ -4,6 +4,8 @@ Each step's report is saved in reviews/NNNN/<step>.md, stamped with the sha256 o
 it was run on. The last steps must have been run on the exact current text, so any edit after them
 means running them again.
 
+<chapter.md> may also be a chapter number (0154, 154a); it is found in any arc folder (tools/chapters.py).
+
 Usage:
   python3 tools/review_gate.py record <chapter.md> <step> <report-file>   save a step's report
   python3 tools/review_gate.py lint <chapter.md>                          run lint_chapter.py and record it
@@ -24,6 +26,8 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import chapters as C  # noqa: E402
 ANY_VERSION = ["fresh-eyes", "sections"]
 CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match", "fun", "pace"]
 # Steps added later (author, 2026-12-17): required from this chapter number on, so finished chapters keep passing.
@@ -82,14 +86,22 @@ def problems(path):
 
 
 def find_chapter(num):
-    hits = sorted((ROOT / "chapters").glob(f"*/{num}.md"))
-    return hits[0] if hits else None
+    return C.find(num)
+
+
+def chapter_arg(x):
+    p = C.resolve(x)
+    if p is None:
+        sys.exit(f"no chapter {x!r} (give chapters/arc-NN/NNNN.md or a number like 0154)")
+    return str(p)
 
 
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     cmd = sys.argv[1]
+    if cmd in ("record", "lint", "numbers", "check") and len(sys.argv) > 2:
+        sys.argv[2] = chapter_arg(sys.argv[2])
     if cmd == "record":
         record(sys.argv[2], sys.argv[3], pathlib.Path(sys.argv[4]).read_text(encoding="utf-8"))
     elif cmd == "lint":

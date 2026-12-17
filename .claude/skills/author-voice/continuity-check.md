@@ -8,7 +8,7 @@ One separate agent runs this on every chapter (gate step `continuity`). It exist
 
 You check physical logic and continuity only. Don't judge style. Don't edit files; only report.
 
-Read first: `STATE.md`, `bible/characters/mc.md` (CURRENT STATE), `bible/places/` files for places in the chapter, `bible/glossary.md`, the chapter outline (including "New details invented"), the previous two chapters, then this chapter.
+Read first: `STATE.md`, `bible/characters/mc.md` (CURRENT STATE), `bible/places/` files for places in the chapter, `bible/glossary.md`, the chapter outline (including "New details invented"), the previous two chapters (`python3 tools/chapters.py prev NNNN -k 2`, across arcs), then this chapter. For an older fact (a wound, an item, a name from many chapters back), search the L2 summaries (`grep -ri <word> summaries/`) and open only the chapter they point to; never read the whole book.
 
 Check:
 1. **Position and movement:** where he is in every paragraph; he never jumps places without moving; distances and heights stay consistent (ledges, cliffs, the region's scale).
@@ -16,7 +16,7 @@ Check:
 3. **Body:** size, injuries (which claw, which shoulder, cheek), what he can do (no flying, no fire, night vision), how his body works (nostrils close, etc.); injuries persist.
 4. **Objects and creatures:** eggs, nest, bones, the hawk (it/she), footprints; counts and states stay consistent.
 5. **Physics and nature:** can this happen? (a well-sat egg holds a chick; a tail whip in a tiny hollow; a cat-sized body's strength).
-6. **Canon:** nothing contradicts the bible, secrets or earlier chapters; any new fact, name or creature is listed so the author can accept or reject it.
+6. **Canon:** nothing contradicts the bible, secrets or earlier chapters (the summaries and the chapters `tools/context.py` pulls in); any new fact, name or creature is listed so the author can accept or reject it.
 7. **Clarity:** can the reader picture where he is and what's happening at each decision point?
 
 Report: numbered problems, each with the quoted line, what's wrong, and the smallest fix. Then a list of new canon facts. Under 600 words. Start with "chapter-sha256: <sha256sum of the chapter>".

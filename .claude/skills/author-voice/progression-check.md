@@ -6,7 +6,7 @@ Two modes. **PLANNER** (before drafting): propose where the chapter's growth bea
 
 ---
 
-Read the chapter (or the outline, for PLANNER mode), the three chapters before it, `bible/power-system.md`, `bible/system-math.md`, and the output of `python3 tools/stats.py log --after NNNN` and `python3 tools/stats.py sheet --after NNNN`. Don't edit files.
+Read the chapter (or the outline, for PLANNER mode), the three chapters before it (`python3 tools/chapters.py prev NNNN -k 3`, across arcs), `bible/power-system.md`, `bible/system-math.md`, and the output of `python3 tools/stats.py log --after NNNN` and `python3 tools/stats.py sheet --after NNNN`. Don't edit files.
 
 Check:
 1. **Growth this chapter.** Does he get stronger, or clearly closer to it (a real step toward a big meal, a molt or a better kill)? A chapter with no growth and no step toward it needs a reason the reader feels (such as being caught), and the next chapter has to pay that back.

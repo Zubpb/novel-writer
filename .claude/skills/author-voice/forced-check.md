@@ -8,7 +8,7 @@ The other checkers judge single lines (hunt-sense: "would he really think this h
 
 ---
 
-Read the chapter, its outline (including "Claude's calls" and the taste calls), the three chapters before it, and `bible/characters/mc.md`. Don't edit files.
+Read the chapter, its outline (including "Claude's calls" and the taste calls), the three chapters before it (`python3 tools/chapters.py prev NNNN -k 3`, across arcs), and `bible/characters/mc.md`. Don't edit files.
 
 For every planned element (each outline beat, each heart, growth or fun beat, each plant or foreshadowing detail, each system line, each author line), ask:
 

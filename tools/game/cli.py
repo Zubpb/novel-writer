@@ -29,6 +29,7 @@ state/arc-NN.json in order. Hidden values (G, thresholds, odds) are for planners
 import argparse
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -37,8 +38,16 @@ import engine as E  # noqa: E402
 STATE = E.ROOT / "state"
 
 
+def arc_logs():
+    """Every state/arc-NN.json in arc order (numeric, so arc-100 comes after arc-99)."""
+    def key(p):
+        m = re.match(r"arc-(\d+)", p.stem)
+        return (int(m.group(1)) if m else float("inf"), p.stem)
+    return sorted(STATE.glob("arc-*.json"), key=key)
+
+
 def load_events(paths=None):
-    paths = paths or sorted(STATE.glob("arc-*.json"))
+    paths = paths or arc_logs()
     out = []
     for p in paths:
         out += E.load_log(p)

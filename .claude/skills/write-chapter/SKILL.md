@@ -17,10 +17,13 @@ Record each step as it's done: `python3 tools/review_gate.py record <chapter> <s
 
 ## 1. Load
 
+**Read what `python3 tools/context.py NNNN --role drafter` lists, in its order** (`--role checker` for checkers, `--role planner` for planners, `--role reader` for simulated readers; `--deep` for finales, reveals and retcons). It is CLAUDE.md's budgeted reading list and works the same at chapter 1000: the fixed files below, the outline's characters and places, the last ~10 chapters in full, the chapters that planted the threads the outline names and each returning character's last appearance, then summaries. Never read "every chapter". Find chapters with `tools/chapters.py` (`find`, `prev NNNN -k 3`, `arc`, `info`), never by guessing an arc folder. The first chapter of a new arc gets an `Arc: NN` line in its outline.
+
+What the list holds:
 - `CLAUDE.md`, `STATE.md`, the chapter's `outlines/NNNN.md`.
 - `bible/style-guide.md` (especially "How Shadow Slave does it") and **`bible/voice-examples.md`**. Read the examples right before drafting, not at the start of a long session.
 - `bible/core.md`, `bible/secrets.md`, `plot/threads-open.md` (what may be planted), and the files for any character or place in the outline.
-- The previous three chapters in full, for voice, continuity and the series check.
+- The previous chapters in full (the last ~10; the series check uses the three before it, `tools/chapters.py prev NNNN -k 3`, across arc boundaries), and older chapters as summaries.
 - `.claude/skills/autopilot/METHODS.md`: every method we use; use each one that applies.
 
 ## 2. Settle open questions yourself
@@ -90,8 +93,8 @@ The author asked for separate agents each checking their own thing, run in paral
 | `fresh-eyes` | `reviewer-prompt.md` | a reader's whole-chapter view |
 | `sections` | `reviewer-prompt.md` + one section's text (`tools/split_sections.py`) | one agent per section, all in parallel; recorded together as one report |
 | `slop` (from 0004) | `slop-pass.md` | the no-ai-slop eval, item by item |
-| `series` (from 0004) | `series-check.md` + `tools/series_lint.py` | against the 3 previous chapters: repeated beats and tics, same-shape loops, no movement, quiet threads |
-| `reader-sim` (from 0004) | `reader-sim.md` | 3 simulated readers read the book so far: would they click next, where did they get bored |
+| `series` (from 0004) | `series-check.md` + `tools/series_lint.py` | against the 3 previous chapters (across arcs): repeated beats and tics, same-shape loops, no movement, quiet threads |
+| `reader-sim` (from 0004) | `reader-sim.md` | 3 simulated readers read the book so far (`tools/context.py NNNN --role reader`: summaries, then the last ~5 chapters in full): would they click next, where did they get bored |
 | `progression` (from 0004) | `progression-check.md` | he grows or gets closer; the growth is earned, felt, seen and used; evolution beats; numbers fit the script |
 | `heart` (from 0004) | `heart-check.md` | an emotional pull in every chapter (his real wounds; big ones planned per arc); an ensemble score of 3 readers |
 | `natural` (from 0004) | `forced-check.md` | nothing feels forced: every requested beat has a cause in the scene, the right timing and size, and no seams; it gets moved or cut rather than forced |
@@ -103,18 +106,19 @@ Agents flag; they don't write replacement prose. Each problem has one owner (tab
 
 **Round 2+: re-check.** All agents again in parallel, on the changed lines only. Repeat until every role reports no real problems (author, 2026-12-16: "until all roles say it's good"). If two rounds in a row flip the same line back and forth, stop on that line and list it for the author instead.
 
-**Author.** Send `exports/NNNN.txt` plus `exports/NNNN.numbered.txt` (`python3 tools/number_paragraphs.py <chapter>`), so the author can answer "P14: AI". Every line the author flags goes the same day into voice-examples section 2, `tests/rejected_lines.txt`, a lint pattern if it has a shape, and the hunters' examples.
+**Author.** Send `exports/NNNN.txt` plus `exports/NNNN.numbered.txt` (`python3 tools/number_paragraphs.py NNNN`), so the author can answer "P14: AI". Every line the author flags goes the same day into voice-examples section 2, `tests/rejected_lines.txt`, a lint pattern if it has a shape, and the hunters' examples.
 
 ## 7. Bookkeeping
 
 - List every new name, creature, fact or detail at the bottom of the outline under "New details invented in the draft".
 - Update the main character's CURRENT STATE, and `STATE.md` (last chapter, next step).
 - Note any thread planted in `plot/threads-open.md`.
+- **Summaries (required; the context loader reads older chapters only through them):** follow `python3 tools/make_summaries.py prompt NNNN` to write `summaries/arc-NN/NNNN.md` (L1) and `NNNN.short.md` (L2), then `python3 tools/make_summaries.py check NNNN`. At an arc's end, also `_arc.md` (`make_summaries.py prompt-arc NN`), and tag `end-arc-NN`. `python3 tools/make_summaries.py missing` must print nothing before a batch starts.
 
 ## 8. Deliver
 
 - Record the final reports of every step in the table above on the final text, then `python3 tools/review_gate.py check <chapter>` must pass.
-- `python3 tools/export_chapter.py chapters/arc-NN/NNNN.md`, then send `exports/NNNN.txt`.
+- `python3 tools/export_chapter.py NNNN` (a number or the path; any arc), then send `exports/NNNN.txt`.
 - Tell the author in plain words what happens and what changed. No stats, no process talk.
 - Commit and push.
 

@@ -15,8 +15,10 @@ Rules:
     some out; those are listed, not failed). Anything else in brackets on its own line fails, including any
     stage or molt notice (the system shows nothing at a molt).
 
-Log the chapter's events in state/arc-NN.json first (python3 tools/game/cli.py preview ... helps).
-Usage: python3 tools/check_numbers.py chapters/arc-01/NNNN.md   (exit 1 on a mismatch)
+Log the chapter's events in state/arc-NN.json first (python3 tools/game/cli.py preview ... helps). The log is
+every state/arc-NN.json in arc order (tools/game/cli.py load_events), so a chapter in any arc checks against
+everything before it; inserts like 0154a sort after 0154 (engine.chapter_key).
+Usage: python3 tools/check_numbers.py chapters/arc-NN/NNNN.md   (or a number like 0154; exit 1 on a mismatch)
 """
 import pathlib
 import re
@@ -25,6 +27,8 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "game"))
 import engine as E  # noqa: E402
 import cli  # noqa: E402
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import chapters as C  # noqa: E402
 
 STRIP = " \t>*_‘’'\"“”`"
 
@@ -103,7 +107,7 @@ def block_problems(block, world, data):
 
 def check(path, events=None, data=None):
     """Returns (ok, report lines)."""
-    path = pathlib.Path(path)
+    path = C.resolve(path) or pathlib.Path(path)
     num = path.stem
     data = data or E.Data()
     blocks, notices = parse(path.read_text(encoding="utf-8"), data)
