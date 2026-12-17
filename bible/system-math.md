@@ -156,7 +156,7 @@ The counter's label is **EXP** (author's word, twice). On a human sheet EXP fill
 
 ```
 Name:
-Race: Unreadable
+Race: ???
 Class:
 Level:
 EXP: 155
@@ -171,7 +171,7 @@ Senses: 6.00
 Climbing: 1
 ```
 
-- **Name, Class, Level, Storage** blank; **Race: Unreadable** (T01). Whole-number EXP with commas from 1,000.
+- **Name, Class, Level, Storage** blank; **Race: ???** (T01). Whole-number EXP with commas from 1,000.
 - **Skills** go below the stats, one per line, `Name: rank`, in the order he got them (section 4). A skill the system can't name shows as `: 1` (section 4.1).
 - **Notices** appear by themselves, for a moment, and go. On the page they're in square brackets on their own line (Webnovel drops italics): `[EXP +150]`, `[Climbing: 2]`, `[: 1]`, and for humans `[Level 15]`. Only these kinds: EXP after an eat or kill that gave at least 1 (nothing for 0: the beetle kill in 0005 is silence); a skill or combo line when it's noticed or ranks up; nothing at a molt (the stat lines just go blank, 3.2).
 - **On the page:** each notice gets its own line, then one beat of his reaction before the next; never more than three in a row. The full sheet at most every 2-3 chapters, plus every molt, and only when something changed that the reader can feel. Hidden values (G, trace, rel, thresholds, hit odds) never appear in a chapter.
