@@ -44,3 +44,5 @@ The rib scene was rebuilt with a reason he could give: the night draft, dry moss
 
 ## Round 9 (c2v9): all 16 PASS. Gate passed. Exported.
 Optional nit not applied: "keep the wind off him" (several roles: "draft"); it was changed from "draft" to cut a triple repeat.
+
+## Author: "Is this really like the Shadow Slave example??" (2 thoughts vs 13) → per-paragraph Shadow Slave voice pass (10 agents + writer) → c2v10: 8 thoughts and more of his attitude, about 1,940 words.
