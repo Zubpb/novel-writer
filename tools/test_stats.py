@@ -135,7 +135,7 @@ rc, out = run("human", "--level", "3", "--class", "porter")
 check(rc == 0 and "Strength: 1,750" in out and "EXP: 0 of 1,600" in out, "stats.py human --level 3 --class porter")
 rc, out = run("human")
 check(rc == 0 and "Level: 0" in out and "Strength: 1,000" in out and "Class: --" in out, "stats.py human (level 0)")
-rc, out = run("preview", "eat", "mountain", "goat", "--portion", "0.25")
+rc, out = run("preview", "eat", "mountain", "goat", "--portion", "0.25", "--after", "0003")
 check(rc == 0 and "EXP +150" in out, "stats.py preview eat mountain goat --portion 0.25")
 rc, out = run("preview", "kill", "hawk", "--after", "0003")
 check(rc == 0 and "EXP +60" in out, "stats.py preview kill hawk")
@@ -219,7 +219,7 @@ plan_cases = [
     ("0010", "【Bite Lv. 2】\n\nx\n\n【Lockjaw Lv. 1】\n\nx\n\n【EXP +44】\n\nx\n\n【EXP +57】\n\nx\n\n"
              + win("Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 348", "Storage: --", "",
                    "Strength: --", "Toughness: --", "Speed: --", "Endurance: --", "Senses: --", "",
-                   "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
+                   "Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
     ("0011", win("Strength: 495", "Toughness: 432", "Speed: 438", "Endurance: 351", "Senses: 752"), True, "0011: the stats after the molt"),
 ]
 for chap, text, want, label in plan_cases:

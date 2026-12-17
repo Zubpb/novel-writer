@@ -706,7 +706,9 @@ class Validation(unittest.TestCase):
 
     def test_real_log_is_valid(self):
         import cli
-        w = E.replay(cli.load_events(), D)
+        evs = cli.load_events()
+        E.replay(evs, D)                                                  # the whole log replays
+        w = E.replay(evs, D, upto=E.index_after_chapter(evs, "0003"))     # chapters after 0003 may be logged by now
         self.assertEqual(w.him.exp, 5)
 
     def test_determinism(self):

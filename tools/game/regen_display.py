@@ -36,7 +36,7 @@ import sysfmt as F  # noqa: E402
 STAT_NAMES = "|".join(F.STATS)
 OLD_FIELD = re.compile(r"^(Name|Race|Class|Level|EXP|Storage|" + STAT_NAMES + r"|[A-Z][A-Za-z ]*|):\s*(.*)$")
 RENAMED = {"Hold Fast": "Lockjaw"}                         # old display name -> new (data/combos.json, skills.json)
-RENAMED_RE = re.compile(r"\b(" + "|".join(map(re.escape, RENAMED)) + r")\b")
+RENAMED_RE = re.compile(r"(?<!\")\b(" + "|".join(map(re.escape, RENAMED)) + r")\b(?!\")")   # a quoted old name is history
 SKILL_NOTICE_OLD = re.compile(r"【([A-Z][A-Za-z ]*|): (\d{1,2})】")
 BT_SKILL_OLD = re.compile(r"`([A-Z][A-Za-z ]*|): (\d{1,2})`")
 
