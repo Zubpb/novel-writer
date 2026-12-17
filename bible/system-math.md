@@ -4,7 +4,7 @@
 
 Binding rules this design serves (`power-system.md`): growth is the main pleasure; he can't interact with the system (no menu, no picks, no shop); true dragons start weak and end far above humans; the system reads him badly. Secrets it encodes without saying them: `secrets.md` #1, #2, #4, #9.
 
-**Where the numbers come from.** Every number in this file was printed by code, never worked out by hand: `python3 tools/game/spec_reference.py` (revision 2 implements the revised rules below in full). **The engine is built** (`tools/game/engine.py`, data in `tools/game/data/`, CLI `tools/game/cli.py`; `tools/stats.py` is a thin wrapper around it). Its tests, `python3 tools/game/test_engine.py`, assert every worked example in this file; where the engine and this file disagree, a test fails. The reference script is kept only as a cross-check. A second, independent suite, `python3 tools/game/test_adversarial.py`, recomputes the rules by hand from this file (not from the engine's code) and must also pass.
+**Where the numbers come from.** Every number in this file was printed by code, never worked out by hand: `python3 tools/game/spec_reference.py` (revision 2 implements the revised rules below in full). **The engine is built** (`tools/game/engine.py`, data in `tools/game/data/`, CLI `tools/game/cli.py`; `tools/stats.py` is a thin wrapper around it). Its tests, `python3 tools/game/test_engine.py`, assert every worked example in this file; where the engine and this file disagree, a test fails. **The ch 1-11 numbers in this file (2.1, 5.3, 8) are the planned events of outlines 0004-0010**, replayed from `tools/game/fixtures/planned-ch01-11.json` (test class `PlannedBatch`); when an outline's events change, change that fixture and re-run, and this file's tables with them. (An older sample log, `fixtures/sample-ch01-11.json`, is kept only for engine-mechanics tests; its numbers are not the story's and are not in this file.) The reference script is kept only as a cross-check. A second, independent suite, `python3 tools/game/test_adversarial.py`, recomputes the rules by hand from this file (not from the engine's code) and must also pass.
 
 ---
 
@@ -88,21 +88,21 @@ gain to stat s = EXP (the rounded number) × per_point(stage held before the eve
 
 **Stomach.** He can eat at most **0.3 × his body mass in kg per in-story day** (body mass of the stage he held at the start of that day: 0.75 kg as a hatchling). The engine checks every eat's kg against what's left of the day. A big animal is eaten over several days, and the meal that wins is the one with the growth-rich parts (2.3).
 
-**Worked example (ch 3-11 with sample days; the replanner sets the real days):**
+**Worked example: the planned ch 3-10 (outlines 0004-0010, real days; `python3 tools/stats.py log` once the events are logged, or replay `tools/game/fixtures/planned-ch01-11.json`):**
 
 | Ch | Day | Event | M before | rel | n | Portion (kg) | EXP | Total |
 |---|---|---|---|---|---|---|---|---|
 | 0003 | 2 | eat hawk egg (G 30, P 0.5) | 2.800 | 0.25 (clamped) | 0 | 1 (0.06) | 4.5 → **5** | 5 |
 | 0004 | 2 | eat mountain goat, her leftovers (G 400, P 25) | 2.820 | 2.5 (clamped) | 0 | 0.25 (0.214, mostly heart) | **150** | 155 |
-| 0005 | 2 | kill beetle (G 4, P 0.2) | 3.420 | 0.25 | 0 | | 0.4 → **0** | 155 |
-| 0005 | 2 | eat beetle | 3.420 | 0.25 | 0 | 1 (0.005) | 0.6 → **1** | 156 |
-| 0008 | 4 | eat marmot (G 40, P 2) | 3.424 | 0.584 | 0 | 0.579 (0.75, stomach full) | **8** | 164 |
-| 0009 | 5 | eat mountain goat, her chewed portion | 3.456 | 2.5 | 1 | 0.25 (0.214) | **125** | 289 |
-| 0010 | 6 | eat hawk egg, the second egg | 3.956 | 0.25 | 1 | 1 (0.06) | **3** | 292 |
-| 0010 | 6 | kill hawk (G 70, P 6) | 3.968 | 1.512 | 0 | | **42** → first molt | 334 |
-| 0010 | 6 | eat hawk | 4.885 (after the molt multipliers) | 1.228 | 0 | 0.890 (0.69, stomach full) | **46** | 380 |
+| 0005 | 3 | kill beetle (G 4, P 0.2) | 3.420 | 0.25 | 0 | | 0.4 → **0** | 155 |
+| 0005 | 3 | eat beetle | 3.420 | 0.25 | 0 | 1 (0.005) | 0.6 → **1** | 156 |
+| 0008 | 5 | eat marmot (G 40, P 2) | 3.424 | 0.584 | 0 | 0.579 (0.7495, stomach full) | **8** | 164 |
+| 0009 | 6 | eat mountain goat, her chewed lump (part of the heart) | 3.456 | 2.5 (clamped) | 1 | 0.16 (0.1372) | **80** | 244 |
+| 0010 | 7 | eat hawk egg, the second egg (logged; left off the page) | 3.776 | 0.25 | 1 | 1 (0.06) | **3** | 247 |
+| 0010 | 7 | kill hawk (G 70, P 6) | 3.788 | 1.584 | 0 | | **44** | 291 |
+| 0010 | 7 | eat hawk | 3.964 | 1.514 | 0 | 0.8903 (0.6899, stomach full; about 0.5 kg of her left, mostly wings and feathers) | **57** → first molt (crosses 320) | 348 |
 
-Sheet values: after 0004 Strength 2.70, Toughness 2.94, Speed 3.00, Endurance 2.46, Senses 6.00; after 0005 Toughness 2.95, Endurance 2.47; after 0008 Strength 2.76, Endurance 2.53, Senses 6.03; after 0009 Strength 3.76, Toughness 3.70, Speed 3.00, Endurance 3.28, Senses 6.03; after the molt (shown in 0011) Strength 5.25, Toughness 4.66, Speed 4.11, Endurance 3.82, Senses 7.28.
+Sheet values: after 0004 Strength 2.70, Toughness 2.94, Speed 3.00, Endurance 2.46, Senses 6.00; after 0005 Toughness 2.95, Endurance 2.47; after 0008 Strength 2.76, Endurance 2.53, Senses 6.03; after 0009 Strength 3.40, Toughness 3.43, Speed 3.00, Endurance 3.01, Senses 6.03 (EXP 244 of a hidden 320: 76%, the "itching" band); after 0010 the stat lines are blank (molt window); after the molt (shown in 0011) Strength 4.95, Toughness 4.32, Speed 4.38, Endurance 3.51, Senses 7.52.
 
 ### 2.2 What a thing is worth (the hidden rule)
 
@@ -195,7 +195,7 @@ When his EXP total reaches a threshold, he molts. The thresholds are **only in t
 
 Inside a molt window the five stat lines show **blank**, like his name (the system can't read a body that's changing). EXP and skills still show. When the window ends they come back, all higher at once. In fights inside the window he is soft: state ×0.7 on Armour and Power (section 4.6, category S). `check_numbers.py` accepts blank stat lines only inside a window.
 
-**Before a molt (planner rule).** `stats.py next` (planners only) prints how close he is as a band: under 75% of the way from the last threshold, nothing; 75-90%, **itching**; 90% and up, **close**. Body signals escalate over at least two chapters before every molt: itching, then flaking and tight skin, then not being able to sleep. After 0009 he's at 289 of 320 (90%): close, which is the itch in the 0009 outline.
+**Before a molt (planner rule).** `stats.py next` (planners only) prints how close he is as a band: under 75% of the way from the last threshold, nothing; 75-90%, **itching**; 90% and up, **close**. Body signals escalate over at least two chapters before every molt: itching, then flaking and tight skin, then not being able to sleep. After 0009 (planned) he's at 244 of 320 (76%): itching, which is the itch and the sleepless night in the 0009 outline; 0010's meal crosses it.
 
 **Aging.** Time alone gives him nothing: growth that comes from waiting would be cheap growth (`power-system.md`, "Growth can't be cheap"). Aging works through the molts: each takes days, and a body only changes when it has eaten enough. For other creatures, age is in the data (a hawk chick and an adult hawk are different stat blocks).
 
@@ -269,8 +269,8 @@ Each skill adds a fixed bonus per rank to the rolls in its **`rolls` list**, in 
 
 | Skill | Tags | Rolls | Per rank | Who |
 |---|---|---|---|---|
-| Climbing | movement, grip | climb speed, grip, hold (only while braced) | +10% | him (sample: noticed in 0003) |
-| Bite | strike, natural, hold | bite Power | +10% | him (sample: noticed at the hawk kill, 0010) |
+| Climbing | movement, grip | climb speed, grip, hold (only while braced) | +10% | him (planned: rank 1 in 0003, unseen; rank 2 in 0006) |
+| Bite | strike, natural, hold | bite Power | +10% | him (planned: rank 1 in 0007 at the lump, rank 2 at the first hawk latch, 0010) |
 | `: 1` (tail strike) | strike, natural, tail | tail Power | +10% | him, later in arc 1 |
 | Swimming | movement | swim speed; Stamina cost −5%/rank | +8% | him, if the fish chapters happen |
 | Tracking | senses | following a trail | +10% | Hunter class (level 1); him by doing, after stage 2 |
@@ -320,10 +320,10 @@ value = base × K × C × B × I × E × S
 - Rounding only at display (section 7.3).
 - The one uncapped channel is B, his body: that's the no-ceiling rule in the maths. Humans' big channel (I, gear) is capped.
 
-**Worked examples** (from `spec_reference.py`):
+**Worked examples** (from `spec_reference.py`; A and A' are formula examples on an older sample's base of 5.25, not the plan. The plan's numbers: after the first molt his bite is 4.95 × K 1.20 (Bite 2) × B 1.30 = **7.72**, and his braced hold 4.95 × K 1.20 × C 1.15 × B 1.20 = **8.20**; see 4.7):
 
-- **A. His bite after the first molt**, Bite 1 (the sample ranks after 0010): base 5.25 × W 1.0 → K 1.10 (Bite +0.10) → C 1 (Hold Fast never adds to Power) → B 1.30 (stage-1 teeth) → I 1 → E 1 → S 1 = **7.5069**.
-- **A'. His hold strength braced in a crack**, Climbing 2, Hold Fast 1: base 5.25 → K 1.20 → C 1.15 → B 1.20 (stage-1 grip) = **8.6933**.
+- **A. A stage-1 bite**, Bite 1: base 5.25 × W 1.0 → K 1.10 (Bite +0.10) → C 1 (Hold Fast never adds to Power) → B 1.30 (stage-1 teeth) → I 1 → E 1 → S 1 = **7.5069**.
+- **A'. A stage-1 hold, braced in a crack**, Climbing 2, Hold Fast 1: base 5.25 → K 1.20 → C 1.15 → B 1.20 (stage-1 grip) = **8.6933**.
 - **B. A level-14 Hunter's spear thrust** downhill: Spear 4, Lunge 3, Running Thrust 2, hunting spear (W 2.0), barbed head (+0.2 item), downhill (×1.1): base 38.00 × 2.0 = 76 → K 1.64 (0.40 + 0.24) → C 1.30 → B 1 → I 1.20 → E 1.10 = **213.8822**.
 - **C. Caps:** base 10 with skill bonuses summing to +2.6 → K capped at 3.00; situation 0.5 × 0.4 = 0.20 → clamped to 0.25: 10 × 3.00 × 0.25 = **7.5000**.
 - **D. Exhausted:** base 10, K +0.3, S ×0.5 = **6.5000**.
@@ -332,17 +332,17 @@ value = base × K × C × B × I × E × S
 
 A bite or strike gets through a material when its Power, **the full chain in 4.6** (skills, body traits, state), is **≥ the material's hardness**. Hardness lives in the data. The check uses his stats just before the bite (a bite that opens a meal comes before the meal's gain). This is the check behind his before-and-after moments; write them as callbacks: same object, same motion, different result.
 
-| Material | Hardness | When it's tested (sample ranks) |
+| Material | Hardness | When it's tested (planned events; asserted in `PlannedBatch.test_through`) |
 |---|---|---|
-| marmot skin | 2.5 | 0008: 2.70 → goes through, slowly |
-| hawk egg shell | 3.0 | 0003: 1.50, skids; 0010: 3.76, goes through |
-| hawk throat (thin feathers) | 3.0 | 0010: 3.76, teeth go in |
-| hawk body feathers | 4.0 | 0003: 1.50 and 0010: 3.76, both skid (so he goes for the throat) |
-| goat hide | 5.5 | 0004: 1.50 and 0009: 2.76, skid; 0011 after the molt window: 5.25 × K 1.10 (Bite 1) × B 1.3 = 7.51, through. Inside the window it would be ×0.7 = 5.25, a skid: the bite has to come after the molt is done |
+| marmot skin | 2.5 | 0008: 2.70 × K 1.10 (Bite 1) = 2.97 → goes through, the first skin he opens |
+| hawk egg shell | 3.0 | 0003: 1.50, skids; 0010: 3.40 × K 1.10 = 3.74, goes through |
+| hawk throat (thin feathers) | 3.0 | 0003: 1.50, no; 0010: 3.74, teeth go in (first latch) |
+| hawk body feathers | 4.0 | 0003: 1.50 and 0010 at Bite 1: 3.74, both stop him; at Bite 2 (the first latch makes it): 3.40 × K 1.20 = 4.08, through (the neck bite in the turn) |
+| goat hide | 5.5 | 0004: 1.50, skids (he doesn't try it in 0009); 0011 after the molt window: 4.95 × K 1.20 (Bite 2) × B 1.3 = 7.72, through. Inside the window it would be ×0.7 = 5.41, a skid: the bite has to come after the molt is done |
 | goat leg bone | **35** | stage 3 (13.6 × Bite 3 K 1.3 × B 1.3 = 22.98) no, and still no at Bite 6 (28.29); only Bite 10 would pass (35.36). Stage 4 (22.0 × Bite 2 K 1.2 × B 1.6 = 42.24) yes: marrow like the 0004 bones |
 | cling to her back for days (grip) | 30 | stage 3: 13.6 × Climbing 3 K 1.3 × grip 1.2 = 21.22, no (Climbing 5: 24.48, no); stage 4: 22.0 × 1.3 × grip 1.4 = 40.04, passes. The crossing needs the fourth molt |
 
-Bone hardness also decides whether he can reach marrow when he eats (2.3): a marmot's bones (4.0) are shut to him in 0008, so a whole marmot is at most 0.75 of its growth to him until his bite beats 4.0.
+Bone hardness also decides whether he can reach marrow when he eats (2.3): a marmot's bones (4.0) are shut to him in 0008 (2.97), so a whole marmot is at most 0.75 of its growth to him until his bite beats 4.0.
 
 ---
 
@@ -379,21 +379,23 @@ The same exchange loop with dice: 10,000 fights, Python's `random.Random(seed)`,
 | 10-35% | an underdog win needs a reason on the page (a place, a trick, luck the reader sees) |
 | under 10% | not believable; change the situation or the fight |
 
-**Calibration** (10,000 runs, seed 1; creature stat blocks in section 7; "crack" = the hawk's wings jammed: her Accuracy ×0.6, Dodge ×0.4, Power ×0.7 (can't rake from above), Break ×0.5):
+**Calibration on the planned log** (10,000 runs, seed 1; creature stat blocks in section 7; "crack" = the hawk's wings jammed: her Accuracy ×0.6, Dodge ×0.4, Power ×0.7 (can't rake from above), Break ×0.5; "braced" = `--a-cond braced --a-skills bite,climbing`; every row asserted by `PlannedBatch.test_calibration_table`):
 
 | Fight | Expected: he deals / he takes per exchange | Win | Loss | Flee |
 |---|---|---|---|---|
-| 0003, open lip, vs the hawk | 0.154 / 2.380 | 0.0% | 100% | |
-| 0010 before the molt (after the egg), open lip, vs the hawk | 0.648 / 1.897 | 0.0% | 100% | |
-| **0010 before the molt, inside the crack** | 1.107 / 0.933 | **81.8%** | 18.2% | |
-| same, braced (Climbing 2: hold K ×1.20) | 1.107 / 0.933 | 83.1% | 16.9% | |
-| after the first molt, Bite 1, on a ledge (no flight modelled) | 1.952 / 1.572 | 95.8% | 4.2% | |
-| same, braced (Climbing 2, Hold Fast 1, grip ×1.2 on hold) | 1.952 / 1.572 | 96.9% | 3.1% | |
-| 0008 stats vs a live marmot | 1.053 / 0.121 | 34.9% | 0% | 65.1% |
-| 0004 stats vs a mountain goat | 0.041 / 40.855 | 0% | 100% | |
+| 0003 stats (after the egg), open lip, vs the hawk | 0.154 / 2.366 | 0.0% | 100% | |
+| **0003 stats, inside the crack** (where the 0003 fight began) | 0.264 / 1.225 | **0.0%** | 100% | |
+| 0010 before the fight (after the egg; Bite 1, Climbing 2), open lip | 0.643 / 1.959 | 0.0% | 100% | |
+| 0010, inside the crack | 1.098 / 0.970 | 44.4% | 55.6% | |
+| **0010, inside the crack, braced (his plan)** | 1.098 / 0.970 | **47.3%** | 52.7% | |
+| 0010 after the turn (Bite 2, Hold Fast 1), braced, as if fresh | 1.244 / 0.970 | 77.0% | 23.0% | |
+| after the first molt (0011 sheet), on a ledge (no flight modelled) | 2.085 / 1.601 | 94.0% | 6.0% | |
+| same, braced (Climbing 2, Hold Fast 1) | 2.085 / 1.601 | 95.5% | 4.5% | |
+| 0008 stats vs a live marmot | 1.205 / 0.121 | 34.4% | 0% | 65.5% |
+| 0005 stats vs a mountain goat | 0.041 / 40.855 | 0% | 100% | |
 | the foster mother vs a mountain goat | 114.4 / 5.0 | 89.9% | 0% | 10.1% |
 
-What this says for the outlines: the hawk fight in 0010 is only possible because of where he fights (the plan he learned by losing in 0003). On the open lip he loses every time; inside the crack he wins about four times in five, so about one time in five he dies. That's "he should win; make the cost the story", which is what the outline does (every cut open, he looks like he lost). After the first molt a hawk that has to fight him on a ledge is easy for him; a hawk in open sky is not modelled, so don't use this row for a fight against something that can fly away. A live marmot gets away about two times in three (which is why her dead one at the cave mouth is such good bait). For the replanner: the crack and the hold are the levers; the exact mods are situation data and can be tuned against this table, never the core formula.
+What this says for the outlines: the hawk fight in 0010 needs both his growth and his plan. His 0003 body has no chance even inside the crack; today's body has none on the open lip; today's body inside the crack, braced, is a coin flip (47.3%, "a real fight"). So the reader's story is "same crack, same hawk, five days stronger", and the plan is what lets the new strength count. The sim starts him fresh, so for a tired start (0010 comes after a sleepless night) the odds are a best case; the page shows the tiredness and wins by the hold. The damage medians the CLI prints are over all fights, losses included, so they don't describe his wins. After the first molt a hawk that has to fight him on a ledge is easy for him; a hawk in open sky is not modelled, so don't use that row for a fight against something that can fly away. A live marmot gets away about two times in three (which is why her dead one at the cave mouth is such good bait). For the replanner: the crack and the hold are the levers; the exact mods are situation data and can be tuned against this table, never the core formula.
 
 ---
 
@@ -476,27 +478,28 @@ Events: `hatch`, `eat` (thing, carcass, portion, kg, with, strain), `kill` (thin
 
 ## 8. Arc-1 trajectory
 
-His EXP and stats from the reference script. **Ch 3-11 are the planned events with sample days; ch 11-60 are a sample diet (`tools/test_stats.py` sample_arc1: her portions in the Her stretch, his own hunting in her absences, a mid-arc beast set piece, his first own mountain goat near the end), not canon.** The ch 11-60 sample treats each chapter as enough days to eat what it lists (no stomach cap), and takes only what he can reach (no marrow until his bite beats the bone). "×adult" is his mean against the untrained adult's 10.
+His EXP and stats from the engine (`tools/game/samples.py` arc1_world, asserted in `test_engine.py`). **Ch 1-10 are the planned events of outlines 0004-0010; ch 11-60 are a sample diet played on top of them (her portions in the Her stretch, his own hunting in her absences, a mid-arc beast set piece, his first own mountain goat near the end), not canon.** The ch 11-60 sample treats each chapter as enough days to eat what it lists (no stomach cap), takes only what he can reach (no marrow until his bite beats the bone), and logs no skill use (its skill column is a sketch). "×adult" is his mean against the untrained adult's 10.
 
 | After ch | EXP | Stage | Str | Tou | Spd | End | Sen | Mean | ×adult | Skills (ch 1-11 computed; later a sketch) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0003 | 5 | 0 | 1.5 | 2.0 | 3.0 | 1.6 | 6.0 | 2.82 | 0.28 | Climbing 1 |
+| 0003 | 5 | 0 | 1.5 | 2.0 | 3.0 | 1.6 | 6.0 | 2.82 | 0.28 | Climbing 1 (unseen) |
 | 0004 | 155 | 0 | 2.7 | 2.9 | 3.0 | 2.5 | 6.0 | 3.42 | 0.34 | Climbing 1 |
 | 0006 | 156 | 0 | | | | | | 3.42 | 0.34 | **Climbing 2** (the chase up the cliff) |
-| 0009 | 289 | 0 | 3.8 | 3.7 | 3.0 | 3.3 | 6.0 | 3.96 | 0.40 | Climbing 2 |
-| 0010 | 380 | **1** | 5.2 | 4.7 | 4.1 | 3.8 | 7.3 | 5.02 | 0.50 | Climbing 2, **Bite 1, Hold Fast 1** at the kill |
-| 0015 | 613 | 1 | 6.6 | 5.6 | 4.2 | 4.9 | 7.4 | 5.73 | 0.57 | + tail strike `: 1` |
-| 0020 | 782 | **2** | 8.7 | 8.2 | 4.8 | 6.5 | 8.9 | 7.43 | 0.74 | Climbing 3, Bite 2 |
-| 0030 | 1,195 | 2 | 10.4 | 9.2 | 6.0 | 6.8 | 9.3 | 8.34 | 0.83 | Tracking 1 |
-| 0040 | 1,559 | **3** | 13.6 | 11.7 | 8.9 | 8.7 | 10.5 | 10.68 | 1.07 | Bite 3, Hold Fast 2 |
-| 0050 | 1,998 | 3 | 15.0 | 12.7 | 9.8 | 8.9 | 10.5 | 11.39 | 1.14 | Climbing 4 |
-| 0060 | 2,671 | **4** | 20.5 | 17.2 | 11.8 | 12.0 | 12.1 | 14.71 | 1.47 | |
+| 0007 | 156 | 0 | | | | | | 3.42 | 0.34 | **Bite 1** (the lump) |
+| 0009 | 244 | 0 | 3.4 | 3.4 | 3.0 | 3.0 | 6.0 | 3.78 | 0.38 | Climbing 2, Bite 1 |
+| 0010 | 348 | **1** | 5.0 | 4.3 | 4.4 | 3.5 | 7.5 | 4.94 | 0.49 | **Bite 2, Hold Fast 1** in the fight; stat lines blank until 0011 |
+| 0015 | 573 | 1 | 6.3 | 5.2 | 4.4 | 4.6 | 7.6 | 5.61 | 0.56 | + tail strike `: 1` |
+| 0020 | 742 | **2** | 8.3 | 7.7 | 5.1 | 6.1 | 9.1 | 7.29 | 0.73 | Climbing 3 |
+| 0030 | 1,160 | 2 | 10.0 | 8.7 | 6.3 | 6.4 | 9.5 | 8.21 | 0.82 | Tracking 1 |
+| 0040 | 1,529 | **3** | 13.2 | 11.2 | 9.3 | 8.2 | 10.7 | 10.55 | 1.06 | Bite 3, Hold Fast 2 |
+| 0050 | 1,975 | 3 | 14.6 | 12.3 | 10.2 | 8.5 | 10.8 | 11.26 | 1.13 | Climbing 4 |
+| 0060 | 2,657 | **4** | 20.0 | 16.6 | 12.3 | 11.5 | 12.4 | 14.57 | 1.46 | |
 
 - Molts in the sample: ch 10, 19, 39, 55 (about every 10 chapters early, slower later), the same chapters as before the revision.
-- His Strength passes an untrained adult's 10 around ch 30, and his mean around ch 40. Only the reader can know that, and only once human sheets appear.
+- His Strength reaches an untrained adult's 10 around ch 30-31, and his mean passes 10 around ch 40. Only the reader can know that, and only once human sheets appear.
 - **Grinding goes nowhere:** 1,000 lizards killed and eaten (seven a day, all his stomach holds, 143 days) give **12 EXP** in total, mean 2.85, no molt. One goat portion is worth 150.
 
-**Ch 1-11 skill sample** (computed; the replanner sets the real uses and days): the climb out of the cave and down (0002, day 1, limit ×3: 9) and the ledges (0003, day 2, hard ×3: 3) notice **Climbing 1 in 0003**, before the system has shown itself, so his very first sheet in 0004 already carries the climb out of the place he was born. The chase up the cliff (0006, limit ×3) makes **`[Climbing: 2]`** in 0006, the visible tick in a chapter with no meal. Failed bites (0003 hawk, 0004 and 0009 goat hide), the marmot (0008), the egg shell and the first throat latch (0010) leave Bite at 8 practice before the kill; the kill names Bite and Climbing at limit strain and gives each its use plus kill credit (0.25 × 42), capped at one rank: **`[Bite: 1]`** and, in the same event, **`[Hold Fast: 1]`**: the first combo, noticed at the end of the fight he'd have lost anywhere else. In the order the notices come: `[EXP +42]`, `[Bite: 1]`, `[Hold Fast: 1]`, then a beat, then `[EXP +46]` when he eats.
+**Ch 1-10 skills, planned** (computed from the planned log; practice in brackets): the climb out of the cave and down (0002, day 1, limit ×3: 9) and the ledges (0003, day 2, hard ×3: 12) notice **Climbing 1 in 0003**, before the system has shown itself, so his very first sheet in 0004 already carries the climb out of the place he was born. The chase up the cliff (0006, limit ×3: 21) makes **`[Climbing: 2]`**, the visible tick in a chapter with no meal. Bite: the failed egg and hawk bites (0003: 2.0), the goat hide (0004: 2.5), the beetle fight and kill (0005: 4.5), then the lump in 0007 (two failed goes at limit, 1.5 each, and the third at limit, 3: 10.5) makes **`[Bite: 1]`** as the lump breaks off. The flight is hard practice (11.5, no notice), her toe and the marmot's skin (0008: 14), and the three root holds in 0009, Bite and Climbing named together at limit, failed (18.5), which also give the combo its first 4.5. The first hawk latch (0010, limit: Bite 21.5) makes **`[Bite: 2]`**; the second (combo 10.5) makes **`[Hold Fast: 1]`**. The kill names Bite only (kill credit 3 + 0.25 × 44 = 14, Bite 38.5, just short of rank 3). In the order the notices come on the page: `[Bite: 2]`, `[Hold Fast: 1]`, `[EXP +44]`, then a beat, then `[EXP +57]` when he eats (the egg's `[EXP +3]` comes first and is left off the page).
 
 ### The arc-end sting (the hunters' sheets)
 
@@ -511,7 +514,7 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 | leader | 22 | Hunter | 54.00 | 48.50 | 59.50 | 48.50 | 59.50 | 54.00 | `… of 52,900` | 24 |
 
 - **Her heart** to the level-14 hunter: her stored G is 1,743 (a beast-line dragon her size would be 5,810; she's a hollow, ×0.3). The heart is 0.35 of the eat share: **674** EXP. Enough to tip him from 21,900 over 22,500 into level 15, and the party is still angry at the haul. He sees the level go up after the man eats her heart.
-- **His sheet beside theirs** (sample): mean 14.71. The leader is more than three and a half times that. The weakest of them, the porter, is about where he is, and his Strength (20.5) is actually higher than the porter's (17.5): one line where he's ahead, which he can't enjoy. His whole EXP, `2,671`, with nothing after it, is less than what that one hunter needed for a single level. He can't tell whether it's a lot. On a reread it's a lot: no human turns 2,671 EXP into five times what they were born with.
+- **His sheet beside theirs** (sample): mean 14.57. The leader is more than three and a half times that. The weakest of them, the porter, is about where he is, and his Strength (20.0) is actually higher than the porter's (17.5): one line where he's ahead, which he can't enjoy. His whole EXP, `2,657`, with nothing after it, is less than what that one hunter needed for a single level. He can't tell whether it's a lot. On a reread it's a lot: no human turns 2,657 EXP into five times what they were born with.
 
 ---
 
@@ -521,8 +524,7 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 - `tools/stats.py`: counter label "Growth" → "EXP"; the `Storage:` line and skill lines on his sheet; then the revised rule from `spec_reference.py`: remove `EAT_MIN`; `goat scraps` becomes `eat mountain goat` with `portion` 0.25 and a `carcass` id; `n` counted per carcass; `day`, `kg` and the stomach; queued molts with automatic ends; `fmt_stat` and the Decimal EXP rounding; stage 5-6 `per_point` 0.0045 and 0.003375 and multipliers ×1.20 (it has 0.0035 and ×1.25 now; no arc-1 effect).
 - `tools/test_stats.py`: the grinding test becomes 1,000 lizards with the stomach cap (12 EXP); the "eating anything moves the counter" check goes (it's no longer true: a worn-out food gives 0).
 - `tools/check_numbers.py`: compare with `fmt_stat` strings, never `format(.2f)`; accept blank stat lines only inside a molt window; check EXP, skill lines, bracketed notices and storage as well as the stats.
-- **Outline numbers that change** (nothing is drafted past 0003, so no chapter changes): 0008 marmot +8, not +14 (his stomach holds 0.75 kg of a 4 kg marmot; EXP 164; Strength 2.76, Endurance 2.53, Senses 6.03); 0009 total 289, not 295 (Strength 3.76, Endurance 3.28); 0010: egg +3 (292), kill +42 (334, still the crossing), eating the hawk +46, not +51 (0.69 kg, his stomach is full; 380 total); the stats shown in 0011: Strength 5.25, Toughness 4.66, Speed 4.11, Endurance 3.82, Senses 7.28. All outlines: "Growth" → EXP, notices in brackets, a `day` on every event, `carcass`, `portion` and `kg` on every eat.
-- **Outline details the numbers now need** (proposals for the author, not canon): in 0004 he eats mostly the goat's heart and blood (a quarter of its growth in 0.214 kg; on a reread, she left him the heart); in 0009 her chewed lump is the same, the heart; in 0008 most of the marmot is left over (the next day she eats it, or he does a little at a time); in 0010 about a tenth of the hawk is left when his stomach is full; in 0011 the goat-hide bite comes after the molt is done (inside the window it skids); `[Climbing: 2]` in 0006 is that chapter's tick; the 0010 kill notices `[Bite: 1]` and `[Hold Fast: 1]`.
+- **Outline numbers: done** (2026-12-17, growth rework 2 and the second plan check). The outlines 0004-0010 carry the planned events; their numbers are the 2.1 table, 5.3 and section 8 above, and `PlannedBatch` asserts them. Details the numbers need, all in the outlines (proposals for the author, not canon): in 0004 he eats mostly the goat's heart and blood (a quarter of its growth in 0.214 kg; on a reread, she left him the heart); in 0009 her chewed lump is part of the heart (portion 0.16); in 0008 most of the marmot is left over (she eats it in the night); in 0010 about 0.5 kg of the hawk is left, mostly wings and feathers; in 0011 the goat-hide bite comes after the molt is done (inside the window it skids, 5.41 against 5.5; after it, 7.72); `[Climbing: 2]` in 0006 and `[Bite: 1]` in 0007 (the lump) are those chapters' ticks; `[Bite: 2]` and `[Hold Fast: 1]` come at the two hawk latches in 0010.
 - `power-system.md` already uses "EXP" in its "full game system" section; no change needed.
 
 ## 10. Taste calls in this design (recommended first)
@@ -535,7 +537,7 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 6. **The hunting party's levels** (3 to 22) and the heart-eater levelling up on her heart: as in section 8, or the author's numbers.
 7. **Human classes** (Hunter, Warrior, Porter as samples, picked by the system from what a person practised): keep, or the author designs the class list.
 8. **The first notice** (LitRPG reader): (a) one line, `[EXP +5]`, in chapter 3 right after he eats the egg, which he takes for a hallucination; the full sheet still waits for 0004 (b) nothing before 0004 (as written). Recommended (a): readers from the LitRPG tag want a number by chapter 3. It changes the finished chapter 3 (not published), so it's the author's call.
-9. **The molt reveal:** (a) the system shows only the new sheet; the old numbers are in his head (he remembers 3.76 and reads 5.25) (b) the system prints `Strength: 3.76 → 5.25`. Recommended (a): the system never compares and never cheers him on; the reader still gets the before and after.
+9. **The molt reveal:** (a) the system shows only the new sheet; the old numbers are in his head (he remembers 3.40 and reads 4.95) (b) the system prints `Strength: 3.76 → 5.25`. Recommended (a): the system never compares and never cheers him on; the reader still gets the before and after.
 10. **A human level-10 sheet before ch 30** (LitRPG reader: a yardstick for his climb): needs people on the page before the arc-end, which `plot/arcs/arc-01.md` doesn't have. A plot call for the author; nothing in the maths needs it.
 11. **She leaves him the heart** (0004 and 0009, from 2.3): (a) yes, quietly (b) his 150 comes from somewhere else, and the portion changes.
 
@@ -554,6 +556,6 @@ Revision 2 (2026-12-17). Two reviews: a systems critic (12 problems plus four ha
 - **"Braced ×1.10" as a category-E modifier** (critic, fix 10). Rejected: the calibration's ×1.10 was Climbing 1's K bonus on hold, not a situation. Bracing is now the condition that lets Climbing and Hold Fast apply (4.6), so adding it to E would count it twice.
 - **Rank 2 at 25, or 5 × r² up to rank 3** (LitRPG reader). Changed to one smooth curve, `5 × (r² − r + 2)` (10, 20, 40, 70, ...): the same speed early without a cliff where two formulas meet, and rank 10 at 460.
 - **The first notice in chapter 3, a human level-10 sheet before ch 30, and the `3.81 → 5.33` delta line** (LitRPG reader): not maths. Chapter 3 is finished, people on the page early is a plot change, and a delta line would make the system compare for him. All three are taste calls 8-10 for the author.
-- **Not from the reviews, found while re-running the numbers:** the old reference script gave the hawk no weak point when he latched (the factor was set on him, not on her), and its "after the first molt" fight used his pre-molt stats. That's where the old "a hawk still beats him after his molt, 0.8%" came from. Fixed: the weak-point factor comes from the materials table (throat 3.0 ÷ feathers 4.0), and the crack fight is now 81.8%, not 67.7%. A flyer in open air isn't modelled yet (5.1), so nothing here says how a hawk does in open sky. In 0004 the hide check used his after-meal Strength (2.70); he bites before he eats, so it's 1.50.
-- **Engine build (2026-12-17), found while turning the spec into tests:** the reference script gave him hold ×1.2 (the stage-1 grip trait) in the "after the first molt, on a ledge" fight, but 5.1 says grip traits, Climbing and Hold Fast apply to a hold only while braced. The engine follows 5.1: unbraced 95.8% (was 96.1%), braced 96.9%. No outline depends on the difference. Also made explicit: the one-rank cap applies to kill credit (as 4.1 says), not to plain practice, which is what puts `[Climbing: 2]` in 0006; a level-0 person in `people.json` may name the class the system will give them at level 1 (shown blank until then).
+- **Not from the reviews, found while re-running the numbers:** the old reference script gave the hawk no weak point when he latched (the factor was set on him, not on her), and its "after the first molt" fight used his pre-molt stats. That's where the old "a hawk still beats him after his molt, 0.8%" came from. Fixed: the weak-point factor comes from the materials table (throat 3.0 ÷ feathers 4.0), and the crack fight is now 81.8%, not 67.7% (both on the older sample log; on the planned log it's 44.4%, braced 47.3%, section 5.3). A flyer in open air isn't modelled yet (5.1), so nothing here says how a hawk does in open sky. In 0004 the hide check used his after-meal Strength (2.70); he bites before he eats, so it's 1.50.
+- **Engine build (2026-12-17), found while turning the spec into tests:** the reference script gave him hold ×1.2 (the stage-1 grip trait) in the "after the first molt, on a ledge" fight, but 5.1 says grip traits, Climbing and Hold Fast apply to a hold only while braced. The engine follows 5.1: unbraced 95.8% (was 96.1%), braced 96.9% (older sample; planned: 94.0% and 95.5%, section 5.3). No outline depends on the difference. Also made explicit: the one-rank cap applies to kill credit (as 4.1 says), not to plain practice, which is what puts `[Climbing: 2]` in 0006; a level-0 person in `people.json` may name the class the system will give them at level 1 (shown blank until then).
 - **Adversarial test (2026-12-17), `tools/game/test_adversarial.py`:** 57 hand-computed checks written from this file alone (combo stacking and ties, every cap and clamp, Decimal rounding at display only, repeat penalties including the P = M boundary, `rel` clamps, one-crossing and three-crossing meals with queued molt windows and the stomach by the stage held at the start of the day, rank curve, daily use cap, kill credit capped at one rank, combo formation, human levels and class grants, storage slots and kg, his carry and drag limits, the 0003 expected-damage row by hand, the sim's determinism, 23 kinds of invalid log). The engine matched the spec on every rule. Found and fixed: (1) code: an `expect` on a skill key that doesn't exist (a combo not in `combos.json`, a typo) passed silently as rank 0; it's now rejected. (2) code: `"day": true` passed the day check (Python counts a bool as an int); now rejected. (3) spec: table 2.4's level-0 "1,000" holds the level fixed across the kill and the eat; by the rule (M read just before each event) the kill levels a level-0 person up first and the pair is 900. The table is now labelled as a yardstick; no story number depends on it. (4) spec: the 1,000-lizard grind takes 143 days at seven a day, not 144 (the 12 EXP and mean 2.85 are right).

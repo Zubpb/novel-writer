@@ -17,7 +17,8 @@ import samples  # noqa: E402
 
 D = E.Data()
 S = D.STATS
-FIX = samples.ch01_11()
+FIX = samples.ch01_11()          # older engine-mechanics sample (not the plan)
+PLAN = samples.planned_ch01_11()  # the planned events of outlines 0004-0010 (system-math 2.1, 5.3, 8)
 
 
 def world_after(chapter, events=FIX, data=D):
@@ -68,7 +69,7 @@ class Rounding(unittest.TestCase):
 
 
 class WorkedExample21(unittest.TestCase):
-    """Table 2.1: ch 3-11 with sample days."""
+    """The older ch 3-11 sample (not the plan; the plan is PlannedBatch): engine mechanics such as a molt crossed by a kill."""
 
     def test_each_event(self):
         w = E.replay(FIX, D)
@@ -510,7 +511,7 @@ class Hardness(unittest.TestCase):
 
 
 class Combat(unittest.TestCase):
-    """5.3 calibration, 10,000 runs, seed 1."""
+    """Engine calibration on the older sample, 10,000 runs, seed 1 (the plan's fight rows are in PlannedBatch)."""
 
     def run_case(self, w, b, cond=(), sit=()):
         a = E.fighter_him(w, conditions=list(cond))
@@ -644,6 +645,128 @@ class Validation(unittest.TestCase):
         self.assertEqual(a, b)
 
 
+class PlannedBatch(unittest.TestCase):
+    """The planned events of outlines 0004-0010 (fixtures/planned-ch01-11.json): system-math 2.1, 4.1, 5.3 and 8.
+    If an outline's numbers change, change the fixture and this class in the same commit."""
+
+    def after(self, ch):
+        return world_after(ch, events=PLAN)
+
+    def upto(self, n):
+        """The state just after event n (the CLI's --at n)."""
+        return E.replay(PLAN, D, upto=n + 1)
+
+    def idx(self, chapter, event, thing=None, note=None):
+        for i, e in enumerate(PLAN):
+            if e["chapter"] == chapter and e["event"] == event and (thing is None or e.get("thing") == thing) \
+                    and (note is None or note in e.get("note", "")):
+                return i
+        raise KeyError((chapter, event, thing, note))
+
+    def test_exp_events(self):
+        w = E.replay(PLAN, D)
+        got = [(r["event"]["chapter"], r["event"]["event"], r["event"]["thing"], r["exp"]) for r in w.records if r["exp"] is not None]
+        self.assertEqual(got, [("0003", "eat", "hawk egg", 5), ("0004", "eat", "mountain goat", 150),
+                               ("0005", "kill", "beetle", 0), ("0005", "eat", "beetle", 1), ("0008", "eat", "marmot", 8),
+                               ("0009", "eat", "mountain goat", 80), ("0010", "eat", "hawk egg", 3),
+                               ("0010", "kill", "hawk", 44), ("0010", "eat", "hawk", 57)])
+        for ch, total in (("0004", 155), ("0005", 156), ("0008", 164), ("0009", 244), ("0010", 348)):
+            self.assertEqual(self.after(ch).him.exp, total, ch)
+
+    def test_notices_by_chapter(self):
+        w = E.replay(PLAN, D)
+        by = {}
+        for r in w.records:
+            for n in r["notices"]:
+                by.setdefault(r["event"]["chapter"], []).append(n["text"])
+        self.assertEqual(by, {"0003": ["[Climbing: 1]", "[EXP +5]"], "0004": ["[EXP +150]"], "0005": ["[EXP +1]"],
+                              "0006": ["[Climbing: 2]"], "0007": ["[Bite: 1]"], "0008": ["[EXP +8]"], "0009": ["[EXP +80]"],
+                              "0010": ["[EXP +3]", "[Bite: 2]", "[Hold Fast: 1]", "[EXP +44]", "[EXP +57]"]})
+        # [Bite: 1] comes when the lump breaks off (day 4), not in the flight
+        self.assertEqual(w.records[self.idx("0007", "use_skill", note="breaks off")]["notices"][0]["text"], "[Bite: 1]")
+
+    def test_sheets(self):
+        self.assertEqual(sheet(self.after("0004")), ["2.70", "2.94", "3.00", "2.46", "6.00"])
+        self.assertEqual(sheet(self.after("0005")), ["2.70", "2.95", "3.00", "2.47", "6.00"])
+        self.assertEqual(sheet(self.after("0008")), ["2.76", "2.95", "3.00", "2.53", "6.03"])
+        self.assertEqual(sheet(self.after("0009")), ["3.40", "3.43", "3.00", "3.01", "6.03"])
+        w = self.after("0010")
+        self.assertTrue(w.him.molting())
+        self.assertEqual(sheet(w), ["", "", "", "", ""])
+        self.assertEqual(sheet(self.after("0011")), ["4.95", "4.32", "4.38", "3.51", "7.52"])
+        self.assertEqual(E.render_sheet(self.after("0011")).split("\n\n")[-1], "Climbing: 2\nBite: 2\nHold Fast: 1")
+
+    def test_itching_after_0009(self):
+        p = E.proximity(self.after("0009"))
+        self.assertEqual((p["band"], round(p["frac"] * 100)), ("itching", 76))
+
+    def test_through(self):
+        hard = lambda c, m: D.creature(c)["materials"][m]["hardness"]  # noqa: E731
+        bite = Hardness.bite
+        w = self.upto(self.idx("0003", "eat", "hawk egg"))
+        self.assertLess(bite(None, w), hard("hawk", "throat"))                   # 0003: not even the throat
+        w = self.upto(self.idx("0010", "eat", "hawk egg"))
+        self.assertEqual(f"{bite(None, w):.2f}", "3.74")
+        self.assertGreaterEqual(bite(None, w), hard("hawk egg", "shell"))
+        self.assertGreaterEqual(bite(None, w), hard("hawk", "throat"))
+        self.assertLess(bite(None, w), hard("hawk", "feathers"))
+        w = self.upto(self.idx("0010", "use_skill", note="first latch"))          # Bite 2
+        self.assertEqual(f"{bite(None, w):.2f}", "4.08")
+        self.assertGreaterEqual(bite(None, w), hard("hawk", "feathers"))
+        w = self.after("0010")                                                    # inside the molt
+        self.assertEqual(f"{bite(None, w):.2f}", "5.41")
+        self.assertLess(bite(None, w), hard("mountain goat", "hide"))
+        w = self.after("0011")
+        self.assertEqual(f"{bite(None, w):.2f}", "7.72")
+        self.assertGreaterEqual(bite(None, w), hard("mountain goat", "hide"))
+
+    def test_hawk_fight(self):
+        def win(w, cond=(), named=None, sit=("wings_jammed",)):
+            a = E.fighter_him(w, named=named, conditions=list(cond))
+            b = E.fighter_creature(D, "hawk", situations=list(sit))
+            return f"{E.simulate(a, b)['win'] * 100:.1f}"
+        w03 = self.upto(self.idx("0003", "eat", "hawk egg"))
+        pre = self.upto(self.idx("0010", "eat", "hawk egg"))
+        turn = self.upto(self.idx("0010", "use_skill", note="second latch"))
+        self.assertEqual(win(w03), "0.0")                                         # 0003 body, crack
+        self.assertEqual(win(pre, sit=()), "0.0")                                 # today's body, open lip
+        self.assertEqual(win(pre), "44.4")                                        # today's body, crack
+        self.assertEqual(win(pre, ("braced",), ["bite", "climbing"]), "47.3")     # his plan
+        self.assertEqual(win(turn, ("braced",), ["bite", "climbing"]), "77.0")    # after the turn, as if fresh
+
+    def test_calibration_table(self):
+        """system-math 5.3, every row: (deals, takes, win, loss, flee) per exchange, 10,000 runs, seed 1."""
+        def run(w, b, cond=(), sit=(), named=None):
+            a = E.fighter_him(w, named=named, conditions=list(cond))
+            bb = E.fighter_creature(D, b, situations=list(sit))
+            x, r = E.expected(a, bb), E.simulate(a, bb)
+            return (f"{x['a_deals']:.3f}", f"{x['a_takes']:.3f}", f"{r['win'] * 100:.1f}", f"{r['loss'] * 100:.1f}",
+                    f"{r['flee'] * 100:.1f}")
+        w03 = self.upto(self.idx("0003", "eat", "hawk egg"))
+        pre = self.upto(self.idx("0010", "eat", "hawk egg"))
+        turn = self.upto(self.idx("0010", "use_skill", note="second latch"))
+        bc, jam = ["bite", "climbing"], ["wings_jammed"]
+        rows = [
+            (run(w03, "hawk"), ("0.154", "2.366", "0.0", "100.0", "0.0")),
+            (run(w03, "hawk", sit=jam), ("0.264", "1.225", "0.0", "100.0", "0.0")),
+            (run(pre, "hawk"), ("0.643", "1.959", "0.0", "100.0", "0.0")),
+            (run(pre, "hawk", sit=jam), ("1.098", "0.970", "44.4", "55.6", "0.0")),
+            (run(pre, "hawk", ["braced"], jam, bc), ("1.098", "0.970", "47.3", "52.7", "0.0")),
+            (run(turn, "hawk", ["braced"], jam, bc), ("1.244", "0.970", "77.0", "23.0", "0.0")),
+            (run(self.after("0011"), "hawk"), ("2.085", "1.601", "94.0", "6.0", "0.0")),
+            (run(self.after("0011"), "hawk", ["braced"], (), bc), ("2.085", "1.601", "95.5", "4.5", "0.0")),
+            (run(self.after("0008"), "marmot"), ("1.205", "0.121", "34.4", "0.0", "65.5")),
+            (run(self.after("0005"), "mountain goat"), ("0.041", "40.855", "0.0", "100.0", "0.0")),
+        ]
+        for got, want in rows:
+            self.assertEqual(got, want)
+
+    def test_marmot_carry_warning_and_hoard(self):
+        w = E.replay(PLAN, D)
+        self.assertTrue(any("carry limit" in x for x in w.records[self.idx("0007", "gain_item")]["warnings"]))
+        self.assertEqual([x for r in w.records for x in r["warnings"] if "carry limit" not in x], [])
+
+
 class ArcTrajectory(unittest.TestCase):
     """Section 8 (sample diet, not canon): molts, sheet rows, and the arc-end comparison."""
 
@@ -658,9 +781,9 @@ class ArcTrajectory(unittest.TestCase):
         self.assertEqual({k: v for k, v in first.items() if k}, {1: "0010", 2: "0019", 3: "0039", 4: "0055"})
 
     def test_rows(self):
-        rows = {"0015": (613, 1, "6.6 5.6 4.2 4.9 7.4", "5.73"), "0020": (782, 2, "8.7 8.2 4.8 6.5 8.9", "7.43"),
-                "0030": (1195, 2, "10.4 9.2 6.0 6.8 9.3", "8.34"), "0040": (1559, 3, "13.6 11.7 8.9 8.7 10.5", "10.68"),
-                "0050": (1998, 3, "15.0 12.7 9.8 8.9 10.5", "11.39"), "0060": (2671, 4, "20.5 17.2 11.8 12.0 12.1", "14.71")}
+        rows = {"0015": (573, 1, "6.3 5.2 4.4 4.6 7.6", "5.61"), "0020": (742, 2, "8.3 7.7 5.1 6.1 9.1", "7.29"),
+                "0030": (1160, 2, "10.0 8.7 6.3 6.4 9.5", "8.21"), "0040": (1529, 3, "13.2 11.2 9.3 8.2 10.7", "10.55"),
+                "0050": (1975, 3, "14.6 12.3 10.2 8.5 10.8", "11.26"), "0060": (2657, 4, "20.0 16.6 12.3 11.5 12.4", "14.57")}
         for ch, (xp, stage, stats, m) in rows.items():
             h = self.snaps[ch].him
             self.assertEqual((h.exp, h.stage, " ".join(f"{h.stats[s]:.1f}" for s in S), f"{E.mean(h.stats):.2f}"), (xp, stage, stats, m), ch)

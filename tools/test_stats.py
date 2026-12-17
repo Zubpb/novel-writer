@@ -178,6 +178,31 @@ for chap, text, want, label in cases:
     got, rep = cn(chap, text)
     check(got == want, f"check_numbers: {label}" + ("" if got == want else "\n" + rep))
 
+# --- check_numbers.py against the PLANNED ch 1-11 log (outlines 0004-0010): what the outlines put on the page
+plan = samples.planned_ch01_11()
+
+
+def cnp(chapter, text):
+    with tempfile.TemporaryDirectory() as t:
+        p = pathlib.Path(t) / f"{chapter}.md"
+        p.write_text(text, encoding="utf-8")
+        good, report = CN.check(p, events=plan, data=D)
+    return good, "\n".join(report)
+
+
+plan_cases = [
+    ("0007", "x\n\n[Bite: 1]\n\nx\n", True, "0007: [Bite: 1] at the lump"),
+    ("0008", "[EXP +8]\n\nStrength: 2.76\n", True, "0008: the notice and the Strength line"),
+    ("0009", "[EXP +80]\n\nStrength: 3.40\nToughness: 3.43\nEndurance: 3.01\n", True, "0009: the notice and the three changed lines"),
+    ("0010", "[Bite: 2]\n\nx\n\n[Hold Fast: 1]\n\nx\n\n[EXP +44]\n\nx\n\n[EXP +57]\n\nx\n\n"
+             "Name:\nRace: Unreadable\nClass:\nLevel:\nEXP: 348\nStorage:\n\nStrength:\nToughness:\nSpeed:\nEndurance:\nSenses:\n\n"
+             "Climbing: 2\nBite: 2\nHold Fast: 1\n", True, "0010: four notices ([EXP +3] left off) and the blank sheet"),
+    ("0011", "Strength: 4.95\nToughness: 4.32\nSpeed: 4.38\nEndurance: 3.51\nSenses: 7.52\n", True, "0011: the stats after the molt"),
+]
+for chap, text, want, label in plan_cases:
+    got, rep = cnp(chap, text)
+    check(got == want, f"check_numbers (plan): {label}" + ("" if got == want else "\n" + rep))
+
 for c in sorted((TOOLS.parent / "chapters").glob("*/*.md")):
     good, rep = CN.check(c)
     check(good, f"check_numbers on {c.name}: {rep[0]}")
