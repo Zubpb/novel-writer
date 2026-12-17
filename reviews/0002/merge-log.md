@@ -29,3 +29,6 @@ Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his 
 ## Round 5 (c2v5): 15 of 16 passed. meaning: "this time he had nothing to cry about" brushed off the ch1 grief → "this time he hadn't even been thinking about home."
 
 ## Round 6 (c2v6): all 16 PASS. Gate passed. Exported.
+
+## Author rejection: the unexplained rib scene ("somehow he ended up rubbing...") + "closer to the word target" → c2v7
+The rib scene was rebuilt with a reason he could give: the night draft, dry moss, "it's dead, it can't mind". Only the whimper is involuntary. The chapter now continues into the first ledges (the old 0002 climb, tightened per the pace planner) and ends on the approved cold passage, at about 1,640 words. Planner notes applied: the tunnel floor is "smooth as glass" (not "worn"); *Shit!* is kept raw at the hanging claw; the belly check is held "in case it was slow".
