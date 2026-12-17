@@ -112,6 +112,7 @@ Reference for voice only: how his thoughts, reasoning and reactions sit in the n
 | "he gagged twice and kept chewing, because his stomach wouldn't let him stop." | Body part made the decider; "so AI". | "he gagged twice and kept chewing." |
 | "...and of course it followed him, which was ridiculous, because he didn't have a tail." (author: AI spells out the implication instead of letting the reader get it) | "He scrambled backwards in a panic to get away from it, and it came with him, scraping over the stone wherever he went." |
 | "*The old man's dragons ate KNIGHTS!*" (author: weird, random, out of place, not human, cringe) | "*But what the hell is with that weak-looking body?*" (the author's line) |
+| "He only meant to get a closer look at the skull, and somehow he ended up rubbing the side of his head along the old jawbone. Then he was in between two of the ribs..." (author: no explanation, makes no sense, uncharacteristic) | He goes in between the ribs for a reason he could say (out of the night wind, dry moss), and only the whimper is involuntary. |
 
 ## 3. Luke's voice (model passages from our own chapters)
 

@@ -19,7 +19,7 @@
 
 ## In chapters 1-2 (0001 shows the skeleton; 0002 has the one-time curl-up and whimper)
 
-- Her skeleton lies curled around the nest, grey, dusty and mossed over, ancient. His dragon body goes to it on its own, rubs against the skull and curls up between the ribs, whimpering; he feels like a passenger in his body. He doesn't grieve; he thinks of it as "whatever laid the egg".
+- Her skeleton lies curled around the nest, grey, dusty and mossed over, ancient. (Changed 2026-12-17 after the author called the unexplained version uncharacteristic; Claude's call, author can overrule.) He goes in between the ribs for his own reason, as shelter from the night wind, and once he's curled there a whimper comes out of him that he can't stop or explain. No skull-rubbing, no "passenger" feeling. He doesn't grieve; he thinks of it as "whatever laid the egg".
 
 ## Proposed, not confirmed
 

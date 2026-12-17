@@ -60,6 +60,8 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "narrator spells out the implication (', which was ridiculous', 'and of course it'): let the action make the point"))
     if re.search(r"\b(?:that|it|this) (?:still )?count(?:s|ed)\b", line, re.I):
         hits.append((n, "wry 'that still counted' verdict: author rejected it as AI slop"))
+    if re.search(r"\bsomehow (?:he|she|it) (?:ended up|found himself|found herself|was)\b", nar, re.I):
+        hits.append((n, "'somehow he ended up': an action with no reason he could give (author: makes no sense). Give him a reason"))
     if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):
         hits.append((n, "sarcastic narrator aside about him: show what he does instead"))
     if re.search(r"\b(decided not to think|deciding not to think|for a second too long|uninvited)\b", line, re.I):
