@@ -14,6 +14,7 @@ Check:
 3. **Rejected ideas:** nothing on a rejected list, or shaped like one.
 4. **Foreshadowing:** hints are ordinary details that matter in their scene; no hint repeats as a pattern across scenes or chapters; nothing points at itself.
 5. **Predictability:** would a genre reader guess it? Twists change what the reader thought the story was about and come from what the MC lived through.
-6. **For process plans:** does it actually stop the problem the author complained about? Does it add busywork for the author? Does it conflict with CLAUDE.md?
+6. **Long run (author, 2026-12-17: the story goes on for 1000+ chapters and must never feel like it's ending):** does this plan open more than it closes? Does it widen the world, the system or the cast? Does it leave the climb uncapped? Does it avoid burning a big reveal or a big setting too early?
+7. **For process plans:** does it actually stop the problem the author complained about? Does it add busywork for the author? Does it conflict with CLAUDE.md?
 
 Report: problems in order of importance, each with a fix, then a corrected short version of the plan. Under 500 words.
