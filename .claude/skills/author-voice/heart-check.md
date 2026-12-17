@@ -10,6 +10,8 @@ Two modes. **PLANNER** (before drafting): find where this chapter's heart beat i
 
 ---
 
+Read first: `bible/characters/mc.md` (wounds, CURRENT STATE), the chapter outline, the previous chapter (`python3 tools/chapters.py prev NNNN -k 1`), then the chapter.
+
 ## His wounds (from `bible/characters/mc.md`; check that file, never invent new ones)
 
 - Twenty years sick: being pitied, fed, washed and talked over, and numbers that only got worse.

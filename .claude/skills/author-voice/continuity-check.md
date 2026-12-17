@@ -8,7 +8,7 @@ One separate agent runs this on every chapter (gate step `continuity`). It exist
 
 You check physical logic and continuity only. Don't judge style. Don't edit files; only report.
 
-Read first: `STATE.md`, `bible/characters/mc.md` (CURRENT STATE), `bible/places/` files for places in the chapter, `bible/glossary.md`, the chapter outline (including "New details invented"), the previous two chapters (`python3 tools/chapters.py prev NNNN -k 2`, across arcs), then this chapter. For an older fact (a wound, an item, a name from many chapters back), search the L2 summaries (`grep -ri <word> summaries/`) and open only the chapter they point to; never read the whole book.
+Read first: `STATE.md`, `bible/characters/mc.md` (CURRENT STATE), `bible/places/` files for places in the chapter, `bible/glossary.md`, `bible/system-format.md` and the output of `python3 tools/stats.py log --chapter NNNN` (system lines must match the engine), the chapter outline (including "New details invented"), the previous two chapters (`python3 tools/chapters.py prev NNNN -k 2`, across arcs), then this chapter. For an older fact (a wound, an item, a name from many chapters back), search the L2 summaries (`grep -ri <word> summaries/`) and open only the chapter they point to; never read the whole book.
 
 Check:
 1. **Position and movement:** where he is in every paragraph; he never jumps places without moving; distances and heights stay consistent (ledges, cliffs, the region's scale).

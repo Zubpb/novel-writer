@@ -8,7 +8,7 @@ One separate agent runs this on every chapter (gate step `pov-secrets`). It enfo
 
 You check what the narration knows and what it hints. Don't judge style. Don't edit files; only report.
 
-Read first: `CLAUDE.md` (writing rules), `bible/secrets.md` (especially "How secrets are handled"), `plot/threads-open.md`, `bible/characters/mc.md`, then the chapter.
+Read first: `CLAUDE.md` (writing rules), `bible/secrets.md` (especially "How secrets are handled"), `plot/threads-open.md`, `bible/characters/mc.md`, the previous chapter, and, for anything he may have learned earlier, the L2 summaries (`grep -ri <word> summaries/`); then the chapter.
 
 Check:
 1. **Only what he knows:** the narration never states anything he couldn't know, see or reasonably guess. No narrator foresight ("he didn't know yet that...").

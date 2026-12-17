@@ -37,7 +37,11 @@ Added 2026-12-17, required from chapter 0004:
 - **natural** (author, 2026-12-17: "nothing should feel forced just because I said something"): every requested beat (the author's, heart, growth, fun, plants, system lines) must have a cause in the scene, the right timing and size, and no seams; otherwise it gets moved or cut. `author-voice/forced-check.md`
 - **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
 
-Then a merge and re-check loop until every check passes (chapter.js, up to 5 rounds). Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.
+Then a merge and re-check loop until every check passes (chapter.js, at most 3 rounds). **Efficiency (author, 2026-12-17):**
+- Checkers read only their role file and what it names, never the whole drafter list.
+- Roles that passed re-check only the merge diff (sonnet) and go full when needed. Failed roles, fresh-eyes and reader-sim always run full.
+- Counting, verdicts and gate recording are scripts (`tools/pipeline_util.py`) run by haiku.
+- The Shadow Slave comparison runs 8 paragraphs per agent on a lean reading list. Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.
 
 ## Scale: the same tools at chapter 1000 (author, 2026-12-17)
 
