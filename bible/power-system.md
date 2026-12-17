@@ -24,6 +24,16 @@
 
 A true dragon growing stronger can be noticed from outside the world. The stronger he gets, the more visible he is. Every big step-up moment costs something, because it exposes him. When he steps up, he chose to be seen to save someone.
 
+## Growth is the main pleasure (author, 2026-12-17)
+
+"Make sure he gets stronger and it's satisfying how he gets stronger and stronger... I want it to be important that he gets stronger, which is the main reason the reader reads, and also gives it meaning a bit more, like he evolves."
+
+- Readers come for the climb. He gets measurably stronger often, the gains feel earned (risk, effort, a clever choice), and the reader can track them on the sheet.
+- New strength gets **used**: he beats or does something he couldn't before, and the reader sees the before and after.
+- **He evolves:** besides the numbers, his body changes in stages (molts and growth spurts: size, scales, claws, wings, senses, later his breath). Each change is a set-piece moment, never a menu choice.
+- **Meaning:** for twenty years his numbers only got worse. Now, for the first time, they go up, and growing is the opposite of being helpless (his want). Growth can't be cheap, or it means nothing.
+- Still true: he can't interact with the system (no menu, no picks), true dragons start weak, and the growth never feels like shopping.
+
 ## Avoid
 
 A monster-evolution menu (picking evolutions and skills like *So I'm a Spider* or *Slime*). Growth must not feel like shopping.

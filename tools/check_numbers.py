@@ -14,7 +14,7 @@ import stats as S
 def main():
     path = pathlib.Path(sys.argv[1]); num = path.stem[:4]
     text = path.read_text(encoding="utf-8")
-    pat = re.compile(r"^[\s>*_‘'\"]*(" + "|".join(S.STATS + list(S.UNREAD)) + r")\s*:\s*([^*_’'\"\n]*)", re.M)
+    pat = re.compile(r"^[\s>*_‘'\"]*(" + "|".join(S.STATS + list(S.UNREAD)) + r")[ \t]*:[ \t]*([^*_’'\"\n]*)", re.M)
     found = [(m.group(1), m.group(2).strip()) for m in pat.finditer(text)]
     if not found:
         print(f"numbers: no system sheet in {num}; nothing to check"); return
