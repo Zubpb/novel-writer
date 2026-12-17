@@ -68,6 +68,7 @@ The whole game system (EXP, levels, stats, skills, combos, multipliers, inventor
 - `tools/workflows/chapter.js`: one chapter end to end (args `{num: 'NNNN'}`, plus `arc: 'NN'` for a new arc's first chapter); finds the chapter with `tools/chapters.py` and gives every agent its `tools/context.py` list.
 - `tools/workflows/plan-batch.js`: outlines for a batch, provisional numbers, the blind-reader judge, plan check, process review, fixes.
 - `tools/workflows/archive/`: one-off Phase 0 runs kept as a record (`build-game-system.js`, `redesign-progression.js`, `heart-natural-pass.js`). They hard-code arc 1 and chapters 1-11; never run them as they are. Copy the method, not the paths.
+- `tools/workflows/naming-panel.js`: the naming panel (edit WHAT for the thing being named).
 - `tools/workflows/blind-readers.js`: the blind-reader test on the chapters so far (`{upto, outlines}`; readers get `tools/context.py --role reader`).
 
 ## Still to calibrate
