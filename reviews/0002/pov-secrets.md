@@ -1,22 +1,27 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# 0002 c2v9: point of view and secrets check (re-check after round-7 merge)
+# POV and secrets check, 0002 c2v12
 
-## c2v8 flags
-None were open (c2v8 PASS). The c2r9 diff only rewords three lines ("keep the wind off him", the dropped "In the end", the ledge gust sentence). None of the three changes what he knows or hints at anything.
+## Previous flags
+None were open (c2v11 was PASS). My one minor note there, that "*What kind of dragon is cold inside?!*" echoed the narration's question, is resolved: the thought is cut.
 
-## Problems
-No must-fix problems.
+## Changes since c2v11, checked
+- "No wonder he was frozen. He had been lying right out in the middle of it." This is the same realisation as before, now split into two sentences. It is his own inference from the draft he has just felt. Fine.
+- Belly check without the thought: "Weren't dragons supposed to be warm inside, with a fire in their bellies or something? ... It was as cold as the rest of him." He gets this from Earth stories and tests it with his own foot. Nothing in secrets.md or threads-open.md covers inner heat or fire, so the line doesn't point at a secret or contradict one. It reads as an ordinary letdown. Pass.
+- Swears: *Holy shit.* (wonder), *Shit!* (the fall), squeaked swearing in narration, "the damn sun". No *Fuck!*. The count is fine.
+- "slow enough for him to catch": no wink. Fine.
 
-1. Only what he knows: clean. The cold beat now happens on the fifth ledge and comes only from what he feels and checks himself. No narrator foresight and no time stamps.
-2. His feelings fit his life: clean. No grief for the skeleton, and "glad it was dead" fits a stranger's corpse. Sheep stories and "fire in their bellies" are what any normal 20-year-old knows.
-3. Secrets: the whimper is still the only involuntary act and gets no explanation. The rib lump is quiet and doesn't point too hard. The belly check does not link back to the whimper.
-4. Original story: nothing taken from Shadow Slave.
+## Still holds
+- No narrator foresight. "almost certainly laid it" is his guess, he works out the dark vision by testing it, the sheep come from stories, and "Fingernails grew back" is Earth knowledge.
+- He feels nothing for the mother he never knew ("glad it was dead").
+- The whimper is reported plainly and doesn't explain itself. The body-grief hint stays quiet.
+- The rib lump ("some crusted lump on the rib above him, mossed over like everything else") is quiet. Pass.
+- Nothing is borrowed from Shadow Slave.
 
-## Threads planted or touched
-- T13 (spearhead in mother's rib): quiet plant through the rib lump. Still waiting on the author's OK.
-- T18: brushed only ("thinking about home").
-- T05: not planted.
+## Threads touched
+- T13: the rib lump, planted quietly; still needs the author's OK
+- The whimper near the skeleton (body grief, secrets #2/#3) needs an ID if it's kept as a plant
+- T18 (sister) is not touched
 
 VERDICT: PASS

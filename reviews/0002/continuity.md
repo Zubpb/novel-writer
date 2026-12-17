@@ -1,28 +1,25 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Continuity check, 0002 c2v9
+# Continuity check, chapters/arc-01/0002.md (c2v12)
 
-Read: c2v8 report, the c2r9 diff, chapter 0002 in full (chapter 0001, outline and bible unchanged since c2v7).
+Read: the chapter in full (fresh), my c2v11 report, diff c2r12. Since c2v11, chapter 1, the outline, STATE and the bible files have not changed.
 
 ## Previous flags
-- c2v8 minor #1 ("next wide ledge" vs approved "a wide ledge"): FIXED. Now "by the time he got down to the next ledge", so the approved line reads as the same ledge, with its back part being wide enough for a dip.
-- c2v8 minor #2 (wind worse lower down): unchanged, still optional. Gusts coming round the face explain it well enough.
-- Cold beat on the ledge: position continuous (fourth ledge, next ledge, dip on it), belly check while stopped. Fine.
+- c2v11 had no must-fix flags.
+- Optional minor (L57/L59: "cracks" then "out of their crack") is still there. It stays optional. Smallest fix: "out of the rock".
 
-## New text checked
-- "keep the wind off him" in the cave: the same air is called "the draft" in the lines before and after. Not a contradiction (it is moving air), but "draft" would keep the cave and the mountainside winds apart. Optional: "keep the draft off him".
-- "In the end" removed from the pool paragraph: no time or logic effect.
-- "shoved at him whenever he lifted a foot": plausible, consistent with the torn toe held off the rock.
+## Changes since c2v11
+- L13: "No wonder he was frozen. He had been lying right out in the middle of it." Only the sentence split changed. The draft and the cold still match the time (after the beam went out) and the place (open floor, before the ribs).
+- L69: *What kind of dragon is cold inside?!* was cut. The beat still holds without it. He stops on the fifth ledge, so he has a front foot free. He uses the untorn foot (the torn toe is curled up off the rock). He has no fire, which matches canon. "It was as cold as the rest of him" fits the cold he has reported since L11.
 
-## Must-fix
-None.
+## Position, time, body, objects
+Nothing new. The path is skull, ribs, pool, spine, gap, tunnel, lip, then ledges 1 to 5 and the dip, with six ledges counted. Time runs from sunset into the night. He is cat-sized, sees in the dark, has one torn front claw (still held off the stone at the end) and no fire. The rib lump is a quiet plant and doesn't point too hard.
 
-## Bookkeeping (carry over)
-- bible/characters/mc.md CURRENT STATE: on the ledge below the fourth, above the cloud, waiting for dawn; torn front claw (record which foot); chin scraped; ribs by choice, whimper involuntary.
-- Ch3 warning: archived old 0002 says "seven ledges" back up; use "five".
+## Writer's asks
+- Swear count: two, *Holy shit.* (L47) and *Shit!* (L61). The pain beat on the fourth ledge is sworn in the narration. All consistent.
 
 ## New canon facts
-Same as c2v8.
+None beyond those already in outlines/0002.md.
 
 VERDICT: PASS

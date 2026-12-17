@@ -1,48 +1,23 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
-# Fresh-eyes review, 0002 c2v9 (re-check after round-7 merge)
+Role: fresh (whole chapter, read cold after 0001). Re-check after round-10 merge (c2r12.diff).
 
-## Previous flags (c2v8)
-Must-fix: none were open.
-Should-fix 1 (line 55 comma splice): FIXED. It is now joined with "and ... so". The sentence is still 51 words but reads in one breath, which matches the benchmark register.
-Should-fix 2 ("draft" x4 in lines 9-11): FIXED. Line 11 now uses "wind" once, and the second "draft" in the fence sentence is gone.
+## Previous flags (c2v11)
+- No must-fix last round.
+- Nit L69-71 (warm inside / cold inside echo): RESOLVED by cutting the thought. The narration's question plus "He pressed a front foot to his belly and waited. It was as cold as the rest of him." carries the beat. He is freezing and shaking at this point, so a plain check and a flat result fits better than a gloat or joke thought (rule 24/25). The question in the narration keeps his attitude, so it is not drained.
 
-## Step 1 verdicts
-- "Nothing behind the skull had moved..." ok
-- "By then the beam had crept..." ok
-- "The beam went orange..." ok
-- "The cold came up out of the stone..." ok
-- "The skeleton was the only thing..." ok. He gives a reason he could say. The fence comparison is plain.
-- "It was the same noise..." ok
-- "That frightened him more..." ok. The plant is quiet.
-- "He was too hungry to lie there..." ok
-- "The sensible thing was to wait..." ok
-- "Since there was nothing to eat..." ok
-- "He had to squeeze in..." ok
-- Approved tunnel/view passage: not reviewed
-- "He stared until the wind..." ok
-- "Once his eyes cleared..." ok
-- "He looked back down the dark tunnel..." ok
-- "The nearest ledge..." approved line; ok
-- "He reached it without slipping..." ok
-- "Halfway down to the fourth..." ok
-- "*Shit!*" ok
-- "Somewhere below him..." ok
-- "He got his other front foot..." ok
-- "He made it onto the fourth ledge..." ok
-- "The lower he went..." ok
-- Approved cold passage: not reviewed
-- "He couldn't sleep..." ok
+## Step 1 verdicts (changed paragraphs; all others unchanged from c2v11, ok/approved)
+- L13 "The cold came up out of the stone..." ok. "No wonder he was frozen. He had been lying right out in the middle of it." The "because" explaining clause is gone; now it reads as his realisation. Not a landing line: the paragraph after picks straight up with the skeleton.
+- L69 "The lower he went..." ok (see above).
 
-Metronome: fine. There are only two italics, and both are blurts.
-Lint: the long-sentence hits are flowing benchmark sentences, so I am not flagging them. The "like a" on line 11 is plain.
+## (a) voice: still there. Thoughts now 6 (God look at the size, not getting in there, Shut up, Moss?!, Holy shit, Shit!) plus attitude in narration (sheep, swearing in squeaks, "least stupid", "damn sun"). Not metronomic.
+## (b) new rejected shapes: none. Swears: *Holy shit.*, *Shit!*, squeak-swearing, "damn"; fine. "for even him" still gone.
+
+## Lint: long-sentence hits are flowing benchmark-style sentences, none confusing; L15 "like a fence" clear; L23 *Shut up. Shut up!* is a real loud blurt at an involuntary noise. No action.
 
 ## Must-fix
 None.
-
-## Nit (not blocking)
-- Line 55 says "the next ledge", then line 57 says "a wide ledge". A reader may wonder if he moved again. Optional fix on line 55: "by the time he got down to the next wide ledge". Line 57 is approved, so it stays.
 
 VERDICT: PASS

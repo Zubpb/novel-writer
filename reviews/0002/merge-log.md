@@ -59,3 +59,5 @@ Optional nit not applied: "keep the wind off him" (several roles: "draft"); it w
 - *I can't even keep moss down?* → *Moss? I can't keep down moss?!*
 
 ## Round 11 (c2v11): 15 of 16 passed. The belly-check thought flipped (round 10: shape failed "Are you kidding me? Nothing?"; round 11: thought failed "What kind of dragon is cold inside?!") → cut; the narration carries it. Also "No wonder he was frozen. He had been..." (clunky "because").
+
+## Round 12 (c2v12): all 16 PASS. Gate passed. Exported.

@@ -1,34 +1,37 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Foreshadow check, 0002 c2v9 (CHECKER, re-check after round-8 merge)
+# Foreshadow check, chapter 2 (c2v12)
 
-## My c2v8 flags
-c2v8 had no chapter flags (PASS). Nothing to confirm in the text.
+Read: my c2v11 report, diff c2r12, chapter 2 in full.
 
-## 1. Contradictions with secrets or the plan
-None. The c2r9 changes are wording only:
-- "keep the wind off him" / "Its ribs stood up like a fence": no lore effect. The reason he gives (draft, dry moss, it's dead) still stands, so the skeleton stays plain shelter, not a pull.
-- "He was too hungry...": no effect.
-- The cold-beat sentence was rejoined, and he now gets "down to the next ledge" before the approved "wide ledge" line. The belly-fire check still fails once, in plain words, with no pointer to later fire. The ledge order (fourth, then the next, then the dip at the back of that wide ledge) is consistent.
+## Previous flags
+c2v11 had no must-fix flags. Nothing to confirm.
 
-## 2. Hints that point too hard
-None. The T13 rib lump is unchanged: one clause in a fear beat, and he never looks at it. The whimper is still a single event with no body-pull chain, so T05 stays unplanted.
+## Changes since c2v11
+- "No wonder he was frozen. He had been lying right out in the middle of it.": a plain split with no lore effect.
+- *What kind of dragon is cold inside?!* is cut. The beat is now carried by the narration's question ("Weren't dragons supposed to be warm inside, with a fire in their bellies or something?") and "It was as cold as the rest of him." From my angle this works better. It is still an Earth-story expectation that turns out wrong, and it now reads as his reasoning rather than a verdict. Bookkeeping stays the same: canon gives true dragons no fire, so if fire is ever decided, he grows into it. It doesn't clash with foster-mother.md: "cold animals" there is about temperament.
 
-## 3. Planned plants that made it in
-- T13 (spearhead lump): in, reads as ordinary.
-- Night vision: in, ordinary.
+## 1. Contradictions
+None.
+
+## 2. Hints too pointed
+None. T13 (the "crusted lump on the rib above him, mossed over like everything else") is unchanged and quiet.
+
+## 3. Plants in
+T13 is in and reads as an ordinary detail. Night sight is neutral.
 
 ## 4. Missed chances
-None. T09 (wrong sky) is still held back; the moon line has no stars in it.
+None. Keep stars out of the sky (T09); the chapter does.
 
 ## 5. Threads touched
-- T13: planted (spearhead still waiting on the author's OK).
-- T05: not planted.
-- T12: not touched.
+T13 (planted, quiet), T05 (respected: one whimper, not a chain of them), T09 (only the moon, no stars). T18 is not touched in this chapter.
 
-## Bookkeeping (not chapter text, not blocking, still open)
-- bible/characters/mc.md CURRENT STATE still says "starting down the first ledge" and "his body went to it once, on its own". Update it to: he chose the ribs as shelter from the draft (only the whimper was involuntary); spent the night in a dip at the back of a wide ledge below the fourth; front claw torn half off, toe raw; freezing and exhausted; checked his belly for fire and found none.
-- plot/arcs/arc-01.md line 6 still says "The footprint at the end of 0002". Change it to chapter 4.
+## Voice, from my angle
+(a) His voice is still there.
+(b) No new rejected shape. Swear count: *Holy shit.* and *Shit!*. There is no *Fuck!* and no "for even him to catch".
+
+## Must-fix
+None.
 
 VERDICT: PASS

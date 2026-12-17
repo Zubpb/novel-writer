@@ -1,23 +1,27 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-Role: sense in the scene (hunt-sense), c2v9 re-check after round-7 merge.
+# Hunter: sense in the scene, c2v12 (re-check after the round-10 merge)
 
-Previous flags (c2v8): none open. Earlier must-fixes (stomach deciding, mid-climb belly check) stay fixed. The belly check now happens once he has got down to the ledge and stopped, so it is a grievance thought while stopped, not while hanging on. ok.
+## Previous flags (c2v11)
+- N4 (the thought repeated the narration's warm/cold question): fixed by cutting *What kind of dragon is cold inside?!*.
+- N5 ("No wonder ... because"): fixed. It now reads "No wonder he was frozen. He had been lying right out in the middle of it."
+- N3 (the drink is close to ch1): unchanged. It is optional and still a nit.
 
-Thought log (unchanged positions):
-- "What did dragons even eat?" (19): by the pool, cramping, safe. ok.
-- *Holy shit.* (33): approved.
-- *Shit!* (47): hanging by one claw. Single swear. ok.
-- "Weren't dragons supposed to be warm inside...?" (55): stopped on the ledge, legs shaking. ok.
+## Belly beat on its own merits
+"Weren't dragons supposed to be warm inside, with a fire in their bellies or something? He pressed a front foot to his belly and waited. It was as cold as the rest of him."
+Where he is: he has just reached a ledge, his front legs are shaking, and he is freezing. The question is a plain, half-hoping thought from someone who has read stories about dragons. The check is small and physical, and the flat result carries the letdown with nothing spelled out. It is not composed and not a quip. ok.
 
-New lines from the diff:
-- 11.1 "keep the wind off him": ok in sense; nit only, the cave air is called "the draft" everywhere else including 11.4, so "wind" inside the cave reads slightly off. Suggest "keep the draft off him".
-- 11.2 "Its ribs stood up like a fence": ok; nit, with "between him and the draft" cut, the fence image has nothing to fence against. Optional: "Its ribs stood up like a fence across the draft".
-- 55.2/57.1 "the next ledge" / "a wide ledge": nit, the diff dropped "wide" from 55, so 57's "a wide ledge" can read as a different ledge. Suggest "the back of the ledge" in 57 is not allowed (approved line), so restore "the next wide ledge" in 55.
+## Thoughts and his situation
+*God, look at the size of it.* (skull dead, crouched): ok. *I'm not getting in there with that thing.* (cold, in the draft): ok. *Shut up. Shut up!* (whimpering without meaning to): ok, a blurt. *Moss? I can't keep down moss?!* (safe, starving): ok. *Holy shit.*: approved. *Shit!* (hanging by one claw): ok, a single swear.
+Swears: *Holy shit.* and *Shit!* in italics, plus the squeaked swearing at the torn claw and "the damn sun". That is not too many.
 
-Flags (must-fix): none.
+(a) His voice is still there at about the same level as c2v11. (b) Neither change adds a rejected shape.
 
-sentences judged: 98, flagged: 0 (must-fix: 0; nits: 3)
+## Flags
+None must-fix.
+Nit (optional): N3, "drank until his teeth hurt" is still close to the drink in ch1.
+
+sentences judged: about 108, flagged: 0 (1 optional nit)
 
 VERDICT: PASS

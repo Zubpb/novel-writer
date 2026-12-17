@@ -1,27 +1,23 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Voice match, 0002 c2v9
+# Voice match, chapter 2, c2v12
 
-## c2v8 flags
-No must-fix flags in c2v8. Both recommendations were applied:
-- L11 "keep the wind off him": APPLIED. "draft" now appears twice in the paragraph, which is fine.
-- L55 comma splice and repeated "wide ledge": FIXED ("and he was climbing ... so by the time he got down to the next ledge"). The approved L57 is now the only "wide ledge".
-- L19 now opens "He was too hungry to lie there any longer". That is his own state and reason, so ok.
+## c2v11 flags
+No must-fix flags were open. The c2v11 nit (the L71 belly thought echoing the narration and copying the benchmark's shape) is resolved by the cut.
 
-## Paragraph verdicts (cat -n)
-- L3, L5, L7, L9 ok. Old nits stand and are optional: L5 "Whatever this was" followed by naming it, and L9 "cold" twice.
-- L11 ok. He has a reason he could give; the whimper is involuntary.
-- L13, L15 ok. The plant is quiet.
-- L19, L21, L23, L25 ok.
-- L27-35 approved.
-- L37, L39, L41 ok.
-- L43, L45-53 ok.
-- L55 ok. It flows as one reasoned run, and the belly-check thought is his own.
-- L57 approved. L59 ok (plain close).
+## Changes since c2v11
+- L13 "No wonder he was frozen. He had been lying right out in the middle of it.": ok. "No wonder" puts his attitude on the hindsight fact, so it reads as his own realisation, not the placed hindsight line rule 4 bans. The paragraph moves straight on to the ribs. Nit only: the c2v10 join ("..., because he had been lying...") read a touch smoother; either passes.
+- L69 belly beat without the thought: ok. The narration's question ("Weren't dragons supposed to be warm inside...?") is his doubting voice, the same as the benchmark's narrated questions, and the test plus "It was as cold as the rest of him." gives the letdown as a plain result he feels, with no wink, verdict tag or quip. It hands straight on to the curl-up line (approved), so there is no flat spot.
 
-## Tics
-"in case" x2, "flat" x3, "Still," x1: all within caps.
+## (a) Voice
+Still there. Six italic thoughts (*God, look at the size of it.*, *I'm not getting in there with that thing.*, *Shut up. Shut up!*, *Moss? I can't keep down moss?!*, *Holy shit.*, *Shit!*), plus his narrated questions ("What did dragons even eat?", "Weren't dragons supposed to be warm...?", "How long were nights up here, anyway?"), the squeaked swearing and "the damn sun". The narration keeps his attitude through the climb. Fewer thoughts than the benchmark's 13, but the chapter is shorter and most of it is alone in danger, where composed thoughts are banned; the count is right for it.
+
+## (b) Rejected shapes
+None found. Swear count (*Holy shit.*, *Shit!*, swore "out loud, in squeaks", "damn") fits the benchmark. "for even him to catch" is gone (L37 reads "slow enough for him to catch"), so no wink.
+
+## Paragraph verdicts
+All ok. Approved passages untouched (L41-47 cave mouth, the tail-first line, the curl-up line). Rib-lump plant (L27) stays quiet.
 
 ## Must-fix flags
 None.

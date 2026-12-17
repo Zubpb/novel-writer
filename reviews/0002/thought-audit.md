@@ -1,23 +1,27 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Thought audit, chapter 2 (c2v9)
+# Thought audit, 0002 c2v12
 
-## Previous flags
-My c2v8 report had no fixes. Its side note (L55 "next wide ledge" then L57 "a wide ledge" reading as two ledges) is fixed: L55 now says "the next ledge". The c2r9 diff changes narration only (L11 "wind"/fence line, L19 drops "In the end", L55 gust and ledge wording). No italic was added, removed or changed.
+## Previous flag (c2v11)
+1. L71 *What kind of dragon is cold inside?!*: resolved by cutting. I had proposed *Are you kidding me? Nothing?*, but the cut is the better fix. The narration's question ("Weren't dragons supposed to be warm inside, with a fire in their bellies or something?") is his own thought in free indirect voice: it is specific, slightly clueless in a believable 20-year-old way, and it is the benchmark's "reasoning on the page". The flat answer "It was as cold as the rest of him." lands the disappointment without a built echo. It runs straight into the approved curl-up passage, so the beat isn't emotionally empty. Keep.
 
-## Shape of the whole chapter
-Three italics: "*above*" (emphasis in narration), "*Holy shit.*" (approved), "*Shit!*" (blurt at the fall). No metronome. His feeling sits in the narration with attitude ("hardly going to mind", "his mouth watered anyway", "swore at the mountain out loud, in squeaks", the dragon-fire question with the belly check). He is never stoic where he should be scared.
+## Shape
+Thoughts in order: L7, L17, L23, L35, L47 (approved), L61. There's no metronome: the gaps vary, and every one is a reaction to something concrete (the size, the teeth, the whimper, the moss, the view, the fall). The climb half now has a single blurt (*Shit!*). Its attitude is carried in the narration ("stupid tail", "swore at the mountain out loud, in squeaks", the dragons-warm-inside question, "the damn sun"), which is the benchmark register. He's never stoic or polite where he should be scared or angry.
+(a) Voice is there. (b) No new rejected shapes. The L13 change ("No wonder he was frozen. He had been lying right out in the middle of it.") is narration, not a thought. It reads naturally, and it isn't a point-after-point run.
 
-## Per thought
-- L31 *above* (emphasis, not a thought): keep.
-- L33 *Holy shit.*: keep (approved).
-- L47 *Shit!*: keep. Loud, real, tied to hanging from one tearing claw.
+## Every thought
+- L7 *God, look at the size of it.* keep.
+- L17 *I'm not getting in there with that thing.* keep. Reversed by a reason he could give in L19.
+- L23 *Shut up. Shut up!* keep. A real hiss at his own noise.
+- L35 *Moss? I can't keep down moss?!* keep.
+- L47 *Holy shit.* approved, keep.
+- L61 *Shit!* keep.
 
 ## Tic counts
-None of Okay, Huh, Wait, Hang on, Come on, Great, Fine, actually, literally, seriously in any thought. "Shit" twice, at two separate big moments: within the limit.
+Okay/Huh/Wait/Hang on/Come on/Great/Fine: 0. actually/literally/seriously: 0. "even": 1 (L31, narration). Swears: *Holy shit.*, *Shit!*, the squeaked swearing, "damn". Fine against the benchmark. "for him to catch" (L37) has no wink.
 
-## Fixes
+## Must-fix
 None.
 
 VERDICT: PASS

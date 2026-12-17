@@ -1,49 +1,33 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Pace check, 0002 c2v9 (checker mode, re-check after round-7 merge)
+# Pace check, 0002 c2v12 (checker mode, re-check after the round-10 merge)
+
+About 1,940 words, inside the 1,500-2,000 target. Two changes since c2v11 (c2r12.diff).
 
 ## Previous flags
-- c2v8 suggestion (P25 "next wide ledge" doubling the approved "a wide ledge"): FIXED. P25 now reads "got down to the next ledge"; the approved line stays word for word.
-- c2v8 had no must-fix flags.
+c2v11 was a PASS with two optional squashes (L49 double "keep looking" clause, L33 long sentence). Neither was applied, and both stay optional. No must-fix flags to confirm.
 
-## Other changes in the diff
-- P5: "keep the wind off him ... ribs stood up like a fence" drops the doubled "draft" in one sentence. Tighter, no loss.
-- P8: "In the end" removed from the opening, so it no longer echoes "In the end it ran out by itself" in P6. Good.
+## Changed lines
+- L13 KEEP 1/4: "No wonder he was frozen. He had been lying right out in the middle of it." Splitting the sentence changes nothing for pace. The reaction is still his, and the second sentence gives the reason, so it isn't a stacked punchy pair.
+- L69 KEEP 2/3 (belly beat, thought cut): his question in the narration ("Weren't dragons supposed to be warm inside...?"), the test (foot to belly, waits) and the result ("as cold as the rest of him") still make a full beat with his attitude in it. Dropping the thought removes a line that echoed the narration, and nothing goes flat. The lore plant (no fire, cold inside) is intact. L71 follows straight on with an action. No dead run is created.
 
-## Paragraph table (c2v9)
-P1 KEEP 3/1: shell chip, scare.
-P2 KEEP 2: grown dragon, laid him, tooth bigger than his foot.
-P3 KEEP 2/3: night sight, counting toes.
-P4 KEEP 1: cold and draft, his reason to move.
-P5 KEEP 1/4: ribs chosen for reasons he can say.
-P6 KEEP 3: the whimper.
-P7 KEEP 3/2: fear, quiet lump plant (does not point too hard).
-P8 KEEP 3/4: hunger, sheep reasoning.
-P9 KEEP 3: moss.
-P10 KEEP 1: draft becomes the way out.
-P11 KEEP 3: chin slide.
-P12-P15 KEEP (approved).
-P16 KEEP 3: wind drives him back.
-P17 KEEP 4: sizes up the ledges (decision point).
-P18 KEEP 4: weighs going back.
-P19 KEEP (approved line).
-P20 KEEP 1/3: ledges 2-3, with his attitude.
-P21-P25 KEEP 1/3: the slip, *Shit!*, falling stone, freeze, torn claw.
-P26 KEEP 3/4: wind, torn toe, legs give out, belly check.
-P27 KEEP (approved).
-P28 KEEP: closing pause.
-
-SQUASH/CUT: 0.
+## Paragraph table
+All other blocks are unchanged from c2v11, all KEEP. No SQUASH or CUT required.
 
 ## Opening (first 150 words)
-Passes. Something happens in sentence 1.
+PASS, unchanged. It opens on an action (flicking the shell chip at the skull), and the reader wants to know if the thing is alive.
 
 ## Dead runs
-None.
+None. L51-L73 each change something: the plan, the descent, the fall, the injury, the wind, the belly test, the shelter, the wait.
 
-## Length
-About 1,640 words, inside 1,500-2,000. No padding.
+## Direction checks
+(a) Voice: 7 thoughts now. With the narration's grumbling ("stupid tail", "damn sun", the sheep logic, "least stupid way", swearing in squeaks), his attitude still runs through the whole chapter. The cut did not thin it noticeably.
+(b) No new rejected shapes in the diff. The swears are *Holy shit.* and *Shit!*, plus the swearing aloud and "damn sun". *Fuck!* and "for even him" are both gone.
+
+## Optional squashes (carried over)
+- L49: "He stared until the wind made his eyes water, and blinked hard so he could keep staring. Then the wind found him properly, coming over the lip in one steady push that went straight through his thin scales, and he backed into the tunnel mouth with his teeth chattering."
+- L33: "He tried to wait for morning, but the next cramp came. He went back to the spine, tore a mouthful of moss out of one of the joints and chewed it, trying not to think about what it had been growing on."
 
 ## Conflicts
 None.

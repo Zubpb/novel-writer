@@ -1,21 +1,27 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
 
-# Reaction audit, 0002 c2v9 (re-check after round 7 merge)
+# Reaction audit, 0002 c2v12
 
-## Previous flags
-- c2v8 had no must-fix flags. Optional note on L43 "his heart jumped" (close to a stock body phrase): it is still there. It doesn't block, and the merge may leave it.
-- c2v8 non-blocking sense note on "the next wide ledge" followed by "a wide ledge": partly addressed. L55 now says "the next ledge", so the two lines no longer clash on "wide". L57's "a wide ledge" can still read as a second ledge to a careful reader. That belongs to continuity and line-sense; it doesn't block here.
+## My c2v11 flags
+- The L69/L71 "dragon... inside" repeat (nit): FIXED. The thought is cut, so the narrated question is the only place the premise is stated.
+- The L23 *Shut up. Shut up!* paste-test nit: unchanged. It's still a nit, not a fail, because the beat around it is specific to him.
 
-## Changed beats re-checked
-- L11 into the ribs: "keep the wind off him" and then "furthest from the draft" in the same paragraph. Both are his words for the same air, so it reads fine. He still has a reason he could give (out of the draft, dry moss, it's dead and won't mind). Body first, then action, and only the whimper is involuntary. PASS.
-- L19 hunger gets him up: dropping "In the end" makes the start more direct. His need drives what he does, the sheep reasoning is on the page, and he gets it wrong in a lopsided way (his mouth waters anyway). PASS.
-- L55 wind, torn toe, shaking, belly check on the ledge: body first (gusts, toe curled up, legs shaking). He stops before he thinks, so he has room for the question. The belief is wrong and checking is pointless, the mood is miserable, and there's no closer thought. "whenever he lifted a foot" is more concrete than "on every hold". PASS.
+## Changed beats
+- L13 "No wonder he was frozen. He had been lying right out in the middle of it.": these are two short sentences in a row, but the first is his own conclusion in his register and the second gives the reason. It isn't a stacked punch line, and the paragraph around it flows. PASS.
+- L69 belly check, now ending "He pressed a front foot to his belly and waited. It was as cold as the rest of him.": the order is body (shaking legs), then hope (the narrated question, which has his sulky attitude: "or something"), then test (a foot to his belly, waiting), then result. He's on a ledge, wrecked and shaking, so going quiet fits Q11. The disappointment sits in the plain result, not in a verdict line or an emotion label. It doesn't read as drained, because the next lines take the beat on (he squeezes into the dip, his teeth click, "the damn sun"). Checked against 1-17. PASS.
 
-## Unchanged beats (as in c2v8)
-L3 shell chip, L5 glad it's dead / pulls foot back, L7 dark sight / counts toes, L13-15 whimper / lump plant (quiet, doesn't point too hard), L21 moss, L23-25 tunnel / chin slide, L37-41 sizing the climb, L43 bulge, L45-51 slip / one swear, L53 torn claw / squeak-swearing: all PASS. Approved passages (L27-35, L41 tail-first line, L57) were not judged.
+## Unchanged beats
+They're the same as in c2v11 and all still pass: the shell flick, the skull and "glad it was dead", *God, look at the size of it.*, the foot pulled back, the night vision, the draft, *I'm not getting in there with that thing.* and the reason he gives for going in anyway, the whimper, the rib lump plant (quiet, doesn't point), the water and sheep, *Moss? I can't keep down moss?!*, the draft gap, the chin slide, the approved cave mouth, the weighing on the ledges, the vertigo, the approved tail-first line, "not so bad" (nit), the fall with *Shit!*, the torn claw and the fingernail worry, the swearing in squeaks, and the approved curl-up and ending.
+
+## Writer's checks
+- Swears: *Holy shit.* and *Shit!* in italics (*Fuck!* is still gone), plus the squeaked swearing out loud and "damn". Each one is at a real shock or pain beat. Fine.
+- "for even him to catch": gone.
+
+## (a) Voice / (b) rejected shapes
+(a) Still there: 6 italic thoughts plus 3 narrated questions, and the narration carries his attitude ("useless little things", "his stupid tail", "the least stupid way", "the damn sun"). (b) No new rejected shapes: no quips, winks, verdicts, gushing, caps or callbacks.
 
 ## Petty/wrong count
-Cave: 3. Hunger/tunnel: 2. Climb: 3.
+Cave: 3. Hunger/draft: 2. Cliff: 3.
 
 VERDICT: PASS

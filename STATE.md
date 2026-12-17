@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0002 "Outside" (final 2026-12-17, about 1,640 words): the shell chip, night sight, he shelters between the ribs from a draft (only the whimper is involuntary), hunger and moss, the tunnel, the cave mouth, and the first four ledges down (torn claw), ending curled on a ledge in the cold. All 16 checks passed, gate passed. Next: chapter 3 (dawn, the daylight view of the region, the eggs, the hawk) and chapter 4 (the goat bones and the footprint), from the archived old 0002 in `reviews/0002/history/`. Note for ch3: 0002 says six ledges before the cloud and he is below the fourth.
+**Last chapter written:** 0002 "Outside" (final 2026-12-17, about 1,910 words, after a Shadow Slave voice pass gave him 6 thoughts and more attitude): the shell chip, night sight, he shelters between the ribs from a draft (only the whimper is involuntary), hunger and moss, the tunnel, the cave mouth, and the first four ledges down (torn claw), ending curled on a ledge in the cold. All 16 checks passed, gate passed. Next: chapter 3 (dawn, the daylight view of the region, the eggs, the hawk) and chapter 4 (the goat bones and the footprint), from the archived old 0002 in `reviews/0002/history/`. Note for ch3: 0002 says six ledges before the cloud and he is below the fourth.
 **Published up to:** none
 
 ## Working on now

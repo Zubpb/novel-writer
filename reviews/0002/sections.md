@@ -1,31 +1,53 @@
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
-chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
+chapter-sha256: 9511d10842ca1034c17510bd3d8844b98c1524d4f18245ba3ac0f5e98e807032
 
-# c2v9 section review (ROLE = sections), re-check after round-7 merge
+# c2v12 section review (ROLE = sections)
 
-Read: brief, reviewer-prompt, my c2v8 report, diff c2r9, both sections. Lint: 11 hits (10 long sentences, 1 "like a"); none must-fix (see nits). No "he'd" in narration, no em dashes. Approved passages not judged.
+## Previous flags (c2v11)
+c2v11 had no must-fix flags. Nits:
+- L13 "No wonder he was frozen, because...": FIXED, now two plain sentences. Loses nothing.
+- L69/71 thought restating the narration: RESOLVED by the cut of *What kind of dragon is cold inside?!*.
+- L33 43-word chain, L69 51-word sentence, "in the afternoon" at L21/L31: unchanged, still optional nits.
 
-## c2v8 flags (all were nits)
-1. S2 cold paragraph comma splice: FIXED (now "and ... so ..."), but the sentence grew to 51 words (see nit 1).
-2. "every hold" twice back to back: FIXED ("whenever he lifted a foot").
-3. S1 P5 "draft" twice: FIXED ("keep the wind off him. Its ribs stood up like a fence").
-Also: "In the end" dropped from the hunger opener. Fine; nothing lost.
+## Step 0: lint
+Same 10 hits as last round, all accepted (L15 "like a fence" is the plain way to picture it; L23 *Shut up. Shut up!* is involuntary and gets louder, not a built stack). Long sentences are flowing benchmark sentences carrying his state; L33 and L69 stay optional split nits.
 
 ## Step 1: paragraph verdicts
-Section 1: all 7 paragraphs ok (rib move has a reason he can give; whimper involuntary; lump plant quiet).
-Section 2: all non-approved paragraphs ok, unchanged from c2v8 except the hunger opener (ok) and the cold paragraph (ok; belly check now on the ledge, logically sound; "the next ledge" followed by the approved "a wide ledge" reads as the same fifth ledge).
+### Section 1 (L3-L27)
+1. "Nothing behind the skull..." ok
+2. "By then the beam..." ok
+3. *God, look at the size of it.* ok
+4. "He glanced from the skull..." ok
+5. "The beam went orange..." ok
+6. "The cold came up out of the stone..." ok. The new "No wonder he was frozen. He had been lying right out in the middle of it." is his own realisation in plain narration, not a landing line or wink.
+7. "The skeleton was the only thing..." ok
+8. *I'm not getting in there with that thing.* ok
+9. "Then the cold got under his tail..." ok (reason he can give: cold, dry moss, it's dead)
+10. "It was the same noise..." ok
+11. *Shut up. Shut up!* ok
+12. "It came out through his nose..." ok
+13. "That scared him more..." ok (rib-lump plant quiet)
 
-## Sentence verdicts
-S1: every sentence ok. P5 s1 "wind" inside the cave where the rest of the section says "draft": ok, readable.
-S2: every sentence ok; cold paragraph s2 nit (51 words).
+### Section 2 (L31-L73)
+1-5 ("He was too hungry" to "He had to squeeze in") ok
+6-9 approved cave-mouth passage: not reviewed
+10-20 ("He stared until" to "He made it onto the fourth ledge") ok, unchanged from c2v11
+21. "The lower he went..." ok. Judged on its own merits after the cut: the free indirect question "Weren't dragons supposed to be warm inside, with a fire in their bellies or something?" carries his attitude in his own words ("or something"), and "He pressed a front foot to his belly and waited. It was as cold as the rest of him." is a plain physical result. Not a neat landing line: it is the answer to an action, and the approved cold passage follows straight on. Nothing is spelled out twice now. The beat is slightly quieter than with a blurt, but he is in pain and freezing, so no blurt here fits the "bad time" rule better.
+22. Approved cold passage: not reviewed
+23. "He couldn't sleep..." ok
 
-## Must-fix
-None.
+## Step 1a/1b
+Metronome: none. Italic thoughts: 6 (*God, look at the size of it.*, *I'm not getting in there with that thing.*, *Shut up. Shut up!*, *Moss? I can't keep down moss?!*, *Holy shit.*, *Shit!*) plus 3 free indirect questions in narration and the squeak-swearing. His attitude is in the narration throughout ("he was glad it was dead", "his mouth watered anyway", "far too fast... kept not caring", "His stupid tail", "the damn sun"). Voice still there.
+Swears: *Holy shit.* and *Shit!* only (no *Fuck!* in this version), both at real peaks. Fine.
+"for even him to catch": no longer in the text (L37 reads "slow enough for him to catch"). No wink.
 
-## Nits (optional)
-1. S2 cold paragraph s2 (51 words): "It came round the mountain in long gusts that shoved at him whenever he lifted a foot, and he was climbing with the torn toe curled up off the rock, so by the time..." -> "It came round the mountain in long gusts that shoved at him whenever he lifted a foot, and he was climbing with the torn toe curled up off the rock. By the time he got down to the next ledge, his front legs were shaking too hard to go on." Loses nothing.
+## Nits (optional, unchanged)
+- L33: "He tried to wait for morning, but the next cramp came. He went back to the spine, tore a mouthful of moss out of one of the joints and chewed it, trying not to think about what it had been growing on."
+- L31: "then the cramp came back the way it had in the afternoon" repeats "in the afternoon" from L21; option: "then the cramp came back, the same as before."
+- L69/L71: "the next ledge" then "a wide ledge": a reader may wonder whether it's the same ledge. Option at L71: "He squeezed into a dip at the back of it, where the ledge was wide, and curled up..." only if it doesn't touch the approved sentence; otherwise L69: "by the time he got down to the fifth ledge, a wide one," (keeps the approved passage word for word).
 
-Section results: Section 1 PASS. Section 2 PASS.
+No must-fix flags.
 
+Section 1: PASS. Section 2: PASS.
 VERDICT: PASS
