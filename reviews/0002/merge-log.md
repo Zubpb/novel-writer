@@ -18,3 +18,10 @@
 
 ## Round 3 (c2v3): all 15 PASS. Gate passed. Exported.
 Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his reasoning); he crept back into the ribs with no stated reason.
+
+## Author: "start of chapter 2 is so boring" → pace checker added; c2v4 = pace + per-paragraph Shadow Slave rewrite (~1,100 words, opens on the shell chip; never pad).
+## Round 4 (c2v4): 14 of 16 passed. Not passed: slop, sections.
+- "There was no patch of sun to lie in out here." cut (it's night; a neat callback closer).
+- "Before he had decided anything" (narrator announcing the body acted) → "and somehow he ended up rubbing".
+- "He had no idea where it came from" contradicted the 0001 whine → "the same thin noise that had come out of him in the afternoon, except this time he had nothing to cry about".
+- "heart pounding" cut (third heartbeat); "size of this one"; the moss beat placed at the spine; "again" dropped; a reaction after the chin slide.
