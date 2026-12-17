@@ -37,9 +37,9 @@ Added 2026-12-17, required from chapter 0004:
 
 Then a merge and re-check loop until every check passes (chapter.js, up to 5 rounds). Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.
 
-## Numbers
+## Numbers and the game system
 
-Every number on the system sheet comes from `tools/stats.py`. Never do the arithmetic by hand (CLAUDE.md).
+The whole game system (EXP, levels, stats, skills, combos, multipliers, inventory, evolution stages, combat sim) lives in code in `tools/game/` (spec: `bible/system-math.md`; author, 2026-12-17). Every system line in a chapter comes from the engine, every meal, kill, skill use and item goes into `state/arc-01.json` before drafting, and the `numbers` gate step checks every system line. Planners check fights with the engine's fight sim (`python3 tools/stats.py fight ...` or `tools/game/cli.py fight`). Never do the arithmetic by hand.
 
 ## After the author reacts
 
@@ -50,6 +50,7 @@ Every number on the system sheet comes from `tools/stats.py`. Never do the arith
 
 - `tools/workflows/chapter.js`: one chapter end to end (args `{num: 'NNNN'}`).
 - `tools/workflows/plan-batch.js`: outlines for a batch, provisional numbers, the blind-reader judge, plan check, process review, fixes.
+- `tools/workflows/build-game-system.js`: designs, critiques, builds and adversarially tests the game engine, then replans the batch around growth.
 - `tools/workflows/blind-readers.js`: the blind-reader test on the chapters so far (`{upto, outlines}`).
 
 ## Still to calibrate

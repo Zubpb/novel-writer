@@ -34,6 +34,16 @@ A true dragon growing stronger can be noticed from outside the world. The strong
 - **Meaning:** for twenty years his numbers only got worse. Now, for the first time, they go up, and growing is the opposite of being helpless (his want). Growth can't be cheap, or it means nothing.
 - Still true: he can't interact with the system (no menu, no picks), true dragons start weak, and the growth never feels like shopping.
 
+## A full game system, computed by code (author, 2026-12-17)
+
+"We need a full-on game system with exp and inventories, saved using code... really advanced but very factually correct when skills are combined and such, multipliers, whatever."
+
+- The system is a complete, consistent game: EXP, levels, classes, stats, skills with ranks, skill combinations and multipliers, items and inventories. All of it lives in code (`tools/game/`). Every number in a chapter comes from the engine, and every event (meal, kill, skill use, item gained or lost) is saved to the event log. Nothing is computed by hand.
+- **Claude's calls to fit the decided rules (author can overrule):**
+  - He still can't interact with it: no picks, no menu, no shop. But the system **records** him. Every meal and kill adds EXP. When he does something real (bites, tail strikes, climbs), the system notices, gives it a skill name and ranks it up with use. Combos and multipliers come from the engine.
+  - Level and class stay blank for him (the mystery). His EXP counts up with nothing to fill toward. Evolution stages happen at EXP thresholds that only the engine knows.
+  - The system inventory is a human perk tied to level. On his sheet it shows as locked or blank, so he can't use it. He keeps a real hoard of things he carries or stashes, and code tracks that too.
+
 ## Avoid
 
 A monster-evolution menu (picking evolutions and skills like *So I'm a Spider* or *Slime*). Growth must not feel like shopping.
