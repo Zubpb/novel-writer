@@ -1,21 +1,21 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
 
-# Shape check, chapter 2 (c2v3 re-check)
+# Shape check, 0002 (c2v6)
 
-My c2v2 report had no must-fix flags. I re-read the whole chapter and the c2r3 diff. None of the diff changes the chapter's shape.
+**Word count:** 1,130 (`wc -w`). The c2v5 report had no must-fix flags, so there was nothing to confirm fixed. The only change since then is one line: "he had nothing to cry about" became "he hadn't even been thinking about home." That's a wording change inside the whimper beat and doesn't change the chapter's shape.
 
-**1. Length: PASS.** `wc -w` gives 1,511 words, heading included. That's at the low end of 1,500-2,000. Don't cut anything more: the trims in c2r3 took it down from 1,513.
+**1. Length:** PASS. The chapter is short but not padded, and the style guide allows that.
 
-**2. Ending: PASS.** It ends on the approved line, a concrete action in the present ("Then he turned round and started lowering himself towards it tail first..."). Cutting "and his stomach growled again" makes the decision line plainer ("He looked back down the dark tunnel, then at the ledges. In the morning he would only be hungrier."). There's no callback and no deep line.
+**2. Ending:** PASS. It ends on the approved line, a concrete action in the present ("started lowering himself towards it tail first..."), at a natural pause as the climb down begins.
 
-**3. Payoff: PASS.** He learns the skeleton is a long-dead adult dragon that was curled round his egg ("whatever had laid the egg"). He finds he can see in the dark: "He could still count them", and the new line about the cave being "grey and clear where it should have been black" makes the change easier to notice. He finds the way out and the view.
+**3. Payoff:** PASS. The skeleton is a long-dead grown dragon ("dead for a very long time"). He can see in the dark ("counted them again"). He finds the way out, and gets the vista: "he was standing *above* it."
 
-**4. Hook: PASS.** He's starving and has started down six broken ledges into the cloud, and his legs "still shook after anything harder than a crawl".
+**4. Hook:** PASS. He's climbing down a cliff at night, starving and shaky, and "After that the gaps got bigger".
 
-**5. Opening: PASS.** "Nothing behind the skull moved" picks up straight from the last line of chapter 1.
+**5. Opening:** PASS. It picks up straight from chapter 1's "watching the darkness behind the skull" with an action: the flicked shell chip.
 
-**6. Pacing: PASS.** Merging the frightened line into one paragraph and cutting the "What the hell was that?" blurt makes the whimper beat shorter, and it isn't rushed. The night section is still the longest stretch. Hunger moves every step of it forward, so it doesn't drag. The rib lump is one sentence that he shifts off. It isn't lingered on, so the hint stays light.
+**6. Pacing:** PASS. The search takes one line, the slide back is one quick reaction, and the vista gets its moment before the wind cuts it off. No stretch re-describes things or walks around.
 
 Must-fix flags: none.
 

@@ -1,35 +1,19 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
-# Fun check (CHECKER), 0002 c2v3 re-check
 
-## Previous flags
-c2v2 had no must-fix flags. Nothing to confirm.
+# Fun check, 0002 c2v6 (checker, re-check after round-4 merge)
 
-## Diff review (c2r3)
-- The foot-vs-tooth line is now shown plainly ("Any one of those teeth was bigger than the whole foot, and he pulled it back under him."). This is a size comparison followed by an action, not a punchline, and it isn't explained. Fine.
-- The "*What the hell was that?*" blurt after the whimper was cut. It was fear, not fun, so nothing is lost on my side; the scene still holds without it.
-- Night vision now ends on the neck prickle. This is unease, not a fun beat, and that's right for a lone hatchling in the dark. The eyes-shut check-again stays and still works.
-- The stomach growl before the last section was cut. The hunger is still carried by the cramps and the moss.
+Previous report (c2v5): no must-fix flags, so there was nothing to confirm as fixed.
 
-## Big moments (whole chapter re-read)
-1. Skull check: he flicks a shell chip, hears the crack, goes flat, and breathes again once it doesn't move. This works.
-2. Whimper in the ribs: no fun, which is right (close to the mother).
-3. Night vision: he checks again in action. Works.
-4. Sheep reasoning: "so sheep were out. His mouth watered anyway." A petty conclusion, then his body goes against it. Bitter, not named. Keep.
-5. Moss: he eats it, it tastes of wet dirt, and he spits it into the pool. Things going wrong in action. Keep.
-6. Tunnel: he slides back down on his chin. Keep.
-7. Cave mouth and the final line are approved passages, untouched.
+Changes since c2v5, judged for fun only:
+- "except this time he had nothing to cry about" became "except this time he hadn't even been thinking about home." The beat is next to grief and has no humour in it, which is correct. It isn't a quip, a wink or a rejected shape. The wording belongs to reaction-audit and POV. There is no fun issue.
 
-## Rejected humour shapes
-None found: no ", which was X" tags, no "of course" winks, no verdicts, no quips aimed at objects, no caps, no callbacks, no size used as a punchline, no narrator time stamps. The crusted lump is described plainly and doesn't point at itself.
+Nothing else changed. The fun beats from c2v5 are intact: the shell-chip flick, the sheep that would sit on him while his mouth waters anyway, the moss he spits out, the slide on his chin with the hissing, *Holy shit.* at the cave mouth, and the tail-first "least stupid" ending.
 
-## Mood
-No fun beats in danger, pain or grief.
+Rejected shapes: none.
+Mood: there is no humour in the whimper, the cold or the danger at the lip.
+The moment a reader would retell: the cave-mouth view. The starving cat-sized dragon who works out that a sheep would sit on him, then gags on moss, is a close second.
 
-## The retell moment
-He flicks a bit of eggshell at a giant dragon skull to check it's dead, then flattens himself when it cracks. (Runners-up: moss spat into the pool; sliding down the tunnel on his chin.)
-
-## Must-fix
-None.
+Must-fix: none.
 
 VERDICT: PASS

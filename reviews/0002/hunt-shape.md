@@ -1,32 +1,23 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
 
-# Shape hunt, 0002 c2v3 (re-check after merge)
+# Line hunter: shape, chapter 0002 (c2v6)
 
-Paragraphs numbered by order in the file. The approved passages (cave mouth "He went up the tunnel far too fast." to "*Holy shit.*", and the final line) were not judged.
+Re-check after the round-4 merge. Read the c2r6 diff and the whole chapter fresh. The approved cave-mouth passage and the final line were not judged.
 
-## v2 flags
-- P23.2 "He hadn't decided to go anywhere near the thing." (MUST): FIXED, cut. P19's "didn't trust what he might do" now stands alone and is fine.
-- P59.2 "he could see" twice: FIXED.
-- P39 "cold ... smelled cold", "dust" twice: FIXED (now "clean and wet").
-- P61 food reasoning third time / stomach growl: FIXED (growl cut; P55 "nothing to eat up here" plus P57 "only be hungrier" is acceptable).
-- P33.5 "so sheep were out. His mouth watered anyway.": NOT CHANGED. Minor, not blocking.
-- Carried minors (P15 run, "didn't care about that either" inside the approved block): left.
+## Previous flags (c2v5)
+- No must-fix flags last round.
+- Nit 9.1 "thin" twice: still there ("same thin noise" / "a thin whimper"). Optional, not must-fix. Fix: "It was the same noise that had come out of him in the afternoon..."
+- Nit 19.5 "the size of this one" (no referent; sense hunter's call): still there. Optional. Fix: "the size of the one behind him".
 
-## New text checked
-- P9 "Any one of those teeth was bigger than the whole foot, and he pulled it back under him." ok (plain action, no verdict).
-- P15 "Pushing his snout into the moss only muffled it." ok; fixes the old run.
-- P27 added "He looked all round the cave then ... and the back of his neck prickled." ok, his real reaction.
+## Changed line
+- 9.1 "...except this time he hadn't even been thinking about home.": his own reasoning about why the noise frightens him, plain, matches ch1 (he cried picturing Mum taking the phone call). Not a quip, verdict, callback blurt or which-was tag; it sets up 11.1 ("That frightened him more than the skull had") without explaining it. ok.
 
-## Flags (all minor, none blocking)
+No which-was tags, quips, verdicts, body part deciding, caps, em dashes, stacked fragments or closers in a row. Rib-lump plant (11.2) unchanged and quiet.
 
-| id | quote | resembles | fix type | replacement |
-|---|---|---|---|---|
-| P15.4-5 | "Pushing his snout into the moss only muffled it. It only stopped when it ran out by itself." | careless repetition (no-ai-slop): "only ... only" in back-to-back sentences | fix the echo | "Pushing his snout into the moss only muffled it, and in the end it stopped when it ran out by itself." |
-| P17.2 | "He lay there with his jaw clamped shut..." | careless repetition: P15 has "clamped his jaw shut" two lines above | fix the echo | "He lay there with his mouth shut tight and his heart thumping against the rib, waiting to see if it would start again." |
-| P35.2 | "pushing steadily into the cave ... nothing like the cave" | careless repetition: "cave" three times across P35.1-2 | fix the echo | "It was moving, pushing steadily in from a gap in the rock he hadn't noticed in the daylight, and it smelled clean and wet, nothing like the cave." |
-| P29.6-7 | "so sheep were out. His mouth watered anyway." | wry verdict then short closer ("that still counted" verdicts) | show it plainly | "A sheep was bigger than the rock it had taken him three tries to climb, and if one sat on him that would be the end of him, but his mouth watered at the thought anyway." |
+## Flags
+None must-fix.
 
-sentences judged: 84, flagged: 4 (0 must-fix)
+sentences judged: 64, flagged: 0 (two optional nits above)
 
 VERDICT: PASS

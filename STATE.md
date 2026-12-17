@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0002 "Outside" (redone 2026-12-17 to follow the rewritten 0001: skeleton, night, tunnel, cave mouth, first step down; about 1,500 words; drafted with the ss-rulebook; all 15 checks passed in round 3, gate passed). 0001 "Lucky" final (v22). The old 0002 (climb, dawn, eggs, hawk, goat bones) is archived in `reviews/0002/history/` and becomes chapters 3-4.
+**Last chapter written:** 0002 "Outside" (redone 2026-12-17: skeleton, night, tunnel, cave mouth, first step down). After the author called its opening boring, a pace checker was added and the chapter was rewritten from a pace report plus a per-paragraph Shadow Slave comparison: it now opens on the shell chip, about 1,130 words. All 16 checks passed in round 6, gate passed. 0001 "Lucky" final (v22). The old 0002 (climb, dawn, eggs, hawk, goat bones) is archived in `reviews/0002/history/` and becomes chapters 3-4.
 **Published up to:** none
 
 ## Working on now

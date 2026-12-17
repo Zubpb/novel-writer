@@ -1,34 +1,29 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
 
-# Foreshadow check, 0002 c2v3 (CHECKER, re-check after first merge)
+# Foreshadow check, 0002 v6 (checker, re-check after round-4 merge)
 
 ## Previous flags
-No flags were open from c2v2 (it passed). Both c2v1 lump flags are still fixed: the lump is listed in the outline's new-details list (T13), and the wording hasn't changed ("a crusted lump on the rib above him, mossed over like everything else. He shifted off it..."). It is there because it makes him move. It isn't pointed.
+c2v5 had no must-fix flags. Optional notes stand as optional: no tallest-peak line (chapter 3's daylight view can carry it); moon "huge and white" stays a continuity note for T09.
 
-## Diff review (c2r3) against lore and plan
-- "so it had almost certainly laid it" is cut. Fine. "whatever had laid the egg" still carries it, with no grief (mother.md).
-- "He hadn't decided to go anywhere near the thing." is cut. Good: the body pull no longer gets a narration line explaining it (arc-01 rejected chain).
-- The added night-sight line ("grey and clear where it should have been black, and the back of his neck prickled") is ordinary unease at a new trait and points at no secret.
-- Tooth/foot sizing, moss, air smell, cloud and ledge edits: nothing to do with the lore.
+## 1. Contradictions with secrets or the future plan
+None. The only change since v5: "except this time he hadn't even been thinking about home." Backed by 0001 (he pictures Mum answering the phone, his throat closes, then "A thin, squeaky whine kept coming out of him"). So the afternoon noise had a human cause he knows about, and this one doesn't. That keeps him inside what he knows (no grief for a mother he never knew, per mother.md and CLAUDE.md) and makes the whimper a mystery to him. On a reread it reads as the bond with her, unsaid. Better than v5's "nothing to cry about", which was vaguer.
 
-## 1. Contradictions
-None. The skeleton is "dead for a very long time" with no number (secret 3b stays hidden). The pull happens once and is something that happens to him. Tallest peak, cloud with no edge and six ledges all match the-mountain-region.md. Only the moon, no stars (T09 left free). No system, no flying, no humans.
+## 2. Hints too pointed
+None. The line contrasts with home, not with the skeleton; it doesn't steer the reader towards her. Rib lump unchanged: one clause, moved off for an ordinary reason.
 
-## 2. Hints that point at themselves
-None.
-
-## 3. Plants in
-- T13 lump: quiet, listed for the author.
-- T12 "Sheep, in every story he had ever heard": quiet continuity.
-- Night sight: an ordinary trait.
+## 3. Plants that made it in
+- T13 (spearhead in the rib, proposed): in, reads as clutter. Still needs the author's OK (already listed).
+- Mother's one-time curl-up and whimper: in, matches mother.md "In chapters 1-2".
+- T12 (old man's stories): touched by "Sheep, in every story he had ever heard". Ordinary.
+- Mountain place details: consistent.
 
 ## 4. Missed chances (optional)
-Same as last time: the old secret-3 line about his body never going anywhere without him is still cut. Optional, not blocking.
+None new.
 
-## 5. Threads touched
-- T13: planted in 0002 if the author accepts it. Update threads-open.md and mother.md from "Proposed" on acceptance.
-- T12: touched.
-- Stale files to fix at bookkeeping: mother.md "In chapter 1 (draft)"; the-mountain-region.md "Full daylight description in chapter 2" (now ch 3-4); foster-mother.md "footprint beside the goat bones at the end of 0002" (now ch 3-4).
+## 5. Threads planted or touched
+T13 planted (pending author OK); T12 touched; T05 correctly not planted.
+
+No must-fix flags.
 
 VERDICT: PASS

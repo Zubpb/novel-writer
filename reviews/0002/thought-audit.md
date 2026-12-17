@@ -1,30 +1,34 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
 
-# Thought audit, chapters/arc-01/0002.md (c2v3, re-check)
+# Thought audit, 0002 v6 (role: thought)
 
-## Previous flags
+## Previous flags (c2v5)
 
-- c2v2 l.19 *What the hell was that?* (MUST FIX): fixed. Cut. l.17 now runs straight from "That frightened him more than the skull had" into him lying with his jaw clamped and his heart thumping, waiting for it to start again, so the narration carries the fear and the beat is not flat.
-- Optional note on l.35 (outside): not taken; still fine, the benchmark-style reasoning passes.
+None were must-fix in v5, so there is nothing to confirm. The optional night-vision note from v4 is still not taken. It stays optional and doesn't block.
+
+## Change since v5
+
+There is one edit, on line 9: "except this time he had nothing to cry about" becomes "except this time he hadn't even been thinking about home." This fits ch1 line 89-91: there the whine came after he pictured Mum answering the phone call, so "home" is what he was really crying about, and he knows it. It stays inside his head. It's plain narration rather than a quip or a verdict, and it sets up "That frightened him more than the skull had" better than the old line did, because now the fear has a cause: the noise came without the reason. Keep.
 
 ## Shape of the whole chapter
 
-Italic thoughts in order (lint --thoughts):
-- l.45 *above* (stress inside narration, not a thought)
-- l.47 *Holy shit.* (approved passage, untouched)
+`lint_chapter.py --thoughts` lists the same two italic spans:
+- 31: *above* (emphasis inside the approved passage, not a thought)
+- 33: *Holy shit.* (approved, and the one loud blurt)
 
-No metronome. One blurt in about 1,500 words, at the chapter's peak. Feeling elsewhere sits in narration: the whimpering (l.13-17), the neck prickle at night vision (l.27, new, plain and physical, good), the hunger reasoning at l.29 ("What did dragons even eat?" is unitalicised free reasoning, benchmark register). Nowhere stoic where he should be scared or excited.
+There is no metronome, because no plain paragraph is followed by a calm italic line anywhere. His feelings are carried in the narration. He isn't stoic or polite anywhere that matters: the whimper beat is scared, and the cliff gets the blurt.
 
-## Per thought
+## Every thought
 
-- l.47 *Holy shit.* : keep (approved, word for word).
+- 31 *above*: keep
+- 33 *Holy shit.*: keep (approved)
 
-## Tic counts
+## Tic counts (thoughts)
 
-Okay 0, Huh 0, Wait 0, Hang on 0, Come on 0, Great 0, Fine 0, actually 0, literally 0, seriously 0.
+All zero.
 
-## Fixes
+## Must-fix
 
 None.
 

@@ -27,3 +27,5 @@ Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his 
 - "heart pounding" cut (third heartbeat); "size of this one"; the moss beat placed at the spine; "again" dropped; a reaction after the chin slide.
 
 ## Round 5 (c2v5): 15 of 16 passed. meaning: "this time he had nothing to cry about" brushed off the ch1 grief → "this time he hadn't even been thinking about home."
+
+## Round 6 (c2v6): all 16 PASS. Gate passed. Exported.

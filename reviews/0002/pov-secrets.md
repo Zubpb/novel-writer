@@ -1,25 +1,31 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
 
-# POV and secrets re-check: 0002 (c2v3)
+# 0002 c2v6: point of view and secrets check
 
-Approved passages (cave mouth, final line) not reviewed for wording; both unchanged.
+I read the c2r6 diff, the merge log, chapter 1 and the whole of chapter 2 again.
 
-## Previous report (c2v2)
-It had no must-fix flags. Its fixes still hold in v3: there's no body-as-agent callback at the end, the "twenty years" summing-up line is still gone, and the lump on the rib and the night vision are both listed in the outline.
+## Previous flags
+The c2v5 report had no must-fix flags. Nothing to confirm.
 
-## Changed lines checked
-- Line 9: "so it had almost certainly laid it" is cut. Line 11 ("whatever had laid the egg") still says what he believes, and it's just his flat guess. There's no grief and the word "mother" never appears. Fits.
-- Line 9: "Any one of those teeth was bigger than the whole foot": he sees this himself. Fine.
-- Lines 15-17: "*What the hell was that?*" and "He hadn't decided to go anywhere near the thing." are cut. Line 13 ("Before he had decided anything") still shows the pull as something that happens to him, and nothing explains it. Line 19 ("didn't trust what he might do") is about him, not a body part deciding for him. Fine.
-- Line 19, the lump on the rib: the wording hasn't changed since v2. It's an ordinary discomfort he shifts off, and nothing in the text dwells on it. Not too pointed.
-- Line 27: "the back of his neck prickled" when he notices he can see in the dark. It's his reaction, and nothing in the narration explains why he can see. Fine.
-- Line 35 (the air smells "clean and wet") and line 57 (the growl cut): no knowledge problem.
-- Only he can know what the narration says. There's no foresight and nothing about Lily or his family. Nothing is borrowed from Shadow Slave.
+## The one change
+"It was the same thin noise that had come out of him in the afternoon, except this time he hadn't even been thinking about home."
+- Continuity with 0001: the afternoon whine (0001 line 91) came straight after he pictured Mum getting the phone call, so "thinking about home" is a fair name for what he was doing then. It is his own comparison, from memory he has.
+- His feelings: it no longer brushes off the ch1 grief, and it keeps the cause of this second whimper a mystery to him. No grief for a mother he never knew.
+- Secret 3 (his mother): the line says only that this time there was no reason he can see. That points a little harder than "nothing to cry about" did, but it stays a puzzle he has, not an explanation, and the next paragraph ("That frightened him more than the skull had") keeps it as fear of his own body. A reread hint, not a signpost. OK.
 
-## Threads
-- T13: planted at line 19 (lump on the rib). The author still has to accept or reject it in the outline.
-- The skeleton pull (the mother.md beat) happens once and isn't echoed. T12 and T18 aren't touched.
+## 1. Only what he knows
+No foresight, nothing he couldn't see or guess. OK.
+
+## 3. Secrets stay hidden
+Rib lump unchanged and still quiet. Nothing touches the system, the Shell, the Tenth or the outside.
+
+## 4. Threads planted or touched
+- T13 (spearhead in the rib): planted quietly as "a crusted lump on the rib". Still needs the author's OK.
+- Secret 3 / characters/mother.md: the one body-goes-to-her moment. Not a T05 chain.
+
+## 5. Original story
+Nothing taken from Shadow Slave's setting, premise or tropes.
 
 No must-fix flags.
 

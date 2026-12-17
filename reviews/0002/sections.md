@@ -1,55 +1,44 @@
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
-chapter-sha256: 2f9b56abef8fe7bd6decb23c84851bec74bae756fbdb09dfc5cf4f8d825b85cc
+chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
 
-# 0002 c2v3, section review (re-check after merge 2)
+# 0002 c2v6, sections review (re-check after round-4 merge)
 
-Lint: 10 long sentences (31-37 words). All are flowing benchmark-style sentences that read cleanly; none worth forcing apart. No em dashes, no "he'd" in the narration.
+Lint: 4 long-sentence hits (L11, L27, L35, L41). L27 is inside the approved cave-mouth passage (ignored). L11, L35, L41 unchanged from c2v5, should-fix only.
 
-## c2v2 flags: status
-1. "He hadn't decided to go anywhere near the thing." FIXED (cut).
-2. "He could still count them." flat ending: FIXED. He now looks round the cave and "the back of his neck prickled". That is unease, not delight, but it fits a dark cave full of bones and is an honest reaction. Accepted.
-Nits: long "so... so" sentence FIXED; "could see" x2 FIXED; dust/cold doubles FIXED. Not taken (still nits): "so sheep were out", "anything else still alive", "back down the tunnel" x2, up here/down there ending.
-Crusted lump: quiet, one clause, not pointed at. Fine.
+## Previous flags
+- c2v5 had no must-fix flags. Optional fixes 1-4 (L41, L11, L35 splits; L5 beam opener) still not applied; still optional.
+- Only change since c2v5: S1 P4, "except this time he had nothing to cry about" -> "except this time he hadn't even been thinking about home". Checked against 0001 L89-91: the afternoon whine came right after he pictured Mum answering the phone call, so the new line is accurate and makes the scary part (the noise coming with no trigger) clearer than before. Not a spelled-out implication: it states a fact he notices, and the next paragraph's fear carries the meaning. "hadn't" is a negative contraction, not the banned narration "he'd". No problem.
 
-## Section 1: PASS
-- "Nothing behind the skull moved..." ok
-- "The beam crept slowly..." ok
-- "He still wanted proof..." ok
-- "Along its sides... Any one of those teeth was bigger than the whole foot, and he pulled it back under him." ok
-- "As far as he was concerned..." ok (nit carried: he never checks whether anything else is alive)
-- "He only meant to look..." ok
-- "He had no idea where it came from..." ok. Nit: "only muffled it. It only stopped" puts "only" twice back to back.
-- "That frightened him more than the skull had. He lay there..." ok. Note: the merge also cut "*What the hell was that?*", which I did not flag. The feeling is still in the narration, so it is not a failure, but the section now has no thought at all at its strangest moment.
-- "When he finally moved... crusted lump..." ok
+## Step 1 verdicts
 
-## Section 2: PASS
-- "The beam turned orange..." ok
-- "The cold came with the dark..." ok
-- "He waited to go blind..." ok (fixed, see above)
-- "He crawled out to the pool..." ok. Nit carried: "so sheep were out".
-- "The sensible thing was to wait for morning..." ok
-- "He went round the pool..." ok
-- "Near the far side of the cave..." ok. Nit: "cave" three times in two sentences ("far side of the cave", "into the cave", "nothing like the cave").
-- "The gap was low..." ok
+### Section 1
+- P1 "Nothing behind the skull had moved...": ok.
+- P2 "By then the beam had crept...": should-fix (mild, "glad it was dead" a bit textbook), as c2v5. Optional.
+- P3 "He only meant to get a closer look...": ok.
+- P4 "It was the same thin noise...": ok (changed line verified above).
+- P5 "That frightened him more...": ok. Rib-lump plant stays quiet.
+- Rhythm: no italics, no metronome, no landing-line run. Section 1: PASS.
 
-## Section 3: PASS
-- Approved passage "He went up the tunnel far too fast." to "*Holy shit.*": kept word for word, not reviewed.
-- "He stared until the wind made his eyes water..." ok
-- "He leaned out as far as he dared..." ok
-- "Then the wind found him properly..." ok
-- "Once his eyes cleared..." ok, scene is clear (six ledges, first close, gaps growing). Nit carried: up here/down there tidy ending.
-- "He thought about going back down the tunnel..." ok. Nit: "back down the tunnel" / "back down the dark tunnel".
-- "The nearest ledge..." ok. Approved final line kept word for word.
+### Section 2
+- P1 "The beam went orange...": ok.
+- P2 "He waited to go blind...": ok.
+- P3 "He crawled out to the pool...": ok ("the size of this one" optional clarity tweak, as c2v5).
+- P4 "The sensible thing was...": ok.
+- P5 "There had to be something...": ok.
+- P6 "He had to squeeze in...": ok.
+- Approved cave-mouth passage: not reviewed.
+- P "He stared until the wind...": ok (L35 split optional).
+- P "Once his eyes cleared...": ok.
+- P "He looked back down the dark tunnel...": ok.
+- Final P: ok; L41 split optional; approved last line untouched.
+- Rhythm: one italic thought, at the peak. Section 2: PASS.
 
-## Must-fix flags
-None.
+## Optional fixes (not blocking)
+Same as c2v5: L41 split ("He put his head over to look at it. The cloud sliding past underneath made the whole mountain seem to tip, so he pulled back and pressed his belly flat to the stone until it stopped."), L11 split, L35 split. Loss: none.
 
-## Recommended (optional)
-1. S1: restore the blurt after "That frightened him more than the skull had." as its own line: "*What the hell was that?*", then "He lay there with his jaw clamped shut..." Loses nothing; gives him a voice at the whimper.
-2. S1: "Pushing his snout into the moss only muffled it. It only stopped when it ran out by itself." -> "Pushing his snout into the moss only muffled it. In the end it stopped by itself."
-3. S2: "and it smelled clean and wet, nothing like the cave" -> "and it smelled clean and wet, nothing like in here".
-4. S2: "so sheep were out" -> "and if one sat down on him, that would be the end of him."
-5. S3: "He looked back down the dark tunnel, then at the ledges." -> "He looked over his shoulder at the dark, then at the ledges."
+No must-fix flags.
+
+Section 1: PASS. Section 2: PASS.
 
 VERDICT: PASS
