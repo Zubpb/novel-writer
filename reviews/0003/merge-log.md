@@ -45,3 +45,30 @@ Rejected:
 - Fresh M5 option A (the skeleton's teeth): rejected, a callback, the rejected family.
 
 New canon notes for the author: the talon cuts are on one shoulder, side still unpicked (continuity 7, for mc.md).
+
+## Round 2 (c3v2): 15 of 16 passed. Not passed: slop (one must-fix).
+
+## Round 2 merge (c3v2 to c3v3)
+
+Length 1,903 to 1,904 words. Every outline beat kept; canon line untouched; no round 1 fix undone. Lint: only long flowing sentences (lines 5, 27, 51, 57, 75). "until" down from 11 to 6.
+
+Must-fix:
+- "He stayed/sat there until [body state]" metronome in the opening, eight "until"s in lines 3-27 (slop must-fix 1; shape should-fix tic group): FIXED. Line 3 kept. Line 13 ends "...all four feet spread on the rock." Line 15 keeps the round 1 fear-in-the-body fix as "His heart was slamming against the rock, and he kept the wings squeezed against his sides so hard his shoulders ached, long after the gust had gone past." Line 19: "He sat there sulking up at them, and then his stomach cramped and folded him over." (also drops one "so hard"). Line 27: "...the torn one too, and held on through it." Line 41 (shape): "picked the broken bits away to make an open cup".
+
+Should-fix taken:
+- "the ache went off" with no ache yet on the page (shape, voice nit, fresh nit): FIXED, "Something clicked in his jaw, low down by his ear, and a dull ache spread out from it. ... and when the ache faded he hurriedly ran his tongue..."
+- Leg buckles, then he escapes as if it hadn't (stakes A): FIXED, "scrambled out of the crack on three legs".
+- "right there" twice in a row (slop): FIXED, "The cave mouth was a dark gap near the top".
+- "in case he had missed" twice (slop): FIXED at line 51, "then the shell again, to be sure." Line 7 keeps its "in case".
+- "burned every time" twice (slop): FIXED at line 79, "burned whenever he moved".
+- "half expecting them to get stuck" odd worry (fresh nit, sections nit 2): replaced with what he would really do, "to see if he could do it on purpose", which sets up the next line where they close on their own. Not cut bare.
+- Eyes shut/screwed shut repeated (sections nit 1): FIXED, "He did the rest squinting, and didn't open his eyes properly until..." Keeps round 1's "not blind" fix.
+- "even" x5 (fresh, sections): line 39 "without him trying". Line 85 "before he even got to the second egg" kept: the "even" carries his shock.
+- "Nothing he could see was as high" vs the cave above him (fresh nit): FIXED, "Nothing out there was as high as he was."
+
+Rejected:
+- Voice nit L67 "they" after "his jaw": kept; "his teeth" is the subject of the sentence before, and "they still didn't go in" reads clearly.
+- Shape nit "With the eggs at his back and nowhere to go" restating "shrank back against the eggs": kept; round 1 added the shrink on purpose and the second line gives the reason he bites.
+- Stakes B (ending "as fast as his ribs and the torn shoulder would let him, which was not fast at all"): rejected; the ending is a round 1 fix and "which was not fast at all" is a narrator tag.
+- Shape-ch nit "She hadn't even been that big" after "twice his length": kept, it is his sulk (shape-ch agrees).
+- Slop's "His heart was slamming" wording and shape's "waited for his heart to stop slamming" disagreed on line 15: took slop's, because shape's keeps an "until"-style wait and slop's keeps the fear in the body.
