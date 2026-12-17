@@ -10,3 +10,4 @@
 | the nine | The nine primordial beings the universe knows of. | Not mentioned in the story until late. |
 | the Tenth | Placeholder for the erased tenth primordial. Real name chosen later. | Secret. Never named in the story until late. |
 | dead dragon world | How outsiders file this world. | Not said in the story until the outside layer is revealed. |
+- **Clinging Bite**: his first combo (Bite + Climbing): braced, his bite holds on so a bitten thing can't shake him off. First in 0010. Named by the naming panel, 2026-12-17.

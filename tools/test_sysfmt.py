@@ -37,7 +37,7 @@ class Lines(unittest.TestCase):
     GOOD_SHEET = ["Name: --", "Name: Bren Hollis", "Race: ???", "Race: Human", "Class: --", "Class: Hunter",
                   "Level: --", "Level: 0", "Level: 14", "EXP: 155", "EXP: 1,250", "EXP: 21,900 of 22,500",
                   "Storage: --", "Storage: 3 of 16", "Strength: 340", "Strength: 3,800", "Senses: --",
-                  "Strength: 12,345", "Climbing Lv. 1", "Lockjaw Lv. 10", "??? Lv. 1", "Bite Lv. 2", "Skills:"]
+                  "Strength: 12,345", "Climbing Lv. 1", "Clinging Bite Lv. 10", "??? Lv. 1", "Bite Lv. 2", "Skills:"]
     BAD_SHEET = ["Name:", "Race: Unreadable", "Race:", "Class:", "Level:", "Storage:", "Strength:", "Strength: 3.40",
                  "Strength: 1250", "EXP: 1250", "EXP: +80", "Strength : 340", "Strength:340", "Strength:  340",
                  "Climbing Lv. 11", "Climbing Lv. 0", "climbing: 1", "Speed: that was all he had.", "*Strength: 340*",
@@ -45,10 +45,10 @@ class Lines(unittest.TestCase):
                  "Skills: --", "Skills: 3", "skills:", "Skills :", "Skill:", "SKILLS:", "Skills: Climbing",
                  "Climbing: 2", ": 1", "Climbing Lv 2", "Climbing lv. 2", "Climbing Lv.2", "Climbing LV. 2", "Climbing Lvl. 2",
                  "Climbing Lv. 2 ", "? Lv. 1", "Climbing: Lv. 2", "Lv. 2"]
-    GOOD_NOTICE = ["【EXP +80】", "【EXP +1,250】", "【Climbing Lv. 2】", "【Bite Lv. 10】", "【Lockjaw Lv. 1】", "【??? Lv. 1】", "【Level 15】"]
+    GOOD_NOTICE = ["【EXP +80】", "【EXP +1,250】", "【Climbing Lv. 2】", "【Bite Lv. 10】", "【Clinging Bite Lv. 1】", "【??? Lv. 1】", "【Level 15】"]
     BAD_NOTICE = ["[EXP +80]", "【EXP + 80】", "【EXP: +80】", "【+80 EXP】", "【EXP +0】", "【EXP +1250】", "【Level: 15】", "【Level Lv. 15】",
                   "【Level Up!】", "【Stage 1】", "【Molt】", "【Climbing Lv. 0】", "【Climbing:2】", " 【EXP +80】", "【EXP +80】.",
-                  "【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Lockjaw Lv.1】", "【climbing Lv. 2】", "【Climbing Lv. 11】"]
+                  "【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Clinging Bite Lv.1】", "【climbing Lv. 2】", "【Climbing Lv. 11】"]
 
     def test_sheet_lines(self):
         for x in self.GOOD_SHEET:
@@ -157,7 +157,7 @@ class Format(unittest.TestCase):
     def test_prose_with_a_colon_number_is_prose(self):
         for x in ("He counted the eggs: 3", "The answer was simple: 12", "Day: 4", "Time: 10"):
             self.assertEqual(self.problems("x\n\n" + x + "\n\ny\n"), [], x)
-        for x in ("Climbing Lv. 2", "Lockjaw Lv. 1", "??? Lv. 1", "Strength: 340"):
+        for x in ("Climbing Lv. 2", "Clinging Bite Lv. 1", "??? Lv. 1", "Strength: 340"):
             self.assertFails("x\n\n" + x + "\n\ny\n", "outside a window")
 
     def test_skills_heading(self):
@@ -201,14 +201,14 @@ class Format(unittest.TestCase):
             got = self.problems("x\n\n" + win(*stats, "", "Skills:", old) + "\n\ny\n")
             self.assertEqual(len(got), 1, (old, got))
             self.assertIn("a skill line is exactly Name Lv. N", got[0], old)
-        for old in ("【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Lockjaw Lv.1】"):
+        for old in ("【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Clinging Bite Lv.1】"):
             self.assertFails("x\n\n" + old + "\n\ny\n", "a skill notice is 【Name Lv. N】")
         for old in ("[Climbing Lv. 2]", "(Bite Lv. 1)", "[??? Lv. 1]", "[Climbing Lv 2]", "[Climbing: 2]"):
             self.assertFails("x\n\n" + old + "\n\ny\n", "wrong brackets")
-        for stray in ("Climbing: 2", "Climbing Lv. 2", "??? Lv. 1", "Lockjaw Lv. 3"):
+        for stray in ("Climbing: 2", "Climbing Lv. 2", "??? Lv. 1", "Clinging Bite Lv. 3"):
             self.assertFails("x\n\n" + stray + "\n\ny\n", "outside a window")
         # a full window of Lv lines is still a window (skill lines count as sheet lines)
-        self.assertEqual(self.problems("x\n\n" + win("Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1", "??? Lv. 1") + "\n\ny\n"), [])
+        self.assertEqual(self.problems("x\n\n" + win("Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Clinging Bite Lv. 1", "??? Lv. 1") + "\n\ny\n"), [])
 
     def test_blank_stat_gives_one_message(self):
         got = self.problems("x\n\n" + win("EXP: 348", "", "Strength:", "Toughness: --") + "\n\ny\n")
@@ -238,7 +238,7 @@ class Format(unittest.TestCase):
         world = E.replay(PLAN, D)
         notes = [n["text"] for r in world.records for n in r["notices"]]
         self.assertIn("【EXP +150】", notes)
-        self.assertIn("【Lockjaw Lv. 1】", notes)
+        self.assertIn("【Clinging Bite Lv. 1】", notes)
         for n in notes:
             self.assertTrue(F.is_notice(n), n)
         d = E.Data()

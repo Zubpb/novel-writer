@@ -389,12 +389,12 @@ class Skills(unittest.TestCase):
     def test_sample_notices(self):
         w = E.replay(FIX, D)
         got = [(r["event"]["chapter"], n["text"]) for r in w.records for n in r["notices"] if "EXP" not in n["text"]]
-        self.assertEqual(got, [("0003", "【Climbing Lv. 1】"), ("0006", "【Climbing Lv. 2】"), ("0010", "【Bite Lv. 1】"), ("0010", "【Lockjaw Lv. 1】")])
+        self.assertEqual(got, [("0003", "【Climbing Lv. 1】"), ("0006", "【Climbing Lv. 2】"), ("0010", "【Bite Lv. 1】"), ("0010", "【Clinging Bite Lv. 1】")])
         kill = w.records[first_index("0010", "kill", "hawk")]
-        self.assertEqual([n["text"] for n in kill["notices"]], ["【EXP +42】", "【Bite Lv. 1】", "【Lockjaw Lv. 1】"])
+        self.assertEqual([n["text"] for n in kill["notices"]], ["【EXP +42】", "【Bite Lv. 1】", "【Clinging Bite Lv. 1】"])
         self.assertEqual({k: round(v, 2) for k, v in w.him.practice.items()},
                          {"climbing": 35.5, "bite": 10.0, "tail_strike": 1.0, "hold_fast": 10.0})
-        self.assertEqual(E.render_sheet(w).split("\n\n")[-1], "Skills:\nClimbing Lv. 2\nBite Lv. 1\nLockjaw Lv. 1\n" + "━" * 14)
+        self.assertEqual(E.render_sheet(w).split("\n\n")[-1], "Skills:\nClimbing Lv. 2\nBite Lv. 1\nClinging Bite Lv. 1\n" + "━" * 14)
 
     def test_first_sheet_has_climbing(self):
         self.assertEqual(E.sheet_lines(world_after("0003"))["_skills"], [("Climbing", "1")])
@@ -440,7 +440,7 @@ class Skills(unittest.TestCase):
                              ev("0002", 4, "use_skill", skill=["bite", "climbing"], strain="limit", count=1)], D)
         self.assertEqual(w.him.rank(D, "bite"), 1)
         self.assertEqual(w.records[-2]["notices"][0]["text"], "【Bite Lv. 1】")          # bite noticed in the day-3 event...
-        self.assertEqual(w.records[-1]["notices"][0]["text"], "【Lockjaw Lv. 1】")
+        self.assertEqual(w.records[-1]["notices"][0]["text"], "【Clinging Bite Lv. 1】")
         self.assertEqual(w.him.practice["hold_fast"], 12)                             # ...which already gave the combo 9
         self.assertIn("【Bite Lv. 1】", [n["text"] for r in w.records for n in r["notices"]])
         # combo rank never above the lower skill's rank + 1
@@ -467,7 +467,7 @@ class Multipliers(unittest.TestCase):
         v, f = E.resolve(D, "power", E.base_for(D, "power", h.stats, atk), ranks=h.ranks(D), named=["bite", "climbing"],
                          attack=atk, traits=h.traits(D), states=h.states())
         self.assertEqual(f"{v:.4f}", "7.5069")
-        self.assertEqual((round(f["K"], 2), f["C"], f["B"]), (1.10, 1.0, 1.3))   # Lockjaw never adds to Power
+        self.assertEqual((round(f["K"], 2), f["C"], f["B"]), (1.10, 1.0, 1.3))   # Clinging Bite never adds to Power
 
     def test_A2_hold_braced(self):
         h = world_after("0011").him
@@ -753,7 +753,7 @@ class PlannedBatch(unittest.TestCase):
                 by.setdefault(r["event"]["chapter"], []).append(n["text"])
         self.assertEqual(by, {"0003": ["【Climbing Lv. 1】", "【EXP +5】"], "0004": ["【EXP +150】"], "0005": ["【EXP +1】"],
                               "0006": ["【Climbing Lv. 2】"], "0007": ["【Bite Lv. 1】"], "0008": ["【EXP +8】"], "0009": ["【EXP +80】"],
-                              "0010": ["【EXP +3】", "【Bite Lv. 2】", "【Lockjaw Lv. 1】", "【EXP +44】", "【EXP +57】"]})
+                              "0010": ["【EXP +3】", "【Bite Lv. 2】", "【Clinging Bite Lv. 1】", "【EXP +44】", "【EXP +57】"]})
         # [Bite: 1] comes when the lump breaks off (day 4), not in the flight
         self.assertEqual(w.records[self.idx("0007", "use_skill", note="breaks off")]["notices"][0]["text"], "【Bite Lv. 1】")
 
@@ -766,7 +766,7 @@ class PlannedBatch(unittest.TestCase):
         self.assertTrue(w.him.molting())
         self.assertEqual(sheet(w), ["--", "--", "--", "--", "--"])
         self.assertEqual(sheet(self.after("0011")), ["495", "432", "438", "351", "752"])
-        self.assertEqual(E.render_sheet(self.after("0011")).split("\n\n")[-1], "Skills:\nClimbing Lv. 2\nBite Lv. 2\nLockjaw Lv. 1\n" + "━" * 14)
+        self.assertEqual(E.render_sheet(self.after("0011")).split("\n\n")[-1], "Skills:\nClimbing Lv. 2\nBite Lv. 2\nClinging Bite Lv. 1\n" + "━" * 14)
 
     def test_itching_after_0009(self):
         p = E.proximity(self.after("0009"))

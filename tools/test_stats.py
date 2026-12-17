@@ -185,11 +185,11 @@ cases = [
     ("0010", win("EXP: 292", "", "Strength: 376") + "\nlater\n\n" + win("EXP: 380", "", "Strength: --", "Toughness: --"), True,
      "mid-chapter sheet, then -- stat lines in the molt window"),
     ("0009", win("EXP: 289", "", "Strength: --"), False, "-- stat lines outside a molt window fail"),
-    ("0010", "【EXP +3】\n\nx\n\n【EXP +42】\n\nx\n\n【Bite Lv. 1】\n\nx\n\n【Lockjaw Lv. 1】\n\nx\n\n【EXP +46】\n", True, "the 0010 notices in order"),
+    ("0010", "【EXP +3】\n\nx\n\n【EXP +42】\n\nx\n\n【Bite Lv. 1】\n\nx\n\n【Clinging Bite Lv. 1】\n\nx\n\n【EXP +46】\n", True, "the 0010 notices in order"),
     ("0010", "【Bite Lv. 1】\n\nx\n\n【EXP +42】\n", False, "notices out of order fail"),
     ("0010", "【EXP +42】\n\nx\n\n【Stage 1】\n", False, "a stage notice fails (nothing shows at a molt)"),
     ("0005", "【EXP +0】\n", False, "a zero-EXP notice fails (silence)"),
-    ("0011", win("EXP: 380", "", "Strength: 525", "", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "Lockjaw Lv. 1"), True, "the after-molt sheet with skills and the combo"),
+    ("0011", win("EXP: 380", "", "Strength: 525", "", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "Clinging Bite Lv. 1"), True, "the after-molt sheet with skills and the combo"),
     ("0011", win("EXP: 380", "", "Strength: 525", "", "Climbing Lv. 2", "Bite Lv. 1"), False, "skill lines without the Skills: heading fail"),
     ("0011", win("Skills:", "Bite Lv. 1"), True, "a partial sheet with one skill line, under the heading"),
     ("0011", win("Skills:", "Bite Lv. 2"), False, "a wrong rank under the heading still fails"),
@@ -216,10 +216,10 @@ plan_cases = [
     ("0007", "x\n\n【Bite Lv. 1】\n\nx\n", True, "0007: 【Bite Lv. 1】 at the lump"),
     ("0008", "【EXP +8】\n\nx\n\n" + win("Strength: 276"), True, "0008: the notice and the Strength line"),
     ("0009", "【EXP +80】\n\nx\n\n" + win("Strength: 340", "Toughness: 343", "Endurance: 301"), True, "0009: the notice and the three changed lines"),
-    ("0010", "【Bite Lv. 2】\n\nx\n\n【Lockjaw Lv. 1】\n\nx\n\n【EXP +44】\n\nx\n\n【EXP +57】\n\nx\n\n"
+    ("0010", "【Bite Lv. 2】\n\nx\n\n【Clinging Bite Lv. 1】\n\nx\n\n【EXP +44】\n\nx\n\n【EXP +57】\n\nx\n\n"
              + win("Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 348", "Storage: --", "",
                    "Strength: --", "Toughness: --", "Speed: --", "Endurance: --", "Senses: --", "",
-                   "Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Lockjaw Lv. 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
+                   "Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Clinging Bite Lv. 1"), True, "0010: four notices (【EXP +3】 left off) and the -- sheet"),
     ("0011", win("Strength: 495", "Toughness: 432", "Speed: 438", "Endurance: 351", "Senses: 752"), True, "0011: the stats after the molt"),
 ]
 for chap, text, want, label in plan_cases:

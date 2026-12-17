@@ -8,7 +8,7 @@
 >
 > **Skill ranks with "Lv." (author, 2026-12-17: "it makes more sense with lvl"):** a skill or combo is `Name Lv. N` everywhere, on the sheet (`Climbing Lv. 2`) and in its notice (`【Climbing Lv. 2】`). The skill the system can't name is `??? Lv. 1`, the same `???` as his Race. EXP and a human's level notice don't change (`【EXP +80】`, `【Level 15】`). The old `Climbing: 2` and `【: 1】` shapes fail.
 >
-> **Combo name (2026-12-17):** the author called "Hold Fast" mid and leaves skill names to Claude. Bite + Climbing is now **Lockjaw** (`tools/game/data/combos.json`).
+> **Combo name (2026-12-17):** the author called "Hold Fast" mid and leaves skill names to Claude. Bite + Climbing is now **Clinging Bite** (`tools/game/data/combos.json`).
 >
 > **Empty and unreadable fields (author, 2026-12-17: "unreadable should probably be like -- or something good"):** an empty field (Name, Class, Level, Storage) shows `--`, so it never looks like a bug. Race shows `???` (Claude's call), because the system tries to read it and fails, which is the hook. Phone readers know `???` as "hidden", and it marks the mystery. This replaces "Unreadable" everywhere.
 >
@@ -77,7 +77,7 @@ The line is exactly the sheet line, in brackets.
 ```
 【Climbing Lv. 1】
 【Bite Lv. 2】
-【Lockjaw Lv. 1】
+【Clinging Bite Lv. 1】
 ```
 - A combo looks exactly like a skill. The reader learns it's a combo from the scene (it lands the moment two things he was doing become one move). No `[Combo: ...]`, no `[New skill: ...]`, no `+`.
 - **The nameless skill `【??? Lv. 1】`** never debuts as a notice: in a flash it reads as a glitch with nothing to anchor it, and readers who skim a flash go to the comments to say so. Its first appearance is on a **full sheet**, where the pattern is right there on screen: the `??? Lv. 1` line sits under `Skills:`, a few lines below `Name: --` and `Race: ???`, and he links the missing names. The narration says it plainly once, in his voice (the system couldn't name the skill any more than it could name him). Only after that may `【??? Lv. 2】` appear as a notice. If the engine gives the skill as a notice first, leave that notice off the page (allowed: `check_numbers.py` accepts omitted notices) and show it on the next full sheet.
@@ -133,7 +133,7 @@ Senses: --
 Skills:
 Climbing Lv. 2
 Bite Lv. 2
-Lockjaw Lv. 1
+Clinging Bite Lv. 1
 ━━━━━━━━━━━━━━
 ```
 
@@ -288,7 +288,7 @@ One concrete reaction per first appearance, never a narrator paragraph explainin
 | "Only real growth counts" | 0005 beetle | The kill gives nothing; eating it gives `【EXP +1】`. |
 | Skill rank notice | 0006 `【Climbing Lv. 2】` | `Climbing Lv. 1` was on the sheet in 0005, so the bracketed line reads as "that line went up". |
 | Partial sheet | 0005 or 0009 | The lead-in says he looked for what moved. |
-| Combo | 0010 `【Lockjaw Lv. 1】` | Lands after the move where bite and grip become one. |
+| Combo | 0010 `【Clinging Bite Lv. 1】` | Lands after the move where bite and grip become one. |
 | `--` stat lines | 0010 end | He knows the old numbers; the lines are empty like his name. |
 | Nameless skill | later (tail strike) | First on a full sheet, never as a notice (2.2). |
 | Human sheet | arc end | The new parts are `of 22,500` and filled fields; the scene is about the size of the numbers. |

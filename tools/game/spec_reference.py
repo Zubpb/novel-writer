@@ -7,7 +7,7 @@ engine exists, its tests replace this file.
 
 Revision 2 implements the revised EXP rule itself (no meal minimum, stomach cap, portions by growth-rich parts,
 one n per carcass, Decimal rounding, molt windows by in-story day with queued molts, skill uses per day,
-capped kill credit, the new rank curve, hold-only Lockjaw). tools/stats.py still has the old rule until it
+capped kill credit, the new rank curve, hold-only Clinging Bite). tools/stats.py still has the old rule until it
 is updated (system-math.md section 9); only the stage multipliers and the hatchling are read from it.
 
 Usage: python3 tools/game/spec_reference.py
@@ -110,7 +110,7 @@ KILL_CREDIT = 0.25
 USES_PER_DAY = 3
 def T(r): return 5 * (r * r - r + 2)          # practice for rank r: 10, 20, 40, 70, 110, 160, 220, 290, 370, 460
 def rank_for(p): return max([0] + [r for r in range(1, 11) if p + 1e-9 >= T(r)])
-COMBOS = {"Lockjaw": ("Bite", "Climbing")}
+COMBOS = {"Clinging Bite": ("Bite", "Climbing")}
 
 class Skills:
     def __init__(self): self.p, self.used, self.notices = {}, {}, []
@@ -361,14 +361,14 @@ def main():
                             ("stage 3 leg bone, Bite 10 (cap of skill)", 13.6, 1.0, 1.3), ("stage 4 leg bone, Bite 2", 22.0, .2, 1.6),
                             ("stage 4 leg bone, Bite 3", 22.0, .3, 1.6)):
         v, _ = effective(strn, K=[K], B=[B]); line(lbl, v, 35)
-    old, _ = effective(13.6, K=[.3], C_=[.3], B=[1.3]); out(f"   (old rule, Lockjaw 2 on the bite, stage 3: {old:.2f} vs 25: the critic's bug)")
+    old, _ = effective(13.6, K=[.3], C_=[.3], B=[1.3]); out(f"   (old rule, Clinging Bite 2 on the bite, stage 3: {old:.2f} vs 25: the critic's bug)")
     for lbl, strn, K, B in (("stage 3 cling, Climbing 3", 13.6, .3, 1.2), ("stage 3 cling, Climbing 5", 13.6, .5, 1.2),
                             ("stage 4 cling, Climbing 3", 22.0, .3, 1.4)):
         v, _ = effective(strn, K=[K], B=[B]); line(lbl, v, 30)
 
     out("\n== Worked multiplier examples ==")
     v, f = effective(st11["Strength"], K=[0.10], B=[1.3]); out(f"   A  bite Power after molt 1, Bite 1: {fmt_stat(st11['Strength'])} -> K{f[0]:.2f} B{f[2]:.2f} = {v:.4f}")
-    v, f = effective(st11["Strength"], K=[0.20], C_=[0.15], B=[1.2]); out(f"   A' hold braced, Climbing 2, Lockjaw 1, grip 1.2: = {v:.4f}")
+    v, f = effective(st11["Strength"], K=[0.20], C_=[0.15], B=[1.2]); out(f"   A' hold braced, Climbing 2, Clinging Bite 1, grip 1.2: = {v:.4f}")
     hs = {s: 10 + 14 + 5 * 14 * CLASSES["Hunter"][s] for s in STATS}
     v, f = effective(hs["Strength"] * 2.0, K=[0.40, 0.24], C_=[0.30], I=[0.2], E=[1.1]); out(f"   B  L14 hunter spear: = {v:.4f}")
     v, _ = effective(10, K=[1.0, 1.0, 0.6], E=[0.5, 0.4]); out(f"   C  caps = {v:.4f}")

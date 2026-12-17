@@ -12,7 +12,7 @@ The outlines (0004-0010) and bible/system-math.md quote what his sheet shows. Wh
   - notices in square brackets in backticks (`[EXP +80]`) become the engine's 【】 form;
   - skill ranks in the old shape become "Name Lv. N" (2026-12-17): notices 【Climbing: 2】 -> 【Climbing Lv. 2】,
     【: 1】 -> 【??? Lv. 1】, and sheet lines quoted in backticks (`Climbing: 2` -> `Climbing Lv. 2`);
-  - renamed skills and combos get their new name (RENAMED: Hold Fast -> Lockjaw).
+  - renamed skills and combos get their new name (RENAMED: Hold Fast, Lockjaw -> Clinging Bite).
 
 `check` also fails, anywhere in the text, on the retired race value ("Race: Unreadable", "race unreadable")
 and on a stat quoted sheet-style with decimals ("Strength: 3.4"); those are fixed by hand.
@@ -35,7 +35,7 @@ import sysfmt as F  # noqa: E402
 
 STAT_NAMES = "|".join(F.STATS)
 OLD_FIELD = re.compile(r"^(Name|Race|Class|Level|EXP|Storage|" + STAT_NAMES + r"|[A-Z][A-Za-z ]*|):\s*(.*)$")
-RENAMED = {"Hold Fast": "Lockjaw"}                         # old display name -> new (data/combos.json, skills.json)
+RENAMED = {"Hold Fast": "Clinging Bite", "Lockjaw": "Clinging Bite"}                         # old display name -> new (data/combos.json, skills.json)
 RENAMED_RE = re.compile(r"(?<!\")\b(" + "|".join(map(re.escape, RENAMED)) + r")\b(?!\")")   # a quoted old name is history
 SKILL_NOTICE_OLD = re.compile(r"【([A-Z][A-Za-z ]*|): (\d{1,2})】")
 BT_SKILL_OLD = re.compile(r"`([A-Z][A-Za-z ]*|): (\d{1,2})`")
