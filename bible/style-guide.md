@@ -51,7 +51,7 @@ The author pasted three Shadow Slave passages (chapter 1, chapter 2, a late chap
 
 ## Length
 
-**Shorter chapters from chapter 3 on (author, 2026-12-16):** the author wants a high chapter count. Target about 1,500-2,000 words (Claude's recommendation; author may adjust). A chapter can end partway through a scene, at a natural pause (a beat landing, a door opening, a new danger), just not at a random point mid-action. It doesn't need a neat, rounded ending every time. Chapters 1-2 (about 2,500 and 2,800 words) stay as they are.
+**Shorter chapters from chapter 3 on (author, 2026-12-16):** the author wants a high chapter count. Target about 1,500-2,000 words (Claude's recommendation; author may adjust). Never pad to reach it: after the author called the chapter 2 opening boring (2026-12-17), a chapter that is honestly shorter (about 1,000-1,500) is fine when every paragraph earns its place (see `pace-check.md`). Claude's call, author can overrule. A chapter can end partway through a scene, at a natural pause (a beat landing, a door opening, a new danger), just not at a random point mid-action. It doesn't need a neat, rounded ending every time. Chapters 1-2 (about 2,500 and 2,800 words) stay as they are.
 End most chapters on a hook.
 
 ## System messages
