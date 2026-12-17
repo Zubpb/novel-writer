@@ -33,6 +33,7 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 ## Talking to the author
 
 Plain words; explain writing or AI terms briefly. The author is a software engineer, so don't explain Git or programming basics. Keep answers focused and make recommendations rather than listing every option.
+**Don't ask, do (author, 2026-12-17):** "When I say stuff I expect you to work on it. I just left and expected you to have worked. Don't ask me if I tell you stuff." When the author gives a task, carry it through to the end without stopping for questions. Make the best call on every open choice (use the planners and checkers, not the author), then list the calls you made, plainly, at the end so the author can overrule them. Only stop if something is truly impossible without them.
 **Second pair of eyes first (author, 2026-12-16):** before asking the author to approve any plan, proposal or process change, have a separate agent review it critically and fix what it finds. Only then bring it to the author.
 
 ## Current phase

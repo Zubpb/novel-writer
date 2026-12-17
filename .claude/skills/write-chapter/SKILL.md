@@ -20,9 +20,9 @@ Record each step as it's done: `python3 tools/review_gate.py record <chapter> <s
 - `bible/core.md`, `bible/secrets.md`, `plot/threads-open.md` (what may be planted), and the files for any character or place in the outline.
 - The previous two chapters in full, for voice and continuity.
 
-## 2. Settle open questions with the author
+## 2. Settle open questions yourself
 
-If the outline leaves a real choice open (what a creature is, how a scene ends), ask in plain chat, short, with a recommendation. Write the answers into the outline before drafting.
+If the outline leaves a real choice open (what a creature is, how a scene ends), don't ask the author (author, 2026-12-17: "don't ask me shit if I tell you stuff"). Pick the best option with the planners' help, write it into the outline marked "(Claude's call, author can overrule)", and list it for the author when the chapter is delivered.
 
 ## 2b. Planners (before the beat plan, in parallel)
 
