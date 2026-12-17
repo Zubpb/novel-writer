@@ -16,7 +16,7 @@ Every method we've built is listed in `.claude/skills/autopilot/METHODS.md`. Rea
 1. Read `STATE.md`, the arc file, `plot/master-plan.md`, `bible/secrets.md`, and the outlines that already exist.
 2. Write a short outline for every chapter in the batch (`outlines/NNNN.md`: the beats, plus a "Claude's calls" list), using the planners from write-chapter step 2b.
 3. **Predictability test (blind readers, `.claude/skills/author-voice/blind-readers.md`).** Three agents read only what a real reader has: the written chapters and the book page (`plot/synopsis.md`, the part after `---`). They never see plot, bible or outline files. Use three reader types: a heavy reader of this genre, a casual fan who drops samey stories, and a cynic who likes to say "I called it". Each writes what they expect in the coming chapters and in the arc.
-   A separate judge agent compares the guesses with the outlines and writes `reviews/batch-NNNN-MMMM/predictability.md`: each beat, who guessed it, whether it was kept or changed, and why.
+   A separate judge agent compares the guesses with the outlines and writes `reviews/plot/judge-…md` (`tools/workflows/plan-batch.js` before a batch; `tools/workflows/blind-readers.js` with `{upto, outlines}` for the mid-batch check): each beat, who guessed it, whether it was kept or changed, and why.
    - Two or more readers guessed a beat: change the beat or how it lands. If it's a fixed beat in the arc file, raise it as a taste call instead.
    - A guessed beat can stay when readers *want* it and the surprise is in how it happens. Write that reason down.
    - Every batch needs at least one turn that changes direction, not only rising stakes.
@@ -26,7 +26,7 @@ Every method we've built is listed in `.claude/skills/autopilot/METHODS.md`. Rea
 
 ## 2. Write each chapter
 
-Each chapter goes through the full write-chapter pipeline, in order: `Workflow({scriptPath: 'tools/workflows/chapter.js', args: {num: 'NNNN'}})`, then record every report from `reviews/NNNN/rounds/` in the gate, check, export. Never start chapter N+1 before chapter N has passed the gate.
+Each chapter goes through the full write-chapter pipeline, in order: `Workflow({scriptPath: 'tools/workflows/chapter.js', args: {num: 'NNNN'}})`, which records the gate itself. Then check the gate, export, send. Never start chapter N+1 before chapter N has passed the gate.
 
 **Resume state.** Before each chapter and after each gate step, update the "Autopilot run" section of `STATE.md`: the batch range, the current chapter, the last finished step, and any open taste calls. A fresh chat picks up from there, never from memory.
 
@@ -34,7 +34,7 @@ After each chapter has passed the gate, been exported, had its bookkeeping done,
 - **PushNotification:** `Ch N "<title>" done. <one line of what happens>. <count> calls for you to check.`
 - **SendUserFile:** `exports/NNNN.txt` and `exports/NNNN.numbered.txt` (status proactive).
 
-**2b. Mid-batch check.** After the fifth chapter of a batch, and again at the end of every batch: run the blind readers on all the chapters written so far, then run plan-check on the remaining outlines and the arc file. Fix outlines that no longer follow from what was actually written.
+**2b. Mid-batch check.** After the fifth chapter of a batch, and again at the end of every batch: run `tools/workflows/blind-readers.js` on all the chapters written so far, then run plan-check on the remaining outlines and the arc file. Fix outlines that no longer follow from what was actually written.
 
 ## 3. When to stop and ask the author
 

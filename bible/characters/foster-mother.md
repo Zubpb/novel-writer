@@ -8,7 +8,7 @@
 
 ## First appearance (decided 2026-12-15)
 
-The huge four-toed footprint beside the goat bones at the end of 0002 is hers. He first knows her as the thing that eats animals bigger than a horse. She finds him around chapter 6-10.
+The huge four-toed footprint beside the goat bones (now chapter 4) is hers. He first knows her as the thing that eats animals bigger than a horse. She finds him around chapter 6-10.
 
 ## She is fully a dragon (author, 2026-12-15)
 
@@ -23,6 +23,10 @@ Every human behaviour must fit two readings: "dragons are smarter and more emoti
 - **A gesture.** Before sleep she presses her snout to the same spot on his forehead. (A goodnight kiss.)
 - **A direction she watches.** At dusk she sometimes stares one way for a long time, toward human lands. He thinks she's watching for danger.
 - **Contrast later.** The beast-line dragons he meets later are cold animals. He decides she was special.
+
+## Early on she smothers him (Claude's call on the author's go-ahead, 2026-12-17; author can overrule)
+
+First she treats him as helpless: she carries him by the scruff, drops chewed meat in front of him, and drags him back whenever he wanders. Teaching by example comes later. His want (never helpless) pushes against her care. See `plot/arcs/arc-01.md`.
 
 ## Arc 1 details (author, 2026-12-16)
 

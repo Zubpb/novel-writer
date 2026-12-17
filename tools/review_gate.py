@@ -14,6 +14,7 @@ Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
   lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match, fun, pace   must be stamped with the CURRENT chapter text
   slop, series, reader-sim   same, required from chapter 0004 on
+  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (sheet values vs tools/stats.py) and records only if they match
 """
 import hashlib
 import json
@@ -26,7 +27,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANY_VERSION = ["fresh-eyes", "sections"]
 CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match", "fun", "pace"]
 # Steps added later (author, 2026-12-17): required from this chapter number on, so finished chapters keep passing.
-FROM_CHAPTER = {"slop": 4, "series": 4, "reader-sim": 4}
+FROM_CHAPTER = {"slop": 4, "series": 4, "reader-sim": 4, "numbers": 4}
 CURRENT_VERSION += list(FROM_CHAPTER)
 STEPS = ANY_VERSION + CURRENT_VERSION
 
@@ -52,12 +53,12 @@ def review_dir(path):
 def record(path, step, text):
     if step not in STEPS:
         sys.exit(f"unknown step {step!r}; steps are {STEPS}")
-    if step in CURRENT_VERSION and step != "lint":
+    if step in CURRENT_VERSION and step not in ("lint", "numbers"):
         first = text.strip().split("\n", 1)[0].strip()
         if first != f"chapter-sha256: {chapter_hash(path)}":
             sys.exit(f"{step}: the report's first line must be 'chapter-sha256: {chapter_hash(path)}' (the agent checks the current text and writes it); this report was run on another version or has no hash line")
         text = text.strip().split("\n", 1)[1] if "\n" in text.strip() else ""
-    if len(text.strip()) < 80 and step != "lint":
+    if len(text.strip()) < 80 and step not in ("lint", "numbers"):
         sys.exit(f"report for {step} is too short to be a real report")
     d = review_dir(path)
     d.mkdir(parents=True, exist_ok=True)
@@ -95,6 +96,12 @@ def main():
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "lint_chapter.py"), sys.argv[2]],
                            capture_output=True, text=True)
         record(sys.argv[2], "lint", r.stdout)
+    elif cmd == "numbers":
+        r = subprocess.run([sys.executable, str(ROOT / "tools" / "check_numbers.py"), sys.argv[2]],
+                           capture_output=True, text=True)
+        if r.returncode != 0:
+            sys.exit(r.stdout + r.stderr)
+        record(sys.argv[2], "numbers", r.stdout)
     elif cmd == "check":
         p = problems(sys.argv[2])
         if p:

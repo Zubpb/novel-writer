@@ -30,6 +30,9 @@ Added 2026-12-17, required from chapter 0004:
 - **series**: checks the chapter against the 3 chapters before it, for repeated beats, repeated tics, the same-shape loop, nothing changing, and threads that have gone quiet. `author-voice/series-check.md`
 - **reader-sim**: 3 simulated readers read the book in order and say whether they'd click "next" and where they got bored. `author-voice/reader-sim.md`
 - **slop**: now a gate step (it already ran before).
+- **numbers**: `tools/check_numbers.py` (via `review_gate.py numbers`) checks every sheet value against `tools/stats.py`; the chapter's meals and kills go into `state/arc-01.json` before drafting.
+- **continuity** also flags names missing from `bible/glossary.md` and unconfirmed proposals used as fact.
+- **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
 
 Then a merge and re-check loop until every check passes (chapter.js, up to 5 rounds). Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.
 
@@ -45,4 +48,9 @@ Every number on the system sheet comes from `tools/stats.py`. Never do the arith
 ## Workflow scripts (in the repo, so they survive the session)
 
 - `tools/workflows/chapter.js`: one chapter end to end (args `{num: 'NNNN'}`).
-- `tools/workflows/plan-batch.js`: outlines for a batch, the blind-reader judge, plan check, fixes.
+- `tools/workflows/plan-batch.js`: outlines for a batch, provisional numbers, the blind-reader judge, plan check, process review, fixes.
+- `tools/workflows/blind-readers.js`: the blind-reader test on the chapters so far (`{upto, outlines}`).
+
+## Still to calibrate
+
+Run series and reader-sim once on a known chapter and note in `reviews/calibration.md` whether they flag what the author would.

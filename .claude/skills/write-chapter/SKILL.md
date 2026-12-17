@@ -9,7 +9,9 @@ Follow these steps in order. Don't skip the reviews, and don't show the author a
 
 **This is enforced (author, 2026-12-15: "how can you write chapters without going through the process? You shouldn't be able to").** `tools/review_gate.py` keeps every step's report in `reviews/NNNN/`, stamped with a fingerprint of the chapter text. `tools/export_chapter.py` refuses to export, and a hook in `.claude/settings.json` blocks sending an export to the author, unless:
 - a `fresh-eyes` report exists, and
-- `lint`, `hunt-shape`, `hunt-sense`, `thought-audit`, `reaction-audit`, `stakes`, `continuity`, `pov-secrets` and `shape` were all run on the exact final text. Any edit after them means running them again (re-checks judge only the changed lines).
+- every other step in `tools/review_gate.py` (`STEPS`, plus `FROM_CHAPTER` steps from 0004: `slop`, `series`, `reader-sim`, `numbers`) was run on the exact final text. Any edit after them means running them again.
+
+**The standard way to run all of this is `Workflow({scriptPath: 'tools/workflows/chapter.js', args: {num: 'NNNN'}})`** (author, 2026-12-17): planners, draft, per-paragraph Shadow Slave + pace pass, rewrite, all checkers, merge and re-check until all pass (at most 5 rounds; a line that flips twice is decided and listed for the author), bookkeeping, and recording the gate. The steps below describe what it does.
 
 Record each step as it's done: `python3 tools/review_gate.py record <chapter> <step> <report-file>` (save the agent's report to a file first), and `python3 tools/review_gate.py lint <chapter>` for the checker. `python3 tools/review_gate.py check <chapter>` shows what's missing. Never write a report by hand to get past the gate.
 
@@ -18,7 +20,8 @@ Record each step as it's done: `python3 tools/review_gate.py record <chapter> <s
 - `CLAUDE.md`, `STATE.md`, the chapter's `outlines/NNNN.md`.
 - `bible/style-guide.md` (especially "How Shadow Slave does it") and **`bible/voice-examples.md`**. Read the examples right before drafting, not at the start of a long session.
 - `bible/core.md`, `bible/secrets.md`, `plot/threads-open.md` (what may be planted), and the files for any character or place in the outline.
-- The previous two chapters in full, for voice and continuity.
+- The previous three chapters in full, for voice, continuity and the series check.
+- `.claude/skills/autopilot/METHODS.md`: every method we use; use each one that applies.
 
 ## 2. Settle open questions yourself
 
@@ -86,6 +89,10 @@ The author asked for separate agents each checking their own thing, run in paral
 | `pace` | `pace-check.md` | every paragraph earns its place (story, lore or a fun/scary beat); no re-description, no walking around, a fast opening |
 | `fresh-eyes` | `reviewer-prompt.md` | a reader's whole-chapter view |
 | `sections` | `reviewer-prompt.md` + one section's text (`tools/split_sections.py`) | one agent per section, all in parallel; recorded together as one report |
+| `slop` (from 0004) | `slop-pass.md` | the no-ai-slop eval, item by item |
+| `series` (from 0004) | `series-check.md` + `tools/series_lint.py` | against the 3 previous chapters: repeated beats and tics, same-shape loops, no movement, quiet threads |
+| `reader-sim` (from 0004) | `reader-sim.md` | 3 simulated readers read the book so far: would they click next, where did they get bored |
+| `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system-sheet number matches `tools/stats.py` |
 
 Agents flag; they don't write replacement prose. Each problem has one owner (table above); others may note it but not rewrite it.
 
