@@ -25,3 +25,5 @@ Optional nits not applied: "only" twice (L15); "so sheep were out" (kept as his 
 - "Before he had decided anything" (narrator announcing the body acted) → "and somehow he ended up rubbing".
 - "He had no idea where it came from" contradicted the 0001 whine → "the same thin noise that had come out of him in the afternoon, except this time he had nothing to cry about".
 - "heart pounding" cut (third heartbeat); "size of this one"; the moss beat placed at the spine; "again" dropped; a reaction after the chin slide.
+
+## Round 5 (c2v5): 15 of 16 passed. meaning: "this time he had nothing to cry about" brushed off the ch1 grief → "this time he hadn't even been thinking about home."
