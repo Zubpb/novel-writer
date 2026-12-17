@@ -9,3 +9,9 @@
 - Stakes: the cramp comes back, he tries to eat moss off the spine and gags, and he gets vertigo at the drop before the approved line.
 - Continuity: "shoved... stayed exactly where he was" fixed; "no sun up here" → "no patch of sun"; "on every side" → "as far as he could see".
 - The lump plant was made less pointed and listed in the outline.
+
+## Round 2 (c2v2): 11 of 15 passed. Not passed: shape, thought, fresh, sections.
+- "He hadn't decided to go anywhere near the thing." cut (it restated the action).
+- *What the hell was that?* cut (thought audit: portable, and it repeated the narration).
+- L9: ", which was about the size of one of its teeth" (a which-was tag) → "Any one of those teeth was bigger than the whole foot". The double "so" removed.
+- Night vision gets a reaction (he looks round the cave, the back of his neck prickles). Moss echo, "cold/cold", "could see" twice, and the third stomach growl all fixed.
