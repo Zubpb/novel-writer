@@ -2,7 +2,7 @@ export const meta = {
   name: 'chapter-pipeline',
   description: 'One chapter end to end: planners, draft, per-paragraph Shadow Slave + pace pass, rewrite, 18 checkers, merge/re-check until all pass, bookkeeping',
   phases: [
-    { title: 'Plan', detail: 'foreshadow, meaning, fun, pace, progression planners' },
+    { title: 'Plan', detail: 'foreshadow, meaning, fun, pace, progression, heart planners' },
     { title: 'Draft' },
     { title: 'Shadow Slave + pace', detail: 'per-paragraph comparison and pace report' },
     { title: 'Rewrite' },
@@ -24,11 +24,11 @@ const prevs = [1, 2, 3].map(k => n - k).filter(k => k >= 1).reverse().map(k => `
 const CANON = args.canon ? `Canon lines written by the author stay word for word: ${args.canon}.` : ''
 const RULES = `Read first: ${R}/CLAUDE.md, ${R}/STATE.md, ${R}/.claude/skills/autopilot/METHODS.md, ${R}/bible/reference/shadow-slave-ch2.md (the voice benchmark, IN FULL; never copy its wording or content), ${R}/.claude/skills/author-voice/ss-rulebook.md (with its line checks and tics), the "Learned from the author" list in ${R}/.claude/skills/author-voice/SKILL.md (every rejected shape stays out), ${R}/bible/voice-examples.md, ${R}/bible/style-guide.md, ${R}/bible/core.md, ${R}/bible/secrets.md, ${R}/bible/power-system.md, ${R}/bible/system-math.md, ${R}/plot/threads-open.md, ${R}/plot/arcs/arc-${ARC}.md, ${R}/bible/places/the-mountain-region.md, ${R}/bible/characters/mc.md (CURRENT STATE), any other bible file the outline names, the outline ${R}/outlines/${N}.md, and the previous chapters in full: ${prevs.join(', ')}. ${CANON}`
 // Role names ARE the gate step names (tools/review_gate.py), so reports record 1:1.
-const ROLES = [['slop','slop-pass.md'],['pace','pace-check.md (CHECKER mode)'],['fun','fun-check.md (CHECKER mode)'],['voice-match','voice-match.md'],['hunt-shape','hunter-shape.md (include the no-ai-slop checklist at .claude/skills/no-ai-slop)'],['hunt-sense','hunter-sense.md'],['thought-audit','thought-audit.md'],['reaction-audit','reaction-audit.md'],['stakes','stakes-check.md'],['continuity','continuity-check.md (also flag any use of STATE.md "Proposed by Claude, not yet confirmed" items as fact, and any capitalised name or term missing from bible/glossary.md)'],['pov-secrets','pov-canon-check.md'],['shape','shape-check.md (the chapter-shape check)'],['foreshadow','foreshadow-check.md (CHECKER mode)'],['meaning','meaning-check.md (CHECKER mode)'],['progression','progression-check.md (CHECKER mode)'],['series','series-check.md (start from the output of: python3 tools/series_lint.py <chapter>)'],['fresh-eyes','reviewer-prompt.md (a fresh, professional reader of the whole chapter)'],['sections','SECTIONS'],['reader-sim','reader-sim.md']]
+const ROLES = [['slop','slop-pass.md'],['pace','pace-check.md (CHECKER mode)'],['fun','fun-check.md (CHECKER mode)'],['voice-match','voice-match.md'],['hunt-shape','hunter-shape.md (include the no-ai-slop checklist at .claude/skills/no-ai-slop)'],['hunt-sense','hunter-sense.md'],['thought-audit','thought-audit.md'],['reaction-audit','reaction-audit.md'],['stakes','stakes-check.md'],['continuity','continuity-check.md (also flag any use of STATE.md "Proposed by Claude, not yet confirmed" items as fact, and any capitalised name or term missing from bible/glossary.md)'],['pov-secrets','pov-canon-check.md'],['shape','shape-check.md (the chapter-shape check)'],['foreshadow','foreshadow-check.md (CHECKER mode)'],['meaning','meaning-check.md (CHECKER mode)'],['progression','progression-check.md (CHECKER mode)'],['heart','heart-check.md (CHECKER mode)'],['series','series-check.md (start from the output of: python3 tools/series_lint.py <chapter>)'],['fresh-eyes','reviewer-prompt.md (a fresh, professional reader of the whole chapter)'],['sections','SECTIONS'],['reader-sim','reader-sim.md']]
 function passed(t) { const s = String(t || '').split('\n')[0]; return s.indexOf('NOT PASS') === -1 && s.indexOf('PASS') !== -1 }
 
 phase('Plan')
-const plans = await parallel(['foreshadow-check.md','meaning-check.md','fun-check.md','pace-check.md','progression-check.md'].map(f => () =>
+const plans = await parallel(['foreshadow-check.md','meaning-check.md','fun-check.md','pace-check.md','progression-check.md','heart-check.md'].map(f => () =>
   agent(`Project ${R}, a webnovel. ${RULES}\nRead ${R}/.claude/skills/author-voice/${f} and run it in PLANNER mode for chapter ${n} (outline above). Do not edit files. Under 350 words.`, {label: f, phase: 'Plan'}).then(t => `## ${f}\n${t}`)))
 
 phase('Draft')

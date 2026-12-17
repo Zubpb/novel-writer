@@ -19,3 +19,7 @@ Union of both hunters: 9 of 10 line catches. Approved lines: "*Seven? That's it?
 False-positive load: 18-27 flags per ~210 sentences per hunter; many plausible (dry asides like "He had been counting on the scales.", "It was a lot thicker than wine.").
 
 Changes after this run: hunter-sense now writes down his physical situation for every thought and flags composed thoughts in danger. `mc.md` still cites "Fair enough / face" as personality examples; the author later rejected them, so mc.md needs updating.
+
+## Heart
+
+Log the author's reactions to heart beats here (beat, ensemble score, author verdict) to tune heart-check.md.

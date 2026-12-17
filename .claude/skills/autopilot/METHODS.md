@@ -11,7 +11,7 @@ Each method lists when to use it, what it is, where its instructions are, and wh
 | Blind-reader predictability test | Before every batch, at the mid-batch check, and after any arc plan change | 3 reader personas see only the chapters and the book page and predict the story; a judge compares their guesses with the plan | `.claude/skills/author-voice/blind-readers.md`, results in `reviews/plot/` | autopilot step 1 |
 | Plan check | Any plan, outline batch or process change, before the author sees it | A separate critical reviewer | `.claude/skills/author-voice/plan-check.md` | CLAUDE.md rule |
 | Story editor | Together with the blind readers | Checks arc beats and twists against the guesses; finds dead stretches and loops; proposes fixes | Part of blind-readers.md (judge) | autopilot |
-| Planners | Every chapter, before drafting | foreshadow, meaning, fun, pace and progression in PLANNER mode | `author-voice/*-check.md` | `tools/workflows/chapter.js` |
+| Planners | Every chapter, before drafting | foreshadow, meaning, fun, pace, progression and heart in PLANNER mode | `author-voice/*-check.md` | `tools/workflows/chapter.js` |
 
 ## Writing level
 
@@ -33,6 +33,7 @@ Added 2026-12-17, required from chapter 0004:
 - **numbers**: `tools/check_numbers.py` (via `review_gate.py numbers`) checks every sheet value against `tools/stats.py`; the chapter's meals and kills go into `state/arc-01.json` before drafting.
 - **continuity** also flags names missing from `bible/glossary.md` and unconfirmed proposals used as fact.
 - **progression** (author, 2026-12-17: getting stronger is why readers read): every chapter he grows or gets closer, the growth is earned, felt, seen on the sheet and used; evolution beats at thresholds. `author-voice/progression-check.md`, also a PLANNER.
+- **heart** (author, 2026-12-17, after Overgeared: "something that really pulls me in... every chapter"): a small emotional beat in every chapter and 2-4 big ones per arc, from his real wounds, shown not stated; scored by an ensemble of 3 reader types on 8 features. `author-voice/heart-check.md`, also a PLANNER.
 - **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
 
 Then a merge and re-check loop until every check passes (chapter.js, up to 5 rounds). Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.

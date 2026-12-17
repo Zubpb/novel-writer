@@ -46,3 +46,8 @@ Slow burn. Who with is open.
 ## Level system (decided)
 
 See `bible/power-system.md`.
+
+
+## Heart (author, 2026-12-17)
+
+Every chapter has an emotional pull from his real life (the illness, Lily, his parents, "Lucky", never having had a normal life, being nameless and alone here), and each arc has 2-4 big moments where something power can't fix hits him and he takes it alone. Inspired by the principle of a scene in Overgeared (never its plot). Rules: `.claude/skills/author-voice/heart-check.md`. Still no fake drama: shown through what he does, never stated.

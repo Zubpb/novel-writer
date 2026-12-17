@@ -29,7 +29,7 @@ If the outline leaves a real choice open (what a creature is, how a scene ends),
 
 ## 2b. Planners (before the beat plan, in parallel)
 
-Run `foreshadow-check.md`, `meaning-check.md`, `fun-check.md`, `pace-check.md` and `progression-check.md` in PLANNER mode as five separate agents. Their suggestions feed the beat plan; the author's outline and decisions still win.
+Run `foreshadow-check.md`, `meaning-check.md`, `fun-check.md`, `pace-check.md`, `progression-check.md` and `heart-check.md` in PLANNER mode as six separate agents. Their suggestions feed the beat plan; the author's outline and decisions still win.
 
 ## 3. Beat plan (internal, not shown)
 
@@ -93,6 +93,7 @@ The author asked for separate agents each checking their own thing, run in paral
 | `series` (from 0004) | `series-check.md` + `tools/series_lint.py` | against the 3 previous chapters: repeated beats and tics, same-shape loops, no movement, quiet threads |
 | `reader-sim` (from 0004) | `reader-sim.md` | 3 simulated readers read the book so far: would they click next, where did they get bored |
 | `progression` (from 0004) | `progression-check.md` | he grows or gets closer; the growth is earned, felt, seen and used; evolution beats; numbers fit the script |
+| `heart` (from 0004) | `heart-check.md` | an emotional pull in every chapter (his real wounds; big ones planned per arc); an ensemble score of 3 readers |
 | `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system-sheet number matches `tools/stats.py` |
 
 Agents flag; they don't write replacement prose. Each problem has one owner (table above); others may note it but not rewrite it.
