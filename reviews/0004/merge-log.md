@@ -70,3 +70,5 @@ Rejected:
 - Stakes nit, "like the start of a fever" at l.45: not added. A tacked-on comparison, and a fever theory would compete with "He wasn't dizzy any more, so it couldn't be that" two lines later.
 - Reader-sim, trim the goat-regret paragraph (l.43) and cut the egg callback at l.5: kept; the grudge is round 1's fix and reaction-audit's best petty beat, and the egg ache is the evidence for his healing guess (natural, pov). Natural's optional l.5 reorder: not taken; expectation then test is the order he lives it.
 - Hunt-sense doubt "the way a tooth would" at l.31: not added (spelling out; the snout test and *Oh, shit.* carry it).
+
+## Round 3 (c0004v3): all passed

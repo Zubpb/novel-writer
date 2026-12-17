@@ -15,6 +15,10 @@
 
 No human has ever got into the region. The foster mother is only reachable when she leaves it.
 
+## From the chapters
+
+- 0004: below the cloud line (the cloud sinks onto the mountain by midday on day 2) the central mountain has a wide, sloping grassy shoulder with forest along one side and a trickle of water running across it between stones. Goats there are bigger than a horse, with flat yellow teeth and curled horns each thicker than Luke's body, and hide a hatchling's teeth can't get through. Something with a four-toed foot (a print a hatchling could lie in) kills them and cracks their leg bones for the marrow.
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

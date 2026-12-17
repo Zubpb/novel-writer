@@ -45,4 +45,4 @@ He lets her care for him, then loses her. The wrong lesson he takes from it: car
 
 ## CURRENT STATE
 
-Not yet met (growth arc).
+Not yet met. In 0004 (day 2) she killed a horse-sized goat on the grassy shoulder below the cloud, ate from the chest, cracked a leg bone lengthways for the marrow and left the heart (the reread gift, never said). Luke saw only the carcass and her footprint (four toes and a heel pad, wide enough for him to lie in) and fled; he thinks it is a monster that will come back for the rest.

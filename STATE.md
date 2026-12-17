@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0003 "Breakfast" (final 2026-12-17, 1,904 words, 3 check rounds, all 16 checks passed, gate passed): dawn and the empty view (no people anywhere), wings and the gust, only five ledges, the nest, the egg (tail whip, the cup, *I've got class*, slit nostrils), the hawk beats him (bite fails, fire is spit), he falls a ledge and heads down away from her. Next: chapter 4 (the goat bones and the footprint). New details in `outlines/0003.md` wait on the author.
+**Last chapter written:** 0004 "Leftovers" (final 2026-12-17, 1,669 story words, 3 check rounds, all checks passed in round 3): down through the cloud to a grassy shoulder, the horse-sized goat he eats from inside the ribs (teeth skid off the hide), the first `【EXP +150】` (he thinks he imagined it), the marrow-cracked bone and the footprint he could lie in, the run with no cough, hiding under a fallen tree, the first sheet, ending on *Where's my name?!*. Next: chapter 5. New details in `outlines/0004.md` wait on the author.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Batch 0004-0010. Author, 2026-12-17 night: "keep working, take your own choices, only stop if out of tokens or done with chapter 10." Step: 0004 in its check rounds (old pipeline); 0005 onward on the lean pipeline. Mid-batch blind readers after 0008.
+Batch 0004-0010. Author, 2026-12-17 night: "keep working, take your own choices, only stop if out of tokens or done with chapter 10." Last finished: ch 4 pipeline (0004 final, bookkeeping done). Next: 0005 on the lean pipeline. Mid-batch blind readers after 0008.
 
 ## Phase 0 checklist
 
