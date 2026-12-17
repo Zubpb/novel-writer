@@ -20,6 +20,8 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Decisions waiting on the author
 
+- **Batch 0004-0010 taste calls (provisional, Claude went with the first option; details in each outline):** system screen's first look (plain lines in his eyes, no box; stats Strength/Toughness/Speed/Endurance/Senses with two decimals, name blank, race "Unreadable"; `bible/system-math.md` PROVISIONAL); 0007+0008 merged so the marmot really is bait and she catches him; the rib lump is a shapeless crust that cuts him; the pendant gets one thought ("people made this, she ate whoever wore it") plus a hoard joke; her first full look in her nest in 0008; she smothers him (0009); the hawk dies under her foot (0010).
+
 - **Fixes for chapters 4-13 from the blind-reader test** (sheet read like hospital results; trapped in the cave with the rib lump as junk; she smothers instead of trains, hawk flattened): taken by Claude on the author's go-ahead to write to ch 10 (2026-12-17); author can overrule. Now in `plot/arcs/arc-01.md`.
 
 - **Process restructure** (`reports/Process plan proposal.md`): partly superseded. The author chose more specialist checker agents, one job each (2026-12-16, built). Still open from the proposal: rejection handling, lines-to-check list, gold examples.
@@ -31,7 +33,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Batch 0004-0010 (author, 2026-12-17: "work on the rest of the book... until chapter 10 at least"). Step: planning (`tools/workflows/plan-batch.js`). Then each chapter via `tools/workflows/chapter.js`. (See `.claude/skills/autopilot/SKILL.md`.)
+Batch 0004-0010 (author, 2026-12-17: "work on the rest of the book... until chapter 10 at least"). Planning done (outlines 0004-0010 committed). Step: writing 0004. Then each chapter via `tools/workflows/chapter.js`. (See `.claude/skills/autopilot/SKILL.md`.)
 
 ## Phase 0 checklist
 
