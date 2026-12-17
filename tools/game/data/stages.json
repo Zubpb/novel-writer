@@ -1,0 +1,435 @@
+{
+ "_doc": "His evolution stages (system-math 3.3). at = EXP threshold (engine only, never shown). Traits are category B, one value per line; a later stage replaces the line. Stages 5+ are sketches: not tuned; molt days and mass for 5+ are Claude's placeholders.",
+ "stages": [
+  {
+   "n": 0,
+   "name": "hatchling",
+   "at": 0,
+   "per_point": 0.02,
+   "mult": null,
+   "molt_days": 0,
+   "mass": 2.5,
+   "body": "cat-sized, grey baby scales, wings open halfway, milk teeth",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 1.0
+    },
+    {
+     "line": "grip",
+     "rolls": [
+      {
+       "roll": "grip"
+      },
+      {
+       "roll": "hold",
+       "when": [
+        "braced"
+       ]
+      }
+     ],
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "name": "first molt",
+   "at": 320,
+   "per_point": 0.015,
+   "mult": {
+    "Strength": 1.3,
+    "Toughness": 1.25,
+    "Speed": 1.15,
+    "Endurance": 1.15,
+    "Senses": 1.1
+   },
+   "molt_days": 1,
+   "mass": 5,
+   "body": "a third longer; baby scales flake off, new ones thicker and still colourless; milk teeth out, a sharper set in; the torn claw sheds and regrows",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 1.3
+    },
+    {
+     "line": "grip",
+     "rolls": [
+      {
+       "roll": "grip"
+      },
+      {
+       "roll": "hold",
+       "when": [
+        "braced"
+       ]
+      }
+     ],
+     "value": 1.2
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "second molt",
+   "at": 720,
+   "per_point": 0.011,
+   "mult": {
+    "Strength": 1.15,
+    "Toughness": 1.3,
+    "Speed": 1.15,
+    "Endurance": 1.15,
+    "Senses": 1.2
+   },
+   "molt_days": 2,
+   "mass": 9,
+   "body": "fox-sized; scales harden; first sheen of colour in sunlight",
+   "traits": [
+    {
+     "line": "armour",
+     "rolls": [
+      {
+       "roll": "armour",
+       "against": [
+        "natural"
+       ]
+      }
+     ],
+     "value": 1.25
+    }
+   ],
+   "abilities": [
+    "tracking: follows a trail up to a day old"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "third molt",
+   "at": 1500,
+   "per_point": 0.008,
+   "mult": {
+    "Strength": 1.15,
+    "Toughness": 1.15,
+    "Speed": 1.3,
+    "Endurance": 1.2,
+    "Senses": 1.1
+   },
+   "molt_days": 3,
+   "mass": 22,
+   "body": "dog-sized; wings open fully, wider than he is long; still can't lift off",
+   "traits": [
+    {
+     "line": "fall",
+     "rolls": [
+      {
+       "roll": "fall_damage"
+      }
+     ],
+     "value": 0.5
+    },
+    {
+     "line": "sprint",
+     "rolls": [
+      {
+       "roll": "move_speed"
+      }
+     ],
+     "value": 1.1
+    }
+   ],
+   "abilities": [
+    "safe drop height x2 (wings brake)"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "fourth molt",
+   "at": 2600,
+   "per_point": 0.006,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.15,
+    "Endurance": 1.2,
+    "Senses": 1.15
+   },
+   "molt_days": 4,
+   "mass": 45,
+   "body": "wolf-sized; jaw and neck thicken",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 1.6
+    },
+    {
+     "line": "grip",
+     "rolls": [
+      {
+       "roll": "grip"
+      },
+      {
+       "roll": "hold",
+       "when": [
+        "braced"
+       ]
+      }
+     ],
+     "value": 1.4
+    }
+   ],
+   "abilities": [
+    "carries on his back (carried:back)"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "stage 5 (sketch)",
+   "at": 6000,
+   "per_point": 0.0045,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 5,
+   "mass": 90,
+   "body": "first flight",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 2.0
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 6,
+   "name": "stage 6 (sketch)",
+   "at": 15000,
+   "per_point": 0.003375,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 6,
+   "mass": 180,
+   "body": "breath",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 2.4
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 7,
+   "name": "stage 7 (sketch)",
+   "at": 35000,
+   "per_point": 0.00253125,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 7,
+   "mass": 360,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 2.8
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 8,
+   "name": "stage 8 (sketch)",
+   "at": 80000,
+   "per_point": 0.0018984375,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 8,
+   "mass": 720,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 3.2
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 9,
+   "name": "stage 9 (sketch)",
+   "at": 180000,
+   "per_point": 0.001423828125,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 9,
+   "mass": 1440,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 3.6
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 10,
+   "name": "stage 10 (sketch)",
+   "at": 400000,
+   "per_point": 0.001067871094,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 10,
+   "mass": 2880,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 4.0
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 11,
+   "name": "stage 11 (sketch)",
+   "at": 900000,
+   "per_point": 0.00080090332,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 11,
+   "mass": 5760,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 4.4
+    }
+   ],
+   "sketch": true
+  },
+  {
+   "n": 12,
+   "name": "stage 12 (sketch)",
+   "at": 2000000,
+   "per_point": 0.00060067749,
+   "mult": {
+    "Strength": 1.2,
+    "Toughness": 1.2,
+    "Speed": 1.2,
+    "Endurance": 1.2,
+    "Senses": 1.2
+   },
+   "molt_days": 12,
+   "mass": 11520,
+   "body": "sketch",
+   "traits": [
+    {
+     "line": "bite",
+     "rolls": [
+      {
+       "roll": "power",
+       "attack": "bite"
+      }
+     ],
+     "value": 4.8
+    }
+   ],
+   "sketch": true
+  }
+ ]
+}

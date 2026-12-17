@@ -1,0 +1,100 @@
+{
+  "_doc": "Every constant of bible/system-math.md, so nothing is hard-coded twice. The engine (tools/game/engine.py) reads only this and the other data files.",
+  "stats": ["Strength", "Toughness", "Speed", "Endurance", "Senses"],
+  "display": {"stat_decimals": 2, "pre_round_decimals": 9, "exp_label": "EXP"},
+
+  "exp": {
+    "kill_share": 0.4,
+    "eat_share": 0.6,
+    "rel_min": 0.25,
+    "rel_max": 2.5,
+    "step_weak": 0.5,
+    "step_strong": 0.2
+  },
+  "stomach_factor": 0.3,
+  "whole_below_kg": 0.5,
+  "kg_tolerance": 0.0005,
+  "parts": [
+    {"part": "heart", "growth": 0.35, "mass": 0.005},
+    {"part": "blood", "growth": 0.20, "mass": 0.07},
+    {"part": "bone", "growth": 0.25, "mass": 0.15, "needs_bite_through": "bone"},
+    {"part": "meat", "growth": 0.20, "mass": 0.775}
+  ],
+
+  "him": {
+    "name": "",
+    "race": "Unreadable",
+    "hatchling": {"Strength": 1.5, "Toughness": 2.0, "Speed": 3.0, "Endurance": 1.5, "Senses": 6.0},
+    "attacks": [{"name": "bite", "W": 1.0, "tags": ["natural", "tooth"], "hold": true}],
+    "carry_per_strength": 2.5,
+    "drag_factor": 3.0,
+    "jaws_factor": 0.4,
+    "back_from_stage": 4,
+    "over_carry": {"move_speed": 0.5, "stamina_cost": 2.0},
+    "proximity_bands": [[0.75, "itching"], [0.90, "close"]]
+  },
+
+  "skills": {
+    "strain_practice": {"easy": 0, "hard": 1, "limit": 3},
+    "fail_factor": 0.5,
+    "uses_per_day": 3,
+    "kill_credit": 0.25,
+    "rank_thresholds": [10, 20, 40, 70, 110, 160, 220, 290, 370, 460],
+    "rank_formula": "5 * (r*r - r + 2)",
+    "max_named": 3,
+    "combo_tag_links": [["strike", "grip"], ["hold", "grip"], ["strike", "movement"], ["weapon", "movement"], ["senses", "strike"], ["tail", "strike"]]
+  },
+
+  "multipliers": {
+    "K_cap": 3.0,
+    "C_cap": 2.0,
+    "I_cap": 2.5,
+    "E_min": 0.25,
+    "E_max": 2.0,
+    "states": {
+      "exhausted": {"accuracy": 0.5, "dodge": 0.5, "power": 0.5},
+      "molting": {"armour": 0.7, "power": 0.7},
+      "latched": {"power": 0.8, "dodge": 0.5}
+    }
+  },
+
+  "humans": {
+    "anchor": 10,
+    "per_level": 1,
+    "class_points_per_level": 5,
+    "to_next_factor": 100,
+    "storage_slots_base": 2,
+    "storage_kg_per_level": 5,
+    "grant_levels": [1, 3, 5, 10, 15, 20, 25],
+    "grant_every_after": 5,
+    "practice_per_level_up": 10,
+    "fist": {"name": "fist", "W": 0.5, "tags": ["blunt"], "hold": false}
+  },
+
+  "combat": {
+    "accuracy": {"Speed": 0.6, "Senses": 0.4},
+    "dodge": {"Speed": 0.7, "Senses": 0.3},
+    "hit_min": 0.05,
+    "hit_max": 0.95,
+    "hp": {"Toughness": 5, "Endurance": 5},
+    "stamina_per_endurance": 10,
+    "attack_cost": 1,
+    "struggle_cost": 1.5,
+    "break_factor": 0.5,
+    "max_exchanges": 300,
+    "default_seed": 1,
+    "default_runs": 10000,
+    "win_bands": [[0.70, "he should win; make the cost the story"], [0.35, "a real fight; good for set pieces"], [0.10, "an underdog win needs a reason on the page (a place, a trick, luck the reader sees)"], [0.0, "not believable; change the situation or the fight"]]
+  },
+
+  "situations": {
+    "_doc": "Category E multipliers by roll, applied to the side they are given to. Tunable situation data, never the core formula (system-math 5.3).",
+    "downhill": {"power": 1.1},
+    "wings_jammed": {"accuracy": 0.6, "dodge": 0.4, "power": 0.7, "break": 0.5}
+  },
+
+  "tasks": {
+    "_doc": "Hardness checks that aren't a creature's material (system-math 4.7).",
+    "cling to her back for days": {"roll": "grip", "hardness": 30, "conditions": ["braced"]}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "_doc": "kg; tags; weapons: W and attack tags; gear: I bonuses by roll; parts: G, P, growth share, source.",
+  "pendant":        {"name": "pendant", "kg": 0.05, "tags": ["trinket"]},
+  "marmot carcass": {"name": "marmot carcass", "kg": 4.0, "tags": ["carcass"], "creature": "marmot"},
+  "hunting spear":  {"name": "hunting spear", "kg": 2.0, "tags": ["weapon"], "weapon": {"name": "spear", "W": 2.0, "tags": ["weapon:spear", "point"], "hold": false}},
+  "barbed head":    {"name": "barbed spear head", "kg": 0.2, "tags": ["gear"], "bonus": [{"roll": "power", "value": 0.2, "attack": "weapon:spear"}]},
+  "fist":           {"name": "fist", "kg": 0, "tags": ["body"], "weapon": {"name": "fist", "W": 0.5, "tags": ["blunt"], "hold": false}}
+}

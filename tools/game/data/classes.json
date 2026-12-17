@@ -1,0 +1,6 @@
+{
+  "_doc": "Stat weights sum to 1 (5 class points per level split by them). Granted skills live in skills.json 'grants'. Sample classes, a taste call (system-math 10.7).",
+  "hunter":  {"name": "Hunter",  "weights": {"Strength": 0.20, "Toughness": 0.15, "Speed": 0.25, "Endurance": 0.15, "Senses": 0.25}},
+  "warrior": {"name": "Warrior", "weights": {"Strength": 0.30, "Toughness": 0.30, "Speed": 0.15, "Endurance": 0.20, "Senses": 0.05}},
+  "porter":  {"name": "Porter",  "weights": {"Strength": 0.30, "Toughness": 0.20, "Speed": 0.05, "Endurance": 0.40, "Senses": 0.05}}
+}

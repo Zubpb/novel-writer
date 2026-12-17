@@ -79,6 +79,8 @@ For every paragraph, ask:
 
 ## Learned from the author
 
+- **Nothing forced (2026-12-17):** "Nothing should feel forced just because I said something. It should be written so it happens naturally." A requested beat needs a cause in the scene. If it can't happen naturally here, move it or drop it. Meaning should make progress feel "double as good", and it comes from his life, never bolted on.
+
 Add new entries at the bottom. Quote the bad example.
 
 - **AI humor, cut on sight.** Bad: "the slow throb behind his eyes that the nurses called a headache and he called Tuesday." Bad: "*Of course. Twenty years waiting for a better body, and I get the discount version.*" Bad (same family): "Darkness in a hospital was a polite suggestion", "hunger had been a theory", "The hunger was back, and it had brought friends", "He was building quite a pile of things to set aside", "He was getting very good at deciding not to think about things", "He had not missed it."

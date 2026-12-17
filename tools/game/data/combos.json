@@ -1,0 +1,7 @@
+{
+  "_doc": "Only listed pairs combine, the author names each. Order matters for ties (system-math 4.5). Bonus is category C.",
+  "hold_fast":      {"name": "Hold Fast", "skills": ["bite", "climbing"], "link": ["hold", "grip"],
+                     "rolls": [{"roll": "hold", "per_rank": 0.15, "when": ["braced"]}], "proposed": true},
+  "running_thrust": {"name": "Running Thrust", "skills": ["spear", "lunge"], "link": ["weapon", "movement"],
+                     "rolls": [{"roll": "power", "per_rank": 0.15, "attack": "weapon:spear", "when": ["closing"]}]}
+}

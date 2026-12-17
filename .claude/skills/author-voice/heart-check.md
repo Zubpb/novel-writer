@@ -2,6 +2,8 @@
 
 The author, 2026-12-17, after the Overgeared anime: the MC needs money for his family; a girl he had a crush on asks him out as a bet; he cries alone, changes out of his expensive clothes back into his old ones, and realises he's still just him however much money he gets. "It's emotional... I want something like that that really pulls me in... every chapter."
 
+The author's follow-up: "I just need more meaning... something that pulls the reader in so progress feels double as good and meaningful, naturally." So the heart beat's main job is to give his growth meaning. It is not sadness for its own sake, and it must never be forced (see `forced-check.md`).
+
 We take the **principle**, never the plot. The pull comes from his real life, his wound, being hit by something power can't fix, and the reader seeing him take it quietly and alone. It is never stated, and it never sounds deep.
 
 Two modes. **PLANNER** (before drafting): find where this chapter's heart beat is and how it lands. **CHECKER**: score the draft.
@@ -19,11 +21,12 @@ Two modes. **PLANNER** (before drafting): find where this chapter's heart beat i
 
 ## The scale (every chapter gets at least a small one; the big ones are planned per arc)
 
-- **Small (most chapters):** one honest line or action where the wound shows, then he moves on. For example, he reaches for a habit from the hospital, or a thing reminds him of Lily, and he does something about it, not a reflection.
+- **Small (most chapters):** one honest line or action where the wound shows, then he moves on. Only where the scene really gives one. A chapter can carry its pull through what's at stake for him instead (why this win matters to *him*), and that counts. Never squeeze a memory in. For example, he reaches for a habit from the hospital, or a thing reminds him of Lily, and he does something about it, not a reflection.
 - **Big (2-4 per arc, planned in the arc file):** the Overgeared kind. Something that has nothing to do with strength hits the wound, and getting stronger can't fix it. He takes it alone. The aftermath is shown through what he does (what he puts away, where he goes, the plain thing he does next), never through what it means.
 
 ## Features scored 0-2 (CHECKER; PLANNER uses them as a checklist)
 
+0. **Growth meaning:** does this beat make his progress mean more (why getting stronger matters to *him*), or does it show what strength can't fix?
 1. **Wound:** the beat touches one of his real wounds above, specifically, not "sadness" in general.
 2. **Specific detail:** one concrete, ordinary object or habit carries it (the hospital tray, Lily's hand, the wristband), not a summary of feelings.
 3. **Power can't fix it:** for a big beat, the contrast with his growth is in the scene, not explained.

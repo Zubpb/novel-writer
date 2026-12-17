@@ -34,6 +34,7 @@ Added 2026-12-17, required from chapter 0004:
 - **continuity** also flags names missing from `bible/glossary.md` and unconfirmed proposals used as fact.
 - **progression** (author, 2026-12-17: getting stronger is why readers read): every chapter he grows or gets closer, the growth is earned, felt, seen on the sheet and used; evolution beats at thresholds. `author-voice/progression-check.md`, also a PLANNER.
 - **heart** (author, 2026-12-17, after Overgeared: "something that really pulls me in... every chapter"): a small emotional beat in every chapter and 2-4 big ones per arc, from his real wounds, shown not stated; scored by an ensemble of 3 reader types on 8 features. `author-voice/heart-check.md`, also a PLANNER.
+- **natural** (author, 2026-12-17: "nothing should feel forced just because I said something"): every requested beat (the author's, heart, growth, fun, plants, system lines) must have a cause in the scene, the right timing and size, and no seams; otherwise it gets moved or cut. `author-voice/forced-check.md`
 - **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
 
 Then a merge and re-check loop until every check passes (chapter.js, up to 5 rounds). Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.

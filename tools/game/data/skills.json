@@ -1,0 +1,23 @@
+{
+  "_doc": "rolls: which rolls a skill improves (category K), per rank; 'when' = conditions that must hold; 'attack' = an attack name or tag the roll's attack must have. Tags decide only which skills can combine. name '' = no human action fits (shows as ': 1'). grants: class -> level.",
+  "climbing":    {"name": "Climbing", "tags": ["movement", "grip"],
+                  "rolls": [{"roll": "climb_speed", "per_rank": 0.10}, {"roll": "grip", "per_rank": 0.10}, {"roll": "hold", "per_rank": 0.10, "when": ["braced"]}]},
+  "bite":        {"name": "Bite", "tags": ["strike", "natural", "hold"],
+                  "rolls": [{"roll": "power", "per_rank": 0.10, "attack": "bite"}]},
+  "tail_strike": {"name": "", "tags": ["strike", "natural", "tail"],
+                  "rolls": [{"roll": "power", "per_rank": 0.10, "attack": "tail"}]},
+  "swimming":    {"name": "Swimming", "tags": ["movement"],
+                  "rolls": [{"roll": "swim_speed", "per_rank": 0.08}, {"roll": "stamina_cost", "per_rank": -0.05, "when": ["swimming"]}]},
+  "tracking":    {"name": "Tracking", "tags": ["senses"],
+                  "rolls": [{"roll": "tracking", "per_rank": 0.10}], "grants": {"hunter": 1}},
+  "spear":       {"name": "Spear", "tags": ["strike", "weapon", "weapon:spear"],
+                  "rolls": [{"roll": "power", "per_rank": 0.10, "attack": "weapon:spear"}, {"roll": "accuracy", "per_rank": 0.05, "attack": "weapon:spear"}], "grants": {"hunter": 1}},
+  "lunge":       {"name": "Lunge", "tags": ["strike", "movement"],
+                  "rolls": [{"roll": "power", "per_rank": 0.08, "when": ["closing"]}], "grants": {"hunter": 3}},
+  "snare":       {"name": "Snare", "tags": ["grip", "senses"],
+                  "rolls": [{"roll": "trap_hold", "per_rank": 0.12}], "grants": {"hunter": 5}},
+  "endure":      {"name": "Endure", "tags": ["passive"], "passive": true,
+                  "rolls": [{"roll": "hp", "per_rank": 0.05}], "grants": {"warrior": 1, "porter": 3}},
+  "haul":        {"name": "Haul", "tags": ["carry", "passive"], "passive": true,
+                  "rolls": [{"roll": "carry", "per_rank": 0.10}, {"roll": "drag", "per_rank": 0.10}], "grants": {"porter": 1}}
+}
