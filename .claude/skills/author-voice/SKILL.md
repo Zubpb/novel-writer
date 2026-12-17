@@ -79,6 +79,8 @@ For every paragraph, ask:
 
 ## Learned from the author
 
+- **Paragraphs too long (2026-12-17):** "The paragraphs feel too long compared to Shadow Slave." Measured: the benchmark's median paragraph is 11 words, with 74% at 25 words or fewer. Ours ran 43-79. Break at each new beat, reaction or thought, and give raw thoughts and short reactions their own lines. Gate step `paragraphs` (`tools/paragraph_check.py`, from 0004): median at most 20, at least 55% of paragraphs at 25 words or fewer, none over 100, at most 3 over 60.
+
 - **Names must say what they are (2026-12-17):** "Lockjaw is ass... over hyped name when he's weak as hell... I have no idea what lockjaw is." A system name has to be (1) instantly clear: a reader who sees only the name can guess what it does, (2) sized to his power: plain and modest for a weak hatchling, in the same plain style as Bite and Climbing, and never epic, (3) not a medical or obscure word. The naming panel now runs a blind clarity test before judging.
 
 - **Skill names (2026-12-17):** "Hold Fast is obviously mid as hell... I don't want to choose skill names, you just need to use better AI to review and choose. Use your brain." Skill and combo names must sound good to a progression reader: short, punchy, specific to the move, never a bland idiom. **Claude picks them, not the author,** using the naming panel in `naming-panel.md`. They are not taste calls.

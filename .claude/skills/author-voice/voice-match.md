@@ -21,3 +21,5 @@ Don't flag things the benchmark itself does.
 For each flag, give the fix direction in one line (e.g. "join into one flowing sentence with his attitude", "add his reasoning"). Don't write replacement prose.
 
 Report: first line "chapter-sha256: <sha256sum of the chapter>". Then the paragraph verdict list, then the flags. End with PASS or NOT PASS. Write it to the file you are given.
+
+**Paragraph length (author, 2026-12-17):** run `python3 tools/paragraph_check.py <chapter>`. A failure is NOT PASS. Name the paragraphs to break and where to break them.

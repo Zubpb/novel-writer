@@ -44,3 +44,5 @@ Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to k
 **Verdict.** NOT PASS if any of these: the opening fails step 3; there is a dead run of three or more paragraphs; more than a quarter of the paragraphs are SQUASH or CUT; or a "Never cut" item was found squashed flat in the draft. Otherwise PASS, with the remaining squashes listed as suggestions.
 
 Report: first line "chapter-sha256: <sha256sum of the chapter>" (checker mode only). Then the paragraph table in short form (one line per paragraph, e.g. "P4 CUT: re-describes the skeleton from 0001"), the opening verdict, the dead-run flags, the one-line replacements for every SQUASH, and any conflicts with other checkers. End with "VERDICT: PASS" or "VERDICT: NOT PASS". Under 800 words. Write it to the file you are given.
+
+**Paragraph length (author, 2026-12-17):** run `python3 tools/paragraph_check.py <chapter>`. A failure is NOT PASS. Name the paragraphs to break and where to break them.

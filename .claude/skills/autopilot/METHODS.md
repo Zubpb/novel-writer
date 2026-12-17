@@ -35,6 +35,8 @@ Added 2026-12-17, required from chapter 0004:
 - **progression** (author, 2026-12-17: getting stronger is why readers read): every chapter he grows or gets closer, the growth is earned, felt, seen on the sheet and used; evolution beats at thresholds. `author-voice/progression-check.md`, also a PLANNER.
 - **heart** (author, 2026-12-17, after Overgeared: "something that really pulls me in... every chapter"): a small emotional beat in every chapter and 2-4 big ones per arc, from his real wounds, shown not stated; scored by an ensemble of 3 reader types on 8 features. `author-voice/heart-check.md`, also a PLANNER.
 - **natural** (author, 2026-12-17: "nothing should feel forced just because I said something"): every requested beat (the author's, heart, growth, fun, plants, system lines) must have a cause in the scene, the right timing and size, and no seams; otherwise it gets moved or cut. `author-voice/forced-check.md`
+- **paragraphs** (author, 2026-12-17: "too long compared to Shadow Slave"): `tools/paragraph_check.py` measures story paragraphs against the benchmark (median at most 20 words, at least 55% at 25 words or fewer). A script gate step via `review_gate.py paragraphs`.
+- **Revise mode:** `chapter.js` with `{num, revise: '<instruction>'}` fixes a finished chapter and re-runs every check (no bookkeeping).
 - **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
 
 Then a merge and re-check loop until every check passes (chapter.js, at most 3 rounds). **Efficiency (author, 2026-12-17):**
