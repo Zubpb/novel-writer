@@ -401,7 +401,7 @@ class World:
             raise GameError(f"unknown keys {sorted(extra)} for a {t} event")
         if not CHAPTER_RE.match(str(ev.get("chapter", ""))):
             raise GameError("every event needs a chapter like \"0003\" (or \"0154a\")")
-        if not isinstance(ev.get("day"), int) or ev["day"] < 1:
+        if isinstance(ev.get("day"), bool) or not isinstance(ev.get("day"), int) or ev["day"] < 1:
             raise GameError("every event needs a whole in-story \"day\" (1 = the hatching day)")
         if self.records and ev["chapter"] < self.records[-1]["event"]["chapter"]:
             raise GameError(f"out of chapter order (after {self.records[-1]['event']['chapter']})")
@@ -830,6 +830,7 @@ class World:
         elif what == "level":
             got = a.level
         elif what == "skill":
+            d.skill_or_combo(ev.get("skill"))          # an unknown skill or combo key is an error, not rank 0
             got = a.rank(d, ev.get("skill"))
         elif what == "stat":
             got, want = sheet_lines(self, a.key).get(ev.get("stat")), (want if want == "" else fmt_stat(want))
