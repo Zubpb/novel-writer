@@ -1,35 +1,23 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Thought audit, 0002 v6 (role: thought)
+# Thought audit, chapter 2 (c2v9)
 
-## Previous flags (c2v5)
-
-None were must-fix in v5, so there is nothing to confirm. The optional night-vision note from v4 is still not taken. It stays optional and doesn't block.
-
-## Change since v5
-
-There is one edit, on line 9: "except this time he had nothing to cry about" becomes "except this time he hadn't even been thinking about home." This fits ch1 line 89-91: there the whine came after he pictured Mum answering the phone call, so "home" is what he was really crying about, and he knows it. It stays inside his head. It's plain narration rather than a quip or a verdict, and it sets up "That frightened him more than the skull had" better than the old line did, because now the fear has a cause: the noise came without the reason. Keep.
+## Previous flags
+My c2v8 report had no fixes. Its side note (L55 "next wide ledge" then L57 "a wide ledge" reading as two ledges) is fixed: L55 now says "the next ledge". The c2r9 diff changes narration only (L11 "wind"/fence line, L19 drops "In the end", L55 gust and ledge wording). No italic was added, removed or changed.
 
 ## Shape of the whole chapter
+Three italics: "*above*" (emphasis in narration), "*Holy shit.*" (approved), "*Shit!*" (blurt at the fall). No metronome. His feeling sits in the narration with attitude ("hardly going to mind", "his mouth watered anyway", "swore at the mountain out loud, in squeaks", the dragon-fire question with the belly check). He is never stoic where he should be scared.
 
-`lint_chapter.py --thoughts` lists the same two italic spans:
-- 31: *above* (emphasis inside the approved passage, not a thought)
-- 33: *Holy shit.* (approved, and the one loud blurt)
+## Per thought
+- L31 *above* (emphasis, not a thought): keep.
+- L33 *Holy shit.*: keep (approved).
+- L47 *Shit!*: keep. Loud, real, tied to hanging from one tearing claw.
 
-There is no metronome, because no plain paragraph is followed by a calm italic line anywhere. His feelings are carried in the narration. He isn't stoic or polite anywhere that matters: the whimper beat is scared, and the cliff gets the blurt.
+## Tic counts
+None of Okay, Huh, Wait, Hang on, Come on, Great, Fine, actually, literally, seriously in any thought. "Shit" twice, at two separate big moments: within the limit.
 
-## Every thought
-
-- 31 *above*: keep
-- 33 *Holy shit.*: keep (approved)
-
-## Tic counts (thoughts)
-
-All zero.
-
-## Must-fix
-
+## Fixes
 None.
 
 VERDICT: PASS

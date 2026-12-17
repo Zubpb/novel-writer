@@ -1,23 +1,23 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Sense hunter, 0002 c2v6 (re-check after round-4 merge)
+Role: sense in the scene (hunt-sense), c2v9 re-check after round-7 merge.
 
-Previous flags (c2v5): none must-fix. Optional 5.3 ("He moved off it but stayed curled where he was...") unchanged; still optional.
+Previous flags (c2v8): none open. Earlier must-fixes (stomach deciding, mid-climb belly check) stay fixed. The belly check now happens once he has got down to the ledge and stopped, so it is a grievance thought while stopped, not while hanging on. ok.
 
-Only change since c2v5: 4.1 "except this time he had nothing to cry about" -> "except this time he hadn't even been thinking about home."
-- Checked against 0001: the afternoon whine came right after he pictured Mum answering the phone call, so "home" is literally true and is what he would compare it to.
-- It reports his own confusion (the noise came without the cause he knows) and does not name grief or explain the instinct. Not a spelled-out implication. Attention and size fit: he is lying still between the ribs, no danger. ok.
-- It also fixes the slight wrongness of the old line (he did have things to cry about). Improvement.
+Thought log (unchanged positions):
+- "What did dragons even eat?" (19): by the pool, cramping, safe. ok.
+- *Holy shit.* (33): approved.
+- *Shit!* (47): hanging by one claw. Single swear. ok.
+- "Weren't dragons supposed to be warm inside...?" (55): stopped on the ledge, legs shaking. ok.
 
-Italic thoughts and his state: unchanged from c2v5 (*Holy shit.* at the lip: single swear, approved passage). ok.
+New lines from the diff:
+- 11.1 "keep the wind off him": ok in sense; nit only, the cave air is called "the draft" everywhere else including 11.4, so "wind" inside the cave reads slightly off. Suggest "keep the draft off him".
+- 11.2 "Its ribs stood up like a fence": ok; nit, with "between him and the draft" cut, the fence image has nothing to fence against. Optional: "Its ribs stood up like a fence across the draft".
+- 55.2/57.1 "the next ledge" / "a wide ledge": nit, the diff dropped "wide" from 55, so 57's "a wide ledge" can read as a different ledge. Suggest "the back of the ledge" in 57 is not allowed (approved line), so restore "the next wide ledge" in 55.
 
-No must-fix flags. Optional (unchanged):
+Flags (must-fix): none.
 
-| id | quote | fails | closest example | fix type |
-|---|---|---|---|---|
-| 5.3 | "He moved off it but stayed curled where he was, in case moving set the noise off again." | "moved off it but stayed where he was" half-contradicts itself | (textbook reason attached to an action) | his real reaction. Replacement: "He shifted off it, but he didn't dare get up, in case that started the noise again." |
-
-sentences judged: 67, flagged: 1 (optional)
+sentences judged: 98, flagged: 0 (must-fix: 0; nits: 3)
 
 VERDICT: PASS

@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0002 "Outside" (redone 2026-12-17: skeleton, night, tunnel, cave mouth, first step down). After the author called its opening boring, a pace checker was added and the chapter was rewritten from a pace report plus a per-paragraph Shadow Slave comparison: it now opens on the shell chip, about 1,130 words. All 16 checks passed in round 6, gate passed. 0001 "Lucky" final (v22). The old 0002 (climb, dawn, eggs, hawk, goat bones) is archived in `reviews/0002/history/` and becomes chapters 3-4.
+**Last chapter written:** 0002 "Outside" (final 2026-12-17, about 1,640 words): the shell chip, night sight, he shelters between the ribs from a draft (only the whimper is involuntary), hunger and moss, the tunnel, the cave mouth, and the first four ledges down (torn claw), ending curled on a ledge in the cold. All 16 checks passed, gate passed. Next: chapter 3 (dawn, the daylight view of the region, the eggs, the hawk) and chapter 4 (the goat bones and the footprint), from the archived old 0002 in `reviews/0002/history/`. Note for ch3: 0002 says six ledges before the cloud and he is below the fourth.
 **Published up to:** none
 
 ## Working on now

@@ -1,27 +1,21 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Reaction audit, 0002 c2v6 (re-check after round-5 merge)
+# Reaction audit, 0002 c2v9 (re-check after round 7 merge)
 
 ## Previous flags
-c2v5 report had no must-fix flags. All c2v4 fixes still in place (L25 sting, no "heart pounding" at L3).
+- c2v8 had no must-fix flags. Optional note on L43 "his heart jumped" (close to a stock body phrase): it is still there. It doesn't block, and the merge may leave it.
+- c2v8 non-blocking sense note on "the next wide ledge" followed by "a wide ledge": partly addressed. L55 now says "the next ledge", so the two lines no longer clash on "wide". L57's "a wide ledge" can still read as a second ledge to a careful reader. That belongs to continuity and line-sense; it doesn't block here.
 
-## Change since c2v5
-L9: "except this time he had nothing to cry about" -> "except this time he hadn't even been thinking about home."
-- Grounded: 0001 L89-91 has him picturing Mum taking the phone call, then the thin squeaky whine. "Home" is what he was actually thinking about then, so this is his own comparison, inside his head.
-- Body first? The sound (L7) comes before this line; the body fight follows (jaw, nose, breath). Yes.
-- Spelled-out implication / pointing? No. It states what he notices (no trigger this time) and leaves the why open; it doesn't explain the dragon instinct or tie it to the skull.
-- Rejected shapes (quip, verdict, which-was, caps, closer thought, narrator joke, body part deciding)? None.
-- Paste test: tied to this chapter's afternoon whine and this skeleton; not portable.
-- It loses the "wrong read" quality of the old line, but scene 1 still has petty/lopsided beats (overreacts to his own noise, glad it's dead, freezes so the noise won't restart), so nothing is drained. L11 "That frightened him more than the skull had" still lands: crying with no reason is the scary part.
-PASS.
+## Changed beats re-checked
+- L11 into the ribs: "keep the wind off him" and then "furthest from the draft" in the same paragraph. Both are his words for the same air, so it reads fine. He still has a reason he could give (out of the draft, dry moss, it's dead and won't mind). Body first, then action, and only the whimper is involuntary. PASS.
+- L19 hunger gets him up: dropping "In the end" makes the start more direct. His need drives what he does, the sheep reasoning is on the page, and he gets it wrong in a lopsided way (his mouth waters anyway). PASS.
+- L55 wind, torn toe, shaking, belly check on the ledge: body first (gusts, toe curled up, legs shaking). He stops before he thinks, so he has room for the question. The belief is wrong and checking is pointless, the mood is miserable, and there's no closer thought. "whenever he lifted a foot" is more concrete than "on every hold". PASS.
 
-## Other beats (unchanged since c2v5, re-read fresh)
-L3 shell flick PASS; L5 skeleton/teeth vs foot PASS; L7 rubbing the jaw PASS; L11 rib lump quiet plant PASS; L15-17 night vision PASS; L19 cramp, sheep reasoning PASS; L21 moss PASS; L23 draught PASS; L25 slide and sting PASS; L27-33 approved; L35 wind, teeth chattering, no closer PASS; L37-39 weighing the climb PASS; L41 vertigo, approved last line PASS.
+## Unchanged beats (as in c2v8)
+L3 shell chip, L5 glad it's dead / pulls foot back, L7 dark sight / counts toes, L13-15 whimper / lump plant (quiet, doesn't point too hard), L21 moss, L23-25 tunnel / chin slide, L37-41 sizing the climb, L43 bulge, L45-51 slip / one swear, L53 torn claw / squeak-swearing: all PASS. Approved passages (L27-35, L41 tail-first line, L57) were not judged.
 
-## Must-fix
-None.
-
-Petty/wrong per scene: scene 1: 3; scene 2: 3.
+## Petty/wrong count
+Cave: 3. Hunger/tunnel: 2. Climb: 3.
 
 VERDICT: PASS

@@ -1,20 +1,28 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Continuity and logic check, 0002 v6
+# Continuity check, 0002 c2v9
 
-Re-check after the round-4 merge against chapter 1, outlines/0002.md and the c2r6 diff.
+Read: c2v8 report, the c2r9 diff, chapter 0002 in full (chapter 0001, outline and bible unchanged since c2v7).
 
-## My c2v5 flags
-None were blocking. The optional outline nit ("smooth, wet floor" vs "worn smooth as glass") is unchanged and still optional.
+## Previous flags
+- c2v8 minor #1 ("next wide ledge" vs approved "a wide ledge"): FIXED. Now "by the time he got down to the next ledge", so the approved line reads as the same ledge, with its back part being wide enough for a dip.
+- c2v8 minor #2 (wind worse lower down): unchanged, still optional. Gusts coming round the face explain it well enough.
+- Cold beat on the ledge: position continuous (fourth ledge, next ledge, dip on it), belly check while stopped. Fine.
 
-## The one changed line
-"It was the same thin noise that had come out of him in the afternoon, except this time he hadn't even been thinking about home."
-This matches ch1: the afternoon whine (ch1 line 91, "A thin, squeaky whine kept coming out of him") comes straight after he thinks of Lily, Mum and Dad and the phone call (ch1 line 89). So "thinking about home" points at something he actually went through, and the contrast holds. It also stays inside his head: he knows why he cried then, and he doesn't know why he's doing it now. Nothing else in the chapter contradicts it.
+## New text checked
+- "keep the wind off him" in the cave: the same air is called "the draft" in the lines before and after. Not a contradiction (it is moving air), but "draft" would keep the cave and the mountainside winds apart. Optional: "keep the draft off him".
+- "In the end" removed from the pool paragraph: no time or logic effect.
+- "shoved at him whenever he lifted a foot": plausible, consistent with the torn toe held off the rock.
 
-Position, time, body and objects are unchanged from v5 and still hold.
+## Must-fix
+None.
 
-## New canon
-None since v5. The list in outlines/0002.md is still complete.
+## Bookkeeping (carry over)
+- bible/characters/mc.md CURRENT STATE: on the ledge below the fourth, above the cloud, waiting for dawn; torn front claw (record which foot); chin scraped; ribs by choice, whimper involuntary.
+- Ch3 warning: archived old 0002 says "seven ledges" back up; use "five".
+
+## New canon facts
+Same as c2v8.
 
 VERDICT: PASS

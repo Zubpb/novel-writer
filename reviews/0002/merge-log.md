@@ -41,3 +41,6 @@ The rib scene was rebuilt with a reason he could give: the night draft, dry moss
 - "That was when..." drum-roll line joined; "shifted" twice → "edged"; "it had probably laid him" cut from the shelter reasoning (it pointed at the mother theme); "the only thing big enough to hide behind" → "the only thing that could keep the draft off him"; the tail beat gets his fear.
 
 ## Round 8 (c2v8): 14 of 16 passed. shape and slop: "draft" used 3 times in L11 → one ("wind"); "next wide ledge" read as a second ledge before the approved "a wide ledge" → "the next ledge", and the comma splice and "every hold" echo fixed; second "In the end" cut.
+
+## Round 9 (c2v9): all 16 PASS. Gate passed. Exported.
+Optional nit not applied: "keep the wind off him" (several roles: "draft"); it was changed from "draft" to cut a triple repeat.

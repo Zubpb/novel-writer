@@ -1,32 +1,22 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# 0002 c2v6: point of view and secrets check
+# 0002 c2v9: point of view and secrets check (re-check after round-7 merge)
 
-I read the c2r6 diff, the merge log, chapter 1 and the whole of chapter 2 again.
+## c2v8 flags
+None were open (c2v8 PASS). The c2r9 diff only rewords three lines ("keep the wind off him", the dropped "In the end", the ledge gust sentence). None of the three changes what he knows or hints at anything.
 
-## Previous flags
-The c2v5 report had no must-fix flags. Nothing to confirm.
+## Problems
+No must-fix problems.
 
-## The one change
-"It was the same thin noise that had come out of him in the afternoon, except this time he hadn't even been thinking about home."
-- Continuity with 0001: the afternoon whine (0001 line 91) came straight after he pictured Mum getting the phone call, so "thinking about home" is a fair name for what he was doing then. It is his own comparison, from memory he has.
-- His feelings: it no longer brushes off the ch1 grief, and it keeps the cause of this second whimper a mystery to him. No grief for a mother he never knew.
-- Secret 3 (his mother): the line says only that this time there was no reason he can see. That points a little harder than "nothing to cry about" did, but it stays a puzzle he has, not an explanation, and the next paragraph ("That frightened him more than the skull had") keeps it as fear of his own body. A reread hint, not a signpost. OK.
+1. Only what he knows: clean. The cold beat now happens on the fifth ledge and comes only from what he feels and checks himself. No narrator foresight and no time stamps.
+2. His feelings fit his life: clean. No grief for the skeleton, and "glad it was dead" fits a stranger's corpse. Sheep stories and "fire in their bellies" are what any normal 20-year-old knows.
+3. Secrets: the whimper is still the only involuntary act and gets no explanation. The rib lump is quiet and doesn't point too hard. The belly check does not link back to the whimper.
+4. Original story: nothing taken from Shadow Slave.
 
-## 1. Only what he knows
-No foresight, nothing he couldn't see or guess. OK.
-
-## 3. Secrets stay hidden
-Rib lump unchanged and still quiet. Nothing touches the system, the Shell, the Tenth or the outside.
-
-## 4. Threads planted or touched
-- T13 (spearhead in the rib): planted quietly as "a crusted lump on the rib". Still needs the author's OK.
-- Secret 3 / characters/mother.md: the one body-goes-to-her moment. Not a T05 chain.
-
-## 5. Original story
-Nothing taken from Shadow Slave's setting, premise or tropes.
-
-No must-fix flags.
+## Threads planted or touched
+- T13 (spearhead in mother's rib): quiet plant through the rib lump. Still waiting on the author's OK.
+- T18: brushed only ("thinking about home").
+- T05: not planted.
 
 VERDICT: PASS

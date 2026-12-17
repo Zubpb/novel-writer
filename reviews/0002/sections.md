@@ -1,44 +1,31 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
-# 0002 c2v6, sections review (re-check after round-4 merge)
+# c2v9 section review (ROLE = sections), re-check after round-7 merge
 
-Lint: 4 long-sentence hits (L11, L27, L35, L41). L27 is inside the approved cave-mouth passage (ignored). L11, L35, L41 unchanged from c2v5, should-fix only.
+Read: brief, reviewer-prompt, my c2v8 report, diff c2r9, both sections. Lint: 11 hits (10 long sentences, 1 "like a"); none must-fix (see nits). No "he'd" in narration, no em dashes. Approved passages not judged.
 
-## Previous flags
-- c2v5 had no must-fix flags. Optional fixes 1-4 (L41, L11, L35 splits; L5 beam opener) still not applied; still optional.
-- Only change since c2v5: S1 P4, "except this time he had nothing to cry about" -> "except this time he hadn't even been thinking about home". Checked against 0001 L89-91: the afternoon whine came right after he pictured Mum answering the phone call, so the new line is accurate and makes the scary part (the noise coming with no trigger) clearer than before. Not a spelled-out implication: it states a fact he notices, and the next paragraph's fear carries the meaning. "hadn't" is a negative contraction, not the banned narration "he'd". No problem.
+## c2v8 flags (all were nits)
+1. S2 cold paragraph comma splice: FIXED (now "and ... so ..."), but the sentence grew to 51 words (see nit 1).
+2. "every hold" twice back to back: FIXED ("whenever he lifted a foot").
+3. S1 P5 "draft" twice: FIXED ("keep the wind off him. Its ribs stood up like a fence").
+Also: "In the end" dropped from the hunger opener. Fine; nothing lost.
 
-## Step 1 verdicts
+## Step 1: paragraph verdicts
+Section 1: all 7 paragraphs ok (rib move has a reason he can give; whimper involuntary; lump plant quiet).
+Section 2: all non-approved paragraphs ok, unchanged from c2v8 except the hunger opener (ok) and the cold paragraph (ok; belly check now on the ledge, logically sound; "the next ledge" followed by the approved "a wide ledge" reads as the same fifth ledge).
 
-### Section 1
-- P1 "Nothing behind the skull had moved...": ok.
-- P2 "By then the beam had crept...": should-fix (mild, "glad it was dead" a bit textbook), as c2v5. Optional.
-- P3 "He only meant to get a closer look...": ok.
-- P4 "It was the same thin noise...": ok (changed line verified above).
-- P5 "That frightened him more...": ok. Rib-lump plant stays quiet.
-- Rhythm: no italics, no metronome, no landing-line run. Section 1: PASS.
+## Sentence verdicts
+S1: every sentence ok. P5 s1 "wind" inside the cave where the rest of the section says "draft": ok, readable.
+S2: every sentence ok; cold paragraph s2 nit (51 words).
 
-### Section 2
-- P1 "The beam went orange...": ok.
-- P2 "He waited to go blind...": ok.
-- P3 "He crawled out to the pool...": ok ("the size of this one" optional clarity tweak, as c2v5).
-- P4 "The sensible thing was...": ok.
-- P5 "There had to be something...": ok.
-- P6 "He had to squeeze in...": ok.
-- Approved cave-mouth passage: not reviewed.
-- P "He stared until the wind...": ok (L35 split optional).
-- P "Once his eyes cleared...": ok.
-- P "He looked back down the dark tunnel...": ok.
-- Final P: ok; L41 split optional; approved last line untouched.
-- Rhythm: one italic thought, at the peak. Section 2: PASS.
+## Must-fix
+None.
 
-## Optional fixes (not blocking)
-Same as c2v5: L41 split ("He put his head over to look at it. The cloud sliding past underneath made the whole mountain seem to tip, so he pulled back and pressed his belly flat to the stone until it stopped."), L11 split, L35 split. Loss: none.
+## Nits (optional)
+1. S2 cold paragraph s2 (51 words): "It came round the mountain in long gusts that shoved at him whenever he lifted a foot, and he was climbing with the torn toe curled up off the rock, so by the time..." -> "It came round the mountain in long gusts that shoved at him whenever he lifted a foot, and he was climbing with the torn toe curled up off the rock. By the time he got down to the next ledge, his front legs were shaking too hard to go on." Loses nothing.
 
-No must-fix flags.
-
-Section 1: PASS. Section 2: PASS.
+Section results: Section 1 PASS. Section 2 PASS.
 
 VERDICT: PASS

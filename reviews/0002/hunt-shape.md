@@ -1,23 +1,15 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Line hunter: shape, chapter 0002 (c2v6)
+Role: shape hunter (with no-ai-slop checklist). Chapter 2, c2v9. Approved passages were not judged.
 
-Re-check after the round-4 merge. Read the c2r6 diff and the whole chapter fresh. The approved cave-mouth passage and the final line were not judged.
+c2v8 flags:
+- 11.x "draft" x3 in one paragraph: FIXED ("keep the wind off him", fence clause trimmed; one "draft" left in para 11, which reads fine).
+- 55.2 "next wide ledge" echoing approved line 57: FIXED ("got down to the next ledge").
+- 19.1 "In the end" repeat (optional): FIXED (opener cut).
 
-## Previous flags (c2v5)
-- No must-fix flags last round.
-- Nit 9.1 "thin" twice: still there ("same thin noise" / "a thin whimper"). Optional, not must-fix. Fix: "It was the same noise that had come out of him in the afternoon..."
-- Nit 19.5 "the size of this one" (no referent; sense hunter's call): still there. Optional. Fix: "the size of the one behind him".
+New flags: none. The reworded line 55 ("...whenever he lifted a foot, and he was climbing with the torn toe curled up off the rock, so by the time...") is one long carrying sentence in the benchmark register, not a stacked run; ok.
 
-## Changed line
-- 9.1 "...except this time he hadn't even been thinking about home.": his own reasoning about why the noise frightens him, plain, matches ch1 (he cried picturing Mum taking the phone call). Not a quip, verdict, callback blurt or which-was tag; it sets up 11.1 ("That frightened him more than the skull had") without explaining it. ok.
-
-No which-was tags, quips, verdicts, body part deciding, caps, em dashes, stacked fragments or closers in a row. Rib-lump plant (11.2) unchanged and quiet.
-
-## Flags
-None must-fix.
-
-sentences judged: 64, flagged: 0 (two optional nits above)
+sentences judged: 95, flagged: 0
 
 VERDICT: PASS

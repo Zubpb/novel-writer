@@ -1,29 +1,34 @@
-chapter-sha256: 8043cd5693bdd12baaec2ee691def12b59121734ad8867cee433a32b2559173f
+chapter-sha256: eac14921d852adee36fb9b7589a7872d9b6fd45320e89df1422de384ce71e943
 
 
-# Foreshadow check, 0002 v6 (checker, re-check after round-4 merge)
+# Foreshadow check, 0002 c2v9 (CHECKER, re-check after round-8 merge)
 
-## Previous flags
-c2v5 had no must-fix flags. Optional notes stand as optional: no tallest-peak line (chapter 3's daylight view can carry it); moon "huge and white" stays a continuity note for T09.
+## My c2v8 flags
+c2v8 had no chapter flags (PASS). Nothing to confirm in the text.
 
-## 1. Contradictions with secrets or the future plan
-None. The only change since v5: "except this time he hadn't even been thinking about home." Backed by 0001 (he pictures Mum answering the phone, his throat closes, then "A thin, squeaky whine kept coming out of him"). So the afternoon noise had a human cause he knows about, and this one doesn't. That keeps him inside what he knows (no grief for a mother he never knew, per mother.md and CLAUDE.md) and makes the whimper a mystery to him. On a reread it reads as the bond with her, unsaid. Better than v5's "nothing to cry about", which was vaguer.
+## 1. Contradictions with secrets or the plan
+None. The c2r9 changes are wording only:
+- "keep the wind off him" / "Its ribs stood up like a fence": no lore effect. The reason he gives (draft, dry moss, it's dead) still stands, so the skeleton stays plain shelter, not a pull.
+- "He was too hungry...": no effect.
+- The cold-beat sentence was rejoined, and he now gets "down to the next ledge" before the approved "wide ledge" line. The belly-fire check still fails once, in plain words, with no pointer to later fire. The ledge order (fourth, then the next, then the dip at the back of that wide ledge) is consistent.
 
-## 2. Hints too pointed
-None. The line contrasts with home, not with the skeleton; it doesn't steer the reader towards her. Rib lump unchanged: one clause, moved off for an ordinary reason.
+## 2. Hints that point too hard
+None. The T13 rib lump is unchanged: one clause in a fear beat, and he never looks at it. The whimper is still a single event with no body-pull chain, so T05 stays unplanted.
 
-## 3. Plants that made it in
-- T13 (spearhead in the rib, proposed): in, reads as clutter. Still needs the author's OK (already listed).
-- Mother's one-time curl-up and whimper: in, matches mother.md "In chapters 1-2".
-- T12 (old man's stories): touched by "Sheep, in every story he had ever heard". Ordinary.
-- Mountain place details: consistent.
+## 3. Planned plants that made it in
+- T13 (spearhead lump): in, reads as ordinary.
+- Night vision: in, ordinary.
 
-## 4. Missed chances (optional)
-None new.
+## 4. Missed chances
+None. T09 (wrong sky) is still held back; the moon line has no stars in it.
 
-## 5. Threads planted or touched
-T13 planted (pending author OK); T12 touched; T05 correctly not planted.
+## 5. Threads touched
+- T13: planted (spearhead still waiting on the author's OK).
+- T05: not planted.
+- T12: not touched.
 
-No must-fix flags.
+## Bookkeeping (not chapter text, not blocking, still open)
+- bible/characters/mc.md CURRENT STATE still says "starting down the first ledge" and "his body went to it once, on its own". Update it to: he chose the ribs as shelter from the draft (only the whimper was involuntary); spent the night in a dip at the back of a wide ledge below the fourth; front claw torn half off, toe raw; freezing and exhausted; checked his belly for fire and found none.
+- plot/arcs/arc-01.md line 6 still says "The footprint at the end of 0002". Change it to chapter 4.
 
 VERDICT: PASS
