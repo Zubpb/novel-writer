@@ -72,3 +72,5 @@ Rejected:
 - Hunt-sense doubt "the way a tooth would" at l.31: not added (spelling out; the snout test and *Oh, shit.* carry it).
 
 ## Round 3 (c0004v3): all passed
+
+## Revision: Break the paragraphs to Shadow Slave length (author: 'the paragraphs feel too long compared to Shadow Slave'). Start a new paragraph at each new beat, reaction or thought, and give raw thoughts and one-line reactions their own lines. Only trim a word where a split needs it; keep the content. python3 tools/paragraph_check.py must pass.
