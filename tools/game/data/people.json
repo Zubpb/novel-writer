@@ -1,3 +1,3 @@
 {
-  "_doc": "Human sheets are character data, not replayed from birth (system-math 1). level, class, exp (into the level), skills (key: rank), optional base stats (7-13, default 10), storage (item keys). Events with \"who\": <key> change them from there. Empty until people are on the page."
+  "_doc": "Human sheets are character data, not replayed from birth (system-math 1). level, class (for a level-0 person: the class the system will give at level 1), exp (into the level), skills (key: rank), optional base stats (7-13, default 10), storage (item keys). Events with \"who\": <key> change them from there. Empty until people are on the page."
 }

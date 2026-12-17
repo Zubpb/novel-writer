@@ -14,7 +14,7 @@ Steps:
   fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
   lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match, fun, pace   must be stamped with the CURRENT chapter text
   slop, series, reader-sim, progression, heart, natural   same, required from chapter 0004 on
-  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (sheet values vs tools/stats.py) and records only if they match
+  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (every system line: sheet fields, EXP, skills, notices, storage, vs the engine in tools/game/) and records only if they match
 """
 import hashlib
 import json

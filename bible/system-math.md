@@ -4,7 +4,7 @@
 
 Binding rules this design serves (`power-system.md`): growth is the main pleasure; he can't interact with the system (no menu, no picks, no shop); true dragons start weak and end far above humans; the system reads him badly. Secrets it encodes without saying them: `secrets.md` #1, #2, #4, #9.
 
-**Where the numbers come from.** Every number in this file was printed by code, never worked out by hand: `python3 tools/game/spec_reference.py` (revision 2 implements the revised rules below in full). `tools/stats.py` still runs the old EXP rule until it's updated (section 9); until then, where the two disagree, this file and the reference script win. The engine in `tools/game/` (built from this spec) must reproduce every number here, and its tests replace the reference script.
+**Where the numbers come from.** Every number in this file was printed by code, never worked out by hand: `python3 tools/game/spec_reference.py` (revision 2 implements the revised rules below in full). **The engine is built** (`tools/game/engine.py`, data in `tools/game/data/`, CLI `tools/game/cli.py`; `tools/stats.py` is a thin wrapper around it). Its tests, `python3 tools/game/test_engine.py`, assert every worked example in this file; where the engine and this file disagree, a test fails. The reference script is kept only as a cross-check.
 
 ---
 
@@ -387,7 +387,8 @@ The same exchange loop with dice: 10,000 fights, Python's `random.Random(seed)`,
 | 0010 before the molt (after the egg), open lip, vs the hawk | 0.648 / 1.897 | 0.0% | 100% | |
 | **0010 before the molt, inside the crack** | 1.107 / 0.933 | **81.8%** | 18.2% | |
 | same, braced (Climbing 2: hold K ×1.20) | 1.107 / 0.933 | 83.1% | 16.9% | |
-| after the first molt, Bite 1, on a ledge (no flight modelled) | 1.952 / 1.572 | 96.1% | 3.9% | |
+| after the first molt, Bite 1, on a ledge (no flight modelled) | 1.952 / 1.572 | 95.8% | 4.2% | |
+| same, braced (Climbing 2, Hold Fast 1, grip ×1.2 on hold) | 1.952 / 1.572 | 96.9% | 3.1% | |
 | 0008 stats vs a live marmot | 1.053 / 0.121 | 34.9% | 0% | 65.1% |
 | 0004 stats vs a mountain goat | 0.041 / 40.855 | 0% | 100% | |
 | the foster mother vs a mountain goat | 114.4 / 5.0 | 89.9% | 0% | 10.1% |
@@ -516,6 +517,7 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 
 ## 9. What changes elsewhere when this is accepted
 
+- **Done 2026-12-17 (engine build):** `tools/stats.py`, `tools/test_stats.py` and `tools/check_numbers.py` below now run on the engine. Still to do: the outline numbers and details further down.
 - `tools/stats.py`: counter label "Growth" → "EXP"; the `Storage:` line and skill lines on his sheet; then the revised rule from `spec_reference.py`: remove `EAT_MIN`; `goat scraps` becomes `eat mountain goat` with `portion` 0.25 and a `carcass` id; `n` counted per carcass; `day`, `kg` and the stomach; queued molts with automatic ends; `fmt_stat` and the Decimal EXP rounding; stage 5-6 `per_point` 0.0045 and 0.003375 and multipliers ×1.20 (it has 0.0035 and ×1.25 now; no arc-1 effect).
 - `tools/test_stats.py`: the grinding test becomes 1,000 lizards with the stomach cap (12 EXP); the "eating anything moves the counter" check goes (it's no longer true: a worn-out food gives 0).
 - `tools/check_numbers.py`: compare with `fmt_stat` strings, never `format(.2f)`; accept blank stat lines only inside a molt window; check EXP, skill lines, bracketed notices and storage as well as the stats.
@@ -553,3 +555,4 @@ Revision 2 (2026-12-17). Two reviews: a systems critic (12 problems plus four ha
 - **Rank 2 at 25, or 5 × r² up to rank 3** (LitRPG reader). Changed to one smooth curve, `5 × (r² − r + 2)` (10, 20, 40, 70, ...): the same speed early without a cliff where two formulas meet, and rank 10 at 460.
 - **The first notice in chapter 3, a human level-10 sheet before ch 30, and the `3.81 → 5.33` delta line** (LitRPG reader): not maths. Chapter 3 is finished, people on the page early is a plot change, and a delta line would make the system compare for him. All three are taste calls 8-10 for the author.
 - **Not from the reviews, found while re-running the numbers:** the old reference script gave the hawk no weak point when he latched (the factor was set on him, not on her), and its "after the first molt" fight used his pre-molt stats. That's where the old "a hawk still beats him after his molt, 0.8%" came from. Fixed: the weak-point factor comes from the materials table (throat 3.0 ÷ feathers 4.0), and the crack fight is now 81.8%, not 67.7%. A flyer in open air isn't modelled yet (5.1), so nothing here says how a hawk does in open sky. In 0004 the hide check used his after-meal Strength (2.70); he bites before he eats, so it's 1.50.
+- **Engine build (2026-12-17), found while turning the spec into tests:** the reference script gave him hold ×1.2 (the stage-1 grip trait) in the "after the first molt, on a ledge" fight, but 5.1 says grip traits, Climbing and Hold Fast apply to a hold only while braced. The engine follows 5.1: unbraced 95.8% (was 96.1%), braced 96.9%. No outline depends on the difference. Also made explicit: the one-rank cap applies to kill credit (as 4.1 says), not to plain practice, which is what puts `[Climbing: 2]` in 0006; a level-0 person in `people.json` may name the class the system will give them at level 1 (shown blank until then).

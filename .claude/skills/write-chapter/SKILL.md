@@ -95,7 +95,7 @@ The author asked for separate agents each checking their own thing, run in paral
 | `progression` (from 0004) | `progression-check.md` | he grows or gets closer; the growth is earned, felt, seen and used; evolution beats; numbers fit the script |
 | `heart` (from 0004) | `heart-check.md` | an emotional pull in every chapter (his real wounds; big ones planned per arc); an ensemble score of 3 readers |
 | `natural` (from 0004) | `forced-check.md` | nothing feels forced: every requested beat has a cause in the scene, the right timing and size, and no seams; it gets moved or cut rather than forced |
-| `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system-sheet number matches `tools/stats.py` |
+| `numbers` (from 0004) | `tools/check_numbers.py` via `review_gate.py numbers` | every system line (sheet fields, EXP, skill and combo lines, notices, storage) matches the engine (`tools/game/`, via `tools/stats.py`) at some point of the chapter's logged events |
 
 Agents flag; they don't write replacement prose. Each problem has one owner (table above); others may note it but not rewrite it.
 

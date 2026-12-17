@@ -1,4 +1,4 @@
 [
-  {"chapter": "0001", "event": "hatch"},
-  {"chapter": "0003", "event": "eat", "thing": "hawk egg"}
+  {"chapter": "0001", "day": 1, "event": "hatch"},
+  {"chapter": "0003", "day": 2, "event": "eat", "thing": "hawk egg", "carcass": "egg-1", "portion": 1, "kg": 0.06}
 ]

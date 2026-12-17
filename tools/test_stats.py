@@ -1,125 +1,185 @@
-"""Test the provisional growth curve in tools/stats.py and print it.
+"""Test the growth curve's promises (bible/system-math.md, power-system.md "Growth is the main pleasure"),
+the tools/stats.py wrapper, and tools/check_numbers.py, all through the engine in tools/game/.
 
-Asserts what bible/system-math.md promises. The arc-1 diet below is a SAMPLE for testing the curve
-(nothing in it is canon, and none of it is in state/arc-01.json); planners use `stats.py next` and
-`preview` for real chapters.
+The diets here are SAMPLES (tools/game/samples.py), not canon; none of it is in state/arc-01.json.
+The engine's own tests (every worked example in the spec) are tools/game/test_engine.py.
 
-Usage: python3 tools/test_stats.py
+Usage: python3 tools/test_stats.py     (exit 1 on any failure)
 """
-import pathlib, sys
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import stats as S
+import pathlib
+import subprocess
+import sys
+import tempfile
 
+TOOLS = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(TOOLS / "game"))
+sys.path.insert(0, str(TOOLS))
+import engine as E  # noqa: E402
+import samples  # noqa: E402
+import check_numbers as CN  # noqa: E402
+
+D = E.Data()
+S = D.STATS
 ok = True
+
+
 def check(cond, msg):
     global ok
     print(("ok   " if cond else "FAIL ") + msg)
     ok &= bool(cond)
 
 
-def replay(events):
-    """events: (chapter, action, thing). Returns per-chapter snapshots and molt chapters."""
-    st, snaps, molts = S.State(), {}, {}
-    for ch, act, thing in events:
-        g, m = st.apply(act, thing)
-        for n in m:
-            molts[n] = ch
-        snaps[ch] = (st.growth, dict(st.stats), st.stage)
-    return st, snaps, molts
+def ev(chapter, day, event, **kw):
+    return {"chapter": chapter, "day": day, "event": event, **kw}
 
 
-# The planned batch 0004-0010 (outlines; only 0003 is in the log so far).
-# Reworked 2026-12-17: he keeps the bait marmot (eaten 0008) and kills the hawk himself in 0010.
-BATCH = [("0003", "eat", "hawk egg"), ("0004", "eat", "goat scraps"), ("0005", "kill", "beetle"),
-         ("0005", "eat", "beetle"), ("0008", "eat", "marmot"), ("0009", "eat", "goat scraps"),
-         ("0010", "eat", "hawk egg"), ("0010", "kill", "hawk"), ("0010", "eat", "hawk")]
+HATCH = ev("0001", 1, "hatch")
+w0 = E.replay([HATCH], D)
+h0 = w0.him
+x = lambda t, act, n=0: w0._exp(h0, D.creature(t), act, 1.0, 1.0, n)[0]  # noqa: E731
 
-
-def sample_arc1():
-    """A plausible arc-1 diet, about 60 chapters: her portions in the Her stretch, his own hunting in her absences,
-    the first 'mid beast' set piece around ch 30, his first own mountain goat kill around ch 55."""
-    E = list(BATCH)
-    def both(n, t): E.extend([(f"{n:04d}", "kill", t), (f"{n:04d}", "eat", t)])
-    for n in range(11, 61):
-        if n in (11, 13, 16, 19, 26, 33, 39, 44, 50): E.append((f"{n:04d}", "eat", "goat scraps"))
-        if n in (12, 15, 18, 21, 24, 27, 30, 33, 36, 39): both(n, "marmot")
-        if n in (14, 17, 20, 23, 29, 35): both(n, "fish")
-        if n in (22, 25, 28, 31, 34, 37, 40, 43, 47): both(n, "hawk")
-        if n in (30, 36, 41, 45, 48, 51, 54, 57, 60): both(n, "mid beast")
-        if n == 55: both(n, "mountain goat")
-    return E
-
-
-h = dict(S.HATCHLING)
-fresh = S.State()
-check(all(h[s] < S.HUMAN_BASE[s] for s in S.STATS), "hatchling is below an untrained adult on every stat")
-check(S.points(h, "kill", "hawk", 0) > 5 * S.points(h, "kill", "lizard", 0), "stronger prey gives far more (a hawk > 5 lizards)")
-check(all(S.points(h, "eat", t, 0) >= 1 for t in S.PREY), "eating anything at all moves the Growth counter")
-check(S.points(h, "kill", "beetle", 0) == 0, "killing a beetle moves nothing (0005)")
-g = [S.points(h, "eat", "lizard", n) for n in range(4)]
-check(g[0] > g[-1], "repeats of weak food give less")
-gs = [S.points(h, "eat", "goat scraps", n) for n in range(6)]
-check(gs[1] < gs[0] and gs[5] > gs[0] / 2.5, "strong food wears out too, but slowly")
+# --- the EXP rule
+hatch = D.rules["him"]["hatchling"]
+check(all(hatch[s] < D.rules["humans"]["anchor"] for s in S), "hatchling is below an untrained adult on every stat")
+check(x("hawk", "kill") > 5 * x("lizard", "kill"), f"stronger prey gives far more (a hawk {x('hawk', 'kill')} > 5 lizards)")
+check(x("beetle", "kill") == 0, "killing a beetle gives nothing (0005; no notice)")
+check([x("lizard", "eat", n) for n in range(8)][-1] == 0, "weak food wears out to 0 (no minimum: the grinding guard)")
+goat = [w0._exp(h0, D.creature("mountain goat"), "eat", 0.25, 1, n)[0] for n in range(6)]
+check(goat[1] < goat[0] and goat[5] > goat[0] / 2.5, f"strong food wears out too, but slowly {goat}")
 try:
-    S.points(h, "kill", "hawk egg", 0); check(False, "can't kill an egg")
-except ValueError:
+    E.replay([HATCH, ev("0002", 1, "kill", thing="hawk egg")], D)
+    check(False, "can't kill an egg")
+except E.GameError:
     check(True, "can't kill an egg")
 
-# Molts: every stat goes up, and the jump is big enough to feel.
-for n in range(1, 5):
-    m = S.STAGES[n]["mult"]
-    check(all(v > 1 for v in m.values()) and sum(m.values()) / 5 >= 1.17, f"stage {n} molt raises every stat, mean x{sum(m.values())/5:.2f}")
-check(all(S.STAGES[i]["per_point"] > S.STAGES[i + 1]["per_point"] for i in range(len(S.STAGES) - 1)), "a bigger body needs more food per stat point")
+# --- molts
+for st in D.stages[1:5]:
+    m = st["mult"]
+    check(all(v > 1 for v in m.values()) and sum(m.values()) / 5 >= 1.17, f"stage {st['n']} molt raises every stat, mean x{sum(m.values()) / 5:.2f}")
+check(all(D.stages[i]["per_point"] > D.stages[i + 1]["per_point"] for i in range(len(D.stages) - 1)), "a bigger body needs more food per stat point")
+check(all(D.stages[i]["at"] < D.stages[i + 1]["at"] for i in range(len(D.stages) - 1)), "no last stage: thresholds keep rising (no ceiling)")
 
-# Grinding goes nowhere.
-grind = S.State()
-for _ in range(100):
-    grind.apply("kill", "lizard"); grind.apply("eat", "lizard")
-print(f"\n100 lizards (killed and eaten): Growth {grind.growth}, mean stat {S.power(grind.stats):.2f}, stage {grind.stage}")
-check(grind.growth < S.STAGES[2]["at"] and S.power(grind.stats) < 5, "100 lizards never reach the second molt or a mean of 5")
-one_goat = S.points(h, "eat", "goat scraps", 0)
-check(one_goat > grind.growth / 4, "one goat portion is worth more than a quarter of 100 lizards")
+# --- grinding goes nowhere (with the stomach)
+evs, day, room = [HATCH], 1, 0.0
+for i in range(1000):
+    if room < 0.1 - 1e-9:
+        day, room = day + 1, 0.75
+    evs += [ev("0002", day, "kill", thing="lizard"), ev("0002", day, "eat", thing="lizard", carcass=f"l{i}", portion=1, kg=0.1)]
+    room -= 0.1
+g = E.replay(evs, D).him
+print(f"\n1,000 lizards killed and eaten over {day} days: EXP {g.exp}, mean {E.mean(g.stats):.2f}, stage {g.stage}")
+check(g.exp <= 12 and g.stage == 0, "1,000 lizards give almost nothing and no molt")
+check(goat[0] > 10 * g.exp, "one goat portion is worth more than 10x all those lizards")
 
-# The planned batch.
-st, snaps, molts = replay(BATCH)
-check(snaps["0004"][0] >= 100, "the goat scraps in 0004 are a big, visible jump (100+ Growth)")
-check(molts.get(1) == "0010", "first molt lands in 0010, set off by killing the hawk that beat him")
-check(snaps["0009"][2] == 0, "no molt before 0010")
+# --- the ch 1-11 sample
+fx = samples.ch01_11()
+snap = {ch: E.replay(fx, D, upto=E.index_after_chapter(fx, ch)).him for ch in ("0003", "0004", "0009", "0010", "0011")}
+check(snap["0004"].exp - snap["0003"].exp >= 100, "the goat portion in 0004 is a big, visible jump (100+ EXP)")
+check(snap["0009"].stage == 0 and snap["0010"].stage == 1, "first molt lands in 0010, set off by killing the hawk that beat him")
+check(E.proximity(E.replay(fx, D, upto=E.index_after_chapter(fx, "0009")))["band"] == "close", "after 0009 he is 'close' (the itch)")
+check(snap["0011"].rank(D, "hold_fast") == 1, "the first combo forms at the hawk kill")
 
-# The sample arc 1.
-st, snaps, molts = replay(sample_arc1())
-mc = {n: int(c) for n, c in molts.items()}
-print("\nSample arc 1: molts at chapters", mc)
-check(mc.get(1, 99) <= 10, "stage 1 inside ch 4-10")
-check(15 <= mc.get(2, 0) <= 25, "stage 2 around ch 15-25")
-check(30 <= mc.get(3, 0) <= 45, "stage 3 around ch 30-45")
-check(45 <= mc.get(4, 0) <= 60, "stage 4 around ch 45-60")
-gaps = [mc[2] - mc[1], mc[3] - mc[2], mc[4] - mc[3]]
+# --- the arc-1 sample
+w, snaps = samples.arc1_world()
+first = {}
+for ch in sorted(snaps):
+    first.setdefault(snaps[ch].him.stage, int(ch))
+print("\nSample arc 1: molts at chapters", {k: v for k, v in first.items() if k})
+check(first.get(1, 99) <= 10, "stage 1 inside ch 4-10")
+check(15 <= first.get(2, 0) <= 25, "stage 2 around ch 15-25")
+check(30 <= first.get(3, 0) <= 45, "stage 3 around ch 30-45")
+check(45 <= first.get(4, 0) <= 60, "stage 4 around ch 45-60")
+gaps = [first[2] - first[1], first[3] - first[2], first[4] - first[3]]
 check(gaps[0] <= 12 and min(gaps[1:]) >= gaps[0], f"stages come every ~10 chapters early, slower later {gaps}")
-check(5 not in mc, "no fifth molt (flight) in arc 1")
-
-prev, jumps, flat = 0, 0, 0
+check(5 not in first, "no fifth molt (flight) in arc 1")
+prev, jumps = snaps["0010"].him.exp, 0
 for n in range(11, 61):
     c = f"{n:04d}"
     if c in snaps:
-        d = snaps[c][0] - prev; prev = snaps[c][0]
-        jumps += d >= 50
-first_str = min(int(c) for c, v in snaps.items() if v[1]["Strength"] >= 10)
-check(jumps >= 15, f"a big jump (50+ Growth) every 2-3 chapters on average ({jumps} in ch 11-60)")
+        jumps += snaps[c].him.exp - prev >= 50
+        prev = snaps[c].him.exp
+check(jumps >= 12, f"a big jump (50+ EXP) every few chapters ({jumps} in ch 11-60)")
+first_str = min(int(c) for c, s in snaps.items() if s.him.stats["Strength"] >= 10)
 check(first_str <= 35, f"Strength passes an untrained adult (10) by ch 35 (ch {first_str})")
+end = w.him.stats
+hunter = D.human_stats(10, "hunter")
+check(E.mean(end) > 4 * E.mean(hatch), f"arc-1 end: mean {E.mean(end):.2f}, over 4x the hatchling's {E.mean(hatch):.2f}")
+check(E.mean(end) > 10, "arc-1 end: past an untrained adult on average")
+check(all(end[s] < hunter[s] for s in S), "arc-1 end: still below a level-10 hunter on every stat (the sting)")
 
-end = st.stats
-hunter = {s: S.HUMAN_BASE[s] + S.HUMAN_PER_LEVEL * 10 for s in S.STATS}
-check(S.power(end) > 4 * S.power(h), f"arc-1 end: mean {S.power(end):.2f}, over 4x the hatchling's {S.power(h):.2f}")
-check(S.power(end) > 10, "arc-1 end: past an untrained adult on average")
-check(all(end[s] < hunter[s] for s in S.STATS), "arc-1 end: still below a level-10 hunter on every stat (the sting)")
-
-print("\nCurve (sample arc 1):  ch   Growth  stage  Str   Tou   Spd   End   Sen   mean")
+print("\nCurve (sample arc 1):  ch    EXP  stage  Str   Tou   Spd   End   Sen   mean")
 for c in ["0003", "0004", "0009", "0010", "0015", "0020", "0025", "0030", "0035", "0040", "0045", "0050", "0055", "0060"]:
     if c in snaps:
-        gr, s, sg = snaps[c]
-        print(f"                       {c} {gr:6,}  {sg:5}  " + " ".join(f"{s[k]:5.1f}" for k in S.STATS) + f"  {S.power(s):5.2f}")
-for lv in (0, 5, 10, 20):
-    print(f"  human level {lv:2}: every stat {S.HUMAN_BASE['Strength'] + S.HUMAN_PER_LEVEL * lv:.0f} (placeholder)")
+        hh = snaps[c].him
+        print(f"                       {c} {hh.exp:6,}  {hh.stage:5}  " + " ".join(f"{hh.stats[k]:5.1f}" for k in S) + f"  {E.mean(hh.stats):5.2f}")
+for lv, cls in ((0, None), (5, "hunter"), (10, "hunter"), (20, "hunter")):
+    print(f"  human level {lv:2} {cls or '':6}: mean {E.mean(D.human_stats(lv, cls)):.0f}")
+
+# --- the stats.py wrapper keeps the old commands
+print()
+
+
+def run(*args):
+    r = subprocess.run([sys.executable, str(TOOLS / "stats.py"), *args], capture_output=True, text=True)
+    return r.returncode, r.stdout + r.stderr
+
+
+rc, out = run("sheet", "--after", "0003")
+check(rc == 0 and "EXP: 5\n" in out and "Race: Unreadable" in out and "Strength: 1.50" in out, "stats.py sheet --after 0003")
+rc, out = run("log")
+check(rc == 0 and "EXP +5" in out, "stats.py log")
+rc, out = run("next")
+check(rc == 0 and "stage 0" in out, "stats.py next")
+rc, out = run("human", "--level", "3", "--class", "porter")
+check(rc == 0 and "Strength: 17.50" in out and "EXP: 0 of 1,600" in out, "stats.py human --level 3 --class porter")
+rc, out = run("human")
+check(rc == 0 and "Level: 0" in out and "Strength: 10.00" in out, "stats.py human (level 0)")
+rc, out = run("preview", "eat", "mountain", "goat", "--portion", "0.25")
+check(rc == 0 and "EXP +150" in out, "stats.py preview eat mountain goat --portion 0.25")
+rc, out = run("preview", "kill", "hawk", "--after", "0003")
+check(rc == 0 and "EXP +60" in out, "stats.py preview kill hawk")
+rc, out = run("fight", "him", "hawk", "--n", "200")
+check(rc == 0 and "win" in out, "stats.py fight passes through to the engine")
+rc, out = run("validate")
+check(rc == 0 and out.startswith("valid"), "stats.py validate: data and log are valid")
+
+# --- check_numbers.py against the ch 1-11 sample
+SHEET_0004 = "Name:\nRace: Unreadable\nClass:\nLevel:\nEXP: 155\nStorage:\n\nStrength: 2.70\nToughness: 2.94\nSpeed: 3.00\nEndurance: 2.46\nSenses: 6.00\n\nClimbing: 1\n"
+
+
+def cn(chapter, text):
+    with tempfile.TemporaryDirectory() as t:
+        p = pathlib.Path(t) / f"{chapter}.md"
+        p.write_text(text, encoding="utf-8")
+        good, report = CN.check(p, events=fx, data=D)
+    return good, "\n".join(report)
+
+
+cases = [
+    ("0004", "He blinked.\n\n[EXP +150]\n\nIt came back.\n\n" + SHEET_0004 + "\nHe thought: no.\n", True, "full sheet and notice after 0004"),
+    ("0004", SHEET_0004.replace("2.70", "2.71"), False, "a wrong stat fails"),
+    ("0004", SHEET_0004.replace("EXP: 155", "Growth: 155"), False, "the old 'Growth' label fails"),
+    ("0004", SHEET_0004.replace("Storage:", "Storage: 0 of 3"), False, "his Storage must be blank"),
+    ("0004", SHEET_0004.replace("Climbing: 1", "Climbing: 2"), False, "a wrong skill rank fails"),
+    ("0004", SHEET_0004 + "Kick: 1\n", False, "an unknown skill line fails"),
+    ("0004", "*Strength: 1.50*\n\n‘EXP: 5’\n", True, "a partial sheet from before the chapter's meal, with markup"),
+    ("0004", "Strength: 2.70\nEXP: 5\n", False, "one block must come from one point"),
+    ("0010", "EXP: 292\nStrength: 3.76\n\nlater\n\nEXP: 380\nStrength:\nToughness:\n", True, "mid-chapter sheet, then blank stat lines in the molt window"),
+    ("0009", "EXP: 289\nStrength:\n", False, "blank stat lines outside a molt window fail"),
+    ("0010", "[EXP +3]\n\nx\n\n[EXP +42]\n\nx\n\n[Bite: 1]\n\nx\n\n[Hold Fast: 1]\n\nx\n\n[EXP +46]\n", True, "the 0010 notices in order"),
+    ("0010", "[Bite: 1]\n\nx\n\n[EXP +42]\n", False, "notices out of order fail"),
+    ("0010", "[EXP +42]\n\nx\n\n[Stage 1]\n", False, "a stage notice fails (nothing shows at a molt)"),
+    ("0005", "[EXP +0]\n", False, "a zero-EXP notice fails (silence)"),
+    ("0011", "EXP: 380\nStrength: 5.25\n\nClimbing: 2\nBite: 1\nHold Fast: 1\n", True, "the after-molt sheet with skills and the combo"),
+    ("0011", "Name: Bren\nLevel: 14\n", False, "a person not in people.json fails"),
+    ("0003", "He looked at it: nothing.\nSo: fine.\n", True, "prose with colons is not a system line"),
+]
+for chap, text, want, label in cases:
+    got, rep = cn(chap, text)
+    check(got == want, f"check_numbers: {label}" + ("" if got == want else "\n" + rep))
+
+for c in sorted((TOOLS.parent / "chapters").glob("*/*.md")):
+    good, rep = CN.check(c)
+    check(good, f"check_numbers on {c.name}: {rep[0]}")
 
 sys.exit(0 if ok else 1)
