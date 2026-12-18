@@ -68,3 +68,7 @@ Failed roles this round: slop, fun, voice-match, hunt-shape, thought-audit, sect
 - **Optional items not taken:** reaction-audit N1/N2, stakes' drink at the seep, reader-sim's opening trim and warmth cover (round 1 deliberately removed the cover; meaning and pov-secrets confirm the plant works), continuity's glossary row (not the chapter; for bookkeeping).
 - **Author's question about "When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning":** not in 0005 (sections confirmed; 0004 L15 already has the plainer "He licked his shoulder and hissed. The cuts hadn't even started to close."). Lesson already recorded in author-voice "Learned from the author".
 - **Lint:** new hits fixed (an "as if" comparison in the first version of the legs line; a 33-word night sentence split). Left: L13 outline comparison and long flowing sentences L13, L67.
+
+## Round 3 (c0005v3): not all passed
+- Failed: thought-audit. Final text is c0005v3 (1,841 story words); the chapter text was not touched in bookkeeping.
+- Bookkeeping done on the c0005v3 text: new details listed in `outlines/0005.md`, `bible/characters/mc.md` CURRENT STATE, `plot/threads-open.md` (T01, T16, T21 fed), summaries L1 and L2 (check passes), `STATE.md`, mountain-region place facts.

@@ -25,6 +25,11 @@ No human has ever got into the region. The foster mother is only reachable when 
 - Flying humans never got through: storms and winds over the cloud sea, beasts that hunt fliers, and distance (deep in the wilderness). No magic barrier.
 - The world is a few times bigger than Earth, with large unmapped regions.
 
+## Added by 0005
+
+- The grassy shoulder below the cloud has a seep: water leaks out of the slope and turns the ground to black mud for a few strides, partway between the fallen tree and the goat carcass; a rock sits in the middle of the mud.
+- Fallen tree: its roots stand as a dirt-and-root wall on leaf litter (which keeps no prints); small animals on the slope include a brown lizard (tail-length, very fast) and black shiny beetles (toe-length, hard shell, soft underside).
+
 ## Open
 
 - Why the strongest beings live there.

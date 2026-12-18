@@ -6,7 +6,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 
 | ID | Hint | Planted | Pays off |
 |---|---|---|---|
-| T01 | The system shows `Race: ???` and `--` fields; he assumes a glitch | 0004 (first sheet: `Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`; he reads only the name: "*Where's my name?!*"; the glitch idea comes in 0005) | secrets #1, #2 |
+| T01 | The system shows `Race: ???` and `--` fields; he assumes a glitch | 0004 (first sheet: `Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`; he reads only the name: "*Where's my name?!*"; 0005 fed: "Race: ???" read as a glitch ("It was trying to read a dragon and finding some guy from a hospital ward in there instead"), EXP 155 "with no second number after it to fill up towards", Storage on the sheet with no comment) | secrets #1, #2 |
 | T02 | Humans call him a sick lizard or a failed dragon | arc 2 | secrets #4 (true dragons start weak) |
 | T03 | He meets or hears of an ordinary dragon that grew fast and big, nothing like him | early to mid | secrets #4, #9 |
 | T04 | Old ruins or stories describe true dragons hatching small and colourless | late | secrets #4 reveal |
@@ -21,9 +21,9 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T14 | Things built for ten: an old star with one point chiseled off, a counting rhyme that stops at nine | mid to late | secrets #5 (the Tenth) |
 | T13 | Ancient spearhead in his mother's rib (proposed; quietly planted in 0002 as "a crusted lump on the rib", pending the author's OK); quietly echoed by the iron arrowhead he digs out of the foster mother (arc 1 middle) | ch 1-3 | how the true dragons fell |
 | T15 | Humans give noticeably more XP than beasts of the same strength; the world has a wrong explanation for it | arc 2+ | secrets #1 |
-| T16 | Levelling by killing and eating looks exactly like how dragons grow | 0004 fed (the system first shows anything after he eats the goat heart: "【EXP +150】"; he notes "he had not killed anything") | secrets #1 (system is dragon-made) |
+| T16 | Levelling by killing and eating looks exactly like how dragons grow | 0004 fed (the system first shows anything after he eats the goat heart: "【EXP +150】"; he notes "he had not killed anything"; 0005 fed: killing the beetle gives nothing, eating it gives "【EXP +1】"; "He hadn't killed the goat either, only shoved his face in behind its ribs, and it had paid him a hundred and fifty.") | secrets #1 (system is dragon-made) |
 | T17 | "Hollow" dragons: big but give little XP and sell for less; blamed on bad luck | arc 2+ | secrets #9 (fallen humans) |
 | T18 | He thinks about his sister as if she's alive now (her age, what she's doing) | 0001 onward (0003: "Mum and Dad were probably arranging his funeral about now") | secrets #3b (a thousand years passed) |
 | T19 | Foster mother's pendant, hum, forehead gesture, staring toward human lands | growth arc | secrets #9 (she's a hollow), her lost child |
 | T20 | Lily smuggling chips onto the ward (vinegar smell under the blanket): save for his first real meal, set off by a taste or smell | later in growth arc | grief and joy together; T18 |
-| T21 | The foster mother's first appearance as the monster: the half-eaten goat and the footprint ("four toes and a heel pad pressed deep, wide enough for him to lie down in"); she left the heart, which on a reread was a gift (never said) | 0004 | she finds him (ch 6-10); the heart as a gift on reread |
+| T21 | The foster mother's first appearance as the monster: the half-eaten goat and the footprint ("four toes and a heel pad pressed deep, wide enough for him to lie down in"); she left the heart, which on a reread was a gift (never said) | 0004 | she finds him (ch 6-10); the heart as a gift on reread. 0005 fed: her prints lie "on top of" his tracks, go round the same rock he went round, and the flattened leaves beside his hollow ("He had slept all night with his back pressed warm against it"); "Why didn't it eat me?" |
