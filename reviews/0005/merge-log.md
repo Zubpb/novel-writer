@@ -108,3 +108,7 @@ Failed roles this round: fun, hunt-shape, hunt-sense, sections, reader-sim. Repe
 - **Reader-sim watch item (reader C reads the beast as protective):** not a chapter fix; for the 0006 plan.
 - **Slop nits L53 set-up and L133 recap, stakes' drink at the seep, reaction-audit N1:** not taken, single reports, optional, as in earlier rounds.
 - **Lint:** one new hit (a 33-word night sentence from the first fold) fixed by splitting it back into round 2's two sentences.
+
+## Round 5 (c0005v5): not all passed
+- Failed: shape. Final text is c0005v5 (1,800 story words); the chapter text was not touched in bookkeeping.
+- Bookkeeping redone on the c0005v5 text: new details in `outlines/0005.md` (v5 notes), `bible/characters/mc.md` CURRENT STATE (unchanged, still true), `plot/threads-open.md` (T01, T16, T21 unchanged), summaries L1 and L2 (check passes), `STATE.md`.
