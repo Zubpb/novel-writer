@@ -74,3 +74,45 @@ Rejected:
 - Slop's "His heart was slamming" wording and shape's "waited for his heart to stop slamming" disagreed on line 15: took slop's, because shape's keeps an "until"-style wait and slop's keeps the fear in the body.
 
 ## Round 3 (c3v3): 16 of 16 passed. Gate recorded on c3v3, exported.
+
+## Revision: Break the paragraphs to Shadow Slave length (author: 'the paragraphs feel too long compared to Shadow Slave'). Start a new paragraph at each new beat, reaction or thought, and give raw thoughts and one-line reactions their own lines. Only trim a word where a split needs it; keep the content, and keep the author's canon line word for word. python3 tools/paragraph_check.py must pass.
+
+Paragraph breaks only; every word unchanged (whitespace-split text identical to the previous version). paragraph_check: 40 paragraphs, median 47 -> 100 paragraphs, median 18, 75% at <=25 words, max 38. Lint: same 6 long-sentence notes as before (sentences untouched). check_numbers: no system lines.
+
+## Round 1 (c0003v1, paragraph revision): 18 of 21 passed. Not passed: slop, hunt-shape, stakes.
+
+## Round 1 merge (c0003v1 to c0003v2)
+
+Length 1,898 to 1,949 story words. Every outline beat kept; the author's line and the approved thoughts (*Five? That's it?*, *Oh. My legs stopped shaking.*) untouched; no earlier merge-log fix undone. paragraph_check: ok (96 paragraphs, median 20, 68% at <=25 words, max 45). Lint: 4 long flowing sentences left (lines 127, 169, 179, 197); the new 40-word one at 183 was split.
+
+Must-fix:
+- Injury inventory, four one-fact paragraphs (slop 2, hunt-shape; should in voice F1, sections 3, thought-audit, pace): FIXED as one flowing paragraph, "The shoulder hurt worst, three long talon cuts through the scales that burned whenever he moved. His cheek was split open and he kept swallowing his own blood, his ribs caught on every breath, and under all of it the torn claw was still throbbing." The "went over what hurt" announcement is gone (pace).
+- Aftermath too calm after nearly dying (stakes 1): FIXED, merged with the line above so fear comes before the stock-take: "When he could breathe again, he dragged himself in against the cliff, where she couldn't see him from up there. He lay there with his legs trembling and his eyes on the rim above, in case she came back out." No "Only then did he check what hurt" announcement, so it doesn't fight the inventory fix.
+- Ending undersizes the injuries (stakes 2) vs round 2's rejection of "which was not fast at all" (narrator tag) and hunt-shape's "approved fix shape": version that satisfies both, round 1's ending kept and only the tail made concrete with no tag: "...started down the mountain, away from her, on three legs, stopping at every edge until his ribs let him breathe again." (three legs carries from the buckled leg at 173).
+- Landing lines in the view, L15 and L21 (hunt-shape; nits in slop, fresh 1, sections 5, voice F2): FIXED. L15 joined to L17 as one paragraph. L21+L23 now end on his own search instead of a neat fact: "He went over all of it from one end to the other, then a second time more slowly. There were forests and cliffs and cloud, and he couldn't find a straight line anywhere." Also drops "in case he had missed it" (hunt-shape minor) and avoids round 1's cut emphasis tag "not one straight line anywhere".
+- *Oh. My legs stopped shaking.* (slop 1): REJECTED as a cut. It is an author-accepted line (voice-examples.md 101 and 133; hunt-shape, hunt-sense, fresh, thought-audit, sections all keep it). Slop's real point, that the thought answers something other than the wait for the egg to come back up, is fixed by answering the wait first: "...waiting to see whether the egg was coming back up. It stayed down." then the thought.
+
+Should-fix taken:
+- Second gust on the lip repeats the wing gust and 0002's gusts (series 1a should-fix, shape minor): FIXED by changing what happens, not by a cut, so the danger stays (round 1 kept the gust for stakes): "Halfway along, the rock under his front feet went white and slick with old bird mess, and the torn toe skated on it. / He jammed the toe into a crack to stop himself, and the pain shot all the way up his leg and made his eyes water." This also gives the torn claw its pain under load (stakes optional 3). L71 now "He did the rest with his eyes on his feet, and didn't look up until his nose bumped into twigs." (no shut eyes to open; round 2's squint fix no longer applies).
+- L13 order and "the nearest one" (fresh 5, slop nit, voice F3): FIXED, waterfall first ("the nearest mountain"), then "He had always thought pictures of places like this were edited."
+- L11 long sentence (fresh 3, sections 1): split at "The cloud went between them".
+- L33 "wobbling" trailing tag (hunt-shape minor, sections 3): "They opened halfway this time and wobbled."
+- "rock" twice at L37/L39 (fresh 6, sections 4): "slamming against the stone".
+- L63 long sentence (sections 2): split.
+- L141 "and... and" chain (voice F4, sections; reader-sim says the return is set up twice): "The bird still hadn't come back after all this time, so it was probably off hunting somewhere, and he stopped bothering to look at the sky." Kept "stopped bothering to look at the sky" (round 1 fix).
+- L175 38-word run in the fight (fresh 2, sections): split at "Every beat of her wings".
+- L181-L183 "She didn't follow, though." short closer (hunt-shape minor) and "to sit on her eggs" stated as fact he can't see (pov-secrets minor): folded, keeping round 1's "If she came down now, he was finished": "...he was finished, but she stayed where she was, and after a while she folded her wings and went back into the crack, to her eggs."
+- "claws in his shoulders" vs one wounded shoulder (continuity 1): "claws in his back". "He twisted free" to "He wrenched himself free" (stakes optional 4, part).
+- "teeth skidded straight off" identical to 0001 (series 1b): "His teeth slid straight off the curve of the shell."
+- "flat" x4 (series 2): L103 "He crouched and stared out at the sky"; the lip's "face pressed to rock" went with the gust.
+
+Rejected:
+- Lily "something black and stupid" (nits from fun, hunt-sense, meaning): kept. Heart, pov-secrets and reaction-audit read "stupid" as aimed at the funeral clothes, not at her; heart scores the detail highest; round 1 already settled this line.
+- Series "Then his empty stomach decided for him": rejected, body part given the choice (learned list).
+- Heart's "He made himself get up." alone: kept the current line (heart, meaning and pov say it works; optional).
+- Progression's extra lines after the legs thought: rejected, would add a closing line.
+- Voice F5 (hawk size list): kept; yellow eyes are a listed draft detail and the reaction follows at once.
+- Reader-sim trims of the view and the five ledges: partly covered by the view merges; the ledge count is an outline beat and an approved thought.
+- Natural's reorder of streaks and bird, reaction-audit's squawk, stakes optional 5, sections' L131 split, "felt really weird" (reader-sim): single-report optional nits, left as is.
+
+New canon note for the author: bird mess on the lip of rock leading to the nest (replaces the second gust).
