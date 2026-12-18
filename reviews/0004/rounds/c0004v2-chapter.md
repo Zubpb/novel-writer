@@ -64,9 +64,9 @@ He held his breath until his chest burned, then gulped air through his mouth, an
 
 He braced his feet on the bone and bit into the heart, and his teeth went in so easily that he nearly bit his own tongue.
 
-He gagged first, with flies still crawling on his eyelids.
+The taste came through a second later, salty and rich, and he liked it.
 
-A second later the taste came through, salty and rich, and he liked it.
+He gagged with flies still crawling on his eyelids.
 
 *Why is this good?!*
 
