@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Batch 0004-0010. Author, 2026-12-17 night: "keep working, take your own choices, only stop if out of tokens or done with chapter 10." Last finished: ch 5 pipeline (0005 c0005v5, bookkeeping done, round 5 not all passed: shape open). Next: 0006 on the lean pipeline. Mid-batch blind readers after 0008.
+Batch 0004-0010 STOPPED by the author (2026-12-18): "Just stop it, still feels AI, I think it's impossible." Chapters 4-5 are final. Chapter 6 and the ch4 re-check were stopped and not kept. Don't restart without the author.
 
 ## Phase 0 checklist
 
