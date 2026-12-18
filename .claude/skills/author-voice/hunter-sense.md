@@ -27,3 +27,6 @@ Report: first line "chapter-sha256: <sha256sum of the chapter>". Then only the f
 
 
 **Plot-note sentences (author, 2026-12-18):** flag every sentence whose job is to tell the reader a planned fact (a wound not healing, a distance, a rule) as a status report ("The cuts hadn't even started to close", "were still open"). The fix is to deliver it through what he does or feels right then ("every time he swallowed, the cuts on his shoulder pulled"), or to cut it. The author has caught this shape twice after every checker passed it.
+
+
+**Planned beats still get judged (calibration, 2026-12-18):** a beat being in the outline (no cough, a win, relief) never excuses its wording. A win or relief written as a full-sentence celebration ("*No cough! I'm running and there's no cough!*") is the rejected gushing-win shape. Show it through what he does instead.

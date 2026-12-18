@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0005 "One Point" (c0005v3, 2026-12-18, 1,841 story words, NOT all checks passed after round 3: thought-audit still failing): he reads the sheet like blood results, checks it all night, a lizard escapes (Speed 300), a beetle gives `【EXP +1】` (EXP 156, Toughness 295, Endurance 247), he learns eating counts, then finds the huge print laid over his tracks and flattened leaves where it lay beside his hollow all night. Next: chapter 6. New details in `outlines/0005.md` wait on the author. (0004 "Leftovers" final, all checks passed.)
+**Last chapter written:** 0005 "One Point" (c0005v4, 2026-12-18, 1,843 story words, NOT all checks passed after round 4: fun, hunt-shape, hunt-sense, sections, reader-sim failed): he reads the sheet like blood results, checks it all night, a lizard escapes (Speed 300), a beetle gives `【EXP +1】` (EXP 156, Toughness 295, Endurance 247), he learns eating counts, then finds the huge print laid over his tracks and flattened leaves where it lay beside his hollow all night. Next: chapter 6. New details in `outlines/0005.md` wait on the author. (0004 "Leftovers" final, all checks passed.)
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Batch 0004-0010. Author, 2026-12-17 night: "keep working, take your own choices, only stop if out of tokens or done with chapter 10." Last finished: ch 5 pipeline (0005 c0005v3, bookkeeping done, thought-audit open). Next: 0006 on the lean pipeline. Mid-batch blind readers after 0008.
+Batch 0004-0010. Author, 2026-12-17 night: "keep working, take your own choices, only stop if out of tokens or done with chapter 10." Last finished: ch 5 pipeline (0005 c0005v4, bookkeeping done, round 4 not all passed: fun, hunt-shape, hunt-sense, sections, reader-sim open). Next: 0006 on the lean pipeline. Mid-batch blind readers after 0008.
 
 ## Phase 0 checklist
 

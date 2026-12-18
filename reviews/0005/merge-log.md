@@ -89,3 +89,7 @@ Failed role this round: thought-audit. Repeated should-fix items from passing ro
 - **Sections should 1 (cut the "because the marked lines" clause) and should 2 (merge "Nothing was marked."): rejected** as in round 2 (the outline's one hospital clause; slop keeps the plain beat). Sections minor ("sting" for "itch"): rejected; 0004 ends with the shoulder "itching like mad".
 - **Slop nit (merge L53 and L55), fresh-eyes nits L47 and L129, voice-match minors 1 and 2: not taken.** Single reports, optional. Fresh-eyes' L47 wording ("caught himself thinking about the goat again") would repeat 0004's line word for word.
 - **Lint:** no new hits.
+
+## Round 4 (c0005v4): not all passed
+- Failed: fun, hunt-shape, hunt-sense, sections, reader-sim. Final text is c0005v4 (1,843 story words); the chapter text was not touched in bookkeeping.
+- Bookkeeping redone on the c0005v4 text: new details in `outlines/0005.md`, `bible/characters/mc.md` CURRENT STATE, `plot/threads-open.md` (T01, T16, T21 already fed, unchanged), summaries L1 and L2 (check passes), `STATE.md`.
