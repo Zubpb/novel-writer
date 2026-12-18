@@ -84,6 +84,10 @@ for n, line in enumerate(lines, 1):
         hits.append((n, "narrator spells out the implication (', which was ridiculous', 'and of course it'): let the action make the point"))
     if re.search(r"\b(?:that|it|this) (?:still )?count(?:s|ed)\b", line, re.I):
         hits.append((n, "wry 'that still counted' verdict: author rejected it as AI slop"))
+    if re.search(r"\bas (?:much|badly|bad|hard) as (?:it|they|he|she) (?:had|did) (?:that morning|this morning|before|earlier|yesterday|last night)\b", nar, re.I):
+        hits.append((n, "status recap against an earlier time ('stinging as much as they had that morning'): author called it AI. Show his reaction now instead"))
+    if re.search(r"^When he [^,]+, though, ", nar) or re.search(r"\bhad half expected\b", nar, re.I):
+        hits.append((n, "set-up-then-reversal ('had half expected X... When he Y, though, Z'): author called it AI. Do the action and show what he finds"))
     if re.search(r"\bsomehow (?:he|she|it) (?:ended up|found himself|found herself|was)\b", nar, re.I):
         hits.append((n, "'somehow he ended up': an action with no reason he could give (author: makes no sense). Give him a reason"))
     if re.search(r"\b(?:because )?apparently he was\b", nar, re.I):

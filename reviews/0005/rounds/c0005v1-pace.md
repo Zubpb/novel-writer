@@ -1,57 +1,54 @@
-chapter-sha256: 575a95cd0a3239e55a95ce52c63c31fcfb813c65d65caf9ab15c4e48d9362d01
+chapter-sha256: 2fc0bfed7c8a59bfa955b287c4e94776e8275f1efb766bddf064c1d8c1154c30
 
-# Pace check, chapter 0005 (c0005v1), CHECKER
+# Pace check, 0005 (c0005v1), CHECKER
 
-Word count 1722 story words (in range). `paragraph_check.py`: ok (90 paragraphs, max 43 words).
+Paragraph numbers count blank-line blocks from the title (P1 = title). 1919 story words (target 1,500-2,000). `paragraph_check.py`: ok (median 20, 90% at 25 words or fewer, max 31).
 
-## Paragraph table (P = file line)
-- L3 SQUASH: restates 0004's last beat (waiting after the dashes); fold into L5.
-- L5 KEEP 2 (the EXP line was real)
-- L7 KEEP 4, L9 KEEP 3 (setup for the grin; fine as two)
-- L11 KEEP 3, L13 KEEP 3, L15 KEEP 3
-- L17 KEEP 3/4, L19 KEEP 3 (escalating poke, the joke)
-- L21 KEEP 4 (printout habit), L23 KEEP, L25 KEEP 4
-- L27 KEEP 4, L29 KEEP 4 (game explanation, short enough), L31 KEEP 3
-- L33 KEEP 1, L35 KEEP 2, L37 KEEP 4 (T01)
-- L39 KEEP 2, L41 KEEP 4, L43 KEEP 2, L45 KEEP 3, L47 KEEP 3
-- L51 KEEP 2 (how the sheet comes back), L53 KEEP 4
-- L55 KEEP 1, L57 KEEP 3 (heart), L59 KEEP 3, L61 KEEP 3
-- L63 KEEP 2 (healing), L65 KEEP 2 (warmth: a clue on reread)
-- L67 + L69 SQUASH into one (same beat, two short lines)
-- L71 KEEP 2, L73 KEEP 4, L75 KEEP 1/4
-- L77 KEEP 2 (legs don't shake: felt growth)
-- L79 KEEP 1, L81 KEEP 4, L83 KEEP 3, L85 KEEP 3, L87 KEEP 2, L89 KEEP 3
-- L91 KEEP 1, L93 KEEP 3, L95 KEEP 3, L97 KEEP 4, L99 KEEP 3, L101 KEEP 3
-- L103 KEEP 4, L105 KEEP 3, L107 KEEP 3
-- L109 SQUASH: "and nothing came up at all" repeats L107 ("hadn't changed")
-- L111 KEEP 3/4, L113 KEEP 3
-- L117 KEEP 3; L119 SQUASH: second paragraph of the same "nothing" reaction
-- L121 KEEP, L130 KEEP 2, L132 KEEP 3, L134 KEEP, L136 KEEP 3
-- L138-L146 KEEP 4 (he works out the rule and decides; L140 and L146 both do the "150" sum, acceptable because L146 turns it into the decision)
-- L150 + L152 SQUASH: two travel lines, one is enough
-- L154-L168 KEEP 1/3 (the trail build; dread, never cut)
-- L170 KEEP 3, L172 KEEP 4, L174 KEEP 3 (sneaking back, tension)
-- L176-L194 KEEP 1/3 (ending build; each line adds a fact that raises the fear)
-
-SQUASH: 6 paragraph spots of about 90 (well under a quarter). CUT: none.
+## Paragraph table
+- P2 KEEP 1: one-clause pick-up from 0004's last line, folded into the glare.
+- P3-P7 KEEP 3: the big status-screen reaction, gamer frame plus sore and scared.
+- P8-P9 KEEP 3/4: joke against the games, ties in the footprint.
+- P10-P14 KEEP 4: blood-results reading, nothing flagged; heart beat, behaviour only.
+- P15-P19 KEEP 2/4: Race ??? read as a glitch (T01), his reasoning.
+- P20-P23 KEEP 2/4: EXP with no target, one gamer beat.
+- P24-P26 KEEP 2/3: Climbing Lv. 1, "who the hell had been keeping score".
+- P27-P28 KEEP 4: learns the numbers by heart; sets up the night of checking.
+- P29-P35 KEEP 1/3: sheet vanishes, he finds how to bring it back, relief.
+- P37-P39 KEEP 3 (heart): checks it on waking.
+- P40 SQUASH (suggestion): shoulder "crusted over, itched" repeats 0004's check almost word for word.
+- P41-P42 KEEP 2: the warmth through the dirt, the plant for the ending.
+- P43 KEEP 3 (heart).
+- P44 SQUASH (suggestion): "against the one he had learned" repeats P38's "checked it against the numbers in his head".
+- P45 KEEP 3 (heart): waits for it to drop until grey light.
+- P47-P51 KEEP 1/3: heat gone (felt), leaves away from the slope, the root holds and his legs don't shake (small visible growth).
+- P52-P60 KEEP 3/2: the lizard fails, Speed 300, "Then why did I feel fast?!" (the fun beat).
+- P61-P67 KEEP 3/4: beetle fight, teeth slip, he works out the soft underside.
+- P68-P76 KEEP 3: kill gives silence, eating gives one point; the silence is the joke.
+- P77-P79 KEEP 3/4.
+- P80 SQUASH (suggestion): "neither did the kill" restates P78.
+- P81-P83 KEEP 4: the rule, the anger at the sheet being fair, the 150 beetles.
+- P84-P87 KEEP 1/4: greed sends him back, the lion reasoning, the plan.
+- P89 KEEP: one line of travel, kept short.
+- P90-P92 KEEP 2: mud and his lopsided tracks; the rock is the clue for P96.
+- P93-P98 KEEP 1/3: prints on top of his, the rock, "It's following my smell?!"
+- P99-P102 KEEP 1/3: follows them, hope, they come back.
+- P103-P113 KEEP 1/3: the flattened patch, the warm wall, "Why didn't it eat me?", stuck between two bad choices.
 
 ## Opening (first 150 words)
-Passes, narrowly. Sentence 1 (L3) only restates where 0004 ended; sentence 2 gives something new (the EXP line was real), and the big grin and blurt land by about 70 words. A skimmer keeps going. Tighten by folding L3 into L5 (below) so the first sentence isn't pure reminder.
+Passes. The first line picks up the empty name from 0004, and by P4 he is reacting big to having a status screen at all. A skimming reader keeps going.
 
 ## Dead runs
-None of three or more. The night (L55-L69) is the slowest stretch, ten short paragraphs where the outline asked for one, but each step changes (wakes, checks, nothing dropped, healing, warmth), and it's the planned heart beat, so only the L67/L69 merge.
+None. Every stretch changes something: the sheet, the night, the hunt, the prints. The longest inward stretch (P78-P83) is him working out the rule and getting angry. That's the outline's beat and it moves.
 
-## Replacements (all linted, 0 hits)
-- L3+L5 -> "Nothing came up after the dashes, however long he waited, and somewhere in the waiting it sank in that the line inside the goat had been real too."
-- L67+L69 -> "He dozed off and woke up to check twice more, and after the last time he didn't close his eyes again until the dark under the roots started going grey."
-- L109 -> "He kept staring at it with one of the beetle's legs still twitching against his lip, waiting for the number to catch up."
-- L117+L119 -> "That was it. The goat's heat had sat in his belly until first light, and he waited for even a little of that. There was only the one flash and then the leaves again."
-- L150+L152 -> "He went back along the edge of the forest the way he had run yesterday, ready to dive into the trees, thinking about a hundred and fifty the whole way."
+## Squashes (suggestions, not must-fix)
+- P40 → "Only then did he get round to his shoulder, which itched now instead of burning."
+- P44 → "The second time he went straight to Toughness, for his torn shoulder, and read it digit by digit."
+- P80 → "He had nearly bitten his own foot wrestling that beetle, and the work had not counted either."
+(All three pass lint with 0 hits. Each keeps his reaction and cuts only the repeat.)
 
-All are suggestions; none removes a reaction, a fear beat or a fun beat.
+3 squashes out of about 106 paragraphs, well under a quarter. Nothing from the "Never cut" list is squashed flat. The fear at the end runs at full size.
 
-## Conflicts with other checkers
-- The night beat (L55-L71) is the meaning checker's heart moment; I only merge two lines, I don't shorten the checking.
-- L65 (warmer under the roots) reads as a clue for the ending; continuity/secrets should confirm it's intended, but it stays either way.
+## Conflicts
+None expected. P40/P44 sit inside the heart beat (night of checking); if the heart checker wants them whole, keep them.
 
 VERDICT: PASS

@@ -116,3 +116,34 @@ Rejected:
 - Natural's reorder of streaks and bird, reaction-audit's squawk, stakes optional 5, sections' L131 split, "felt really weird" (reader-sim): single-report optional nits, left as is.
 
 New canon note for the author: bird mess on the lip of rock leading to the nest (replaces the second gust).
+
+## Round 2 (c0003v2): 18 of 21 passed. Not passed: hunt-sense, reaction-audit, reader-sim.
+
+## Round 2 merge (c0003v2 to c0003v3)
+
+Length 1,949 to 1,918 story words. Every outline beat kept (the view is shorter but still there, outline beat 1 says "kept short"); the author's line and the approved thoughts untouched; no earlier merge-log fix undone. paragraph_check: ok (95 paragraphs, median 20, 69% at <=25 words, max 45). Lint: 2 old long flowing sentences left (lines 125, 165); the new 33-word claws sentence was split.
+
+hunt-sense and reaction-audit: no c0003v2 report was written for either role (only the v1 reports exist, both PASS with optional nits), so there were no must-fix flags to apply from them. The merger checked the changed lines against both roles instead: no thought while he is in danger, the new ending reasoning comes once he is safe and breathing, and the reaction sizes are unchanged. Both roles need a full re-run on c0003v3.
+
+Must-fix (reader-sim):
+- Dead stretch at the open, a second big view after 0002's cloud sea (readers A and B): FIXED by trimming, not cutting the beat. The plateaus, the waterfall and the haze are now two short paragraphs (the "slow rivers" line and "plateau after plateau... half sunk in the cloud" are gone). The search for people, *Where the hell is everybody?!* and the funeral line stay. "He had always thought pictures of places like this were edited" (hunt-shape's mild landing-line note) is no longer a closer: it now starts his reasoning, "Even those had a road or a pylon in them somewhere, so he started looking for people".
+- The bird's return telegraphed by "...he stopped bothering to look at the sky" (reader C): FIXED. This line has flipped before (round 1 added it to fix the "took his time" contradiction and to set up "he hadn't heard a thing"; round 1 of c0003 kept it). Version that satisfies both: the sentence is cut and his not watching is shown in what he is doing at the moment of the hit, "He was licking his lips and shuffling round to line his tail up at the next one when the light behind him went out." No contradiction comes back, and "he hadn't heard a thing" is still set up.
+- Weak pull at the end (reader B): FIXED without undoing the round 1 ending or reviving the rejected "which was not fast at all" tag. A concrete goal lower down, in his own slightly wrong reasoning, comes before the plain action close: "There was grass in the cracks all the way down, though, and something had to be eating it. He was pretty sure that anything living on grass wouldn't have talons, at least." It uses the grass the chapter already shows on the ledges and sets up 0004's goat (and its killer) without saying so. The last line stays a plain action: "...started down the mountain, away from her. He went on three legs, stopping at each edge until he had his breath back."
+
+Should-fix taken (repeated or cheap):
+- "the torn toe" three times in four paragraphs (hunt-shape): L63 "the bad foot skated on it".
+- "the pain shot all the way up his leg" repeats 0002 word for word (series): "the pain went up his leg so hard his eyes watered".
+- "his back" twice in a row (fresh-eyes 2) and claws with no pain (stakes optional 1): "There were claws sinking in between his wings and a beak banging on his skull." Split from the scream so the sentence stays under 30 words.
+- "than eggs were supposed to" (fresh-eyes 1, carried from v1): "supposed to smell".
+- "up there. He lay there" (fresh-eyes 3): "He lay with his legs trembling".
+- "breathe again" echo (fresh-eyes 4) and "every" five times (slop): last line "stopping at each edge until he had his breath back".
+- Long lines 179 and 197 (sections 1 and 2): split as sections suggested. L179 keeps the round 1 fold (no stand-alone "She didn't follow" closer): "If she came down now, he was finished. She stayed where she was, though, and after a while..."
+
+Rejected:
+- Reader-sim's broader "three chapters of losses" note: belongs to 0004's plan, which already has the first visible gain (the EXP notice and sheet).
+- Series' two swears ("swearing under his breath", "He swore"): low priority, both fit; left.
+- Lily "black and stupid" (fun nit again): kept, settled in earlier rounds.
+- Fresh-eyes 5 (three legs vs which front leg is hurt): for the author when the side is set in mc.md; no reader will notice now.
+- Reaction-audit v1 optional squawk at the gust and "couldn't even crawl": single-report nits, left.
+
+New canon note for the author: none new (the grass in the cracks was already on the page).

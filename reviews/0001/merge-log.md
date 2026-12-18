@@ -151,3 +151,53 @@ Open for the author: L99 skeleton-fear line (flipped across rounds; current: "He
 - Breaks put at each new beat: the morning-pain habit (fact / list / purpose), the morphine guess and its rejection, the dark and the banged head, the memory (monitor and radio / Lily), the panic leap and the air running out, the squeak, the claws reveal ("There weren't any."), the breakthrough steps, the cave / the beam / the shell pieces, the tail reveal, the pool, the reflection, the wings, the squeak-roar ("It came out as a squeak." stays with its set-up), the jump, the cramp and the doubt question, the tail bite, the grief, the shell licking, the bone and the skeleton.
 - Kept together on purpose: "Luke looked round." with the tail (rule 3, no drumroll paragraph); "It wasn't a dream, then." with its fallout (line check 15); the recorded L99 line "He had spent hours kicking and squeaking and laughing right next to that thing." stays attached to the skull and "Every scale on him went flat." so it doesn't become a stand-alone landing line; the author's line *But what the hell is with that weak-looking body?* unchanged.
 - lint: the same 5 hits as before the revision (the coffin blurt and four long sentences); not touched, since only line breaks were in scope. check_numbers: no system lines.
+
+## Round 1 merge (c0001v1 to c0001v2)
+Not passed in c0001v1: hunt-shape, meaning, fresh-eyes, sections. All other roles passed. Story words 1,944 → 1,982; paragraph_check ok (101 paragraphs, median 20, 77% at 25 words or fewer, max 44); lint: the same 4 kept hits as before (coffin blurt, recorded keep; long flowing sentences at L107, L127, L209), no new hits.
+
+Must-fix:
+- **hunt-shape + fresh-eyes, L139-141 (dragon tally spelled out):** fixed. The flagged pair conflicted with the rulebook (rule 1 models "what that added up to"), so the version that satisfies both: the narrator tally "He had scales, claws and a tail, and he had come out of a shell." and "The old man... added up to." are cut; the pieces are shown by what he does (he looks at the shell pieces, then back at the pool, and his tail thrashes in the same sentence), and *I'm a dragon?!* is his own conclusion. T12 kept and put to work as his reason at the wings (fresh-eyes' option): "This was a dream, he told himself, and the dragons in the old man's stories always had wings, so...". Denial still marked as his. Bookkeeping note: the T12 "Planted" quote in `plot/threads-open.md` should be updated to the wings line.
+- **meaning, L171 "laughed until he coughed" (breaks the no-cough thread the 0004 heart beat needs):** fixed. Also covers voice-match flag 2 (rule 10, cost before the laugh), fresh-eyes should-fix 7 and the stakes note (the landing should cost something). One line satisfies all four: "The landing knocked the wind out of him, but as soon as he had his breath back, he lay there and laughed." No cough; voice-match's own replacement kept the cough, so it was not used.
+- **sections 2.1, waking up inside the "dream" goes unremarked:** fixed, folded into the gag paragraph so it ends on an action: "He had slept and woken up again, and he was still in here. That bothered him more than the claws had. He wiped his face on his arm and gagged." The narration doesn't state the dream as true (line check 7).
+- **sections 2.2, silent breakthrough:** fixed (option A, reworded so "with everything he had" isn't used twice): "A noise came out of him that wasn't even a word, and he went at the hole with both hands." Also "thin stream" → "thin crack" of grey light (sections and fresh-eyes nit).
+- **fresh-eyes 2, L211 how did he miss door-high ribs:** fixed (also continuity minor 2 and hunt-sense, three reports). "...and it ran right round behind the broken shell. What he had taken for dark ridges of rock along the cave wall were ribs rising off the spine, each one taller than a door." "the spine", not "it", after the new noun (rule 2). L213 skull line untouched (recorded, listed for the author).
+
+Should-fix and repeated items:
+- L105 cave gets no reaction (fresh-eyes should-fix 1 + voice-match flag 1): fixed with one charged phrase and the lint split: "he made out a cave, of all places. Damp rock rose on every side, and a crack high in the ceiling let in a single beam of daylight." Voice-match's longer replacement rejected for length and for restating the dream.
+- L77-79 "Usually... / This time" third use of the same frame (hunt-shape should-fix + series): fixed. "That much work used to pin him to the bed for days." / "Instead, the ache drained away...". "Usually" now 1 of 2.
+- Damp walls vs "dry flakes" (sections, continuity, hunt-sense): fixed → "gritty flakes".
+- "throat closed" stock phrase (heart + reaction-audit): fixed → "He pictured Mum answering it and couldn't swallow." The whine still carries the beat.
+- L63/L67 hands vs hand (fresh-eyes 4): fixed, "pressed a hand against the wall".
+- L75 "a dip into the wall" → "in the wall" (sections nit): fixed.
+- L181 "bit down again even harder" (voice-match flag 3, the rulebook's rule 15 "We did" line): fixed → "then clamped down again and hung on until his eyes watered" (refusal shown, not just force). Voice-match's "when the cave was still there" clause not used: it would repeat L183.
+- L191 "didn't move" twice in the scene (sections nit): fixed → "and stayed like that for a long time."
+- L207 "skidded" (foreshadow: the skid is reserved for ch 4 and paid off in ch 10): fixed → "slid right off".
+
+Rejected, with reason:
+- Coffin blurt to a single line (fresh-eyes 3): recorded keep, real peak, benchmark shape.
+- *Holy shit.* at the skull (fresh-eyes should-fix 2a): that blurt is the approved cave-mouth line for the next chapter; the crouch carries the fear. L213 is a recorded line listed for the author.
+- "squeak" → "yelling" at L213 (fresh-eyes 6): recorded line, not touched.
+- L107 split (fresh-eyes 5): the rulebook lists it as a model need-and-action sentence; long flowing sentences are exempt.
+- Join "Nothing hurt." to P2 (pace): conflicts with the paragraph revision and the rulebook's model opener.
+- Cut the roar (shape): it is the author's requested fun beat.
+- Drop "This was a dream, he told himself" (reader-sim B): rulebook rule 1 models the denial there; with the old man's stories added it now does a second job.
+- Drop "But" from the author's line (natural): author's line stays word for word.
+- "Feeling a bit stupid" too small (hunt-sense, single): rulebook model line; the Lily stake is carried by "with Lily next to him".
+- "He went cold all over" (reaction-audit, single, minor), L103 "the cold shut it off" (slop nit), L73 closer (slop nit; hunt-shape kept it), "This morning" (sections 1 optional), the Lily thought at the grief beat and "He dug faster" (optional, word budget near 2,000): left as they are.
+- Book-page spoiler (reader-sim): not a chapter fix; for whoever writes the blurb.
+
+## Round 2 merge (c0001v2 to c0001v3)
+Not passed in c0001v2: fun. All other roles passed. Story words 1,982 → 2,000; paragraph_check ok (101 paragraphs, median 20, 77% at 25 words or fewer, max 57); lint: the same 4 kept hits (coffin blurt, recorded keep; long flowing sentences at L107, L127, L209), no new hits.
+
+Must-fix:
+- **fun, L105 "a cave, of all places" (narrator wink while he is shaking and freezing):** fixed. This line has flipped: v1 had no reaction (fresh-eyes should-fix 1 and voice-match flag 1 asked for his read of the cave), v2 added "of all places", and fun now calls that a wink. A bare cut would bring back the flat spot the other two flagged, so the version that satisfies both: "of all places" is cut, and his bewildered read goes in as plain reasoning tied to the need that overrides it (voice-match's direction, rule 11), leading straight into the action: "He had no idea how his dream had got from the ward to a cave, and he was too cold to care. The beam fell on the floor a short crawl away, so he dragged himself into it..." No joke, no idiom; "his dream" keeps the belief his (line check 7). Kept inside the beam paragraph so it doesn't stand alone as a landing line.
+
+Should-fix and repeated items:
+- L85 "That bothered him more than the claws had." (hunt-shape optional nit; slop and heart noted it as a mild flat pair): fixed in a form that keeps what sections and voice-match approved (feeling after its cause, running into an action) and avoids the double clause-"and" in hunt-shape's own replacement (rule 2): "After sleeping and waking up again, he was still in here, and that bothered him more than the claws had. He wiped his face on his arm and gagged."
+
+Rejected, with reason:
+- Reader-sim 3, cut "It was only a dream, though": rulebook rule 1 models this rationalisation; kept in earlier rounds.
+- Reader-sim 2, trim the doze-and-wake beat: sections asked for that beat in round 1; it now carries the dread above.
+- Reader-sim 1 and 4 (book page, next chapter): not chapter fixes.
+- hunt-sense "Feeling a bit stupid" (carried minor) and reaction-audit "He went cold all over" (carried minor): already rejected in round 1 with reasons; unchanged.
+- Word budget is now exactly 2,000; any later addition needs a matching trim.

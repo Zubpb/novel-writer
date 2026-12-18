@@ -1,47 +1,46 @@
-chapter-sha256: 575a95cd0a3239e55a95ce52c63c31fcfb813c65d65caf9ab15c4e48d9362d01
+chapter-sha256: 2fc0bfed7c8a59bfa955b287c4e94776e8275f1efb766bddf064c1d8c1154c30
 
-# Slop pass (DETECT), chapter 0005 "Beetle", version c0005v1
+# Slop pass, 0005 (c0005v1)
+
+Read first: bible/reference/shadow-slave-ch2.md (benchmark), no-ai-slop SKILL.md + eval.md, author-voice "Learned from the author", bible/voice-examples.md. Detect mode only; the chapter was not edited.
+
+Overall: close to the benchmark. The narration carries his reasoning and attitude in flowing sentences (the blood-results scan, "In the games, you got your screen somewhere safe...", the lizard and Speed 300, the beetle shell). The blurts are aimed at real things and make sense in the scene. No em dashes, no banned words, no colon reveals, no dry narrator quips, no body part making a choice. One real problem: a verdict line in the EXP reasoning that repeats an earlier line.
 
 ## Must fix
 
-1. **Point after point, opening (lines 3-9).** Four one-fact paragraphs in a row: "Nothing came up after the dashes..." / "Somewhere in the waiting, it sank in that..." / "He had watched people pull up screens..." / "Now there was a whole page of him...". This is the run of flat statements the author rejected in 0001. "Somewhere in the waiting, it sank in" is also a narrator flourish. Fix, one flowing paragraph: "Nothing came up after the dashes, however long he waited, and by then he had stopped caring, because the line inside the goat had been real too. He had watched people pull up screens like this in a hundred games and streams from his hospital bed, and now there was a whole page of him hanging in front of his own face."
+1. **Neat verdict line that repeats line 158** (L162). "So the work didn't count, and neither did the kill." It's a tidy two-part summary, the "neat verdict" shape the author rejected ("*A hand's width. That counts.*"), and L158 already says "the kill had got him nothing". The reader works out the rule from the facts given.
+   Fix: "He had nearly bitten his own foot wrestling that beetle, and it hadn't made any difference."
 
-2. **Point after point, the night (lines 53-71).** Ten short paragraphs, one fact each, with "None had." (line 61) as a dramatic one-word landing. It reads like a log. Fix, two paragraphs with his attitude carried in the sentences: "He went over the five numbers under Race until he knew them by heart, and then he must have dozed off, because when he woke it was dark and the sheet was gone. He brought it back before he even licked his shoulder, sure one of them would have dropped while he slept, and none had." / "His shoulder itched under its crust instead of burning, one of the cuts felt narrower under his tongue, and it was warmer under the roots than at dusk, which he put down to the goat still sitting in his belly. He woke twice more to check, and after the last time he lay awake until the dark went grey and the heat in his belly was gone."
+## Should fix (small)
 
-3. **"?!" metronome (lines 13, 31, 47, 101, 188, plus 136 "!").** Six blurts with the same ending, most closing a beat right after the event: the "event, then quick thought" shape the author called "like a program wrote this". Keep the strongest (13, 31, 47, 136) and change the shape of two. Line 101 "*I can't even bite a bug?!*" -> "*Seriously? It's a bug.*" Line 188 "*It slept right next to me?!*" -> "*It slept here. Right next to me.*" (or cut it and let line 190, "too scared to step onto them", carry the fear).
+2. **Stacked short reveal lines, then the narration spells it out** (L216, L218, L220). "His hollow was on the other side of that dirt, a body length in." / "He had slept all night with his back pressed warm against it." are two one-fact paragraphs in a row landing the reveal, and L220 then repeats it ("come along his trail in the dark, lain down right there"). The warmth callback (L81-83) already does the work.
+   Fix: merge L216+L218: "His hollow was on the other side of that dirt, a body length in, and he had slept all night with his back pressed warm against it." Trim L220: "Something that size had lain down there in the dark and got up again, and he hadn't heard a thing."
+3. **Narrator verdict on the sheet** (L166). "The stupid sheet was even fair about it, and somehow that made him angrier than the one point had." "Fair" is an abstract judgement, and "somehow" is a narrator hedge. The anger is fine (benchmark: "really irked him").
+   Fix: "The stupid sheet made sense, and that made him angrier than the one point had."
+4. **"Binary" tail** (L5). "...had been real, and not his brain showing him things." Mild "X, not Y".
+   Fix: "So the EXP line at the goat had been real. His brain hadn't made it up." or keep only "So the EXP line at the goat had been real."
 
-4. **Dramatic fragment (line 117).** "That was it." is the "That's it." fragment SKILL.md bans, and lines 117-119 say the same thing twice. Fix, merge: "He waited for some warmth in his belly, the way the goat's had sat there all night, and got nothing but the one flash and then the leaves again."
+## Nits (optional)
 
-5. **Staircase reveal plus binary contrast (lines 182-186).** "The leaves there were pressed flat..." / "The patch didn't lie straight along the roots." / "It curved round them..." is a built three-step reveal, and the middle line is a "not X / Y" contrast. Fix: "The leaves there were pressed flat in a patch longer than the goat had been, curved close in against the roots and the dirt, right round the hollow where he had been asleep."
-
-6. **Built mini-reveal with a kicker (lines 41-43).** A list, a colon, a summary ("The tunnel, the ledges, the night he hung off one claw over nothing: all of that had happened before...") and then "The whole time, something had been keeping score on him without saying a word." The second line is a fake-profound kicker ("without saying a word"). Fix, one plain sentence: "So the climbing had counted, the tunnel and the ledges and the night he hung off one claw, and nothing had said a word about it until now."
-
-7. **Emphasis tags.** Line 109: "and nothing came up at all" -> "and nothing came up". Four "ever" intensifiers (lines 21, 29, 41, 81). Keep 81 ("further than he had ever run", it's his reasoning) and 29. Line 21: "every blood result anyone ever handed him" -> "every blood result they handed him". Line 41: covered by fix 6.
-
-## Minor (author's call)
-
-- Line 138-140: "So killing it had got him nothing, and eating it had got him one." plus "Little things weren't worth the effort, then." is a balanced verdict that lands the paragraph. Acceptable as reasoning on the page (benchmark "So Sunny was pretty sure..."). Optional: drop "Little things weren't worth the effort, then."
-
-## Kept, with reasons
-
-- "really" (27, 37): spoken rhythm, benchmark uses "really" the same way.
-- Line 21 colon ("...handed him: straight down the right-hand side"): an explanation, not a reveal; the blood-result memory has a real trigger.
-- Line 93 "it was not going to outrun anybody", line 87 "The stupid number": attitude in the narration, as the benchmark does.
-- Line 194 ending: concrete reasoning that raises a real question, not a poetic kicker.
+- Name cycling: "status screen"/"screen" (L7-17), "this thing"/"the stupid thing" (L19, L29), then "the sheet" from L65 with no link. Fix L65: "The screen was all about him..." or call it "the sheet" from L9 on.
+- "glared"/"glaring" three times (L3, L29, L121). Fix L121: "He was still staring at it when..."
+- "even" five times (L75, L123, L166, L186, and "didn't even try"). Fix L186: "so he must have dodged it without looking."
+- "right" as intensifier at L214 and L220 in the same stretch. Fix L214: "ran up against the dirt wall."
+- "went down it/them" for reading the sheet at L21, L27, L69. Fine as his habit; vary L69 if touched: "He checked them at once".
 
 ## eval.md, item by item
 
-- Words to cut (banned, filler, adverbs): FAIL, "at all" (109), "ever" cluster. No banned words.
-- Binary contrasts, negative listing, rhetorical setups, throat-clearing: FAIL, 184.
-- Faux insight, colon reveals, superficial analysis, fake-strong verbs, synonym cycling: FAIL, colon reveal at 41. Others pass.
-- Dramatic fragments, robotic rhythm: FAIL, 3-9, 53-71, 61, 117, "?!" metronome.
-- Puffery, weasel attribution: PASS.
-- Interpretive metadiscourse, emphasis markers: FAIL, 109.
-- Fake-profound kickers: FAIL, 43.
-- Summary-recap ending: PASS.
-- Formatting slop: PASS (stat box and EXP flash are in-story).
-- Colon case: PASS.
-- Em dashes: PASS, none.
-- Final read: voice is his in most of the middle (lizard, beetle, Strength), but the opening and the night section read as a log, and the blurt endings repeat.
+Editing principles 1-11: pass (detect mode; voice is his, reasoning on the page, plain feeling words, loud blurts at real peaks). 7: one fail (L162 restates, see 1).
+Words to cut 1: pass. No banned words or filler phrases; "just" twice, both spoken rhythm (L61 blurt, L228 "so he just kept backing up").
+Patterns 1 (binary contrasts, negative listing, rhetorical setups, throat-clearing): pass, mild L5. L51 "So who the hell had been keeping score?" and L194 "so why had it gone round?" are his real questions, kept.
+Patterns 2 (colon reveals, superficial -ing, fake-strong verbs, synonym cycling, dramatic fragments, robotic rhythm): fail on L216/L218 stacking (see 2); synonym cycling nit. "The lines came back." (L67) and "Nothing was marked." (L23) are plain one-line beats as in the benchmark ("Nothing happened."), kept.
+Patterns 3 (puffery, weasel): pass.
+Patterns 4 (metadiscourse, emphasis markers): pass with nits; "every game he had ever watched" (L43) reads as him talking, kept as the chapter's one.
+Patterns 5 (fake-profound kickers): pass. Ending "He couldn't choose, so he just kept backing up." is a plain action.
+Patterns 6 (recap ending): pass.
+Patterns 7 (formatting): pass. The stat block and 【EXP +1】 are the system's format.
+Patterns 8 (colon case): pass.
+Patterns 9 (em dashes): pass, none.
+Final read 1 (symmetry, stacked fragments): fail only at L216-L220. 2-3: pass, reads like the benchmark.
 
 VERDICT: NOT PASS

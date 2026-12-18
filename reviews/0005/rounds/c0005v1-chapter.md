@@ -1,124 +1,148 @@
-# Chapter 5: Beetle
+# Chapter 5: One Point
 
-Nothing came up after the dashes, however long he waited.
+Nothing came up after the two dashes, however long he glared at them.
 
-Somewhere in the waiting, it sank in that the line inside the goat had been real too.
+So the EXP line at the goat had been real, and not his brain showing him things.
 
-He had watched people pull up screens like this in a hundred games and streams from his hospital bed.
+*I've got a status screen?!*
 
-Now there was a whole page of him hanging in front of his own face.
+Years of watching other people's games from a hospital bed had taught him what a screen like this was for.
 
-Sore all over, crammed under a tree with something huge out there somewhere, he grinned so hard that the split in his cheek pulled open.
+It told you how strong you were, and how to get stronger.
 
-*Are you kidding me? I've got stats?!*
+He would have laughed if he hadn't been so sore and scared.
 
-A squeak came out of him with it, much too loud for somebody who was supposed to be hiding, and he clamped his jaw shut on the rest.
+In the games, you got your screen somewhere safe, before anything could kill you.
 
-Screens in games opened when you poked them, so he poked the top line with a claw, and the claw went straight through it.
+He had got his jammed under a tree with his shoulder ripped open, and somewhere back along the slope was a footprint he could lie down in.
 
-He tried the dashes next to Name and the bottom line too, and in the end he swept his whole foot through the middle. Nothing lit up or opened or asked him anything.
+If this thing was going to tell him what was wrong with him, he wanted to know.
 
-So he looked, the way he had looked at every blood result anyone ever handed him: straight down the right-hand side, hunting for the H or the L that meant something was wrong.
+He went down it the way he used to go down his blood results, looking for anything marked high or low, because the marked lines were always the bad news.
 
-There wasn't one.
+Nothing was marked.
 
-There weren't any ranges either, nothing for a number to be too high or too low against, so how was he supposed to know if any of it was bad? He went down the side twice more anyway.
+There were only words and numbers with no range next to any of them, so he couldn't tell whether a number was good or terrible.
 
-Level had two dashes as well, and that really got to him, because the EXP line had a number on it and nothing after it.
+He went down it again, slower, in case he had missed one.
 
-In every game he had ever played, that number came with a slash and a bigger number it was filling up towards. The bigger one came from your level.
+He skipped the dashes after Name, since he had glared at those long enough, and went on to Race, where the stupid thing had put three question marks.
 
-*A hundred and fifty-five out of what?!*
+*Question marks? You're supposed to be the one telling me!*
 
-Then he got to Race, and he stopped grinning.
+It had to be glitching on him.
 
-Next to it there were three question marks, as if the thing had tried to read him and given up.
+It was trying to read a dragon and finding a guy from a hospital bed inside, so no wonder it had given up.
 
-That one he could almost forgive. He wasn't really a dragon on the inside, so whatever was reading him had probably tripped over that part and glitched.
+And if the human part of him broke it, he was pretty sure that was also what let him see it in the first place.
 
-The line at the very bottom bothered him a lot more. Under a heading that said Skills, it said Climbing Lv. 1.
+Level was more dashes, so he went down to EXP. It said 155, and then nothing.
 
-The tunnel, the ledges, the night he hung off one claw over nothing: all of that had happened before this sheet ever showed up.
+Usually, EXP came with a second number after it, the one you were filling up towards.
 
-The whole time, something had been keeping score on him without saying a word.
+Hitting that number was the best part of every game he had ever watched.
 
-He read it again, slowly, and then he looked down at his front foot with the torn claw still hanging off it.
+*A hundred and fifty-five out of what?*
 
-*I tore a claw off for level one?!*
+Right at the bottom, under Skills, it said Climbing Lv. 1, and that one stopped him.
+
+The only climbing he had ever done was down those ledges in the dark, hanging off one claw with the cloud under him.
+
+Nobody had been there to see it. So who the hell had been keeping score?
+
+Out of old habit, he learned the five numbers in the middle by heart, Strength down to Senses.
+
+If any of them moved, he wanted to know which one, and which way.
+
+Some time around dusk his mind drifted back to the goat.
+
+When he went to check the numbers again, there was nothing in front of his eyes but roots.
+
+*What, it just switches off?!*
+
+Scared it was gone for good, he tried the only thing that made sense.
+
+The sheet was all about him, so he thought hard about himself, the itch in his shoulder and the dirt under his belly.
+
+The lines came back.
+
+He went down them at once, and only when every number was where he had left it did he let his breath out.
 
 ---
 
-The sheet went away when he stopped paying attention to it, and came back as soon as he thought hard about himself, so at least he couldn't lose it.
+He must have dozed off, because the next thing he knew it was dark, and the space in front of his eyes was empty again.
 
-He went over the five numbers under Race until he had every one of them by heart.
+Before he even moved, he brought the sheet back and checked it against the numbers in his head for whatever had dropped while he slept.
 
-Then he must have dozed off, because when he woke it was dark and the sheet was gone.
+Nothing had, so he started again from the top.
 
-He brought it back before he did anything else, before he even licked his shoulder.
+Only then did he get round to his shoulder. The cuts had crusted over hard, and they itched now instead of burning.
 
-He checked each number against the ones in his head, sure that one of them would have dropped.
+It was warmer under the roots, too, warm right through the dirt at his back.
 
-None had.
+The goat had kept him hot all afternoon, so it was probably still that, and he went back to sleep.
 
-His shoulder was itching under its crust instead of burning, and one of the cuts felt narrower under his tongue.
+He woke twice more before morning, and both times the sheet was up before he had lifted his head off the dirt.
 
-It was warmer under the roots than it had been at dusk, which he put down to the goat still sitting in his belly.
+The second time he went straight to Toughness, which he figured had something to do with his torn shoulder, and read it digit by digit against the one he had learned.
 
-He dozed off and woke up to check twice more.
+It hadn't moved. He kept the sheet up anyway, waiting for it to drop, until the strip of slope between the roots started to go grey.
 
-After the last time, he didn't close his eyes again until the dark under the roots started going grey.
+---
 
-By first light the heat in his belly was gone.
+By first light the heat from the goat had gone out of him.
 
-He wasn't hungry yet, but food was the only thing that had moved any of those numbers so far.
+He was sick of watching numbers sit still, and he wanted to see one move.
 
-He wanted to see one move again, so he crawled out the far side of the root plate, away from the open slope, and scrambled up the bank behind it.
+Whatever had left that footprint could be anywhere out on the open slope, so he wriggled the other way, along under the trunk.
 
-The torn toe held in the dirt. At the top he stood still for a second, waiting for his legs to start shaking the way they had on the ledges, and they didn't.
+At the end he had to pull himself up over a root as thick as he was, and he braced for the torn toe to give.
 
-A lizard was lying on a flat rock a little way into the trees, soaking up the first of the sun.
+It held, and his legs didn't shake the way they had on the ledges.
 
-Yesterday he had run further than he had ever run, so he was pretty sure the goat had done something to his legs. He went for it flat out.
+A little way into the trees, a brown lizard about the length of his tail was sunning itself on a rock.
 
-The lizard was gone with one flick of its tail before he was halfway there, and he ran his chin into the stone where it had been.
+The goat's heat had gone down into all four of his legs yesterday, and he had run further than he ever had.
 
-He called the sheet up right there with grit in his teeth.
+So he was pretty sure he was faster now, easily fast enough for one lizard.
 
-The stupid number next to Speed was exactly where it had been all night.
+He crept up to within a few body lengths, ran out of patience and went for it.
 
-*Oh, come on! I ran all the way here yesterday!*
+The lizard was off the rock before he was halfway there, and gone under the leaves while he was still running at it.
 
-After that he went looking for something slower, and in the end he settled for a beetle.
+He stood there panting at the empty rock.
 
-It was trundling over the leaves at the bottom of the bank, black and shiny and about as long as his toe, and it was not going to outrun anybody.
+That lizard had to be fast even for a lizard, so he brought up the sheet and went to Speed to make sure.
 
-He pounced and bit down, and his teeth slid off its back with a click. The beetle kept walking.
+It said 300, the same as all night. Whatever the goat had done for him, none of it had gone into his legs.
 
-He bit again, slower this time and from the side, so his teeth would have an edge to catch on.
+*Then why did I feel fast?!*
 
-They slid off that way too, and the beetle started burrowing under a leaf.
+He was still glaring at it when a beetle came trundling over the leaves by his foot.
 
-*I can't even bite a bug?!*
+It was black and shiny, about as long as his toe, and after the lizard he was happy to settle for something that didn't even try to run.
 
-Bugs had to be softer on the bottom, so he hooked a claw under it and flipped it over. Its legs went mad in the air.
+He pinned it with his good front foot and bit down, ready for a crunch. Instead, his teeth slipped right off the shell.
 
-This time his teeth went in, and even then it took longer to die than anything that size had any right to.
+He shifted his grip and came at it from the side. His teeth slipped off again, and nearly went into his own foot.
 
-He brought the sheet up straight away, because a kill had to be worth something. The EXP line hadn't changed.
+Its legs came out from underneath, so that side couldn't be all shell.
 
-He kept staring at it with one of the beetle's legs still twitching against his lip, waiting for the number to catch up, and nothing came up at all.
+He hooked a claw under its edge and flipped it on its back. The underneath was soft, and his teeth went straight in.
 
-He had bitten the thing three times to get it, so he wasn't leaving it there.
+He kept it pinned while it kicked, and held on a while after the legs stopped, in case it was faking.
 
-He ate it, legs and shell and all, and it crunched between his back teeth and tasted of dirt.
+That had been a proper fight, so it had to be worth something. He brought up the sheet at once and waited.
+
+EXP said 155.
+
+He waited a bit longer, with the dead beetle under his foot.
+
+He had fought that stupid bug for ages, though, and he wasn't walking away with nothing, so he ate it, legs, shell and all.
 
 【EXP +1】
 
-That was it. The goat's heat had sat in his belly until first light, and he waited for even a little of that.
-
-He got nothing, only the one flash and then the leaves again.
-
-Feeling cheated, he called the sheet up and went straight to whatever had moved.
+He could barely wait for the line to fade. Then he had the sheet back up, looking for what had moved.
 
 ━━━━━━━━━━━━━━
 EXP: 156
@@ -127,68 +151,78 @@ Toughness: 295
 Endurance: 247
 ━━━━━━━━━━━━━━
 
-Toughness and Endurance had each crept up a single point.
+There was hardly anything to find. Toughness and Endurance had each gone up by one, and Strength hadn't moved.
 
-Then he found Strength, and it was exactly the number he had gone to sleep with.
+*One?!*
 
-He read it twice in case he had it wrong.
+Any way he counted it, the kill had got him nothing, and eating the beetle had got him a single point.
 
-*I bit it to death! Where's my Strength?!*
+He hadn't killed the goat either, only shoved his face in behind its ribs, and it had paid him a hundred and fifty.
 
-So killing it had got him nothing, and eating it had got him one.
+He had nearly bitten his own foot wrestling that beetle, and it hadn't made any difference. So the work didn't count, and neither did the kill.
 
-The goat had got him a hundred and fifty, and he hadn't even killed the goat, only eaten what something else left inside it. Little things weren't worth the effort, then.
+As far as he could tell, it came down to what he ate and how much of it, and a beetle was one mouthful.
 
-Nearly all of that goat was still lying back there, too. The thing with the foot would come back for it, sure.
+The stupid sheet was even fair about it, and somehow that made him angrier than the one point had.
 
-But it could have been back already, cracked another bone and gone off to sleep somewhere.
+That was a hundred and fifty beetles for one goat, weeks of wrestling bugs to get what one heart had handed him in an afternoon.
 
-Even the scraps of that goat were worth a hundred and fifty of these beetles. If he went slowly and kept stopping to look, he was pretty sure he could get one more go at the inside of it before anything noticed him.
+Most of the goat was still lying back there, though, and he wanted another hundred and fifty badly.
+
+The thing with the four-toed foot would be back for it, but it had eaten its fill yesterday.
+
+Lions in nature videos slept for a day after a big kill, so he figured he had until the afternoon.
+
+He would only go in for one mouthful from behind the ribs and then run. He started back along under the trunk towards the slope.
 
 ---
 
-He went back round the fallen tree and along the way he had run yesterday, thinking about a hundred and fifty the whole way.
+Out on the slope he kept close enough to the trees to dive in if anything moved, and followed the forest edge back.
 
-He kept to the edge of the forest, so he could dive into the trees if anything moved.
+Halfway to the goat, water seeped out of the slope and turned the ground to black mud for a few strides.
 
-Halfway back, the slope dipped where water seeped out of it. His own prints from yesterday were still in the soft ground, three-footed and stumbling all over the place.
+His own tracks from yesterday ran across it, small and lopsided, with one front foot missing from every set where he had held the torn toe up.
 
-He was lifting a foot for the next step when he noticed a print like the one by the goat's head pressed right on top of them, and he stopped with the foot still in the air.
+They swerved round a rock in the middle of the mud. He didn't remember that rock, so he must have dodged it without even looking.
 
-It had four toes and a heel pad.
+Then he noticed the footprint pressed down on top of them, as big as the one by the goat, and he stopped dead with one foot in the air.
 
-It was so deep that the mud had squeezed up round the edges, with his own little prints squashed flat at the bottom of it.
+*That's the same fucking foot!*
 
-He hoped it had only crossed his trail on the way to the goat, so he looked for the next one.
+He made himself look further along the mud. There was another one past it, and another, each set down squarely over his own tracks.
 
-There was another further on, and another, and they didn't come straight across the dip.
+They went round the same rock his did. Something that size could have stepped over it without noticing, so why had it gone round?
 
-They went round the same clump of reeds his own prints went round, out to the edge where he had veered, and back again.
+They pointed the way he had run, too, back towards the tree.
 
-Every one of them pointed the way he had gone yesterday, towards the tree.
+*It's following my smell?!*
 
-*Shit. It's following me.*
+Running would have been the smart thing. He had to know where they went, though, so he followed them back, keeping to the grass beside the mud.
 
-He forgot all about the goat and followed the prints back. The tree was the only place he had, and he needed to know if they went there.
+He lost them in the grass, and for a few strides he let himself hope that was the end of them.
 
-He kept in under the trees well off to one side, flattening at every sound and trying not to make any of his own.
+Then they turned up again in a bare patch further on, still pressed down on top of his.
 
-The prints went on along the slope wherever the ground was soft enough to hold them, all the way to the fallen tree.
+They only stopped showing where the grass gave way to dead leaves, a few strides short of the fallen tree he had slept under.
 
-Where the grass gave way to the leaf litter under it, they stopped showing.
+He crept round the far end of the roots, the end he had never been near, ready to bolt if anything was lying there.
 
-He crept round to the side of the root plate facing the slope, the side he hadn't crawled out of this morning.
+Nothing was, but the leaves were pressed flat in a patch bigger than the goat.
 
-The leaves there were pressed flat in a patch longer than the goat had been.
+He stared at it, hoping something had only rolled over there in passing.
 
-The patch didn't lie straight along the roots.
+But the patch bent round the end of the roots in one long curve, and its inside edge ran right up against the dirt wall.
 
-It curved round them, close in against the wood and the dirt, right round the hollow where he had been asleep.
+His hollow was on the other side of that dirt, a body length in.
 
-*It slept right next to me?!*
+He had slept all night with his back pressed warm against it.
 
-He stood at the edge of the flattened leaves, too scared to step onto them.
+Something that size had come along his trail in the dark, lain down right there and got up again, and he hadn't heard a thing.
 
-One end of the curve lay right across the gap he had crawled in through.
+*Why didn't it eat me?*
 
-He couldn't think of one reason why something that size would lie there while he slept and then leave.
+He backed away from the flattened leaves a step at a time, too scared to turn his back on them.
+
+Under the roots was the one place it knew to find him, and out on the slope it would see him from anywhere.
+
+He couldn't choose, so he just kept backing up.
