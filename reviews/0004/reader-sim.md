@@ -1,33 +1,37 @@
-chapter-sha256: 9165a558d9a0d604064fa2937f534b10800a164cd8194913af028a2c1f4dfc4a
+chapter-sha256: aa37b5050b0053a056e8c4c3dfe25706a2f1453d155426c5d63328e9e09dae88
 
 
-# Reader simulation: chapter 0004 "Leftovers" (v3)
+# Reader simulation, chapter 0004 "Leftovers"
 
-Read: book page (synopsis after ---), chapters 0001-0004 in full.
+Read: book page, chapters 0001-0004 in full (the whole book so far).
 
-## A. The binge reader
-1. Dip: "He lay there with his chest heaving, waiting for the cough..." The regret about leaving the goat is a beat they skim. They also skim the opening cloud-descent paragraph as "climbing, again" after two chapters of ledges, though it is short enough not to hurt.
-2. Clicks next: yes. The status screen is the genre payoff they've been waiting for, and "Race: ???" plus the numbers give them something to decode (what's normal? why is Senses double everything?).
-3. Expects: he pokes at the screen, learns how EXP works (eat hearts, get EXP), and the footprint owner shows up within a couple of chapters.
-4. Best: the leg bone groove that his whole snout fits into, then his foot not filling one toe print. Worst: the screen itself is a stock trope, and nothing in it yet surprises them.
+## A. The binge reader (hundreds of monster-MC / progression novels)
 
-## B. The bus reader
-1. Dip: same paragraph, "He lay there with his chest heaving..." After the run, the chapter idles for a paragraph before the screen.
-2. Clicks next: yes. A monster big enough to swallow him is out there, and a game screen just appeared. Both make them want the next chapter.
-3. Expects: a game-style level-up, and the big beast hunting him.
-4. Best: climbing inside the goat and liking the heart ("Why is this good?!"). Worst: the half-paragraph about leaving the goat behind.
+1. Dip: "When his breath started coming hard, he braced for the cough..." through "Neither came. Once his breath slowed down...". The no-cough beat already landed in ch1 (deep breaths, no coughing fit), so the run reads as a repeat, and the hiding-under-roots part is a pause between the footprint and the status screen. He skims to the box.
+2. Clicks next: yes. The status screen finally showed up and he wants the numbers explained: what Race ??? is, why Senses is 600 when everything else is ~250-300, and whether eating hearts is the levelling route.
+3. Expects: next chapter he works out how the screen works, links the EXP to the heart, and the bone-cracker comes back to the goat while he is nearby.
+4. Best: the footprint, "He was standing in one toe". Worst: the screen itself is a very familiar trope; the only thing keeping it from feeling generic is that it reacts to him eating, not killing ("I didn't kill anything!"). That line has to carry a lot.
+
+## B. The bus reader (one chapter at a time on the phone)
+
+1. Dip: the start, "By midday Luke had climbed down into the cloud..." to "his legs nearly folded with relief". It's fine but it's a fourth chapter that opens with climbing down the mountain hurt and hungry. Short enough that she doesn't drop.
+2. Clicks next: yes. Gross-funny eating inside the goat, a real scare with the footprint, then the game screen. "Where's my name?!" is a light, fun hook.
+3. Expects: he gets a name on the screen (maybe "Lucky"), and the big thing shows up.
+4. Best: "Why is this good?!" while gagging on flies; it's gross and funny at once. Worst: every sentence is its own paragraph in this chapter only. Chapters 1-3 used normal paragraphs, so on the phone this one suddenly scrolls like a list and the eating scene feels chopped.
 
 ## C. The "I called it" reader
-1. Dip: "【EXP +150】" then the paragraph where he decides his brain is showing him things. They saw the system coming once the heart gave him the hot warmth, and the "I'm hallucinating" beat is the expected beat.
-2. Clicks next: yes, narrowly. What decides it is the small mysteries: EXP 155 when he only saw +150 (they guess the egg gave 5 and want it confirmed), Race "???" for something that is plainly a dragon, and the empty Name.
-3. Expects: eating hearts is how he grows, the egg counted for 5, and the name line fills in once he names himself.
-4. Best: "Where's my name?!" as a closer: he ignores the obvious mystery and fixates on the one personal to him. Worst: the "hallucination" reading of the first popup, which they saw coming.
 
-## Problems
-- Shared dip (A and B): the paragraph "He lay there with his chest heaving..." with the goat regret. It reads like a pause before the screen. Fix: trim it to the listening-for-the-beast part plus one line of regret, or fold the regret into the checking-himself paragraph so the run flows straight into the warmth and the screen.
-- Minor (C): the "my brain is showing me things" beat after +150 is predictable. Fix: shorten it to one quick dismissal so the screen arrives sooner, or give him a more specific (wrong) theory.
-- Minor (A): the stat numbers have no scale yet. Not a fix for this chapter, but the next one should give the reader something to compare them to soon.
+1. Dip: none strong. Slight dip at "He limped down the length of the goat looking for anywhere softer..." because she already knows from the egg that his teeth fail and he'll find a soft way in.
+2. Clicks next: yes, because the stat block raises questions she can't call yet (Race ???, empty Class/Level/Storage, why Senses is double everything).
+3. Expects: she called that eating a heart gives power the moment he bit into it (the book page says people eat dragon hearts to grow stronger), so the EXP didn't surprise her. Now she predicts: the marrow-eater returns, and he will have to choose between hiding and stealing more food from it.
+4. Best: the bone groove his whole snout fits into; she didn't see the size reveal coming that way. Worst: the EXP-from-heart beat was guessable from the blurb.
 
-All three would click next; the shared dip is one short paragraph, not a dead stretch.
+## Problems and fixes
+
+1. Formatting: ch4 puts every sentence on its own line, unlike ch1-3. On a phone this reads choppy and makes the chapter feel like a different book. Fix: regroup into normal paragraphs like the earlier chapters (e.g. the cloud descent as one paragraph, the goat discovery as one, the climb inside and eating as two or three).
+2. Repeat beat: the "braced for the cough... It didn't come" moment repeats ch1's deep-breath discovery. Fix: cut it, or give it a new turn (he notices he has run further than he ever walked in his old life), and trim the roots/hiding stretch so the status screen arrives sooner after the scare.
+3. Guessable EXP source (minor): the blurb tells readers hearts give power, so the heart-to-EXP link isn't a surprise. Not a blocker; the chapter's surprise is the footprint, and the stat block's open questions carry the hook.
+
+Two of three would click next (all three would), and no two readers named the same dead stretch (A: the run/hiding; B: the cloud descent; C: the soft-spot search).
 
 VERDICT: PASS
