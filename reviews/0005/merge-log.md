@@ -93,3 +93,18 @@ Failed role this round: thought-audit. Repeated should-fix items from passing ro
 ## Round 4 (c0005v4): not all passed
 - Failed: fun, hunt-shape, hunt-sense, sections, reader-sim. Final text is c0005v4 (1,843 story words); the chapter text was not touched in bookkeeping.
 - Bookkeeping redone on the c0005v4 text: new details in `outlines/0005.md`, `bible/characters/mc.md` CURRENT STATE, `plot/threads-open.md` (T01, T16, T21 already fed, unchanged), summaries L1 and L2 (check passes), `STATE.md`.
+
+## Round 4 merge (c0005v4 to c0005v5)
+
+Failed roles this round: fun, hunt-shape, hunt-sense, sections, reader-sim. Repeated should-fix items from passing roles applied too. 1,800 story words, paragraph check ok (median 18.5, 86% at 25 words or fewer, max 35), lint: only the outline's blood-results comparison (L13) and the long flowing sentences L13 and L65 (the warm-dirt plant) left, all exempt as before.
+
+### Must-fix flags
+- **L51 ", even though it had never been on anything" spells out the joke (fun, hunt-shape, hunt-sense, sections; voice-match and fresh-eyes noted it too): fixed.** The clause is cut. Sections also asked that the panic not go flat, fresh-eyes that "it" get a clear antecedent, and series flagged "He blinked hard and" as a phrase shared with 0004 L183. One line satisfies all: "He jerked his head from side to side and searched the whole hollow for the sheet." No blurt restored: this line has flipped three times already (v1 "?!" count, v2 portable, v3 quip), so per the round 3 decision it stays a body action. Sections' "*Where did it go?!*" rejected for the same reason (a fourth "?!" and a flip back).
+- **Dead stretch in the night section, four "nothing changed" checks in a row (reader-sim A and B, the NOT PASS rule): fixed.** Cut the first-waking check ("Before he even moved...") and the dark-sheet clause, and folded "He woke twice more..." into one line: "Every time he woke after that, he had the sheet up before he lifted his head off the dirt." Kept as reader-sim asked: the dusk beat (he learns to summon it), the warm-dirt plant as its own paragraph (T21, the ending depends on it), and round 2's heart line "The last time he kept it up and watched it for a number to go down. He was still watching when the strip of slope between the roots started to go grey." (heart carrier; round 2 wording kept, only "The second time" became "The last time"). The morning's "sick of watching numbers sit still" still points back to it.
+
+### Should-fix and minor items
+- **"scowled" (L103) and "scowling" (L107) four lines apart (slop nit, series; two reports): fixed** as "He was still sulking over the 300". Slop's "glaring" rejected again (round 1 cut a repeated "glared"; L3 has one).
+- **Partial second sheet confuses (reader-sim B): fixed** in the lead-in, per `bible/system-format.md` 2.5 (the page prints only the lines his eyes go to, and the lead-in says where): "...and then he had the sheet back up and went straight to whatever had moved." Sheet block unchanged (engine output).
+- **Reader-sim watch item (reader C reads the beast as protective):** not a chapter fix; for the 0006 plan.
+- **Slop nits L53 set-up and L133 recap, stakes' drink at the seep, reaction-audit N1:** not taken, single reports, optional, as in earlier rounds.
+- **Lint:** one new hit (a 33-word night sentence from the first fold) fixed by splitting it back into round 2's two sentences.
