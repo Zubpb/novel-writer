@@ -1,48 +1,44 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Reaction audit: 0004 "Leftovers", version c0004v1
+# Reaction audit, 0004 (c0004v1)
 
-Read in order: the full context.py checker list (benchmark in full, rulebook, SKILL.md "Learned from the author", voice examples, style guide, bible, arc 1 plan, outline 0004, mc.md, 0001-0003), plus the rules table in `reports/Human inner voice in webnovels.md`.
+Read: role file, Shadow Slave ch2 benchmark, mc.md CURRENT STATE, author-voice "Learned" list (headings plus the paragraph rule), the chapter and its outline.
 
-## Beat list with verdicts
+## Beat list (line numbers from `cat -n`)
 
-Questions 1-17 per beat. Only the fails and notable passes are written out. Everything not mentioned is a yes on the good questions and a no on the bad ones.
+1. **Into the cloud (3-7).** L3 "worse than the dark, because last night his eyes had at least worked" is his grievance carried by the narration (benchmark style). L7 dead-end ledges: hard effort, no thought, correct (Q11). L7 alone is a report of moves; acceptable because it's one line. PASS.
+2. **Flat ground, water (9-13).** Legs nearly fold (body), shoves his face in and drinks until he has to come up for air (action, needs drive it). PASS.
+3. **Cuts not healed (15-17).** He licks the shoulder (action), wrong expectation (he'd half expected to be fixed), petty jab at "that stupid bird" sitting on her eggs. Good lopsided resentment. Note for the sense hunter, not mine: L15 "Back in the egg, the ache had drained out of his arms" is unclear (inside his own egg? the hawk egg he ate? "arms" on a dragon?). PASS.
+4. **Smell (19-21).** Stomach clenches before any thought; he notices it as his own cheek-blood, stronger. Specific. PASS.
+5. **The carcass (23-33).** Stops dead, then flies on the open eye, reasoning "nothing alive would let flies do that" on the page. *That's a goat?!* is an outraged blurt aimed at the thing in front of him, literally true (goat face, horse size). Not a closer: L33 "Still, ... one egg" carries on with need. PASS.
+6. **Bite fails (35-37).** Teeth skid, click in the jaw (body), works the jaw, "the stupid hide didn't even have a mark on it" (petty, takes it personally). PASS.
+7. **Something ate here first (39-45).** Drops flat, stares at slope and trees, ready to bolt. Size fits what he knows at this point (no scale yet). PASS.
+8. **Deciding to climb in (47-55).** Cramp first, drooling "anyway", "he really did not want to", then reasons it out (teeth can't get through the outside). Real weighing on the page. PASS.
+9. **Eating (57-71).** Flies in eyes, holds breath until his chest burns, bites too easily and nearly gets his tongue, likes it, gags, *Why is this good?!* (outraged at himself, fits his state), second mouthful anyway. Disgust and appetite fighting is the human, lopsided reaction. Beat ends on action, not the thought. PASS.
+10. **Overeating (73-75).** Reason given (the last meal nearly got him killed). PASS.
+11. **The warmth (77-79).** Narration only; he doesn't do anything with the itch. Slightly drained (Q17). Optional, see R2.
+12. **Backing out (81-85).** Stomach scrapes the bone, wobbles, plants feet wide. Funny from what his body does, not a quip. PASS.
+13. **First notice (87-99).** Blinking at the grass, swings his head round for whoever put it there (wrong conclusion that someone did), gamer knowledge used to reach a wrong verdict (he killed nothing, so it's his brain). "What the hell had been in that heart?" blames the food: wrong in a funny way. PASS.
+14. **The bone (101-113).** Foot slides (body first), "He wanted them to be cracks" so he checks with his snout and it fits: the best beat in the chapter, denial turned into an action. *Oh, shit.* is the one swear Q11 allows. PASS.
+15. **Footprint (115-123).** Puts his foot in the toe mark to test whether it's real (his noticing, his action). "all the warmth from the goat went out of him at once" sits close to a stock body phrase but is tied to the literal meal warmth; keep. PASS.
+16. **Fear at full size (125-135).** Looks for the next print (action), then L127 "He was too scared to move.", then the reasoning: it's coming back, he's standing in its food, smaller than the scraps. Size is right for the author's note on 0002 (fear for his life). *Please don't come back yet.* is a raw plea, not composed, and the beat goes on to action. L127 is a plain feeling word (allowed by the benchmark) but it says what L137 then shows ("his legs only shook under him"), and it's a lone flat line at the chapter's biggest moment. Optional, see R1. PASS.
+17. **The run (137-147).** Legs fail, second try throws himself forward, three legs, looks back. Cough braced for, doesn't come, keeps going: one action, no comment, as the outline asks. Pain concrete (ribs stab per breath, shoulder pulls per stride). PASS.
+18. **Hiding (149-161).** Crams himself in, listens for both cough and footsteps. L155 resentment at leaving the goat to the thing: petty and wrong-sized in a good way (he just fled for his life and is sulking about leftovers). Checks wounds. PASS.
+19. **The sheet (163-195).** Jerks back and bangs his head on a root (body first), blinks, turns his face into the dirt and the lines come with it (tests it), rules out dizziness (his own earlier excuse, now dead), waits "in case it was still loading" (a gamer's wrong guess), *Where's my name?!* Ends the chapter on a thought; the benchmark ends on one too and this is a raw outraged blurt aimed at the line, not a deep closer. PASS.
 
-1. **L3, climbing down through the cloud.** Body first (shoulder burning, ribs on rock, hanging off his front claws, kicking). He's in danger and gets no thought (Q11 pass). He reasons that "it was worse than the dark, because last night his eyes had at least worked". PASS.
-2. **L5, flat ground and water, cuts still open.** His legs nearly fold, and he shoves his whole face in the water because he's thirsty (need drives it). His healing guess comes from evidence ("Back in the egg, the ache had drained out of his arms..."), and he tests it by licking the cuts. PASS.
-3. **L7, *Greedy bird. She's still got two left.*** Petty and lopsided (Q3 yes), because he ate her egg and calls her greedy. It's bitter, not witty (Q12 pass), and literally true that two eggs are left. It closes the beat (Q13), but the anger is aimed at her, the way Sunny's sour lines are. PASS.
-4. **L9-11, the smell, then the carcass.** He gets the body first (belly in the grass, ready to bolt, frozen). He notices the flies on the eye and reasons from it ("Nothing alive would let flies do that, so he crept closer"). *That's a goat?!* fits what he sees (the features say goat, the size says no). PASS.
-5. **L13, teeth skid off the hide.** Hunger comes first ("all he had eaten since he hatched was one egg"). The jaw click calls back 0003. "the stupid hide" carries his attitude in one word. He keeps going and limps round the goat. PASS.
-6. **L15, stripped ribs.** He works out that "something had eaten here first" and checks the slope, a small fear for a small clue, which is the right size. "drooling anyway" puts need over disgust. PASS.
-7. **L17, deciding to climb in.** He weighs it on the page and then acts. PASS.
-8. **L19-21, eating the heart.** Flies, then breathing through his mouth, which is worse: this is the order of events doing the joke (rule 10). Gagging is the body. *And dragons are supposed to love this stuff?* is sulky and a dragon-only idea (allowed). It's close to a paste-test fail, because any monster-reincarnation novel has this line. Not must-fix. PASS with a note.
-9. **L23, gorging, then the warmth.** He reasons about his need (the last meal nearly got him killed, and he doesn't know when the next one is). "He held still and waited for it to turn into a cramp" is his old body's distrust, used as a stance. PASS.
-10. **L25, backing out stuffed.** The stomach scraping over bone and the wobble are physical comedy with no wink. PASS.
-11. **L27-31, `【EXP +150】`.** He blinks and swings his head round looking for a source. His gamer brain gives the reasoning (EXP means a kill, and he didn't kill anything). His wrong conclusion is that he's dizzy and seeing things (Q3 yes). *What was in that heart?!* blames the food, which is wrong and fits. A big thing is played small, which is right here. PASS.
-12. **L33-37, the groove in the bone.** He nearly goes over (body first). He wants the grooves to be split cracks and tests that with his snout, which is denial through action (rule 9, done well). *Its teeth are bigger than my face?!* is literally sound, but it's the third "X?!" blurt in the chapter (L11, L31, L37). See the note below. PASS with a note.
-13. **L39-41, the wet skin and the footprint.** He measures with his own foot ("It didn't fill it"). The body reaction is tied to this chapter ("all the warmth from the goat went out of him"), not a stock phrase. He looks for the next print (action). L41 sizes the fear to his life: "standing right in its food... smaller than the scraps". This fixes the author's 0002 note (Q15 pass). PASS.
-14. **L43, *Please don't come back yet.*** Raw, not composed, and not a joke while he's terrified (Q11 pass). PASS.
-15. **L45, the run.** His legs fail first, and then he throws himself forward. He keeps looking back. The cough he braces for and that doesn't come sits inside the action sentence, as rule 17 asks. His pain is concrete (ribs, shoulder). Note: the "banister" clause adds a staircase detail that 0001 never had. It's one clause, it has a trigger and it carries no mood, so it isn't flagged here, but continuity should list it as new canon. PASS.
-16. **L47-49, under the roots, *And that thing just gets all of it?*** He sulks that the monster gets "his" leftovers moments after running from it, and he couldn't get through the hide anyway. That's the chapter's best petty, lopsided beat (Q3 and Q6 yes). Sulky mood, aimed at the thing. PASS.
-17. **L51, the warmth again, then the sheet.** He's checking the cuts and feeling his cheek with his tongue (body first). "even though he wasn't dizzy any more" breaks his hallucination theory without spelling it out. PASS.
-18. **L70, the Name line.** He goes to the Name line and checks again in case the rest is slow (his noticing). Q17 note: the screen staying, which proves him wrong about seeing things, gets almost no reaction from his body, and the last clause ("stared at the empty line") is a closing camera shot (rulebook rule 4). He can't act on the name here without stepping on the arc's heart moment A (trying to say his name), and 0005 owns the reading. So this is optional. PASS with a note.
+Thought count: 5 italics plus 1 free-indirect question plus attitude in narration ("stupid hide", "that stupid bird", "worse than the dark"). Lower than the benchmark's 13, but every one is aimed at something in front of him and none are forced. The quietest stretches are 77-85 and 141-161; both are effort or exhaustion, where Q11 wants little.
 
-## Replacements (optional, none must-fix)
+## Replacements (optional, not must-fix)
 
-**A. L37, the third same-shape blurt.** Replace the thought with a body reaction tied to the meal:
-> He wanted them to be cracks from when the bone split, so he put his snout into the nearest one to check, and his whole snout fitted. He jerked it back out, and the taste of the heart came straight back up his throat.
+**R1, L127.** Replace "He was too scared to move." with:
+"He didn't take his foot out of the toe mark."
+Checks: body/action instead of a label; specific to this scene (fails paste test as it should); no quip; leads straight into the reasoning at L129 and the leg failure at L137 without saying the same thing twice. No new canon.
 
-Checked against 1-17: body first, and he notices the groove fitting. His wrong hope gets answered. The action is the jerk. There's no thought and no quip, it passes the paste test (the heart is only in this chapter), and it adds no new canon. It also breaks up the "?!" run (L11, L31, L37), which thought-audit owns.
+**R2, L79 (append).** After "...where the cuts stopped burning and started to itch." add:
+"He rubbed the shoulder against the nearest rib before he remembered what was on it."
+Checks: body, action, a wrong move that's funny from what he does, not said; no thought; no new canon (flies and blood already on the ribs). Pass on 1-17.
 
-**B. L70, the last sentence.** Give him one pull against his hallucination theory instead of the camera shot:
-> He looked again in case the rest was slow, but the dashes stayed, and he lay under the roots with his heart still going and kept his eyes wide open, in case blinking made the whole thing go away.
-
-Checked against 1-17: body (heart, eyes). It's lopsided: a minute ago he wanted it to be his imagination, and now he's scared it'll vanish. The action is pointless and human. There's no thought, it doesn't touch the name heart moment, and it adds no new canon.
-
-**C. L21 (only if thought-audit wants it changed).** Make the disgust specific to this meal instead of stock: *It's still warm?!* No. That claims a fact (body heat) the page doesn't support. Leave L21 as it is. No forced fix.
-
-## Petty or wrong beats per scene
-
-One scene. There are 5 petty or wrong beats: greedy bird, "brain showing things", what was in the heart, hoping the grooves were cracks, and "that thing just gets all of it".
+## Petty or wrong per scene
+Descent: 2 (stupid bird, expected healing). Goat: 5 (stupid hide, someone put the line there, blames the heart, wants the grooves to be cracks, tests the toe print). Run and hiding: 2 (sulks over the leftovers, "still loading").
 
 VERDICT: PASS

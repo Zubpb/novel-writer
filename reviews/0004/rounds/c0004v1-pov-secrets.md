@@ -1,29 +1,35 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
 # pov-secrets check, c0004v1
 
-## 1. Only what he knows
-No narrator foresight found. Everything stated is seen, felt or reasoned by him on the page (the "it was coming back" chain at line 129 is his own reasoning; "bigger than a horse", "EXP" from games, are normal 20-year-old Earth knowledge).
+Read: role file, voice benchmark, CLAUDE.md, bible/secrets.md, plot/threads-open.md, mc.md (CURRENT STATE), 0003 in full, 0001 summaries (cough setup), outline 0004, chapter.
 
-Nit (not must-fix), line 17: "while that stupid bird sat up there on her two eggs." He is below the cloud and can't see her; as written it reads as narrated fact. Smallest fix: "while that stupid bird was probably sitting up there on her two eggs."
+## 1. Only what he knows
+No narrator foresight, no outside knowledge. Every inference is his and is shown as his reasoning: the marrow ("scooped the inside out", then "still wet and shiny, which meant ... today"), the size of the owner (snout in the groove, standing in one toe), the return ("not going to forget about the rest of the goat"). "That stupid bird was probably sitting up there on her two eggs" is a guess, marked as one, and matches 0003 (two eggs left). The system lines are described only as he experiences them ("not in the air or on anything, only there in front of his eyes"). He identifies the heart, which a 20-year-old can. No problems.
 
 ## 2. Feelings fit his life
-- Line 15 ("Back in the egg, the ache had drained out of his arms on its own") matches 0001 line 39 exactly. OK. (Readers may briefly confuse "the egg" with the hawk egg from 0003; a style matter for other checkers. Optional: "Back inside his shell, ...".)
-- Line 143 cough: "always" refers to his old life, matching the 0001 setup. OK.
-- No grief for the dragon mother, no family errors, Lily not mentioned. OK.
+"back home a breath this hard had always ended in one" uses his human life only; no dragon-mother feeling anywhere; no grief beats that don't belong to him. Fear is sized to what he has seen. Fine.
+
+Note (not must-fix, continuity's call): 0001 already showed deep breaths without a cough (summary: "his lungs fill to the bottom without a cough"), so bracing for it here reads as habit under fear, which works. 0001 also has him "laugh until he coughs"; a laughing cough is a different thing, no clash on the page.
 
 ## 3. Secrets stay hidden
-- T21 (foster mother): the footprint is described plainly as a monster's; the left heart (line 49, "still there, torn but mostly whole") is an ordinary detail, nothing points at it being a gift. Good.
-- T16: "he had not killed anything" (line 95) and "What the hell had been in that heart?" (line 99) read as his natural confusion; they connect eating to EXP, which is the open mechanic, not the secret (system is dragon-made). Not too pointed.
-- T01: sheet shows Race ???, -- fields; he reads only Name. No explanation offered. Good.
-- Nothing contradicts secrets 1-9.
+- Foster mother (T21): the footprint is four toes and a heel pad, nothing dragon-specific, nothing about scales or claws that would echo his own feet. The heart is "torn but mostly whole" and left behind like the rest of the soft middle; nothing marks it as set aside for him. Good, reads as a gift only on reread.
+- System eats-to-grow (T16): "*EXP? For what? I didn't kill anything!*" is an honest gamer reaction, not a pointer; it doesn't connect eating to the EXP. Fine.
+- Race: ??? (T01): shown, not commented on; he reads only the Name line. Fine.
+- His teeth failing on hide (secret 4, true dragons start weak): plain physical failure, no explanation. Fine.
+Nothing contradicts any secret.
 
 ## 4. Threads planted or touched
-- T01 planted (first sheet, "Where's my name?!").
-- T16 fed (EXP appears only after eating; "he had not killed anything").
-- T21 planted (goat leftovers, footprint, the heart left behind).
+- T01 planted (first sheet: Name --, Race ???, Class --, Level --, Storage --; "*Where's my name?!*").
+- T16 fed (first system line right after eating; "I didn't kill anything").
+- T21 planted (half-eaten goat, cracked marrow bone, footprint "wide enough for him to lie down in"; heart left).
+- Chapter-1 cough setup paid (run: cough braced for, doesn't come).
+- T18 not touched this chapter ("back home" only).
 
 ## 5. Original story
-Nothing taken from Shadow Slave's setting or tropes. The status sheet is the project's own canon system format.
+Scavenging a big predator's kill on a mountain is ordinary wildlife survival; the sheet follows the decided system format. Nothing taken from Shadow Slave's setting, premise or structure.
+
+## The author's line ("When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning")
+Not in this version. The chapter now has "He licked his shoulder and hissed. The cuts hadn't even started to close." That is fine for POV (he learns it by tasting and the sting). No flag.
 
 VERDICT: PASS

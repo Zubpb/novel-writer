@@ -1,31 +1,34 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
-# Natural check (forced beats), chapter 0004, version c0004v1
+# Natural check (forced-check.md), 0004 c0004v1
 
-Read: role file, chapter, outline, mc.md, chapters 0001-0003.
+Each planned element: cause, timing, size, seams, earned feeling, meaning with growth.
 
-## Elements
+1. Beat 1, down through the cloud and out onto the shoulder: NATURAL. It continues 0003's descent, the dead-end ledges come from not being able to see, and the relief at flat ground follows from three chapters of drops.
+2. Plant "wounds don't heal" ("He licked his shoulder and hissed. The cuts hadn't even started to close."): NATURAL. He has just drunk and is lying still, so licking a sore wound is plain animal behaviour, and it gets two short lines. The author's flagged line ("When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning") is no longer in this version. The current pair is short, gives a physical action and a reaction, and has no narrator summary. Keep it.
+3. The bird grudge ("That stupid bird was probably sitting up there..."): NATURAL. The sting causes it, and it fits his pettiness.
+4. Beat 2, the smell leads him to the goat: NATURAL. The smell has a cause (the same as the blood from his own split cheek), and he takes three steps (sees something big, sees the flies on its eye, works out that it's dead). He isn't simply handed a carcass.
+5. The hide skid: NATURAL. Hunger makes him go for the nearest leg first, and the failure is shown as a physical result (click in the jaw, no mark).
+6. Climbing into the ribs: NATURAL. Both causes are on the page: the hide beat him, and inside "nothing was in the way". His reluctance makes it read as a choice rather than a plot step.
+7. Eating to bursting: NATURAL. It's given a reason ("the last meal... nearly got him killed by a bird"), and the gagging and the "*Why is this good?!*" are sized to a 20-year-old's mind in a dragon's mouth.
+8. The warmth and the itch: NATURAL, and it's sized right. It's compared to the egg once, and the itch is the only visible change, so it isn't a big heal handed to him.
+9. Beat 3, `【EXP +150】`: NATURAL. It shows up right after a meal, at the moment of the wobble, and he doubts it for a reason he has (dizzy, stuffed). "*I didn't kill anything!*" is a real gamer reaction, used once.
+10. Beat 4, the groove under his foot: NATURAL as the physical cut from beat 3 to beat 4. One seam inside it (minor, see the flag below): he checks whether the grooves are cracks by putting his snout in one. Snout size doesn't tell a crack from a bite, so the action exists to deliver the outline's "his whole snout fits".
+11. Wet marrow, so the kill is from today: NATURAL. He looks at the split bone and sees it.
+12. The footprint: NATURAL. He goes looking for tracks for a reason (which way did it go), and a print too big to read as a print until he's standing in it is believable. "He was standing in one toe" is the outline's image, earned by what he does.
+13. Beat 5, the fear at full size: NATURAL. Freezing in the toe mark, then reasoning it out, then legs that won't work, then throwing himself forward: that order is how fear works. It doesn't get a gamer quip, which is right for this moment.
+14. The heart beat (the cough that doesn't come): NATURAL. Running hard is the trigger, and the brace has one short reason clause ("because back home a breath this hard had always ended in one"), which a new reader needs. "too scared to stop and wonder why" keeps the meaning out of the narration. The echo under the roots ("waiting for the cough to catch up with him") is a real after-effect, not a second push.
+15. Growth felt (legs land under him, he gets much further than his ribs allow): NATURAL. Fear drives it, and nobody stops to name it.
+16. Resenting the goat he left: NATURAL, just about. "caught himself thinking about the goat again" is a small seam, but a stuffed, stingy survivor brooding over food he left is in character, and the pause after the run gives it room. It doesn't need a change.
+17. Beat 6, the sheet: NATURAL. The heat building through him and his checking himself over set it up, and "feeling along the split in his cheek with his tongue" is a small, real action for it to arrive on. His tries to get rid of it (jerking back, turning his face, swiping through "Strength") come in the order a person would try them. Waiting "in case it was still loading" is the one gamer reflex here and it's earned. "*Where's my name?!*" comes from the first line he reads, and it isn't a fake cliffhanger.
 
-1. **Down through the cloud (lines 3-11).** NATURAL. Continues 0003's last line (he set off down the mountain); the two dead-end ledges come from not seeing. Short, as planned.
-2. **Water (line 13).** NATURAL. Thirst plus the trickle he then follows (and which later makes the mud for the footprint, so the footprint's mud is planted, not convenient).
-3. **Wounds don't heal (lines 15-17).** NATURAL. Cause: he licks the shoulder after drinking; the expectation is earned (0001 line 39, the ache in his arms draining away). The jab at the bird fits his petty streak.
-4. **Smell, carcass, "That's a goat?!" (lines 19-31).** NATURAL. Hunger and the blood smell pull him there; the flies on the eye is a real reason he dares come closer.
-5. **Hide skid (lines 35-37).** NATURAL. Same failure as the egg, one line, clear physical picture (the click in the jaw), as the outline wants for 0011.
-6. **Opened chest, warning sign, still goes in (lines 39-55).** NATURAL. He sees that something ate here, checks, sees nothing, and the stomach cramp overrides him. That is his impatience and hunger, not the outline. "Really did not want to" plus the only way in being between the ribs gives the cause.
-7. **Eating, "Why is this good?!" (lines 57-75).** NATURAL. Size is right: gagging, flies, then giving in. Line 73's reason for overeating (last meal nearly got him killed, no idea when the next is) is his own logic and reads fine.
-8. **Warmth (lines 77-79).** NATURAL. Compared with the egg in 0003, which he lived through.
-9. **First notice `【EXP +150】` (lines 81-99).** NATURAL. Lands at the moment he's full and wobbling out of the ribs; doubt is caused by the dizziness he just felt; the game knowledge is one reflex, not a quip.
-10. **Groove, bone, footprint (lines 101-125).** NATURAL. Physical cause (his foot slides while he watches the air); wanting the grooves to be cracks and testing with his snout is a real person's denial; the toe-mark test is the same move. "Today" is earned from the wet marrow.
-11. **Fear at full size (lines 127-137).** NATURAL. Frozen first, then he works out what it means, then a plea. Proportional to the trigger; no comforting reasoning, no quip.
-12. **Heart beat: the cough that doesn't come (lines 143-147).** NATURAL. Planted in 0001 (lines 25-27); the trigger is new (running, not shouting), so it isn't a repeat of 0001's moment, and there is no meaning line bolted on. Line 151 ("waiting for the cough to catch up with him") is the same reflex lying down; fine.
-13. **Resentment about leaving the goat (lines 153-155).** NATURAL. Comes only once his breath slows; petty and true to him.
-14. **Checking himself over (lines 157-159).** NATURAL. He just ran with open cuts.
-15. **Warmth peaks again (line 161).** Borderline, not FORCED. The return has no cause on the page except "the chapter needs the peak". But the cause is already there: line 123 says the fright knocked the warmth out of him, so tie it back.
-    - Line 161 now: "While he was checking, the warmth came back up through him, stronger than it had been while he was eating, until he was hot all the way through and shaking with it."
-    - Suggested: "While he was checking, the warmth the footprint had knocked out of him came back up through him, stronger than it had been while he was eating, until he was hot all the way through and shaking with it."
-16. **The sheet (lines 163-195).** NATURAL. Arrives while his attention is on his own body, at the peak of the warmth; testing it (head bang, turning into the dirt, "not dizzy any more") is the reaction a doubter would have; "still loading" is a small gamer reflex, and ending on the Name line is a real thing arriving, not a fake cliffhanger.
+## Flags
 
-## Notes (not must-fix)
-- The author's latest note says paragraphs feel too long compared to Shadow Slave. This chapter already runs one or two sentences per paragraph, so nothing to flag here for this role.
+Minor (a reader may not notice; not blocking):
+- Line: "He wanted them to be cracks from when the bone split, so he put his snout into the nearest one to check, and his whole snout fitted."
+  Problem: the check doesn't test what he wants to know, so it reads as a way to deliver the outline's size line.
+  Replacement: "He wanted them to be cracks from when the bone split, but they ran side by side down the bone, evenly spaced, and when he put his snout to the nearest one, his whole snout fitted in it."
+
+No FORCED element a reader would notice.
 
 VERDICT: PASS

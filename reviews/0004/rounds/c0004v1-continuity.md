@@ -1,25 +1,32 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
-# Continuity check, 0004 (c0004v1)
+# Continuity check, 0004 "Leftovers" (c0004v1)
 
-Read: role file, STATE.md, mc.md, glossary, system-format.md, places/the-mountain-region.md, `stats.py log --chapter 0004`, outline 0004, chapters 0001-0003, this chapter.
+Read: role file, STATE.md, mc.md CURRENT STATE, glossary, system-format.md, places/the-mountain-region.md (not needed), `tools/stats.py log --chapter 0004` and `sheet --after 0004`, outline 0004, chapters 0002 (end) and 0003, this chapter.
 
-Checked and consistent:
-- Position: cloud, then grassy shoulder, trickle, goat, inside ribs, out onto the leg bone beside the ribs, the mud by the head, the run along the forest edge, the fallen tree. No jumps.
-- Time: day 2, midday into afternoon. "That morning" for the hawk fight matches 0003. "Last night his eyes had at least worked" matches the moonlit climb in 0002.
-- Body: three talon cuts on one shoulder, split cheek, sore ribs, the torn front toe (three legs on the run). All carried over from 0002-0003 and still there. Nose slits close (0003). Teeth skid with the jaw click (0003). "Back in the egg, the ache had drained out of his arms" matches 0001 line 39.
-- Objects: the hawk is "her", with two eggs left (three minus the one he ate). The leg bone set "beside" the ribs early pays off when he steps back onto it.
-- System: `【EXP +150】` and the sheet match the engine (`stats.py log` #8; sheet after 0004: EXP 155, the stats, `Climbing Lv. 1`). Half-window and `Skills:` heading as in system-format.md.
-- Canon: no STATE.md "Proposed by Claude, not yet confirmed" item is used. Nothing contradicts secrets or the mountain-region file.
+## Must fix
 
-## Must-fix
-None.
+1. **Footprint scale contradicts itself.**
+   "He had walked right into a footprint, four toes and a heel pad pressed deep, wide enough for him to lie down in. / He was standing in one toe, and all the warmth from the goat went out of him at once." and later "He didn't climb out of the toe mark."
+   If the whole print is about his own length, one toe mark is a fraction of that, so his whole body can't be standing in one. The outline has the right picture (his front foot inside one toe mark, not filling it). As written the reader either pictures a toe as big as the print or gets confused about the size of the thing, at the chapter's key dread beat.
+   Fix: "His front foot was inside one of the toe marks, and it didn't come close to filling it, and all the warmth from the goat went out of him at once." Then: "He didn't take his foot out of the toe mark."
 
-## Minor (optional)
-1. "because running even this far had always ended in one." He spent most of his childhood in hospital (mc.md), and chapter 1 set up the cough only for shouting and deep breaths. "Always" claims a running history we haven't shown. Smallest fix: "because back home a breath this hard had always ended in one."
-2. Glossary: EXP and the sheet field and skill names (Name, Race, Class, Level, Storage, Strength, Toughness, Speed, Endurance, Senses, Climbing) are capitalised terms used on the page but are only defined in system-format.md, not in `bible/glossary.md`. That's bookkeeping, not a reader problem: add one glossary line pointing to system-format.md for system terms.
+## Minor (not blocking)
+
+2. **Cloud timing.** End of 0003 (dawn): the cloud is "one ledge below him". 0004 opens "By midday Luke had climbed down into the cloud". Reads as half a day to go one ledge. Readable as "by midday he was already down inside it", so it holds; if wanted: "By midday the cloud had sunk onto the mountain, and Luke was climbing down through the middle of it..." (matches the outline's "the cloud has sunk").
+3. **The cough.** Chapter 1 (line 55) already showed him that a deep breath no longer makes him cough. Bracing for it while running flat out still works as an old reflex (harder breathing than a deep breath), so no change needed; just don't later write that he never noticed before.
+4. **"past the legs and along the belly, and on the far side he found the chest ripped open."** Legs and belly are the same side of a goat on its side; "far side" reads as the far end. Optional: "on round the front end he found the chest ripped open."
+
+## Checked and consistent
+- Two eggs left with the hawk (three minus the one he ate); one egg is all he has eaten.
+- Wounds: three talon cuts on one shoulder (open at midday, itch after the meal, crusted not bleeding at the end), split cheek, ribs, torn front claw, running on three legs: all match 0003 and mc.md.
+- Teeth skid off hide "with the same click in his jaw" as the egg in 0003.
+- Nose slits shut on purpose (learned in 0003).
+- Leg bone lying beside the ribs, then under his feet when he backs off: positions hold.
+- System: `【EXP +150】` and the sheet match `tools/stats.py` exactly (EXP 5+150=155, Climbing Lv. 1 from the 0003 backfill). Half-window format, `--`, `???`, `Skills:` heading all per system-format.md.
+- No STATE "Proposed by Claude" items used. No capitalised names beyond Luke; system field names come from system-format.md.
 
 ## New canon in this chapter
-Exactly the "New details invented in the draft" list in outlines/0004.md (cloud by midday, grassy shoulder and trickle, wounds don't self-heal, horse-sized goat with hide his teeth can't get through, marrow-cracked bone with snout-sized grooves, four-toed print, eating heart and blood inside the ribs, the warmth, `【EXP +150】` and the full sheet, the cough that doesn't come, the fallen-tree hide). Nothing outside that list.
+All already listed in the outline's "New details invented" section (cloud shoulder, trickle, goat description, cracked marrow bone, four-toed print, fallen-tree hide, wounds not healing, first notice and sheet). Nothing extra found.
 
-VERDICT: PASS
+VERDICT: NOT PASS

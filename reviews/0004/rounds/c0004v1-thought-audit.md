@@ -1,32 +1,34 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
-# Thought audit, 0004 (c0004v1)
+# Thought audit, chapter 4 (c0004v1)
 
-Read: thought-audit.md, the Shadow Slave ch2 benchmark in full, mc.md, voice-examples.md, the "Learned from the author" list, the outline, the chapter. Thoughts listed with `tools/lint_chapter.py --thoughts`.
+Read: thought-audit.md, shadow-slave-ch2.md, mc.md, voice-examples.md (1b, 2), author-voice "Learned from the author", the chapter.
 
 ## Shape of the whole chapter
 
-Thoughts in order: 31, 67, 113, 135, 195. Five thoughts in about 1,500 words, spaced 30-60 lines apart. No metronome: none of them is a calm one-line question after a plain paragraph, and they don't fall into a repeating "event, quick thought" slot. Each lands on a different kind of moment (size shock, disgust at himself, fear, plea, outrage at the sheet). His feeling is carried in the narration between them ("his stomach clenched at it", "he was drooling anyway", "all the warmth from the goat went out of him at once", "He was too scared to move", "It bugged him that he had left nearly all of it"), which is what the benchmark does.
+Six italic thoughts, in order: 31, 69, 97, 113, 133, 195. Gaps between them are 4 to 60 lines, each sits at a real peak (giant goat, liking rotten heart, first system line, the toe-groove fits his snout, standing in the footprint, blank name). No metronome: no run of plain paragraph plus calm italic line, and none of them is calm or polite; they are loud blurts, which is what the benchmark does ("What kind of a situation is this?!", "Child? Child?!").
 
-Stoic spots checked:
-- The first EXP line (87-99): a gamer seeing `【EXP +150】` in his vision reacts with reasoning, not a blurt. Acceptable: the outline has him doubt it, the reasoning reads like the benchmark's "Sunny was more bewildered than panicked" passage, and line 99 ("What the hell had been in that heart?") gives him a voice in the narration. Not a must-fix.
-- The run (137-151): no thoughts, correctly. He's terrified and straining; the narration carries it.
-- The sheet (185-195): real physical reaction first (jerks back, bangs his head, turns his face into the dirt), then the blurt. Good.
+The quieter reactions are carried in the narration with feeling, as wanted: "That stupid bird was probably sitting up there on her two eggs without a scratch on her" (17, petty, him), "What the hell had been in that heart?" (101), "It bugged him that he had left nearly all of it lying back there" (153). No stoic stretch: the fear in 123-131 and the run in 135-149 are told with his state in them.
+
+The line the author flagged ("When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning") is gone. Line 15 is now "He licked his shoulder and hissed. The cuts hadn't even started to close." That is the fix the author-voice lesson gives: action, what he finds, his reaction. Keep.
 
 ## Every thought
 
-- 31 *That's a goat?!*: keep. Specific to what's in front of him (horse-sized, horns thicker than his body), loud disbelief in the benchmark's 'Child? Child?!' register, and the narration's "Still," after it is the benchmark move.
-- 67 *Why is this good?!*: keep. About the actual taste, true to the moment (gagging with flies on his eyelids while liking it), not an emotion label. It's him outraged at himself, the way Sunny is outraged at his situation.
-- 113 *Oh, shit.*: keep. A real blurt at the exact moment his snout fits the bite groove. Not repeating the narration; the next line explains what follows from it.
-- 135 *Please don't come back yet.*: keep. A plea, not a composed line; he has no attention for anything more. "yet" is borderline (a hair of wryness), but it's literally his situation: he knows it is coming back and is asking for time. Optional tweak only: *Please don't come back.* Not required.
-- 195 *Where's my name?!*: keep. True to the sheet (the narration shows him waiting for the dashes to load first, so it doesn't repeat it), petty and indignant, a fitting end on his attitude rather than a poetic callback.
+- 31 *That's a goat?!* - keep. Literally his reaction to a horse-sized thing with horns thicker than his body; a normal 20-year-old knows goats. Not portable, it's about this goat.
+- 69 *Why is this good?!* - keep. Real disgust-and-hunger clash, true to the scene (flies on his eyelids, tasty heart). Not a label: he's asking, not judging.
+- 97 *EXP? For what? I didn't kill anything!* - keep. His gamer reflex, rough and indignant, true (he ate a carcass, killed nothing). Three short bits, but it reads as a stunned blurt, not a stack.
+- 113 *Oh, shit.* - keep. Short, but earned: his whole snout fits a tooth groove. Not repeated elsewhere.
+- 133 *Please don't come back yet.* - keep (borderline). A plea is a bit generic, but it's tied to the "it was coming back" reasoning just before and the "yet" is honest panic about time. No change suggested.
+- 195 *Where's my name?!* - keep. Concrete, about the "--" next to Name, impatient, ends the chapter on attitude rather than a poetic line.
 
 ## Tic counts
 
-Okay 0, Huh 0, Wait 0, Hang on 0, Come on 0, Great 0, Fine 0, actually 0, literally 0, seriously 0. "Oh" once. No repeats.
+Okay 0, Huh 0, Wait 0, Hang on 0, Come on 0, Great 0, Fine 0; actually 0, literally 0, seriously 0. "?!" endings: 3 of 6 (31, 69, 195), plus 97 ending in "!". Under the limit, but it's the one pattern to watch next chapter.
 
 ## Fixes
 
-No must-fix thoughts. Optional: line 135, *Please don't come back yet.* → *Please don't come back.* (drops the slight wry edge of "yet"; check against the rules: specific, not acted, not a verdict).
+None required.
+
+Optional (nit, not must-fix): none worth the churn. 133 is the weakest of the six, but the obvious swaps (a fourth "?!" blurt, or a longer plea) would be worse.
 
 VERDICT: PASS

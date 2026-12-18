@@ -1,42 +1,28 @@
-chapter-sha256: 9165a558d9a0d604064fa2937f534b10800a164cd8194913af028a2c1f4dfc4a
+chapter-sha256: e8fc7b74ca8a9931b911cdf16ccab2b4ef2eeb05bbf73aac9cbd4528340f849e
 
-# hunt-sense, c0004v3 (chapter 4 "Leftovers")
+# hunt-sense, 0004 (c0004v3), full read
 
-Read first, in order, the full `tools/context.py 0004 --arc 01 --role checker` list: the chapter, CLAUDE.md, STATE, METHODS, the benchmark in full, the rulebook with its line checks and tics, "Learned from the author", voice-examples, style guide, core, secrets, power system, system-math (sections for 0004), glossary, threads, the arc plan, the outline, foster-mother.md, mc.md CURRENT STATE, and chapters 1-3. Then my c0004v2 report and the merge log. Sentences are numbered by file line and sentence (L13.3 = line 13, sentence 3). System lines are skipped.
+## Earlier flag
+- v2, "He stepped down into it to see it properly": FIXED. He now goes to the mud by the goat's head to see which way the thing went (a reason that comes from his fear) and walks into the print without knowing it (l.119-123). The minor note on "He didn't climb out of the toe mark" is settled too, since he never chose to get in.
 
-## Earlier flags (c0004v2)
+## Italic thoughts and his situation at each
+- l.33 *That's a goat?!*: lying in the grass near a dead carcass, hungry and hurt, no immediate danger. A loud blurt at what's in front of him. ok.
+- l.71 *Why is this good?!*: inside the ribs, gagging, flies on his eyelids. A blurt, nothing composed. ok.
+- l.99 *EXP? For what? I didn't kill anything!*: just squeezed out of the ribs, wobbling and stuffed, the text gone. Aimed at the text and literally true. ok.
+- l.115 *Oh, shit.*: snout in the bite groove. A single swear. ok.
+- l.135 *Please don't come back yet.*: frozen belly-deep in the print. A plea, not a joke. ok.
+- l.197 *Where's my name?!*: hidden under the roots, hot and shaking, reading. A blurt. ok.
 
-| v2 flag | Now | Status |
-|---|---|---|
-| Must-fix L13.3, the stomach "dragged his eyes back to the hole" (body part decides) | L13: "He dropped flat and stared up the slope and along the trees, ready to bolt, but nothing moved out there. Then his stomach cramped hard enough to curl him up, and he looked back at the hole." | fixed. He does the looking; fear first, then the need (rule 11). |
-| Should-fix L11.3, "He let go" when nothing was held | L11: "He backed off and worked his jaw until the ache faded, and the stupid hide didn't even have a mark on it." | fixed |
-| Should-fix L7.2, creeping towards blood with no reason; "ready to bolt" twice | L7: "It was the same as the blood in his mouth from his split cheek, only far stronger, and his stomach clenched at it." "ready to bolt" now only at L13. | fixed |
-| Doubt L17.2, held breath twice | L15 now "he shut his nose slits" (from 0003); the held breath at L17 stands alone and the mouth gulp follows from the shut slits | fixed |
-| Doubt L31.3, "the way a tooth would" | not added (merger's call, recorded) | settled; the snout test and *Oh, shit.* carry it |
+## Flags
 
-## His physical state at every italic thought
+| id | quote | fails | closest example | fix type |
+|---|---|---|---|---|
+| l.123 + l.125 | "He had walked right into a footprint, four toes and a heel pad pressed deep, wide enough for him to lie down in." / "He was standing in one toe, and all the warmth from the goat went out of him at once." | Literal truth about what's in front of him. This is new in v3: before, only his front foot sat in a toe mark, so "a print he could lie down in" matched. Now his whole body stands belly-deep in ONE toe, so the print is several times his length, and "wide enough for him to lie down in" undersells it at the scariest beat. The reader gets two scales one line apart and has to work out which is right. | "Is it literally true about what's in front of him?" ("*It doesn't even hit the ground!*": the line contradicts the picture beside it) | cut the measure. Replacement for l.123: "He had walked right into a footprint, four toes and a heel pad pressed deep into the mud." Keep l.125 as it is, since that is the line that gives the size. |
 
-| Thought | Where he is, what hurts, what's dangerous | Verdict |
-|---|---|---|
-| *That's a goat?!* (L9) | Belly in the grass beside a dead thing bigger than a horse; hungry, cuts stinging; nothing coming at him | ok: a peak blurt, true to what he sees (goat shape, horse size) |
-| *Why is this good?!* (L19) | Inside the ribs, flies on his eyelids, gagging; disgust, no danger he knows of | ok: raw, aimed at the exact thing, first place the irony is said |
-| *Oh, shit.* (L33) | Snout in a groove on a bone, just realising they are teeth marks | ok: a single swear |
-| *Please don't come back yet.* (L39) | Frozen by the footprint, standing in its food | ok: a plea, nothing composed |
-| *Where's my name?!* (L67) | Under the roots, hot and shaking, the sheet staying put | ok: loud blurt at the exact thing |
+## Nits (optional, not must-fix)
+- l.131 "he was standing right in its food": he is in its footprint by the goat's head, not in its food, so it is slightly off literally. Possible fix: "and he was standing right next to its food."
+- l.161-163: he goes "hot all the way through and shaking with it", and the next thing he does is feel his cheek calmly with his tongue. For an ex-patient, shaking with heat would at least make him wonder if it's a fever. l.103 ("What the hell had been in that heart?") partly covers this. Possible fix, a clause on l.161: "...shaking with it, and he wondered for a second if it was a fever."
 
-## Flags (must-fix)
+sentences judged: about 120, flagged: 1
 
-None.
-
-## Should-fix (not blocking)
-
-None.
-
-## Doubts (merger's call; I would leave both)
-
-- L45.3-45.4: "until he was hot all the way through and shaking with it. He was feeling along the split in his cheek with his tongue when lines of plain text were in front of his eyes again." His body suddenly burns and shakes, and he carries on checking his cheek with no reaction, which is a little calm for a twenty-year patient. The merge log already rejected a fever comparison here, and the sheet arriving one clause later takes the attention, so a reader is unlikely to stop. If the merger wants one beat: "...hot all the way through and shaking with it, and he lay rigid with his tongue on the split in his cheek, waiting to see what it was going to do. Then lines of plain text were in front of his eyes again." (Watch series M2's "waited for it" count before taking it.)
-- L35.2 vs L7.2: he followed the trickle to the goat, and the footprint is in the mud the trickle made by the goat's head, yet he only finds it now. Nothing on the page says which side he came from, so a careful reader could ask how he missed a print he could lie down in. A cheap fix, if wanted, at L7.2: "He followed it up the slope with his belly in the grass" (drops the trickle as his path, so he needn't have passed the head). I'd leave it.
-
-sentences judged: 88, flagged: 0 (must-fix), 0 should-fix, 2 doubts
-
-VERDICT: PASS
+VERDICT: NOT PASS

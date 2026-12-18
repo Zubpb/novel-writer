@@ -1,37 +1,29 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Fun check (CHECKER), 0004 "Leftovers", version c0004v1
+# Fun check, c0004v1 (CHECKER)
 
-Read in full: the context.py checker list (benchmark, rulebook, author-voice "Learned from the author", voice-examples, style guide, core, secrets, power system, system-math (sections 1-3), glossary, threads, arc-01, outline 0004, foster-mother, mc.md, chapters 0001-0003) plus the merge log and this round's pace and slop reports.
+## Big moments
+1. **The goat reveal (29-31).** Gets his honest reaction: "*That's a goat?!*" A plain, loud blurt at a real gap (goats are not horse-sized with horns thicker than him). Good.
+2. **Teeth on the hide (35-37).** Comically wrong, shown in action (skid, click, working his jaw), then petty: "the stupid hide didn't even have a mark on it." Good.
+3. **Eating inside the ribs (55-75).** The strongest beat. Gagging with flies on his eyelids, liking it anyway, "*Why is this good?!*", then giving up arguing with himself. Bitter-funny in misery, Sunny-style, no narrator wink. Backing out with his stomach scraping over the bone (81-85) is good physical comedy and needs no comment.
+4. **First system line (87-99).** Honest response: looks round for whoever put it there, knows EXP from games, decides his brain is showing him things. Not a joke, and it shouldn't be; doubt is the right reaction. Fine.
+5. **Bone and footprint (103-137).** Danger: correctly no fun. "*Oh, shit.*" and "*Please don't come back yet.*" are raw, not quips. Mood held.
+6. **The run (139-151).** Heart beat, correctly played straight.
+7. **Hiding, resentment (153-155).** "It bugged him that he had left nearly all of it lying back there..." Sulky, petty, after the danger has passed. Fits the mood rule (bitter, not light).
+8. **The sheet (185-195).** Bangs his head on a root, turns his face into the dirt and the lines come with it, waits "in case it was still loading", then "*Where's my name?!*" Loud, petty, about what's right in front of him. Good ending beat and not a poetic callback.
 
-## 1-2. Big moments: does each get his honest reaction?
+## Rejected humour shapes
+None found. No ', which was X' tags, no "of course" winks, no stated-size punchline, no stock line aimed at an object, no polished one-liner, no callback built for a joke. "that stupid bird sat up there on her two eggs" (17) and "the stupid hide" (37) are plain petty attitude in the narration, not quips.
 
-- **The carcass (l.9-11).** "*That's a goat?!*" is a plain, loud reaction to what's in front of him: goat horns on something bigger than a horse. PASS.
-- **Teeth skid off the hide (l.13).** The failure is said once, the jaw ache comes after, and his attitude is one charged word: "the stupid hide didn't even have a mark on it". This is rule 10 and rule 16 done right. PASS.
-- **Climbing inside a dead goat (l.17-23).** "Getting at it meant climbing inside a dead goat, and he really did not want to" is honest and needs no explaining. He gags on the heart, and "*And dragons are supposed to love this stuff?*" is a sour reaction to a gap he set up himself in 0002 ("What did dragons even eat?"). He gags, swallows anyway, and keeps eating. That's misery played bitter, the way the benchmark does the coffee. PASS.
-- **The first notice, 【EXP +150】 (l.27-31).** He looks for where it came from, uses his gamer knowledge for one step (EXP comes from kills, and he killed nothing) and lands on a wrong, petty conclusion: "*What was in that heart?!*". He blames the meal and not the system. This is the "wrong conclusion" fun the skill asks for, and it fits the moment. PASS.
-- **The bone, the footprint and the run (l.35-45).** This is danger, so there should be no fun, and there isn't any. "*Its teeth are bigger than my face?!*" is shock, not a joke. "*Please don't come back yet.*" is fear. The run is the heart beat with no comment. The mood holds. PASS.
-- **Under the roots (l.47-49).** Once the scare is over, his greed comes back: "*And that thing just gets all of it?*". That's a petty grudge against the bigger predator, sized right, and not quippy. PASS.
-- **The sheet (l.51-70).** It ends on the blank name, which is a heart beat (namelessness) and not a fun moment. The outline asks for exactly this ending, and he reads the rest of the sheet in 0005. Quiet is right here. PASS.
+## Mood and stakes
+No fun beat in the footprint, the run or the cough; none near family or illness. The goat-heart beat sits in misery and stays bitter. Pass.
 
-## 3. AI humour from the rejected list
+## The retell moment
+Him squeezing in between the ribs of a dead giant goat, gagging on the flies, and thinking "*Why is this good?!*" before taking a second mouthful. Runner-up: the sheet with an empty name and him waiting for it to load.
 
-None found. I checked for narrator quips, ", which was" tags, "of course" winks, "because" clauses that explain a joke, callback blurts, caps, gloats and stock phrases aimed at objects. All clear.
-
-- *Greedy bird. She's still got two left.* (l.7): I looked closely, since it is the same family as the rejected "*She went for my FACE!*". It passes for three reasons. It comes hours after the fight, not as a comeback that closes the beating. It's set off by a concrete cause, the cuts that still sting. And it's a sulky grudge (she has two eggs left and cut him over one), which is benchmark rule 12. Slop and pace kept it too. No change.
-
-## 4. Mood and stakes
-
-Nothing funny comes in the danger stretch (l.35-45), and nothing comes near Lily, his family or his illness. The cough beat stays clean.
-
-## 5. The moment a reader would retell
-
-He crawls inside the ribcage of a goat bigger than a horse to eat its heart, gagging the whole time, and a game EXP notice pops up in front of his eyes. He decides the heart must have drugged him.
-
-## Optional (not must-fix)
-
-- l.37, out of my scope (it belongs to reaction-audit): "*Its teeth are bigger than my face?!*" comes right after "his whole snout fitted", so it says the size again. If reaction-audit flags it, here is a version that keeps the shock without the repeat: "*What has teeth like that?!*"
-
+## Flags
 No must-fix flags.
+
+Optional nit only (not blocking): line 99 "What the hell had been in that heart?" sits right after "his brain was just showing him things" and slightly repeats the same conclusion. If the line hunters want it trimmed, cut line 99; the beat already lands on 97.
 
 VERDICT: PASS

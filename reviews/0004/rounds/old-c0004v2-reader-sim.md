@@ -1,39 +1,37 @@
-chapter-sha256: 63617e0c53c375ca5e98fd614116798e472574427d71f32b7a7224efe1d5628b
+chapter-sha256: 842ea644623b68f3e8b4c3830372ffbe1d86aa2f02270fa6bf6e55a31fd2a6eb
 
-# Reader simulation, chapter 0004 (Leftovers), round v2
+# Reader simulation, chapter 0004 (v2)
 
-Read: book page (synopsis after ---), chapters 0001-0004 in full.
+Read: book page, chapters 0001-0004 in full (the whole book so far).
 
-## A. The binge reader (hundreds of monster-reincarnation / progression novels)
+## A. The binge reader (hundreds of monster-reincarnation progression novels)
 
-1. Dip: "He lay there with his chest heaving, waiting for the cough to catch up with him..." The regret about leaving the goat behind is a beat they skim; the danger has passed and nothing new is on the table until the panel shows up. Short, so it costs little.
-2. Clicks next: yes. The panel finally arrived and the numbers are odd (Senses 600 is double everything else, Race ???, EXP 155 when only +150 was shown). They want to know what the stats mean and what eating more hearts does.
-3. Expects: he learns that eating hearts/kills gives EXP, starts hunting small things, levels, and the footprint monster turns up within a chapter or two. Also expects to name himself.
-4. Best: setting his foot inside one toe of the footprint and not filling it. Worst: the status screen itself is the most familiar thing in the book so far; the synopsis never promised a system, so for this reader it reads as "oh, another system novel". It survives because the stats are strange, not because the panel is new.
+1. **Dip:** "Back in his own egg, the ache had drained out of his arms..." through "That stupid bird was probably sitting up there..." Three lines of him checking wounds and thinking about the bird before the smell arrives. Familiar "MC is hurt and sulky" filler; they skim to "A raw, coppery smell". Short, so it costs little. They also skim faster than in ch1-3 because the whole chapter is set one sentence per paragraph, and long runs of lines all starting "He..." read like a list (most visible from "He shut his nose slits" to "He took a second mouthful anyway").
+2. **Next chapter: yes.** The status screen. This is the moment they have been waiting four chapters for, and the numbers (Senses 600 next to everything else in the 200s-300s, Race ???, Climbing Lv. 1) are exactly what they read for. They want to know what the numbers mean and how he levels.
+3. **Expects:** he reads the rest of the screen, finds out eating hearts/meat gives EXP, and the bone-cracker shows up within a chapter or two.
+4. **Best:** climbing inside the goat and liking the heart ("Why is this good?!"), with the EXP pop-up right after. **Worst:** the stat block lands with no frame of reference, so 270 Strength means nothing yet; fine for one chapter, but ch5 has to give a comparison fast.
 
-## B. The bus reader (casual, one chapter at a time on the phone)
+## B. The bus reader (one chapter at a time, drops when samey or slow)
 
-1. Dip: none worth naming. The opening in the cloud is short and the goat appears within two paragraphs.
-2. Clicks next: yes. Big unseen predator plus "words in front of my eyes" is exactly the hook they read for; "Where's my name?!" is a clear question.
-3. Expects: the screen explains itself or he pokes at it; the bone-cracking monster comes back.
-4. Best: "That's a goat?!" and climbing inside the ribcage, gross and funny. Worst: "Back in the egg, the ache had drained out of his arms on its own, so he had half expected this body to have fixed itself by now." Long, backward-looking sentence on a phone screen; had to read it twice.
+1. **Dip:** none real. Slight drag at "Then he checked himself over in case the run had opened the cuts again", right before the screen: a quiet inventory after the chase, but the screen arrives two lines later and saves it.
+2. **Next chapter: yes.** The status screen plus the footprint big enough to lie in. Two hooks at once.
+3. **Expects:** the screen explains itself somehow (name, race), and the big footprint thing comes back for the goat while he's still close.
+4. **Best:** standing in one toe of the footprint ("He was standing in one toe"). Clear, scary, funny-small. **Worst:** the cloud descent at the top is so short and abstract that the chapter takes a few lines to feel like it has started.
 
 ## C. The "I called it" reader
 
-1. Dip: the panel paragraph after 【EXP +150】 ("Then it was gone, and he was blinking at the grass...") where Luke decides it is his brain playing tricks. This reader called a system the moment EXP appeared and is waiting for Luke to catch up.
-2. Clicks next: yes, narrowly. What decides it: the mirror with the synopsis (people eat dragon hearts to grow; he just grew by eating a heart). They want to see if that is the point. Not the name question, which they assume is "you name yourself next chapter".
-3. Expects: he names himself (probably "Luke") and gets a title or race reveal; the predator returns to the carcass and he watches it from hiding.
-4. Best: the bone groove his whole snout fits in. Worst: the system arriving right on schedule in chapter 4, in exactly the shape they predicted.
+1. **Dip:** "Then it was gone, and he was blinking at the grass" through "he was pretty sure his brain was just showing him things." He has just been shown "EXP +150"; the reader already knows it's a system, so watching him decide it's a hallucination is a beat they wait out. It is short and in character, so it's a dip, not a drop.
+2. **Next chapter: yes.** Race ???. Also a small puzzle: the pop-up said +150 but the screen says 155. They will want to know where the other 5 came from (the egg, gave no pop-up?) and will feel clever if they guess it. If it's an error rather than a clue, they'll notice and lose trust.
+3. **Expects:** the egg gave 5 EXP silently; hearts are special (the book page says people eat dragon hearts to get stronger, so he eating a heart and gaining EXP is the mirror of that); the bone-cracker returns. They "called" the system appearing after the +150 line, and the missing name was predictable too, so the closing line doesn't surprise them.
+4. **Best:** the marrow is "still wet and shiny" so the eater was here today: good turn from relief to dread. **Worst:** the last line, "Where's my name?!", is the most guessable thing on the screen. Race ??? or Senses 600 is the more interesting question and the chapter ends on the weaker one.
 
-## Verdict reasoning
+## Problems and fixes
 
-All three click next. The dips are in three different places, so there is no shared dead stretch.
+1. **Paragraphing shift (A, minor).** Ch1-3 use normal paragraphs; ch4 puts every sentence on its own line. On a phone that's acceptable, but here it flattens the rhythm, so the slow beats (wound check, eating sequence) read as a list. Fix: group the beats back into short paragraphs as in ch1-3, at least through the eating scene and the post-run check.
+2. **155 vs +150 (C).** Make sure this is intended. If the egg gave 5, consider letting the reader connect it (it already gave "a little warmth"; that's probably enough). If not intended, fix the number.
+3. **Ending line (C, minor).** "Where's my name?!" is the expected reaction. Not a blocker; a sharper close would land on something only this book has (Race ???, or the 600 next to Senses that explains his night eyes from ch2). Optional.
+4. **Awkward line:** "Back in his own egg, the ache had drained out of his arms" reads at first as if he is back in the egg. Fix: "Inside the egg, the ache had drained out of his arms on its own..."
 
-## Problems and fixes (not blocking)
-
-- Status screen familiarity (A, C): the panel is the most predictable beat. Keep it, but make the next chapter lean on what is strange about it (Senses 600, Race ???, the 5 EXP that came from nowhere) rather than on explaining the screen.
-- "Back in the egg, the ache had drained..." (B): cut to something shorter, e.g. he licks the shoulder and the cuts are still open and stinging, without the egg callback, or put the callback in half a line.
-- "stronger than it had been in the ribs" in the second-last section: reads as his own ribs at first; "inside the goat" is clearer.
-- The goat-regret paragraph (A): trim to one sentence so the panel arrives faster after the escape.
+No reader would stop, and no two named the same dead stretch.
 
 VERDICT: PASS

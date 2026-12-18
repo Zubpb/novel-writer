@@ -1,47 +1,21 @@
-chapter-sha256: 63617e0c53c375ca5e98fd614116798e472574427d71f32b7a7224efe1d5628b
+chapter-sha256: 842ea644623b68f3e8b4c3830372ffbe1d86aa2f02270fa6bf6e55a31fd2a6eb
 
-# hunt-sense, c0004v2 (chapter 4 "Leftovers")
+# hunt-sense, 0004 (c0004v2), delta check
 
-Read first, in order, the full `tools/context.py 0004 --arc 01 --role checker` list: the benchmark in full, the rulebook with its line checks and tics, "Learned from the author", voice-examples sections 2 and 3, mc.md CURRENT STATE, the outline, and chapters 1-3. Sentences are numbered by file line and sentence (L13.3 = line 13, sentence 3). System lines are skipped.
+Checked: delta (every changed paragraph in the diff against c0004v1), read in place in the chapter. The two v1 flags are resolved: "too scared to move" is now "He didn't climb out of the toe mark", and the "wasn't dizzy, so it couldn't be that" deduction is replaced by a claw swiping through the text.
 
-## Earlier flags (c0004v1)
+New italic thought: *EXP? For what? I didn't kill anything!* Situation: just backed out of the ribs, wobbling, stuffed, text hanging in front of his eyes. A loud blurt aimed at the text, nothing composed. ok.
 
-| v1 flag | Now | Status |
-|---|---|---|
-| 2.4 "fixed itself overnight" | L5: "...to have fixed itself by now." | fixed |
-| 7.1 fear too small at the stripped ribs | L13: "Something had got through that hide and eaten here first. He dropped flat and stared up the slope..." | fixed (but the merged wording brought in a new problem, see L13.3 below) |
-| 9.T *And dragons are supposed to love this stuff?* | cut; L17-19 "It was salty and rich, and it was good... *Why is this good?!*" | fixed. The blurt is raw and aimed at the exact thing, and it's true. |
-| 25.5-26.3 sheet with no reaction, closing stare shot | L45 "and they stayed."; L65 jerk, head on the root, face into the dirt, "He wasn't dizzy any more, so it couldn't be that."; ends on *Where's my name?!* | fixed |
-| Doubts: flat ground, hanging off the torn claw, wet skin under the bone, the staircase banister, "dead with flies" repeat | L5, L3 (torn toe catching), L35 (marrow), L41 (cough, no banister), cut | all fixed |
+Changed lines judged ok: drank (cut), "his own egg", the bird petty-thought (his real grudge), pressing into the grass and hearing only flies, stomach knot, "whatever had opened this goat could come back any time" (he already knows something ate there), rubbing the itching shoulder on a rib, bone groove merged sentence, "limped round the bone", "too scared to stop and wonder why" (real reaction, he is running), "back home a breath this hard", the swipe at the text, "nothing he did got rid of them", "more curious than scared now" (hidden, text is harmless; plausible).
 
-## His physical state at every italic thought
+## Flags
 
-| Thought | Where he is, what hurts, what's dangerous | Verdict |
-|---|---|---|
-| *That's a goat?!* (L9) | Belly in the grass, just worked out the shape is dead. Hungry and hurt, nothing coming at him. | ok: a peak blurt, true to what he sees |
-| *Why is this good?!* (L19) | Inside the ribs, flies on his eyelids, gagging. Disgust, no danger he's aware of. | ok: raw, aimed at the exact thing, not composed |
-| *Oh, shit.* (L33) | Snout in a tooth groove. | ok: a single swear |
-| *Please don't come back yet.* (L39) | Frozen by the footprint, standing in its food. | ok: a plea, nothing composed |
-| *Where's my name?!* (L67) | Under the roots, safe for now, the sheet staying put. | ok: a loud blurt at the exact thing, ends on attitude |
-
-## Flags (must-fix)
-
-| id | quote | fails | closest example | fix |
+| id | quote | fails | closest example | fix type |
 |---|---|---|---|---|
-| L13.3 | "He dropped flat and stared up the slope and along the trees, ready to bolt, until his stomach cramped and dragged his eyes back to the hole." | A body part is given the choice: his stomach drags his eyes. This is the shape the author rejected by name, and this wording came from my own v1 replacement, so I'm flagging it myself. | "he gagged twice and kept chewing, because his stomach wouldn't let him stop" ("Body parts given the choice": "so AI"; same family: "his legs decided", "his body refused") | show the action. **Replacement:** "He dropped flat and stared up the slope and along the trees, ready to bolt, until his stomach cramped and he looked back at the hole." (Rule 11 order kept: fear first, then the need, then what he does.) |
+| paragraph "He stepped down into it to see it properly" | "He stepped down into it to see it properly, and the mud squelched up round his belly." | Literal truth and attention. Standing in a print does not let him see it better, so the stated reason is false. He has just found wet marrow (something big was here today) and is described as terrified two paragraphs later. Walking his whole body into the predator's track, belly in mud, for a closer look is calm curiosity of the kind the author rejected. In v1 he put one front foot in the toe mark to measure it, which was a quick check; this is a bigger, slower act. | "calm curiosity at bones that prove something could eat him" | his real reaction: a one-foot test to measure it, or just show him freezing at the print. The next line, "He was standing in one toe", then states what the action showed (spelled-out implication), so it should go with it. |
 
-## Should-fix (not blocking)
+Minor, not a flag: "He didn't climb out of the toe mark" only makes sense once the above is fixed so he is not already standing in it by choice.
 
-| id | quote | issue | replacement |
-|---|---|---|---|
-| L11.3 | "He let go and worked his jaw until the ache faded" | His teeth skidded off in the sentence before, so he wasn't holding anything to let go of. | "He backed off and worked his jaw until the ache faded, and the stupid hide didn't even have a mark on it." |
-| L7.2 | "He followed it along the trickle with his belly in the grass, ready to bolt" | He creeps towards a thick blood smell with no reason given (rule 14). The hunger that explains it only shows up four lines later. "ready to bolt" also comes back at L13.3. | Add the reason and drop the repeat: "A raw, coppery smell was coming down the slope on the wind, like the blood from his split cheek, only so thick that he could taste it, and his empty stomach clenched. He followed it along the trickle with his belly in the grass and stopped dead when he saw something big lying ahead of him." |
-
-## Doubts (merger's call)
-
-- L31.3: "he put his snout into the nearest one to check, and his whole snout fitted." The chapter never says "teeth" or "bite", so a quick reader might not see that the grooves are tooth marks. "He wanted them to be cracks" and *Oh, shit.* probably carry it. If the merger wants it certain: "...and his whole snout fitted, the way a tooth would." I'd leave it.
-- L17.2: "He held his breath until his chest burned" comes right after "so he held his breath" at L15.2. It reads as the same breath going on, which works. I'd leave it.
-
-sentences judged: 88, flagged: 1 (must-fix), plus 2 should-fix and 2 doubts
+sentences judged: delta only (about 30 changed or new sentences), flagged: 1
 
 VERDICT: NOT PASS

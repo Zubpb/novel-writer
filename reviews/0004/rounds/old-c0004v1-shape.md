@@ -1,30 +1,28 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Shape check, 0004 "Leftovers" (c0004v1)
+# Shape check, c0004v1
 
-**Story words (tools/wordcount.py): 1,727** (target 1,500-2,000; 17 system lines not counted). No cut or split needed.
+**Length:** `tools/wordcount.py`: 1,669 story words (18 system lines not counted). That's inside the 1,500-2,000 target. No split needed.
 
-1. **Length: PASS.** 1,727, in range.
+**Ending: PASS.** It ends on "*Where's my name?!*", a loud blurt from him reacting to something concrete that just arrived (the sheet, `Name: --`). It isn't a poetic callback, a summary or a calm close. It follows the outline's ending beat ("End on him staring at it").
 
-2. **Ending: PASS.** Ends on a new thing arriving, concrete and in the present: "Next to Name, where Luke should have been, there were two dashes and nothing else." No callback, no deep line, no sleep. Matches outline beat 6. Nit, optional: the very last clause "and stared at the empty line" is close to the rejected staring-shot closer (rulebook rule 4). Smallest fix: "...but the dashes stayed, and he lay under the roots with his heart still going, waiting for his name to show up." (keeps it on what he wants, not a camera shot). Not a must-fix.
+**Payoff: PASS.** There are several:
+- the first real meal (the heart);
+- the system shows itself twice (`【EXP +150】`, then the full sheet);
+- the heart beat in the run: "he braced for the cough... It didn't come, so he kept going";
+- a new fact: his wounds don't heal on their own.
 
-3. **Payoff: PASS.** Several: first real meal, `【EXP +150】`, the heat that turns the cuts to an itch, the cough that never comes in the run (the heart beat, done as one action: "he braced for the cough... It didn't come, so he kept going"), and his first sheet.
+**Hook: PASS.** Two pull the reader on. The sheet is the first: empty Name, `Race: ???`, numbers he can't read yet. The second is the dread: "Something that cracked bones open for the marrow... was coming back".
 
-4. **Hook: PASS.** Two: the sheet with `Name: --` / `Race: ???`, and the footprint owner "coming back" for the goat while he hides a short run away.
+**Opening: PASS.** 0003 ends with "started down the mountain, away from her, as fast as his ribs would let him", and 0004 opens "By midday Luke had climbed down into the cloud". It picks up cleanly, and the bird is mentioned again early ("that stupid bird sat up there on her two eggs").
 
-5. **Opening: PASS.** 0003 ends with him starting down "as fast as his ribs would let him"; 0004 opens mid-descent the same day ("By midday the cloud had sunk to meet him, and Luke was climbing down through the thick of it"). Clean pickup, no re-description of 0003.
+**Pacing: PASS, one optional trim.**
+- Beat 1 (cloud, grass, water, cuts) is kept short, as the outline asks.
+- The goat, the eating and the fear each get their room, and the order of discovery works. The EXP line comes first, then the groove under his foot, then the bone, then the footprint, then the run.
+- Optional: in the hiding stretch, the cough comes up a second time ("waiting for the cough to catch up with him"). That edges towards commenting on the heart beat, which the outline wants told once with no comment. Smallest fix: "He lay there with his chest heaving, listening past his own breathing for anything big moving out on the slope." Then change "Neither came" to "Nothing came". Not a must-fix.
 
-6. **Pacing: PASS.** Every stretch has him reacting. The cloud descent is one paragraph, the drink and the healing test one more, then straight to the smell. The fear (para 41) gets its full size before the run, as the outline asked. No repeated beats; the three "warmth" mentions each move (spreads, drains out at the footprint, comes back stronger).
+**Benchmark note:** sentences flow and carry his attitude ("the stupid hide didn't even have a mark on it", "It bugged him that..."). I found no runs of flat one-fact statements. Paragraph length is short throughout, as the author asked (2026-12-17).
 
-**MUST FIX (the sheet's format, line 67):** the sheet ends with
-```
-Climbing: 1
-```
-That is the old `Climbing: 2` shape that `bible/system-format.md` says fails (author, 2026-12-17: skill lines are `Name Lv. N` under a `Skills:` heading). The engine (`python3 tools/stats.py sheet --after 0004`) prints:
-```
-Skills:
-Climbing Lv. 1
-```
-Replace line 67 with those two lines, so the chapter's closing payoff shows the format the author approved. The author would notice this on the one screen the chapter ends on.
+No must-fix flags.
 
-VERDICT: NOT PASS
+VERDICT: PASS

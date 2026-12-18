@@ -1,63 +1,29 @@
-chapter-sha256: 9165a558d9a0d604064fa2937f534b10800a164cd8194913af028a2c1f4dfc4a
+chapter-sha256: e8fc7b74ca8a9931b911cdf16ccab2b4ef2eeb05bbf73aac9cbd4528340f849e
 
-# Fresh-eyes review: 0004 "Leftovers", version c0004v3
+# Fresh-eyes review, 0004 "Leftovers", c0004v3 (paragraph-split revision, round 3)
+
+Read: reviewer-prompt.md, the Shadow Slave benchmark, author-voice "Learned from the author", the chapter, outline 0004, mc.md CURRENT STATE, end of 0003, my c0004v2 report and the merge log. Line numbers are the chapter file's.
 
 ## My round 2 flags
+1. l.193 "more curious than scared now" (mood label): FIXED, "In the end he gave up and started reading from the top." Reads plainly; the claw through "Strength" carries the shift.
+2. l.105 "another step backwards": FIXED, "he took a step backwards."
 
-A. "ready to bolt" twice (l.7, l.13): FIXED. It was cut at l.7 and kept at l.13, where the fear is bigger.
-B. "held his breath" in back-to-back paragraphs: FIXED another way. l.15 is now "shut his nose slits" (from 0003), so the held breath at l.17 stands alone and the mouth-gulp follows from it.
-C. "limped along the goat": FIXED ("down the length of the goat").
-D. "in case the rest was slow": FIXED ("waited in case it was still loading"), which is his own gamer word and better than my line.
-
-No round 1 fix is undone.
+Other round 2 changes checked:
+- l.15 "Inside the egg he hatched from": clear now, no longer reads as the hawk egg or as him back inside. "arms" matches 0001 l.39 (his own word for the front legs then).
+- l.119-127 footprint rewrite (hunt-sense must-fix): works. He has a reason from his fear (which way it went), finds the print by sinking into it while hunting for tracks, and "He was standing in one toe" now lands as a discovery. l.127 answers the l.119 goal (no trail, grass sprang back), so nothing is left hanging. "it squelched up round his belly" at l.121: "it" is the mud both times in that sentence; no misread on a normal read.
 
 ## Step 0: lint
-
-12 long-sentence hits (31-38 words). Nothing else: no em dashes, no "he'd", and the sheet format is clean. I read every long sentence aloud. Each one flows like the benchmark's long sentences, with a single "and" plus "so" or "though", and none is an "and... and... and" report chain. l.15 (38 words) is the heaviest, but the "though... so" carries his grudging reasoning, so I'm leaving it.
+8 long-sentence hits (7, 31, 43, 77, 131, 149, 155, 161), 31-34 words each, each one flowing sentence carrying a single beat in the benchmark's manner. Fine aloud; none needs splitting. No em dashes, no "he'd" in narration.
 
 ## Step 1: paragraph verdicts
+3 By midday: ok / 5 In here: ok / 7 Twice he felt: ok / 9 Then the grey: ok / 11 It was the first ground: ok / 13 A trickle: ok / 15 Inside the egg: ok / 17 When he licked: ok / 19 That stupid bird: ok / 21 A raw, coppery smell: ok / 23 It was the same: ok / 25 He followed it: ok / 27 Then he noticed the flies: ok / 29 Nothing alive: ok / 31 It lay on its side: ok / 33 *That's a goat?!*: ok / 35 Still, it was dead: ok / 37 He went for the nearest leg: ok / 39 He backed off: ok / 41 He limped down: ok / 43 The ribs stood up: ok / 45 Something had got through: ok / 47 He pressed himself: ok / 49 Then his stomach knotted: ok / 51 Behind the ribs: ok / 53 It stank: ok / 55 Getting at it: ok / 57 His teeth couldn't: ok / 59 He shut his nose slits: ok / 61 Inside, the flies: ok / 63 He held his breath: ok / 65 He braced his feet: ok / 67 The taste came: ok / 69 He gagged: ok / 71 *Why is this good?!*: ok / 73 He took a second: ok / 75 By the third: ok / 77 His stomach was already tight: ok / 79 With no idea: ok / 81 A warmth started: ok / 83 This one went hot: ok / 85 He rubbed the shoulder: ok / 87 The gap between the ribs: ok / 89 When his feet hit: ok / 91 EXP line: ok / 93 Then it was gone: ok / 95 It had not been in the air: ok / 97 He swung round: ok / 99 *EXP? For what?*: ok / 101 So, dizzy: ok / 103 What the hell: ok / 105 Still watching the air: ok / 107 His hind foot: ok / 109 He looked down: ok / 111 Something had cracked it: ok / 113 He wanted them to be cracks: ok / 115 *Oh, shit.*: ok / 117 The marrow: ok / 119 He had to know: ok / 121 He was out in the middle: ok / 123 He had walked right into: ok / 125 He was standing in one toe: ok / 127 He looked round: ok / 129 He didn't climb out: ok / 131 Something that cracked bones: ok / 133 It wouldn't even have to chase him: ok / 135 *Please don't come back yet.*: ok / 137 He tried to run: ok / 139 The second time: ok / 141 Every few strides: ok / 143 When his breath: ok / 145 It didn't come: ok / 147 His ribs stabbed: ok / 149 His chest finally: ok / 151 He lay there: ok / 153 Neither came: ok / 155 It bugged him: ok / 157 Then he checked: ok / 159 His shoulder: ok / 161 While he was checking: ok / 163 He was feeling: ok / 165 There were more: ok / sheet: ok, matches outline sheet / 185 He jerked back: ok / 187 He blinked hard: ok / 189 He swiped: ok / 191 He wasn't dizzy: ok / 193 In the end: ok / 195 Next to Name: ok / 197 *Where's my name?!*: ok ending
 
-1. "By midday Luke had climbed down into the cloud..." ok. It opens on the problem with the cloud. "worse than the dark, because last night his eyes had at least worked" uses 0002 as evidence and doesn't re-describe it.
-2. "Then the grey thinned..." ok. The healing guess comes from the egg ache in 0001, and the cuts test it. The bird grudge rides on "that stupid bird".
-3. "A raw, coppery smell..." ok. The new cheek-blood link gives him a reason to follow the smell, and the flies-on-the-eye logic is his.
-4. *That's a goat?!* ok. A peak blurt, true to what he sees.
-5. "Still, it was dead..." ok. The skid is one clear physical picture (0011 needs it), and "the stupid hide didn't even have a mark on it" carries his attitude.
-6. "The ribs stood up bare..." ok. Fear first ("Something had got through that hide"), then the cramp, and he does the looking. No body part decides.
-7. "Getting at it meant climbing inside..." ok. "he really did not want to" is alive.
-8. "Inside, the flies came off..." ok. "nearly bit his own tongue" is a good comedown. "salty and rich, and he liked it" is plain, and the gag follows, so the thought is the first place the irony is said.
-9. *Why is this good?!* ok. Aimed at the meat itself.
-10. "He took a second mouthful anyway..." ok. The overeating has his reason (the last meal nearly got him killed), and the warmth is felt in his body.
-11. "The gap between the ribs..." ok. A fun beat that nobody points at.
-12. 【EXP +150】 ok.
-13. "Then it was gone..." ok. It's the best reasoning in the chapter: game knowledge used as evidence, then "pretty sure", then a rough question.
-14. "Still watching the air..." ok. It's a physical cause for the cut to the bone.
-15. "He looked down, and it was that leg bone..." ok. The bone was planted at l.13, so it isn't out of nowhere. "his whole snout fitted" does the work.
-16. *Oh, shit.* ok.
-17. "Inside the split, the last smears of marrow..." ok. "all the warmth from the goat went out of him at once" is paid off at l.45.
-18. "He was too scared to move." ok. The fear is the right size, and it's reasoned the way a scared person reasons.
-19. *Please don't come back yet.* ok. Raw, not composed.
-20. "He tried to run..." ok. The cough beat is one action with no comment (see nit 1).
-21. "He lay there with his chest heaving..." ok. "bugged him" is the petty grudge.
-22. "Then he checked himself over..." ok.
-23. The sheet: format matches the outline and the engine.
-24. "He jerked back and banged his head on a root..." ok. Two tests, the dizzy theory dies, and "still loading" is his word.
-25. *Where's my name?!* ok. A concrete ending in the present.
+Metronome: no. Six thoughts, each aimed at something specific and loud or raw; his attitude rides in the narration ("stupid bird", "the stupid hide", "really did not want to", "It bugged him"). Fewer thoughts than the benchmark, but the dread stretch is carried by his reasoning on the page (l.131-133), which is what the benchmark does too. No thought stuffed in.
 
-## Step 1a: the metronome
+## Step 2: line check
+Scene clarity holds at every decision point (the ribs, the bone, the mud by the head, the run along the forest edge, the roots). Sense: marrow wet = today; no trail explains why he can't tell where it went; injuries match 0003's end and mc.md. No secret pushed: the footprint reads only as a monster.
 
-Five thoughts (l.9, 19, 33, 39, 67), spread out, with a stretch of ten paragraphs (l.21-31) that has none. There's no event-thought-event-thought run. Most of his reactions are in the narration.
-
-## Step 1b: is he there enough?
-
-Yes. His charged words are in almost every paragraph ("stupid bird", "stupid hide", "really did not want to", "drooling anyway", "bugged him", "itching like mad", "still loading"). Every big moment (the goat, the heart, the notice, the grooves, the footprint, the sheet) gets a reaction sized to it. Nothing reads as textbook or stoic, and nothing is a narrator quip.
-
-## Step 2: line check (nits only, none must-fix)
-
-1. **l.41, "because running even this far had always ended in one".** Some readers might ask when a boy who was ill all his life ever ran. Chapter 1 set up the cough with a deep breath, not with running.
-   Optional replacement: "he braced for the cough, because getting this out of breath had always ended in one."
-   What it loses: nothing. It keeps the same beat with no comment, and it matches 0001's trigger more exactly.
-
-2. **l.17, "He gagged with flies still crawling on his eyelids."** It can read as if the flies are why he gags, which slightly blurs the "it tastes good and that's what gets him" beat. The thought right after makes it clear, so this is minor.
-   Optional replacement: "He gagged anyway, with flies still crawling on his eyelids." (The "anyway" turns against "he liked it", the cost stated just before.)
+## Notes
+None must-fix. No new flags.
 
 VERDICT: PASS

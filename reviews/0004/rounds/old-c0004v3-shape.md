@@ -1,23 +1,18 @@
-chapter-sha256: 9165a558d9a0d604064fa2937f534b10800a164cd8194913af028a2c1f4dfc4a
+chapter-sha256: e8fc7b74ca8a9931b911cdf16ccab2b4ef2eeb05bbf73aac9cbd4528340f849e
 
-# Shape check, 0004 "Leftovers" (c0004v3)
+# Shape check, 0004 c0004v3 (paragraph-split revision)
 
-**Story words (tools/wordcount.py): 1,669** (target 1,500-2,000; 18 system lines not counted). No cut or split needed.
+Earlier flags: my c0004v2 report was never written (agent crash, per merge log). My only earlier flag (c0004v1, optional: trim the second cough wait at l.151) was rejected in the merge on purpose (heart beat's aftermath); it stays a non-issue. Full chapter re-read.
 
-**Earlier flags (c0004v2-shape):** none were must-fix; round 1's two fixes (sheet `Climbing Lv. 1`, no closing stare shot) are still in place (l.61-62, l.65-67). No round 2 change undoes a shape point.
+**Story words (tools/wordcount.py):** 1,715 (target 1,500-2,000; 18 system lines not counted). PASS.
 
-1. **Length: PASS.** 1,669, in range.
+1. **Length:** PASS, in range. No split needed.
+2. **Ending:** PASS. Ends on a new fact in the present: "Next to Name there were two dashes and nothing else, so he waited in case it was still loading, but nothing came up after them." / *Where's my name?!* A natural pause (the sheet just arrived), his own blurt, no callback, no deep line, no eyes closing.
+3. **Payoff:** PASS. Several: he eats a real meal (the heart), the first system line `【EXP +150】`, the warmth and itching cuts, a run his chest survives without the cough, and the full sheet. Also a learned fact: his wounds don't heal by themselves.
+4. **Hook:** PASS. Two pulls: the empty Name field (and the rest of the sheet he hasn't read), and the thing with the footprint coming back for its goat, which he is hiding not far from.
+5. **Opening:** PASS. 0003 ends with him starting down the mountain "as fast as his ribs would let him"; 0004 opens "By midday Luke had climbed down into the cloud", with the same hurts carried (torn toe l.7, cuts l.17, cheek l.23).
+6. **Pacing:** PASS. The cloud descent is three short paragraphs (l.3-7), then straight to water and the smell. The meal, the notice, the bone and the print each move the dread forward without restating it. The under-the-roots stretch (l.149-161) is the slowest part, but each paragraph has a job (cough aftermath, the grudge, the injury check, the warmth peak that brings the sheet). Nothing rushed: the fear at the footprint gets its full beat (l.125-137).
 
-2. **Ending: PASS.** The new l.65 still ends on the new thing arriving, concrete and in the present: "Next to Name there were two dashes and nothing else, so he waited in case it was still loading, but nothing came up after them." / *Where's my name?!* "still loading" is his own gamer reflex, and the narration still doesn't say "name" before the blurt, so the blurt is the first place it lands. No callback, no deep line, no sleep. Outline beat 6 kept: the Name line is the only field he reads; 0005 owns the full read.
-
-3. **Payoff: PASS.** His first real meal and `【EXP +150】`; the cuts go from burning to itching (l.21); the cough he braces for never comes (l.41); the first sheet arrives at the end.
-
-4. **Hook: PASS.** Two: the sheet with `Name: --` / `Race: ???` ending on his question, and the footprint's owner who is "going to come back and crunch up the lot" while he hides a run away.
-
-5. **Opening: PASS.** Unchanged since round 2. 0003 ends with him starting down "as fast as his ribs would let him"; 0004 opens partway down at midday with a problem only the cloud causes, the torn toe felt, nothing from 0003 re-described.
-
-6. **Pacing: PASS.** Round 2's changes tighten rather than add: l.13 now goes fear (dropped flat, "nothing moved out there"), then need (the cramp), then the hole, in the order he lives it; l.17 lands the taste in one sentence and leaves the irony to the thought. The warmth is still mentioned three times and each one moves the story (spreads, drains out at the footprint, comes back and brings the sheet). The fear paragraph (l.37) keeps its full size before the one-paragraph run. No stretch of description he isn't reacting to; no beat repeated.
-
-No must-fix flags.
+No must-fix. No should-fix.
 
 VERDICT: PASS

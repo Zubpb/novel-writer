@@ -1,73 +1,32 @@
-chapter-sha256: 63617e0c53c375ca5e98fd614116798e472574427d71f32b7a7224efe1d5628b
+chapter-sha256: 842ea644623b68f3e8b4c3830372ffbe1d86aa2f02270fa6bf6e55a31fd2a6eb
 
-# Fresh-eyes review: 0004 "Leftovers", version c0004v2
+# Fresh-eyes review, 0004 "Leftovers", c0004v2 (paragraph-split revision, round 2)
+
+Read: reviewer-prompt.md, author-voice "Learned from the author", the chapter, outline 0004, end of 0003, mc.md CURRENT STATE, my c0004v1 report and the merge log. Line numbers are the chapter file's.
 
 ## My round 1 flags
-
-1. Sheet skill line format: FIXED (`Skills:` / `Climbing Lv. 1`; lint shows no format error).
-2. *What was in that heart?!* and the four-in-a-row thought run: FIXED (folded into the narration as "What the hell had been in that heart?"; the thoughts are now spread out, five in all).
-3. 47-word footprint sentence: FIXED.
-4. Cloud "sank to meet him": FIXED ("By midday Luke had climbed down into the cloud").
-5. "first flat ground": FIXED.
-6. "showed up lying": FIXED.
-7. "back... back": FIXED ("another step backwards").
-8. Leg bone out of nowhere: FIXED (it is planted by the ribs at l.13, then found under his feet at l.31).
-9. "goat" twice: FIXED.
-10, 11 (optional): the ending is now *Where's my name?!*, which is better than any option I offered; the bird grudge moved into the narration, which works.
+1. l.127 "He was too scared to move." (label): FIXED, now l.129 "He didn't climb out of the toe mark." Shows the freeze; reads well right before the reasoning.
+2. l.95 EXP explained to himself: FIXED, l.99 *EXP? For what? I didn't kill anything!*
+3. Eating to bursting with no thought of the owner: FIXED, l.77.
+4. l.163 tense slip: FIXED, "came up in front of his eyes again".
+5. Tidy logic at the sheet: FIXED, l.189-191 (claw through "Strength" is a good, plain, slightly funny beat).
+6. Paragraph joins: l.87 and l.131-133 joined; the rest left split for paragraph_check. Fine.
+7. Long-sentence splits: done at the old 55, 17, 125.
 
 ## Step 0: lint
-
-`tools/lint_chapter.py`: 11 long-sentence hits (31-37 words) and nothing else. None of them read as an "and... and" chain. They flow like the benchmark's long sentences, so I'm not flagging them. No em dashes and no "he'd". 1,677 story words.
+9 long-sentence hits (7, 31, 43, 77, 127, 131, 149, 155, 161), all 31-34 words, each one flowing sentence carrying a single beat. All read fine aloud; none needs splitting. No em dashes, no "he'd" in narration.
 
 ## Step 1: paragraph verdicts
+3 By midday: ok / 5 In here: ok / 7 Twice he felt: ok / 9 Then the grey: ok / 11 It was the first ground: ok / 13 A trickle: ok / 15 Back in his own egg: ok / 17 When he licked: ok / 19 That stupid bird: ok, his grudge / 21 A raw, coppery smell: ok / 23 It was the same: ok / 25 He followed it: ok / 27 Then he noticed the flies: ok / 29 Nothing alive: ok / 31 It lay on its side: ok / 33 *That's a goat?!*: ok, peak blurt / 35 Still, it was dead: ok / 37 He went for the nearest leg: ok / 39 He backed off: ok / 41 He limped down: ok / 43 The ribs stood up: ok / 45 Something had got through: ok / 47 He pressed himself: ok / 49 Then his stomach knotted: ok / 51 Behind the ribs: ok / 53 It stank: ok / 55 Getting at it: ok / 57 His teeth couldn't: ok / 59 He shut his nose slits: ok / 61 Inside, the flies: ok / 63 He held his breath: ok / 65 He braced his feet: ok / 67 The taste came: ok / 69 He gagged: ok / 71 *Why is this good?!*: ok / 73 He took a second: ok / 75 By the third: ok / 77 His stomach was already tight: ok, the danger is weighed now / 79 With no idea: ok / 81 A warmth started: ok / 83 This one went hot: ok / 85 He rubbed the shoulder: ok, small funny-gross beat / 87 The gap between the ribs: ok / 89 When his feet hit: ok / 91 EXP line: ok / 93 Then it was gone: ok / 95 It had not been in the air: ok / 97 He swung round: ok / 99 *EXP? For what?*: ok, raw gamer reflex / 101 So, dizzy: ok / 103 What the hell: ok / 105 Still watching the air: ok / 107 His hind foot: ok / 109 He looked down: ok / 111 Something had cracked it: ok / 113 He wanted them to be cracks: ok / 115 *Oh, shit.*: ok / 117 The marrow: ok / 119 He limped round: ok / 121 There was a footprint: ok / 123 He stepped down into it: ok / 125 He was standing in one toe: ok, the chapter's best line / 127 He looked round: ok / 129 He didn't climb out: ok / 131 Something that cracked bones: ok / 133 It wouldn't even have to chase him: ok / 135 *Please don't come back yet.*: ok / 137 He tried to run: ok / 139 The second time: ok / 141 Every few strides: ok / 143 When his breath: ok / 145 It didn't come: ok / 147 His ribs stabbed: ok / 149 His chest finally: ok / 151 He lay there: ok / 153 Neither came: ok / 155 It bugged him: ok / 157 Then he checked: ok / 159 His shoulder: ok / 161 While he was checking: ok / 163 He was feeling: ok / 165 There were more: ok / sheet: ok, matches outline sheet / 185 He jerked back: ok / 187 He blinked hard: ok / 189 He swiped: ok / 191 He wasn't dizzy: ok / 193 In the end: nit (below) / 195 Next to Name: ok / 197 *Where's my name?!*: ok ending
 
-1. "By midday Luke had climbed down into the cloud..." ok. It opens on a problem only the cloud causes, and it's short.
-2. "Then the grey thinned..." ok. His reasoning about healing is grounded in the egg, and the bird grudge rides in "that stupid bird".
-3. "A raw, coppery smell..." ok. The flies-on-the-eye reasoning is good.
-4. *That's a goat?!* ok. A peak blurt that's true to what he sees.
-5. "Still, it was dead..." ok (nit: "limped along the goat", see below).
-6. "The ribs stood up bare..." ok. The fear comes first, then the need wins (nit: "ready to bolt" repeated).
-7. "Getting at it meant climbing inside..." ok, alive.
-8. "Inside, the flies came off..." ok (nit: "held his breath" twice in a row).
-9. *Why is this good?!* ok. Aimed at the thing itself, and nothing in the paragraph before says it for him.
-10. "He took a second mouthful anyway..." ok. The reasoning about the last meal drives the overeating, and the warmth is felt.
-11. "The gap between the ribs..." ok. The stomach scraping on the bone is a fun beat that nobody points at.
-12. 【EXP +150】 ok.
-13. "Then it was gone..." ok. The best reasoning in the chapter (gamer knowledge used as evidence, then "pretty sure"), and the closing question is rough.
-14. "Still watching the air..." ok.
-15. "He looked down, and it was that leg bone..." ok. "his whole snout fitted" does the work without explaining.
-16. *Oh, shit.* ok.
-17. "Inside the split, the last smears of marrow..." ok. "all the warmth from the goat went out of him" is paid off at l.45.
-18. "He was too scared to move." ok. The fear is the right size for the stakes and reasoned out like a scared person would.
-19. *Please don't come back yet.* ok. Raw, not composed.
-20. "He tried to run..." ok. The cough beat is one action with no comment.
-21. "He lay there with his chest heaving..." ok. "bugged him" carries his grudge.
-22. "Then he checked himself over..." ok.
-23. The sheet: format ok.
-24. "He jerked back and banged his head on a root..." ok. The dizzy theory dies on the page, and he gets as far as the first line only.
-25. *Where's my name?!* ok. The ending is concrete and in the present.
+Metronome: no. Six thoughts, all loud or raw, spread out; reactions carried in the narration. The one-sentence paragraphs now read as the author asked (Shadow Slave length) and the beats still flow.
 
-## Step 1a: the metronome
+## Notes (none must-fix)
 
-No run of event, thought, event, thought. The five thoughts are spread out (l.9, 19, 33, 39, 67), and the stretch from l.21 to l.31 has none. Three of them use the "?!" shape (goat, good, name). That's within the benchmark's range, but the series checker may want to watch it across chapters.
+1. l.193 "In the end, more curious than scared now, he started reading from the top." The narrator labels his mood, and it turns from terror to curiosity a bit neatly ten minutes after the footprint. Optional: "In the end he gave up and started reading from the top." Loses the mood label only; the swipe through "Strength" already shows he has stopped panicking.
 
-## Step 1b: is he there enough?
+2. l.105 "he took another step backwards": he already backed out of the ribs at l.87-89, then swung round at l.97, so "another" is slightly loose. Optional: "he took a step backwards." Loses nothing.
 
-Yes. His attitude is in almost every paragraph ("stupid hide", "really did not want to", "drooling anyway", "bugged him", "itching like mad"). Every big moment gets a reaction from him. Nothing reads as textbook.
-
-## Step 2: line check (nits only; none is must-fix)
-
-A. **l.7 and l.13: "ready to bolt" twice, three sentences apart.** A careful reader hears the echo.
-At l.13, replace "He dropped flat and stared up the slope and along the trees, ready to bolt, until his stomach cramped..." with "He dropped flat and stared up the slope and along the trees for whatever had done it, until his stomach cramped..."
-Nothing is lost: the fear stays, and the new phrase names what he is looking for.
-
-B. **l.15 and l.17: "held his breath" in back-to-back paragraphs.** It is the same held breath going on, but it reads like a second one.
-At l.17, replace "He held his breath until his chest burned, then gulped air through his mouth..." with "He kept it held until his chest burned, then gulped air through his mouth..."
-
-C. **l.11: "So he limped along the goat looking for anywhere softer".** "Along the goat" is a bit odd.
-Replace with "So he limped down the length of the goat looking for anywhere softer".
-
-D. **l.65: "in case the rest was slow".** "The rest" could mean the rest of the sheet, which he hasn't read.
-Replace with "He looked again in case his name was just slow to come up, but the dashes were still there."
+Continuity checked: injuries match 0003 end and mc.md CURRENT STATE; leg bone planted at l.43 before he steps on it; marrow wet = today; sheet matches `stats.py sheet --after 0004` in the outline; footprint gives no hint of who it is. No secrets pushed.
 
 VERDICT: PASS

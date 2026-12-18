@@ -1,45 +1,50 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
-# Slop pass (detect only), chapter 0004 v1
+# Slop pass, chapter 0004 (c0004v1)
 
-Read: slop-pass.md, no-ai-slop SKILL.md + eval.md, the Shadow Slave ch2 benchmark, "Learned from the author", the chapter. Lint: 12 long-sentence hits only (31-38 words); the benchmark carries sentences that long, so they are not flags. Paragraph gate: median 20, 77% at 25 words or fewer, max 38, ok. Em dashes: 0 (the "--" in the status block are blank fields, fine).
+Read: slop-pass.md, no-ai-slop SKILL.md and eval.md, Shadow Slave ch2 benchmark, author-voice "Learned from the author" list, the chapter.
+
+## Must fix
+
+1. **Line 15, status check (the spot the author flagged).** "He licked his shoulder and hissed. The cuts hadn't even started to close." The set-up/reversal is gone, but the second sentence is still the narrator reporting the wound's status, with an "even" tag on it. Show it on his tongue instead.
+   Fix: "He licked his shoulder, and his tongue came away bloody."
+   (Line 17, the bird thought, then follows straight on from it.)
+
+2. **Lines 183-189, robotic rhythm / point after point.** Four paragraphs in a row with the same shape, "He [did X], and [the lines stayed]", ending in a recap line ("He wasn't dizzy any more, and nothing he did got rid of them."). It's the biggest shock of the chapter and it plays out as a list of tests with no reaction from him. The benchmark has Sunny blurting at this exact moment.
+   Fix (one paragraph, recap cut): "He jerked back, a root jabbed him in the neck, and the lines hung exactly where they had been. He blinked hard, turned his face into the dirt, swiped at them and put a claw straight through the word Strength, and they were still there.
+   *Get off my eyes!*"
+   Then line 191 as written.
+
+3. **Lines 149-151, dramatic fragment plus repeated beat.** "Neither came." is a short summary sentence used for effect, and it's the second time the cough doesn't come (143 already did that).
+   Fix: "He lay there with his chest heaving, listening past his own breathing for anything big moving out on the slope. Once his breath slowed down and nothing had come, he caught himself thinking about the goat again, with his eyes still on the strip of slope between the roots."
+
+## Smaller flags (fix if touching the line)
+
+- Line 123: "and all the warmth from the goat went out of him at once." A stock figure closing the paragraph like a punchline. Fix: "He was standing in one toe, and his legs locked."
+- Line 93: "It had not been in the air or on anything, only there in front of his eyes." Negative listing. Fix: "It had been right in front of his eyes, like it was stuck to them."
+- Line 157: "His shoulder was crusted with dirt and itching like mad, but it wasn't bleeding, and his ribs hurt about the same as before." Flat body report. Fix: cut "and his ribs hurt about the same as before".
+- "Then" opens five paragraphs (9, 25, 47, 91, 155). Fix: line 155 "He checked himself over in case the run had opened the cuts again."; line 91 "And then it was gone" is fine to keep; drop "Then" from 25 ("He noticed the flies...").
+- Line 99: "So, dizzy and stuffed full like this," the "So," reads as a narrator connective. Fix: "Dizzy and stuffed full like this, he was pretty sure his brain was just showing him things."
+
+## Kept on purpose
+
+- Line 37 "the stupid hide didn't even have a mark on it", line 53 "he really did not want to", line 99 "just", line 131 "wouldn't even have to chase him": spoken voice, his attitude in the narration (benchmark style).
+- Blurts at 31, 69, 97, 113, 133, 195: real reactions aimed at what's in front of him.
+- Line 153 "It bugged him that he had left nearly all of it": petty conclusion, the good kind.
+- One-sentence paragraphs throughout: matches the author's "paragraphs too long" note.
 
 ## eval.md, item by item
 
-**Words to cut: PASS.** No banned words. "really did not want to" (55), "just showing him things" (97) and "even" (37, 131) are his spoken rhythm; keep.
+- Banned words / filler phrases: PASS (none).
+- Often-empty adverbs: PASS (all kept as voice, listed above).
+- Binary contrasts, rhetorical setups, throat-clearing: PASS.
+- Negative listing: minor fail (line 93).
+- Colon reveals: PASS. Superficial -ing analysis: PASS. Fake-strong verbs: PASS. Synonym cycling: PASS.
+- Dramatic fragments: FAIL (line 151 "Neither came.").
+- Robotic rhythm / repeated shapes: FAIL (183-189; "Then" openers).
+- Interpretive metadiscourse / emphasis tags: minor fail (line 15 "hadn't even").
+- Fake-profound kicker: minor (line 123 warmth line); chapter ending (195) is a blurt, PASS.
+- Summary-recap ending: PASS. Formatting slop: PASS (status block is in-story). Em dashes: PASS (none).
+- Final read, sounds like his voice: mostly yes; the stat-screen reaction is the weak spot.
 
-**Binary contrasts / negative listing / rhetorical setups / throat-clearing: PASS, one borderline.**
-- 91 "It had not been in the air or on anything, only there in front of his eyes." A not-X-not-Y-only-Z shape, but it is the clearest way to say where the text appeared. Keep. Optional: "It hadn't been on anything. It had been right there in front of his eyes."
-
-**Colon reveals, superficial -ing analysis, puffery, weasel words: PASS.** None.
-
-**Fake-strong verbs / body parts deciding: one nit.**
-- 139 "The second time he threw himself forward without waiting for them" makes the legs agents he waits on (the "his legs decided" family). Fix: "The second time he just threw himself forward, and then he was running along the edge of the forest on three legs, with his stomach full and sloshing."
-
-**Synonym cycling: PASS.** "lines", "trickle", "groove" stay consistent.
-
-**Dramatic fragments / paragraph-ending punchlines: two nits.**
-- 131 "It wouldn't even have to chase him." standing alone, then 133 explains it. Setup line on its own, payoff in the next: the punchline cadence. Fix (merge): "It wouldn't even have to chase him, because next to that footprint he was smaller than the scraps, and it would swallow him along with them without noticing."
-- 43 "Something had got through that hide and eaten here first." is a one-line ominous beat. It earns it (first sign of the predator, and his teeth just failed on that hide), so keep.
-
-**Interpretive metadiscourse / emphasis tags: PASS.** "In every game he had ever played" (95) is the one intensifier and sounds like him. No "not once"/"at all"/"every single".
-
-**Fake-profound kickers / narrator flourish: one should-fix.**
-- 123 "It didn't fill it, and all the warmth from the goat went out of him at once." Turning the literal food-warmth into a figurative chill is a writer's callback, close to the rejected narrator flourishes. 127 "He was too scared to move." then tells it again. Fix: "It didn't come close to filling it." and let 127 carry the fear, or replace 127 with the body: "He stood there with his foot in the print and couldn't make himself take it out."
-
-**Trailing tags (author rule "tacked-on comparisons and trailing tags"): one should-fix.**
-- 17 "...the talon cuts were still open and wet and stinging as much as they had that morning, while that stupid bird sat up there on her two eggs." The bird clause hangs off the end of a 34-word sentence about his cuts and wobbles. The attitude is good (benchmark-style), it just needs its own sentence. Fix: "When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning. That stupid bird was probably sitting up there on her two eggs without a scratch."
-
-**Summary-recap ending: PASS.** Ends on "*Where's my name?!*", a real blurt at something specific on screen, same family as the benchmark's "What the actual fuck?!". Not a poetic callback.
-
-**Formatting slop: PASS.** Status block is in-world UI.
-
-## Final read
-
-**Robotic rhythm: mostly PASS, one observation.** After the paragraph split almost every paragraph is a single sentence (87 paragraphs). Sentences themselves vary and flow, and his reasoning stays on the page (27, 115, 129), so it does not read as point-after-point. Watch the "Then" paragraph openers (9, 25, 47, 89, 157: five) and the three "He..." openers in a row at 185-189; optional fix for 189: "And he wasn't dizzy any more, so it couldn't be that." Stack 63-69 (liked it / gagged / thought / anyway) is a real, natural sequence; keep.
-
-**Sounds like him / natural read aloud: PASS.** Attitude in narration ("stupid hide", "that stupid bird", "It bugged him"), reasoning on the page, real blurts at real peaks (31, 67, 113, 195). Would sit fine next to the benchmark.
-
-No must-fix items. Two should-fix (17, 123), two nits (131, 139).
-
-VERDICT: PASS
+VERDICT: NOT PASS

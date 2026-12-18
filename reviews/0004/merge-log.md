@@ -161,3 +161,5 @@ Rejected:
 - Reader-sim 3 and 4, the lull under the roots and the cloud opening: decided in earlier rounds (outline beat 6, and the opening is already three short paragraphs). Shape and pace pass both.
 - Reader-sim 5, "Inside the egg he hatched from" back to "Back in the egg": this line has already flipped twice (round 1 "Back in his own egg", round 2 changed it because it read as if he were back inside). Kept round 2's version. "So, dizzy...": kept. The "So" follows from his blurt (he didn't kill anything, so the line can't be real).
 - Reader-sim 6, the 155 vs 150 gap: for 0005, not this text.
+
+## Revision: The author flagged one line as AI and it is already fixed in the file (line 15: 'He licked his shoulder and hissed. The cuts hadn't even started to close.', which replaced a set-up line and a status recap). Make no other change. Only check the new line sits well with its neighbours; then the full checks run.

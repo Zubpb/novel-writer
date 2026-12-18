@@ -1,41 +1,35 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Reader simulation, chapter 0004 (v1)
+# Reader simulation: chapter 0004 (v1)
 
-Read: book page, chapters 0001-0004 in full.
+Read: synopsis (after ---), chapters 0001-0004 in full.
 
-## A. The binge reader
+## A. Binge reader
+1. Dip: "Neither came, and once his breath slowed down..." through "His shoulder was crusted with dirt and itching like mad..." After the footprint scare and the run, four short paragraphs of him lying under the roots checking his ribs again. It's the third time the book has listed his injuries, so he skims to the status screen.
+2. Clicks next: yes. The status screen with Race ??? and Senses 600, way above the others, is the hook. He wants to see what the skills and levels do.
+3. Expects: Luke reads the rest of the screen, works out the EXP came from eating (the heart), and starts hunting for more. The bone-cracker comes back to the goat soon.
+4. Best: setting his foot in one toe of the print and not filling it. Worst: the second injury check under the roots.
 
-1. Dip: "By midday the cloud had sunk to meet him, and Luke was climbing down..." This is the fourth chapter in a row that opens on or near a cliff, with a hold giving way and him hanging off his front claws. He skims it. A smaller dip at "He went for the nearest leg, and his teeth skidded off the hide the same way..." The teeth-skid-and-jaw-click gag is now on its third use (bone, egg, hide), so he skims it as a repeat.
-2. Clicks next: yes. The status screen is what he has been waiting for since chapter 1. He wants to know what the stats mean, why Race is ??? and why Name is empty.
-3. Expects: the system explains itself or levels him up soon. Eating hearts or other parts of monsters will be how he grows (the book page already says people eat dragon hearts). The bone-cracker shows up within a few chapters.
-4. Best: "Its teeth are bigger than my face?!", with his whole snout fitting in a tooth groove and then his foot inside one toe of the print. Worst: the cloud-climb opening, which he has already read three times.
+## B. Bus reader
+1. Dip: none that stops her. The short lines read fast on a phone. She does notice the chapter looks different from 1-3: every sentence is its own paragraph, so single moments get chopped up ("The gap between the ribs had been easy on the way in." / "Backing out, he sucked his stomach in..."), and the goat-eating part reads a bit like a list.
+2. Clicks next: yes. "Where's my name?!" plus the stat block. She wants to know if he gets to pick a name and what "Race: ???" means.
+3. Expects: he names himself (maybe Luke, maybe something dragon-ish), finds out what Climbing Lv. 1 does, and the big footprint monster shows up.
+4. Best: "That's a goat?!" and climbing inside the ribs to eat the heart. Worst: the run section, where "braced for the cough / it didn't come" repeats what chapter 1 already did with breathing.
 
-## B. The bus reader
-
-1. Dip: "Then it was gone, and he was blinking at the empty grass..." The paragraph stops to reason about EXP, games, kills and whether his brain is showing him things. She already got it from the 【EXP +150】 line, so this feels slow right at the exciting moment.
-2. Clicks next: yes. She wants the stat screen explained, and the footprint left a monster hanging over the chapter.
-3. Expects: he goes back for more of the goat or gets caught near it. The system starts giving him levels.
-4. Best: setting his front foot inside the mark of one toe and it not filling it. Worst: the EXP explanation paragraph.
-
-## C. The "I called it" reader
-
-1. Dip: "He was too scared to move. Something that cracked bones open for the marrow..." The text spells out what he has already worked out (a stripped carcass means the owner is coming back), and then it doesn't come back. The threat ends on a guess instead of a beat.
-2. Clicks next: yes, but only just. The thing that holds him is the empty Name line and EXP 155 against a +150 popup. He reads that as a clue (the egg gave 5? the system counts from birth?) and wants to check his theory. The status screen itself he saw coming from the moment the heart gave off warmth.
-3. Expects: Name fills in when Luke names himself or gets named, and the 5 missing EXP were the egg. The bone-cracker owns this slope and he will meet it when he goes back for the leftovers ("And that thing just gets all of it?" sets that up openly).
-4. Best: the empty Name line as the closing image, quiet and specific. Worst: the predator setup that pays off with nothing in this chapter. He called "it comes back" and the chapter dodged it without a twist.
+## C. "I called it" reader
+1. Dip: "He knew the word, though. In every game he had ever played, EXP was what popped up..." The book explains what EXP is to a reader who already knows, and then has Luke decide it's a hallucination, which C knows won't last. Two paragraphs spent on a guess the reader is ahead of.
+2. Clicks next: yes, but cautiously. The system screen is what she expected once "EXP +150" appeared, so the ending itself is no surprise. What keeps her is the small odd details: EXP reads 155 when only 150 was shown (where did 5 come from, the egg?), and Senses being double everything else. If the next chapter is just reading stats out, she may drop.
+3. Expects: eating hearts gives EXP (ties to the synopsis line about people eating dragon hearts), so the "twist" later will be that dragon hearts work the same way. The bone-cracker is the first real threat and he'll have to hide from it, not fight it.
+4. Best: the marrow still wet in the split bone, which turns "leftovers" into "it was here today". Worst: the EXP explanation paragraph.
 
 ## Verdict reasoning
+All three would click next. The three dips are in different places (A: injury check under the roots; B: none; C: EXP explanation), so no shared dead stretch.
 
-All three would click next. The readers named three different dips, so no single stretch is dead for two of them. PASS.
-
-## Problems and fixes (non-blocking)
-
-- Fourth climbing opening in a row. Cut the cloud-climb paragraph to one or two sentences (in the cloud, couldn't see his feet, then out onto grass). Nothing new happens in it.
-- Teeth skid off a third time, with the same jaw click described again. Keep the fact (he can't bite through the hide) but give it in half a line, e.g. "His teeth skidded off the hide like they had off the egg." Drop the repeated ache-to-the-ear detail.
-- The EXP reasoning paragraph explains what the reader already knows. Keep "he had not killed anything" (that is the real hook) and cut the swing round to look for the source and the "his brain was just showing him things" wrap-up to one clause.
-- "He was too scared to move. Something that cracked bones open..." says the obvious out loud. Trim it to the one image that's new ("smaller than the scraps").
-- EXP 155 against a +150 popup. If it's meant as a clue, fine. If not, readers will read it as an error or comment on it.
-- The book page tags don't mention a system or status screen. Binge readers who dislike system novels may feel ambushed at chapter 4, and the ones who want one don't know it's coming. That's a book-page call, not a chapter fix.
+## Problems and fixes
+1. Paragraphing overcorrected. Chapter 4 breaks after every sentence, while 1-3 use normal paragraphs. Short paragraphs are good for phone readers, but one beat split across two or three lines reads choppy and makes the chapter feel written by someone else. Fix: group 2-3 sentences that belong to one action or one look into one paragraph (for example "The gap between the ribs..." + "Backing out..." + "When his feet hit the ground..."; "Then he noticed the flies..." + "Nothing alive would let flies do that..."). Keep the single-line paragraphs for the hits: "*That's a goat?!*", the footprint, "【EXP +150】".
+2. Second injury check sags (A). Fix: cut "Then he checked himself over..." and the shoulder/ribs line down to one sentence, or fold the itching into the warmth paragraph, and go straight from "thinking about the goat again" to the warmth and the screen.
+3. EXP over-explained (C). Fix: trim to one line, e.g. he knows EXP from games and he hasn't killed anything. Drop "dizzy and stuffed full... brain was just showing him things", or keep it to half a sentence.
+4. The "braced for the cough" beat in the run repeats chapter 1's breathing discovery (B). Fix: cut it or make it one clause; the reader already knows his lungs work now.
+5. EXP 155 vs +150 shown. Fine if the egg gave 5, but nothing on the page says so. If it matters later, leave it; if it's a slip, fix the number.
 
 VERDICT: PASS

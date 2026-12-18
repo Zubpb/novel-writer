@@ -1,28 +1,15 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
+# Shape check, chapter 0004, c0004v1
 
-# Shape check, c0004v1
+Story words (`tools/wordcount.py`): **1676** (target 1,500-2,000; 18 system lines not counted). PASS.
 
-**Length:** `tools/wordcount.py`: 1,669 story words (18 system lines not counted). That's inside the 1,500-2,000 target. No split needed.
+1. **Length:** PASS. Inside the target, no padding stretch to cut.
+2. **Ending:** PASS. Ends on a new thing in the present: the sheet arrives, stays, and he reads the first line, "Next to Name there were two dashes and nothing else, so he waited in case it was still loading, but nothing came up after them. / *Where's my name?!*" A loud blurt in character, not a poetic callback, not a tidy summary.
+3. **Payoff:** PASS. Several: the first real meal ("he ate until he couldn't fit in one more bite"), the `【EXP +150】` flash, the body that doesn't fail him ("It didn't come", the cough), and the full sheet with numbers.
+4. **Hook:** PASS. The sheet itself (empty Name, `Race: ???`, he has only read one line), plus the thing with the footprint still out on the slope.
+5. **Opening:** PASS. 0003 ends with him starting down the mountain on three legs; 0004 opens "By midday Luke had climbed down into the cloud", same descent, same torn toe.
+6. **Pacing:** PASS, with one small optional trim. The cloud descent is kept to three paragraphs; the goat, the meal, the bone and the footprint each move the dread forward. The one soft spot is in the hiding beat, where the cough comes back a second time ("waiting for the cough to catch up with him") right after the run already landed it; it leans toward commenting on the heart beat the outline wants left alone. Optional fix: "He lay there with his chest heaving, listening past his own breathing for anything big moving out on the slope." and then cut "Neither came." so the next line starts "Once his breath slowed down, ...".
 
-**Ending: PASS.** It ends on "*Where's my name?!*", a loud blurt from him reacting to something concrete that just arrived (the sheet, `Name: --`). It isn't a poetic callback, a summary or a calm close. It follows the outline's ending beat ("End on him staring at it").
-
-**Payoff: PASS.** There are several:
-- the first real meal (the heart);
-- the system shows itself twice (`【EXP +150】`, then the full sheet);
-- the heart beat in the run: "he braced for the cough... It didn't come, so he kept going";
-- a new fact: his wounds don't heal on their own.
-
-**Hook: PASS.** Two pull the reader on. The sheet is the first: empty Name, `Race: ???`, numbers he can't read yet. The second is the dread: "Something that cracked bones open for the marrow... was coming back".
-
-**Opening: PASS.** 0003 ends with "started down the mountain, away from her, as fast as his ribs would let him", and 0004 opens "By midday Luke had climbed down into the cloud". It picks up cleanly, and the bird is mentioned again early ("that stupid bird sat up there on her two eggs").
-
-**Pacing: PASS, one optional trim.**
-- Beat 1 (cloud, grass, water, cuts) is kept short, as the outline asks.
-- The goat, the eating and the fear each get their room, and the order of discovery works. The EXP line comes first, then the groove under his foot, then the bone, then the footprint, then the run.
-- Optional: in the hiding stretch, the cough comes up a second time ("waiting for the cough to catch up with him"). That edges towards commenting on the heart beat, which the outline wants told once with no comment. Smallest fix: "He lay there with his chest heaving, listening past his own breathing for anything big moving out on the slope." Then change "Neither came" to "Nothing came". Not a must-fix.
-
-**Benchmark note:** sentences flow and carry his attitude ("the stupid hide didn't even have a mark on it", "It bugged him that..."). I found no runs of flat one-fact statements. Paragraph length is short throughout, as the author asked (2026-12-17).
-
-No must-fix flags.
+Note on the author's relayed line ("When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning"): it is not in this version. The text here reads "He licked his shoulder and hissed. The cuts hadn't even started to close." That is short and plain, and nothing about its shape needs flagging.
 
 VERDICT: PASS

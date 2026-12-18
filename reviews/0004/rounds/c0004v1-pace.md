@@ -1,56 +1,47 @@
-chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
+chapter-sha256: a1d926f6e66bc1f915637f6ab62e5e2fd2d130eaa9934f4f2558891e78a5c449
 
-# Pace check, 0004 c0004v1 (CHECKER)
+# Pace check, CHECKER, 0004 c0004v1
 
-Numbering: P1 is the title line; story paragraphs P2-P92 (blank-line separated; the sheet block counts as P84-P86).
+Numbering: non-blank lines after the title, P2-P104 (sheet lines P83-P97 counted as one block).
 
 ## Paragraph table
-- P2 KEEP 1/4: opens in action (climbing blind into the cloud), with his attitude ("worse than the dark").
-- P3 KEEP 4: what he can and can't see, short, sets up P4.
-- P4 KEEP 1: two dead-end ledges, torn toe.
-- P5 KEEP 1: out under the cloud, new place, one sentence.
-- P6 KEEP 3: relief reaction.
-- P7 KEEP 1: water, thirst paid off.
-- P8-P9 KEEP 2/4: wounds don't heal (breaks the guess), with a jab at the bird.
-- P10-P12 KEEP 1: smell, hunger, follows it, sees the shape.
-- P13-P14 KEEP 4: flies on the eye, reasons it's dead.
-- P15-P16 KEEP 2/3: goat size, thought.
-- P17-P19 KEEP 1/2: hide skid (the "before" for 0011), annoyance kept.
-- P20-P22 KEEP 1: finds the opened chest, realises something ate first.
-- P23-P24 KEEP 3/1: fear, then hunger wins.
-- P25-P28 KEEP 1/4: the heart, disgust vs need, decision.
-- P29-P38 KEEP 3/4: flies, stink, eating, "Why is this good?!", reason to overeat.
-- P39-P40 KEEP 2: warmth, itch.
-- P41-P42 SQUASH (optional): two paragraphs for one small funny beat; merge.
-- P43 KEEP 1: wobble, sets up the notice.
-- P44-P50 KEEP 1/2/4: first notice, doubt, game knowledge, "What the hell had been in that heart?"
-- P51-P58 KEEP 1/3: groove, bone, snout fits, "Oh, shit.", marrow still wet.
-- P59-P63 KEEP 1/3: footprint, foot inside one toe, no trail.
-- P64-P69 KEEP 3 (never cut: fear at full size).
-- P70-P75 KEEP 1/3: run, the cough that doesn't come (heart beat), hides.
-- P76-P78 KEEP 3/4: listening, then resentment about the goat.
-- P79-P83 KEEP 1/2: checks himself, warmth peaks, lines arrive.
-- P84-P86 KEEP 2: sheet.
-- P87-P92 KEEP 3/4: reactions, reasoning (not dizzy any more), name ending.
+- P2-P4 KEEP 1/3: blind climb down through the cloud, two dead-end ledges, torn toe. Short, physical, no re-description of 0003.
+- P5-P7 KEEP 1/3: first flat ground, relief, water. Three lines, each with a reaction.
+- P8-P9 KEEP 2/4: cuts not closing (breaks the healing guess), grudge at the bird. P8 is already plain ("hissed... hadn't even started to close"); the author's flagged "still open and wet and stinging as much as they had that morning" wording is gone.
+- P10-P14 KEEP 1/3: blood smell, follows it, the flies on the open eye. Good small scare.
+- P15-P16 KEEP 2/3: the goat, one description pass, payoff line *That's a goat?!*
+- P17-P19 KEEP 1/2: hide skid with the egg click (needed for 0011), attitude in "stupid hide".
+- P20-P23 KEEP 1/3: finds the opened chest; freezes and listens.
+- P24-P28 KEEP 4: hunger beats disgust, he reasons his way inside.
+- P29-P39 KEEP 3/4: eating inside the ribs; gagging, *Why is this good?!*, his reason for stuffing himself. Every line changes something.
+- P40-P42 KEEP 2/3: the warmth, bigger than the egg's; rubbing the shoulder on the rib is a good gross beat.
+- P43-P44 KEEP 3: squeezing out stuffed, wobbling. Sets up "dizzy".
+- P45-P51 KEEP 1/2/4: first notice, his doubt, the EXP joke.
+- P52-P58 KEEP 1/3: the groove, the snout test, *Oh, shit.*, wet marrow = today.
+- P59-P64 KEEP 1/3: footprint, standing in one toe, no trail.
+- P65-P67 KEEP 3/4: fear at full size, reasoned, not soothed.
+- P68-P75 KEEP 3 (heart): legs fail, then run; the cough that doesn't come; roots.
+- P76-P77 KEEP 4: resentment about the goat. Fine as is.
+- P78-P79 KEEP 2: wound state for continuity.
+- P80-P82 KEEP 1: warmth peak, sheet arrives.
+- P83-P97 KEEP 2: the sheet.
+- P98-P104 KEEP 3/4: can't get rid of it, claw through "Strength", "still loading", *Where's my name?!*
 
-SQUASH/CUT: 1 pair of 87. Well under a quarter.
+SQUASH: 0. CUT: 0.
 
 ## Opening (first 150 words)
-Passes. By the end of sentence one he is climbing down blind through cloud, with an attitude line. The descent (P2-P7) is six short paragraphs, each with a new event or reaction; a skimmer keeps going. The smell at P10 gives the first question (what's bleeding?) around word 230, which is fine.
+PASS. Sentence one has him climbing blind through the cloud with a complaint attached; by word ~140 he is out, drinking, and the cuts haven't closed, and P10 brings the blood smell. It's short travel with danger in every line, as the outline asked. Optional only: P3 could lose "and the crack it was hooked into" ("In here he could see his own claw on the rock and nothing below it but wet grey.", lint clean).
 
 ## Dead runs
-None. No stretch of three paragraphs without a new event, fact, decision or reaction. The closest is P3-P5 (cloud descent), and P4 has the dead-end ledges in it.
+None. The longest stretch without a new event is P76-P79 (resentment, then checking wounds), and each line adds a reaction or a wound fact.
 
-## Squash replacements
-- P41+P42 -> "Backing out, he had to suck his stomach in, and it still scraped over the ribs he had squeezed through so easily on the way in." (lint: 0 hits). Optional; the original also works.
+## Never-cut items
+Fear in the footprint/run beat is at full size; the heart beat (cough) is one action with no comment; the fun beats (goat line, EXP joke, claw through Strength, "still loading") are intact.
 
-## Paragraph length (author, 2026-12-17)
-`tools/paragraph_check.py`: ok (87 paragraphs, median 20 words, max 38, 77% at 25 words or under). Nothing to break. Note for the merge: paragraphs are now very short. I checked for flat point-after-point runs; the shortest runs (P52-P55, P72-P74) are tense discovery and the run, where short lines fit. No change asked.
-
-## Length
-1,669 story words (target 1,500-2,000). Fine.
+## Paragraph length
+tools/paragraph_check.py: ok (87 paragraphs, max 34 words, 76% at 25 or under). Wordcount: 1,676 story words, inside target.
 
 ## Conflicts with other checkers
-None.
+None expected.
 
 VERDICT: PASS

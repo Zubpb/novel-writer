@@ -1,25 +1,26 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Line hunter: shape, chapter 0004 "Leftovers", version c0004v1
+# hunt-shape, c0004v1
 
-I read the benchmark (shadow-slave-ch2.md) in full, then the rulebook, the "Learned from the author" list, voice-examples section 2, no-ai-slop and its eval, the outline and chapters 1-3. Sentence ids are paragraph.sentence, with paragraphs numbered by `cat -n` line (for example 19.2 = line 19, sentence 2).
+Benchmark read (shadow-slave-ch2), voice-examples s2/s3, author-voice "Learned" (bottom half), no-ai-slop SKILL + eval.
+Sentence ids are by text line number (each paragraph here is one or two sentences).
 
-Overall, the chapter reads the way the benchmark does: flowing sentences that carry his state, reasoning on the page ("Nothing alive would let flies do that, so he crept closer"; "In every game he had ever played, EXP was what popped up..."), plain feeling words ("He was too scared to move"), and blurts aimed at the thing in front of him (*That's a goat?!*, *Its teeth are bigger than my face?!*). None of the main rejected shapes appear: no ", which was" tags, no body part deciding for him, no gushing win thought, no "he'd", no em dashes. Tic caps hold ("Still," x2, "pretty sure" x1, no "Usually", "Suddenly" or "Indeed"). The flags below are small. None is a must-fix on its own. The strongest are 19.2-19.3 and 19.5, which sit in the same paragraph.
+Paragraph check: `python3 tools/paragraph_check.py` -> paragraphs: 87, median 20, mean 19, <=25 words 77%, max 38. **ok.**
 
-| id | quote | resembles | fix type | concrete replacement |
-|---|---|---|---|---|
-| 19.2-19.3 | "Holding his breath only lasted so long. He switched to breathing through his mouth, and that was worse." | Dry narrator quip and wry past-tense tag ("That was fine, probably."); stock phrase ("only lasted so long"); two short flat lines in a row | show the action plainly | "He held his breath until his chest burned, then gulped air through his mouth, and the stink went straight down his throat." |
-| 19.5 | "After the egg, the hawk and the hide, he had started to think nothing here would." | Placed hindsight line plus a built callback list of three (built mini-essay family, "callbacks to earlier lines"); it also names what the bite already showed (spelled-out implication) | show the action plainly | Change 19.4 and cut 19.5: "He braced his feet on the bone and bit into the heart, and his teeth went in so easily that he nearly bit his own tongue." |
-| 9.1 | "He smelled it before he saw anything." | Stock opener and teaser drumroll (rulebook rule 3, "teaser"; rule 8, "Then he had it." drumroll) | cut | Cut 9.1. Then 9.2 becomes: "A raw, coppery smell was coming down the slope on the wind, like the blood from his split cheek, only so thick that he could taste it." |
-| 15.1 | "The ribs stood up bare out of the hole with the meat stripped off them, so something had eaten here first, and he lifted his head and checked the empty slope before he looked back in." | "and... and..." chain (rulebook rule 2: at most one "and" joining clauses) | show the action plainly | "The ribs stood up bare out of the hole with the meat stripped off them. Something had eaten here first, so he lifted his head and checked the empty slope before he looked back in." |
-| 39.5 | "It didn't fill it, and all the warmth from the goat went out of him at once." | Writerly turn (rulebook rule 7, "for a second he was back in the coffin"); a built echo of the meal's warmth | give his real reaction | "It didn't fill it, and every scale on his back went flat." Or a fresh body sign: "It didn't fill it, and his legs locked under him." (Note: 51.4 relies on the warmth "coming back", so if this changes, 51.4 reads "the warmth from the goat came back up through him" without needing the setup. It still works.) |
-| 45.4 | "...he braced for the cough that used to bend him double over the banister at the top of every staircase." | Placed sad detail inside the action ("He remembered the warm walls pressing in..." row; the outline asks for "one action, no comment, no memory"); "every" emphasis tag | cut (the image) | "After about a flight of stairs' worth of running, he braced for the cough that always caught him at the top of the stairs." |
-| 45.6 | "His ribs stabbed with every breath and his shoulder pulled with every stride, but his legs kept landing under him instead of folding." | Robotic symmetry ("with every breath / with every stride"), no-ai-slop robotic rhythm | show the action plainly | "His ribs stabbed whenever he breathed and his shoulder pulled at every stride, but his legs kept landing under him instead of folding." |
-| 51.3 | "His ribs were no better, but no worse either." | Tidy antithesis closer, point after point next to 51.2's matching "X, but Y" (stoic point-after-point run) | show the action plainly | Join it to 51.2: "His shoulder was crusted with dirt and itching like mad, but it wasn't bleeding, and his ribs hurt about the same as before." |
-| 49 | "*And that thing just gets all of it?*" | The same "And ...?" thought shape as 21 ("*And dragons are supposed to love this stuff?*"); two thoughts built alike read as a template (the "metronome" rejection) | give his real reaction | "*That thing gets the whole goat?!*" |
+## Flags
 
-Checked and kept (ok): *Greedy bird. She's still got two left.* (a petty grudge aimed at something specific, rule 12); "Neither came." (a plain beat that pays off two waits at once, like the benchmark's "Nothing happened"); 25.2 "Backing out, he sucked his stomach in, and it scraped over the bone anyway." (the order of events does the joke, rule 10); 35.4 "He wanted them to be cracks..." (rule 9, the model shape); *Please don't come back yet.* (a raw plea, not wit, in danger); 70.1 "He started at the top, and that was as far as he got." (plain, in his voice, with the reason on the next line); the ending on the empty Name line (the outline's ending, concrete).
+| id | quote | resembles | fix type |
+|---|---|---|---|
+| 131 | "It wouldn't even have to chase him." | Paragraph-ending punchlines (cadence): a short neat landing line, and it sits in a run of three tidy conclusion lines (129, 131, 133) right where he is supposed to be too scared to think straight; also "No composed thoughts while he's in danger". | cut; fold into 133: "Next to that footprint he was smaller than the scraps, and it wouldn't even have to chase him; it would swallow him along with them without noticing." (or simply cut 131) |
+| 127 | "He was too scared to move." | Spelled-out implication: 137 ("He tried to run, and his legs only shook under him.") already shows it, so the label is said twice. | cut 127, or give his real reaction plainly: "He stood there with his foot still in the toe print." |
 
-sentences judged: 86, flagged: 9
+## Notes (not must-fix)
+
+- Rhythm: every paragraph is now one sentence (sometimes two). The author's complaint was paragraphs too long next to Shadow Slave, and this fixes that, but Shadow Slave's paragraphs are usually 2-4 sentences with a one-line blurt between them. A full chapter of one-sentence paragraphs starts to read as a list. A few natural joins would sit closer to the benchmark, e.g. 81+83 ("The gap between the ribs had been easy on the way in, but backing out he sucked his stomach in and it still scraped over the bone." ), 89+91, 141+143, 185+187. Keep each under the paragraph_check limit.
+- 17 "while that stupid bird sat up there on her two eggs": trailing clause, but it is his grudge in the narration (benchmark allows it). ok. Two eggs matches 0003.
+- Thought count is low for the benchmark (5 italic thoughts + one free-indirect question in ~1,700 words). The thoughts role owns this; none of the five is a rejected shape.
+- No em dashes, no "it's not X, it's Y", no emphasis tags, no body-part deciders, no ", which was [verdict]" tags found.
+
+sentences judged: 92, flagged: 2
 
 VERDICT: PASS

@@ -1,60 +1,45 @@
-chapter-sha256: 100f67873148be575b9e2ade0c5a8dd47f7acba81246847a053a297dd14c7f29
+chapter-sha256: beab842504d5c0b6b7d6eafb5924e023b277238b5f18f13c0b091b2980994760
 
-# Series check: 0004 "Leftovers" (c0004v1) against 0001-0003
-
-Read: the context.py checker list in order (benchmark in full, rulebook, the author-voice "Learned from the author" list, style guide, bible files, arc-01 plan with its rejected list, threads-open, outline 0004, mc.md and foster-mother.md, chapters 0001-0003 in full), plus `reviews/plot/judge-batch-0004-0010.md` and the blind-reader files. Started from `tools/series_lint.py`.
+# Series check, 0004 (c0004v1), against 0001-0003
 
 ## 3. Loop test
+- 0001: wakes in the dark, finds he's a dragon, finds a giant skeleton, hides and watches.
+- 0002: hungry, climbs out of the cave, gets hurt (torn claw), ends frozen on a ledge.
+- 0003: hungry, finds food guarded by something bigger (eggs, hawk), eats, gets beaten, flees down.
+- 0004: hungry, finds food belonging to something bigger (the goat, the footprint), eats, flees, hides, the sheet appears.
 
-- 0001: wakes, finds out he's a dragon, is weak, ends crouched watching the skeleton.
-- 0002: hungry, leaves the cave, climbs down, tears a claw, ends shaking on a ledge waiting for the sun.
-- 0003: hungry, finds guarded food (eggs), eats one, the owner beats him, flees down the mountain.
-- 0004: wants unguarded food, eats a giant's leftovers, finds the giant's footprint, flees, the system arrives.
-
-0003 and 0004 share a spine ("eat someone else's food, the owner is a threat, run"). It isn't a loop yet because 0004 turns it twice: the meal succeeds and changes his body, and a new presence (the sheet) arrives. Note for the batch: the judge already counted flee-and-hide in 0006, 0008 and 0010. 0004 now also ends hidden under roots from something big, so 0006 ("chased by the giant, hides", guessed by all 3 blind readers) must not end in another hiding hole, or the loop is real.
+0003 and 0004 share the middle ("eat a stronger creature's food, its owner drives him off"). It is not a loop, because three things turn it: the owner never shows (dread instead of a fight, he isn't hurt this time), the meal works (warmth, the cough that doesn't come), and the system arrives as a new presence. The ending is new. 0005 must not repeat the shape a third time (the planned lizard/beetle hunt is a different problem: speed, worthless prey; keep it that way). No fix needed here.
 
 ## 4. Movement
-
-Passes. He's off the cliff onto the shoulder, the system exists, Strength nearly doubled (felt in the run), the giant is established as alive and nearby, and his wounds haven't healed (which breaks the readers' "dragon healing" guess).
+Plenty that still matters in five chapters: the system exists (EXP, the sheet, `Name: --`, `Race: ???`), first flat ground and forest, the footprint (T21), the Strength jump felt in the run. PASS.
 
 ## 5. Open threads
-
-Fine. The hawk gets a thought (line 7). The rib lump has been quiet for two chapters, which is under the limit. Family/Lily: 0003 had the funeral thought, and 0004 uses the cough from 0001 instead. Nothing human, as planned (the judge's "people" debt is scheduled for 0009).
+Hawk kept alive (line 17, line 73). Rib lump quiet since 0002 (2 chapters; due in 0007 per plan), not overdue. Lily/family absent this chapter, present in 0003; fine.
 
 ## 6. Blind-reader guesses
+- "No system screen" (readers 1, 2, 3): broken, as planned.
+- "Wounds close overnight" (all three): broken (line 17).
+- Reader 3: "something big nearly eats him, he survives by hiding": half-delivered (he hides under roots), but nothing comes, so it lands differently. OK.
+- Reader 1: "eating hearts is how growth works": he eats the heart and gets EXP. One reader only, and the chapter never points at the heart. OK.
 
-"Something big" (3/3) is delivered as leftovers and a footprint, not a sighting, so it lands differently. "Survives by hiding" (reader 3, for ch 6-7) is now partly spent here; see the loop note.
+## 1. Repeated beats (should fix, not blocking)
+1. **Giant-body-part vs his own foot**, second time. 0002: "Any one of those teeth was bigger than the whole foot, and he pulled it back under him." 0004 line 121-123: he sets his foot in a toe print and it doesn't fill it. Same measure, same image. The escalation (this one is alive) is there, but the gesture is a copy. Fix: change what he does, not the words. Line 121-123 replace with: "He stepped down into the print to look at it properly, and the mud squelched up round his belly. He was standing in one toe. All the warmth from the goat went out of him at once." (He's inside the mark, which is new and worse; it also keeps "wide enough for him to lie down in" honest.)
+2. **Teeth fail on something**, fourth time in four chapters (bone 0001, egg 0003, hawk 0003, hide 0004 line 35). It's the planned "before" for 0011 and it turns here (he goes in through the ribs), so keep it. But after this, no more bite failures until 0011, or the payoff is dulled. Note for the planner, no change in 0004.
+3. **Drop flat and stare** at the threat: 0001 end (crouched watching the dark), 0002 ("flattened himself... while the echo went round"), 0003 ("ducked flat and stared out at the sky"), 0004 line 45 ("dropped flat and stared up the slope"). Fix line 45: "He froze with his nose over the hole and listened. Wind in the grass, flies, the trickle. Nothing big moving."
+4. **Drinking until X**: 0001 "gulping it down... until his stomach sloshed", 0002 "drank until his teeth hurt", 0004 line 13 "drank until he had to come up for air". Third water-gulp. Fix line 13: "A trickle of water ran across it between the stones, and he lay down in it and drank."
 
-## 1-2. Flags
+## 2. Repeated wording and tics
+- Thoughts ending "?!": 0001 2, 0002 1, 0003 3, 0004 3 (*That's a goat?!*, *Why is this good?!*, *Where's my name?!*). Nine in four chapters, and it is becoming his only reaction shape. "*Where's my name?!*" also mirrors 0003's "*Where the hell is everybody?!*". Keep the last one (it ends the chapter). Vary line 67: "*Why is this good?!*" -> "*Oh no. That's good.*" Optionally line 31: "*That's a goat?!*" -> "*That's a goat. That's a* goat." (one of the two at least).
+- "stomach cramped hard enough to": 0001 "cramped hard enough to double him over", 0004 line 47 "cramped hard enough to curl him up". Cramp beats: 0001 2, 0002 2, 0003 2, 0004 1. Fix line 47: "Then his stomach growled loud enough to make him flinch, and he looked back at the hole." (and the cramps have been the hunger signal for three chapters; a growl here is enough).
+- Backing away: line 37 "He backed off", 83 "Backing out", 101 "took another step backwards", 117 "He backed away from the bone" (plus 0001 "backed into the patch of light", 0003 "backed up", "backed away along the lip"). Four in this chapter. Fix line 117: "He limped round the bone towards the goat's head, where the trickle had soaked the ground into mud." Fix line 37: "He let go and worked his jaw until the ache faded..."
+- "stupid": 0001 1, 0002 2, 0003 3, 0004 2 (line 17 "that stupid bird", line 37 "the stupid hide"). Cut line 37's: "and the hide didn't even have a mark on it."
+- "banged his head": 0001 "tried to sit up and banged his head", 0004 line 185 "jerked back and banged his head on a root". Minor; fix: "He jerked back, a root jabbed him in the neck, and the lines hung exactly where they had been."
+- Swears: hell 1, shit 1. Fine; no "*Shit!*" at pain this time.
 
-### MUST FIX
+## Paragraph shape across the series (the author's note tonight)
+0001-0003 use paragraphs of 3-8 sentences; 0004 puts every sentence on its own line (about 95 one-sentence paragraphs). The author asked for shorter paragraphs, so the direction is right, but it overshoots: Shadow Slave mixes one-line and two-to-four-sentence paragraphs, and runs of single lines read as the "stacked punchy lines" CLAUDE.md bans. A reader going from 0003 straight into 0004 will see the jump. Suggested merges (sentences that belong to one action or one thought):
+- 3+5: "By midday... his eyes had at least worked. In here he could see his own claw and the crack it was hooked into, and below that there was only wet grey."
+- 9+11, 19+21, 23+25+27, 39+41+43, 49+51+53, 61+63+65, 81+83+85, 103+105, 117+119, 127+129+131+133, 141+143+145, 163+165, 185+187+189.
+Then 0001-0003 need the same pass (shorter breaks), so the four chapters read as one book. Check "published up to" before touching them.
 
-**M1. Lines 19 and 23: the gross-food beat is a straight copy of 0003's egg.** 0003: "like swallowing snot, and he nearly brought it straight back up... forced it down, and by the time it hit his stomach he didn't care what it tasted like." 0004: "gagged so hard that he nearly brought the egg back up... swallowed it anyway. By the third he had stopped noticing the taste." It's the same three steps one chapter later (and 0002 already had the moss heave), with a bigger setting and the same reaction. Fix it by changing what happens, not the wording: this time the taste is *good*, and that is what disgusts him.
-- Line 19, replace "The taste hit him a second later, and he gagged so hard that he nearly brought the egg back up." with: "The taste hit him a second later. It was warm and salty and good, and with the flies crawling on his eyelids, that was so wrong that he gagged."
-- Line 21, replace *And dragons are supposed to love this stuff?* with: *Why is this GOOD?!*
-- Line 23, replace "He gagged on the second mouthful as well and swallowed it anyway. By the third he had stopped noticing the taste, and he ate with his face in it" with: "He went back in for a second mouthful anyway, and by the third he had stopped arguing with himself, and he ate with his face in it"
-- New-detail note for the author: the dragon body likes raw heart while his head doesn't. This is a reaction choice, not new lore. If it's rejected, the minimum fix is to keep one gag and cut both "nearly brought the egg back up" and "By the third he had stopped noticing the taste".
-
-**M2. Lines 23 and 47: "braced for it, it didn't come" appears three times and waters down the planned heart beat.** The cough in line 45 pays off 0001 ("bracing for the hot ache low in his chest... The ache never came"). In this chapter the same shape also comes at line 23 ("He held still and waited for it to turn into a cramp.", which also echoes 0003's "sat frozen, waiting to see whether the egg was coming back up") and again at line 47 ("waiting for the cough to catch up with him... Neither came."). Three times in one chapter makes it a tic, and the one that matters lands softer.
-- Line 23: cut "He held still and waited for it to turn into a cramp." The paragraph ends on "...where the cuts stopped burning and started to itch."
-- Line 47: replace "He lay there with his chest heaving, waiting for the cough to catch up with him and listening past his own breathing for anything big moving out on the slope. Neither came." with: "He lay there with his chest heaving, listening past his own breathing for anything big moving out on the slope. Nothing moved."
-
-**M3. Line 3: the slip-and-hang repeats 0002's set piece.** 0002: "the stone under his back foot just came away... he dropped... hanging off that one claw... kicked around with his back legs until one of them hit a knob of rock." 0004: "a stone rolled out from under him, and he hung off his front claws in the wet, kicking, until his back foot found something else." This is the third chapter running with a near-fall off the edge (0003 had the gust and the slide off the ledge). It has no turn and is smaller than the original. Replace it with a problem only the cloud can cause. Replace "Once a stone rolled out from under him, and he hung off his front claws in the wet, kicking, until his back foot found something else." with: "Twice he climbed down onto a ledge that ended in nothing, and had to go back up the way he came, feeling for holds he had already used once."
-
-**M4. Line 37: *Its teeth are bigger than my face?!* repeats what the narration just showed and echoes 0002.** Line 35 already ends "and his whole snout fitted", and 0002 had "Any one of those teeth was bigger than the whole foot". That makes three him-vs-giant size measurements in this chapter alone (groove, teeth thought, toe print), and the toe print is the one the outline wants. The author's rule says a blurt must not repeat the narration. Replace it with the plain fear reaction this chapter is missing (it has no swear yet, and this is where the dread starts): *Oh, shit.*
-
-### SHOULD FIX (wording and tics across chapters)
-
-- **Line 70, the ending:** 0001, 0002 and 0004 all end with him lying or crouching still and staring at something ("watching the darkness behind the skull", "kept his eyes on the cloud and waited", "lay under the roots... and stared at the empty line"). Replace "He looked again in case the rest was slow, but the dashes stayed, so he lay under the roots with his heart still going and stared at the empty line." with "He looked again in case the rest was slow, but the dashes stayed." (end there).
-- **Line 45, "with the torn toe held off the ground":** this is the third chapter in a row with this phrase (0002 "torn toe held off the stone", 0003 "torn toe held up off the stone"). Cut it to "...away from the goat, on three legs."
-- **"so X that he" tic:** 0004 has 4 (lines 5, 9, 19, 39), 0003 has 6, 0001 has 4. Vary two of them. Line 5 "he was so thirsty that he shoved his whole face in" becomes "he shoved his whole face in and drank"; line 39 "so wide that he could have lain down in it" becomes "wide enough for him to lie down in".
-- **Thought shapes:** "X?!" disbelief questions now stand at 2/1/3/3 across 0001-0004 (0004: lines 11, 31, 37), and two 0004 thoughts open "And..." (21, 49). M1 and M4 remove one of each. Line 49 can stay.
-- **Line 13, the jaw click:** "with that click low in his jaw... the dull ache spread up to his ear" reuses 0003's words ("Something clicked in his jaw, low down by his ear, and a dull ache spread out from it"). It's a deliberate callback the outline asks for, so keep the click but not both halves. Suggest "with that click in his jaw, and he let go and worked it while the ache faded".
-- **Paragraph opener "Still,":** lines 13 and 47 in this chapter, plus twice in 0002. Line 47 "Still, he had left nearly all of it" becomes "And he had left nearly all of it".
-- **"in front of his" (3 in 0004):** lines 29 and 51 are the system's deliberate echo, which is fine. Line 3 "the claw in front of his nose" can be "his own claw and the crack it was hooked into".
-
-### Note outside this role
-
-The sheet prints `Climbing: 1` where outline 0004 shows `Skills:` / `Climbing Lv. 1`. That's for the numbers and format checks to settle.
-
-VERDICT: NOT PASS
+VERDICT: PASS
