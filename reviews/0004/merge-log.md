@@ -163,3 +163,5 @@ Rejected:
 - Reader-sim 6, the 155 vs 150 gap: for 0005, not this text.
 
 ## Revision: The author flagged one line as AI and it is already fixed in the file (line 15: 'He licked his shoulder and hissed. The cuts hadn't even started to close.', which replaced a set-up line and a status recap). Make no other change. Only check the new line sits well with its neighbours; then the full checks run.
+
+## Revision: The author flagged a status-report line as AI; it is already fixed in the file ('He shoved his face into it and drank, and every time he swallowed, the cuts on his shoulder pulled.'). Make no other change. Only check the new sentence sits well with its neighbours; then the full checks run.
