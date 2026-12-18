@@ -79,6 +79,8 @@ For every paragraph, ask:
 
 ## Learned from the author
 
+- **Plot-note sentences (2026-12-18):** the replacement "The cuts hadn't even started to close" still felt AI to the author. The real problem was the beat itself, not its wording. It existed only to tell the reader a rule from the outline (his wounds don't heal fast), so the narrator reported a status. Any sentence whose job is to deliver a planned fact (healing, distance, a rule, a number) must come through something he does or feels right then (the cuts pull when he swallows), or be cut. The hunters must flag "status report" sentences: a body part or object plus a state ("were still open", "hadn't even started to").
+
 - **Status recap with a set-up and reversal (2026-12-17, ch4):** "When he licked his shoulder, though, the talon cuts were still open and wet and stinging as much as they had that morning" feels AI. It came after a set-up line ("he had half expected this body to have fixed itself"). The pair is a plot note dressed as prose: expectation, ", though," reversal, an adjective stack, and a recap against an earlier time. Do the action and show what he finds, with his reaction: "He licked his shoulder and hissed. The cuts hadn't even started to close." Lint catches the shape now.
 
 - **Paragraphs too long (2026-12-17):** "The paragraphs feel too long compared to Shadow Slave." Measured: the benchmark's median paragraph is 11 words, with 74% at 25 words or fewer. Ours ran 43-79. Break at each new beat, reaction or thought, and give raw thoughts and short reactions their own lines. Gate step `paragraphs` (`tools/paragraph_check.py`, from 0004): median at most 20, at least 55% of paragraphs at 25 words or fewer, none over 100, at most 3 over 60.

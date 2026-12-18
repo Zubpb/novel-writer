@@ -24,3 +24,6 @@ Then, for EVERY sentence, decide `ok` or `FLAG`, asking:
 Every FLAG must say which question it fails and cite the closest rejected example. Don't write replacement prose; give the fix type only: cut / his real reaction / show the action.
 
 Report: first line "chapter-sha256: <sha256sum of the chapter>". Then only the flagged sentences as a table: id, quote, fails, closest example, fix type. Then "sentences judged: N, flagged: M". Write it to the file you are given.
+
+
+**Plot-note sentences (author, 2026-12-18):** flag every sentence whose job is to tell the reader a planned fact (a wound not healing, a distance, a rule) as a status report ("The cuts hadn't even started to close", "were still open"). The fix is to deliver it through what he does or feels right then ("every time he swallowed, the cuts on his shoulder pulled"), or to cut it. The author has caught this shape twice after every checker passed it.

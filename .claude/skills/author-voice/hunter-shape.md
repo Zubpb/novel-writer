@@ -29,3 +29,6 @@ Every FLAG must name the rejected example (or no-ai-slop item) it resembles. A f
 Report: first line "chapter-sha256: <sha256sum of the chapter>". Then only the flagged sentences as a table: id, quote, resembles, fix type. Then one line: "sentences judged: N, flagged: M". Write it to the file you are given.
 
 **Paragraph length (author, 2026-12-17):** run `python3 tools/paragraph_check.py <chapter>`. A failure is NOT PASS. Name the paragraphs to break and where to break them.
+
+
+**Plot-note sentences (author, 2026-12-18):** flag every sentence whose job is to tell the reader a planned fact (a wound not healing, a distance, a rule) as a status report ("The cuts hadn't even started to close", "were still open"). The fix is to deliver it through what he does or feels right then ("every time he swallowed, the cuts on his shoulder pulled"), or to cut it. The author has caught this shape twice after every checker passed it.
