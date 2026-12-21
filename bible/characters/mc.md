@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 5 (day 3, morning).
+After chapter 6 (day 3, late morning to afternoon).
 
-- **Place:** on the grassy, forested shoulder of his mountain, standing behind the root plate of the fallen tree where he slept, backing away from a patch of flattened leaves. The goat carcass is a way off along the slope, out of sight; the seep of black mud lies between.
-- **Body:** cat-sized hatchling. Three talon cuts on one shoulder, crusted, itching; cheek split; sore ribs (breath catches when he runs); torn claw and toe still tucked up, he runs on three legs. Wounds still do not close on their own. The goat's heat is gone from him.
-- **Hunger / thirst:** hungry again by first light. Ate one beetle (0.005 kg), swallowed whole, no warmth. Lapped at the seep, grit in his teeth.
+- **Place:** the hatching cave inside the mountain, crouched in the hollow where his egg was, inside the curve of his mother's spine, in the dim just past the edge of the daylight beam, among bits of his own shell, eyes on the low gap. The foster mother (a live dragon, seen only in pieces) has her head and neck in the top of the tunnel above the gap and has settled there, breathing slow.
+- **Body:** cat-sized hatchling. Three talon cuts on one shoulder pulled open again on the climb (hot, sharp); cheek split; sore ribs, scraped again squeezing through the gap; torn claw and toe still tucked up, he moves on three legs. Wounds still do not close on their own. Front legs stronger than on the way down.
+- **Hunger / thirst:** hungry, stomach clenching on nothing; has eaten one beetle since the goat. The cave pool is nearby.
 - **Items:** none.
-- **Knows:** he has a status screen and can bring it up by thinking hard about himself; it fades when his mind wanders. It has no ranges and no marked lines. The five numbers in the middle (Strength to Senses) he has by heart. Eating gives EXP, killing alone gave nothing; a beetle paid 0.01 against the goat's 1.50 ("a hundred and fifty beetles to make one goat"), so size of the meal matters. Speed 3.00 lost to a lizard. `Climbing Lv. 1` exists though nobody saw him climb. Beetle shells beat his teeth, the underside is soft. The thing with the four-toed foot followed his trail from the goat to the tree, went round the same ground he did, and lay down in a patch of leaves bigger than the goat right against his hollow, then left. His hollow wall is a thin skin of dirt it could have opened with one pull. Still no people visible, hawk guards two eggs, fire is warm air and spit.
-- **Believes:** the sheet glitches on his Race because a hospital ward guy is in there where a dragon should be; EXP has nowhere to go (no target). The goat's remaining meat is worth far more than bugs, and the monster may be asleep off its meal until the afternoon. He cannot explain why it did not eat him. Mum and Dad, Lily and the funeral: unchanged. He does not know about the thousand years, or that he is not defective.
-- **Can do:** everything from chapter 4, plus bring the sheet up and read it, tell a hard shell from a soft underside, kill a beetle by flipping it. Still cannot bite through hide, feathers or beetle shell from above, fly, make fire, or beat a hawk or catch a lizard. Skill on the sheet: Climbing Lv. 1.
-- **Feeling:** euphoria and the old habit of waiting for the numbers to drop, then stubborn greed for the goat, then fresh terror: something big knows where he sleeps and did not hurt him, and he cannot choose between hiding and open ground.
+- **Knows:** everything from chapter 5. Plus: the thing with the four-toed foot is a dragon, alive, huge, dark-scaled, climbs a sheer cliff like a pavement, came up after him, could have grabbed him and did not, and now waits at the top of the tunnel. It cannot get past the tunnel. He cannot get out. The only other dragon he ever saw (the skeleton) is dead. The hawk is still in her crack and still screams. Climbing now ranks Lv. 2 (he caught only the 2 mid-climb).
+- **Believes:** it is toying with him / is not in a hurry because he has nowhere to go ("Where am I going to go?"). He does not know why it does not grab him. Mum and Dad, Lily and the funeral: unchanged. Still believes he is defective; does not know about the thousand years.
+- **Can do:** everything from chapter 5, plus climb the cliff much faster and one-legged over the 0002 bulge, slide the glass tunnel on his belly and squeeze the low gap. Still cannot bite through hide, feathers or beetle shell from above, fly (wings folded), make fire, or beat a hawk. Skill on the sheet: Climbing Lv. 2.
+- **Feeling:** terror, then pulled in two: he wants to hide from her and, for a moment, to see "a real one". Stubborn anger at being chased, not yet admitted.
 
-**Sheet (python3 tools/stats.py sheet --after 0005; on the page in 0005 he reads all of it, then only EXP, Toughness and Endurance after the beetle):**
+**Sheet (python3 tools/stats.py sheet --after 0006; not read on the page in 0006, only the notice 【Climbing Lv. 2】 flashes):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -65,6 +65,6 @@ Endurance: 2.47
 Senses: 6.00
 
 Skills:
-Climbing Lv. 1
+Climbing Lv. 2
 ━━━━━━━━━━━━━━
 ```

@@ -59,3 +59,12 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - T21 fed: "Pressed down on top of them was a footprint as big as the one by the goat's head."; the prints follow his trail to the tree; "But the leaves were pressed flat in a patch bigger than the goat, right up against the root plate."; "All night, the dirt at his back had been warm."; "*Why didn't it eat me?*" (She lay against his hollow all night and left him alone; the reread payoff is that she was guarding him.)
 - Small setups: the sheet has no marked lines or ranges (he reads it like blood results; the system never tells him what is good); `Climbing Lv. 1` ("*Then who the hell was keeping score?*") pays off when the system's source is revealed and in the climbing skill growth; Speed 3.00 lost to a lizard (the sheet is honest about him); the beetle's soft underside and his bite failing on shell feed the Bite growth in 0007; the thin dirt wall of the hollow, "enough that something that size could have opened it with one pull".
 - T05: not fed. T18: not fed.
+
+## Fed or touched in 0006 (final text c0006v3)
+
+- T21 fed: she is seen for the first time, in pieces: "Four toes were hooked over the edge of the dip where he'd slept the first night. Each one was longer than he was"; "*Why isn't it grabbing me?*"; "It isn't in a hurry. Why would it be? Where am I going to go?"; "One stretch of its neck would reach him... It didn't stretch."; she keeps pace one hold at a time "the way he'd take a stair" and settles at the tunnel mouth. Reread payoff: she is guarding a scared hatchling on a cliff and not grabbing because he might fall.
+- Hawk (still alive, grudge): "The hawk screamed at him anyway."; she fills her crack and does not come out. Round two is planned for 0010.
+- Growth setup paid off: the 0002 night hanging by one claw returns as the bulge ("He put his back foot on the knob... Everything in him went stiff, waiting for the lip to give"), and "【Climbing Lv. 2】" appears at once, no meal.
+- T19: not fed. The first time he calls her a dragon: "*That's a dragon.* A live one. The only other dragon he'd ever seen was the one he was crouched inside, and that one was dead." (links to T13/mother's skeleton; he does not go in between the ribs).
+- Small setups: his wings stay folded; the glass-smooth tunnel he slides on purpose pays off the 0002 chin-slide; her breath "smelled of meat" (the bait in 0007); "He'd eaten one beetle since the goat" feeds the 0007 hunger.
+- T01 / T16 / T18 / T05: not fed.

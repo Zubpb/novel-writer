@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0005 "Beetle Maths" (1,953 story words): Luke reads his sheet like a blood report and finds nothing marked and no ranges, waits all night for the numbers to drop, fails to catch a lizard (Speed 3.00), kills a beetle for nothing and eats it for 【EXP +0.01】, works out that eating the big meal is what pays, and on the way back to the goat finds the monster's prints on top of his own trail, leading to a flattened patch of leaves against his hollow where something lay all night. Passed all story checks, no open flags. New details in `outlines/0005.md` await the author.
+**Last chapter written:** 0006 "Back Up" (1,993 story words): a heavy gust and a shadow send Luke running up the cliff to the cave; the dragon (seen only in pieces: toes, flank, wing wind) follows one foothold behind and never grabs him; at the 0002 bulge he goes over one-legged and gets `【Climbing Lv. 2】`; he hides in his mother's spine as she settles at the top of the tunnel, breathing warm air that smells of meat. Passed all story checks, no open flags. New details in `outlines/0006.md` await the author.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 5 finished (final c0005v2, bookkeeping done); next chapter 6.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 6 finished (final c0006v3, bookkeeping done); next chapter 7.
 
 ## Phase 0 checklist
 

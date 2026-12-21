@@ -52,3 +52,9 @@ No human has ever got into the region. The foster mother is only reachable when 
 - Why the strongest beings live there.
 - How it stops strong humans who can fly from finding the cave.
 - Where in the world it is; how big the world is.
+
+## Added by 0006 (the climb back up)
+
+- The cliff from the forest edge to the cave runs up through the cloud; the holds from his descent are still there (cracks, knobs, ledges). The hawk's crack with white streaks below it is passed on the left. A bulge with a sideways crack under its lip and a round knob below the crack (where he hung by one claw in 0002) sits between the ledge where he licked his toe and the upper ledges.
+- The ledges are too small for a full dragon: she clings to the face with four toes hooked over the dip ledge and climbs foothold by foothold.
+- The cave tunnel is too narrow for her beyond her head and neck; she can get her head in at the top of the tunnel but not the rest. The low gap at its bottom is tight even for him. The beam from the roof crack is too thin for a toe.

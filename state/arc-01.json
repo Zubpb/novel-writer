@@ -102,5 +102,14 @@
     "carcass": "beetle-0005",
     "portion": 1,
     "kg": 0.005
+  },
+  {
+    "chapter": "0006",
+    "day": 3,
+    "event": "use_skill",
+    "skill": "climbing",
+    "strain": "limit",
+    "count": 3,
+    "note": "the chase up the cliff"
   }
 ]
