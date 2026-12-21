@@ -1,19 +1,18 @@
 chapter-sha256: 210c9cb67b5b5cbb6b62754e75a0d6f93cddc3fa9733ddfdd92e732a56337fdf
 
-# Shape check, ch 0008 "Two Hoards" (c0008v1)
+# Shape delta check, 0008 (c0008v1)
 
-**Length: PASS.** `tools/wordcount.py`: 1,759 story words (4 system lines not counted). Inside 1,500-2,000. No split needed.
+Read role file, previous report (old/c0008v2-shape.md, PASS), the diff, and the changed paragraphs in context. The diff changes only numbers: EXP +0.08 to +0.11, Strength 2.76 to 3.08, "eight beetles" to "eleven beetles". No scene, ending or beat changed.
 
-**Ending: PASS.** It stops on a concrete event in the present: the tail lifts him, swings him back next to his marmot, "Her eyes hadn't opened." Then "He sat there. / Then he started counting the scales on her tail." That is a small action, not a summary or a deep line, and it reads two ways at once (sizing up the next climb, or counting sheep because he's stuck). Optional only: if the author wants the outline's exact stop, end on "Her eyes hadn't opened." Not required.
+1. Length: PASS. tools/wordcount.py: 1,759 story words (was 1,761). Inside 1,500-2,000.
+2. Ending: PASS. Unchanged (tail lifts him back, he counts scales).
+3. Payoff: PASS. Unchanged; the stat beat still lands. 0.11 = eleven beetles at 0005's 0.01 per beetle, so the line is arithmetically right, and it matches outlines/0008.md (EXP +0.11, Strength 3.08, "eleven beetles").
+4. Hook: PASS. Unchanged.
+5. Opening: PASS. Unchanged.
+6. Pacing: PASS. "Strength had moved. Barely." still fits a 2.90 to 3.08 jump; the proud/annoyed beat is untouched.
 
-**Payoff: PASS.** Several: his bite gets through marmot skin for the first time ("It went with a small pop, and his teeth sank into meat."), the 【EXP +0.11】 and Strength 3.08, and the new fact that people exist or existed (the pendant, "*You ate someone.*"). He also learns the toe bite does nothing and the larder theory is "starting to look stupid".
+Out of shape scope, for continuity: chapters/arc-01/0009.md line 175 still says "Yesterday, after the marmot, Strength had been 2.76" and 0009 line 170 shows Strength 3.40, while outline 0009 expects 3.08 then 4.36. 2.76 is now Endurance in 0008's sheet, so 0009 needs updating to 3.08 (continuity checker's call).
 
-**Hook: PASS.** He is sealed in a ring of her ("There wasn't a gap anywhere"), the escape just failed, and "what does she want?" is sharper: she lets him eat and keep his hoard, but she has eaten a person. Clear reason to open 0009.
-
-**Opening: PASS.** 0007 ends with his jaw locked on the marmot's scruff under his chest and the larder theory. 0008 opens "His jaw gave out first." and the marmot rolls out from under his chest; line 47 picks up the larder theory "a few minutes ago". Clean.
-
-**Pacing: PASS.** Each section moves: look, fight, eat, hoard/pendant, night escape. The first full look at her is short and only what a scared hatchling fixes on (size, colour, eyes). Nothing drags. The eating has three "kept going" beats (lines 89-93), but they build to the mouthful that won't fit, so they earn their place. Nothing important is rushed; the pendant gets its own beat and the rumble lands.
-
-Must-fix: none.
+No shape flags.
 
 VERDICT: PASS
