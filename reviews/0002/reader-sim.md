@@ -1,40 +1,38 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Reader simulation: chapter 0002 "Tail First" (round c0002v2)
+# Reader simulation, chapter 0002 "Tail First" (v3)
 
-Read: book page (synopsis after ---), chapter 0001 in full, chapter 0002 in full. Nothing else.
+Read: synopsis (book page), chapter 0001 full, chapter 0002 full.
 
-## A. The binge reader
+## A. The binge reader (hundreds of reincarnated-as-monster progression novels)
 
-1. Dip: "A sound came out of him. A thin, high whimper..." through the crusted lump on the rib. Chapter 1 already had him whining helplessly and lying still for a long time; this is the same beat again, and the lump is too obviously a planted item for him to care until it pays off. He skims to the moss.
-2. Clicks next: yes. The drop above the sea of cloud and the hanging-by-one-claw moment are real stakes, and the synopsis promised things big enough to eat him. He wants the first creature.
-3. Expects: at dawn he climbs down into the grass, meets the first animal (a goat or marmot type), and either gets his first meal or gets chased back up. The lump on the rib turns out to be something (a gem, a heart-stone) later.
-4. Best: "If he went for a sheep, the sheep would sit on him." and the moss rant in squeaks. Worst: two chapters in, nothing alive has appeared yet; the ending is him waiting.
+1. Dip: "The cold came up out of the stone after that." through "...and lay still." The night in the ribs is a cold-and-whimper beat that mirrors the whine at the end of ch1 (crying into his tail). Second time the body makes a noise he can't stop; he skims it. He also skims "Weren't dragons supposed to have fire in their bellies?", a beat every hatchling-dragon story does.
+2. Clicks next: yes. The climb is physical and specific (tail as a third hand, the torn claw, the doorknob rock), and the cut-off bleat promises a predator and food in the next chapter. Still no numbers or growth mechanic two chapters in, which this reader wants soon; it hasn't cost him yet because the book page sells "weak to strong" and he's waiting for the first meal to pay off.
+3. Expects: he goes down into the cloud, finds whatever killed the bleating animal, scavenges its kill or nearly becomes its kill. First real eating moment and some kind of growth.
+4. Best: "Oh. So that's what you're for." (the tail jammed in the crack). Worst: the whimper paragraph, a repeat of ch1's crying.
 
-## B. The bus reader
+## B. The bus reader (one chapter at a time on the phone)
 
-1. Dip: a light one at "The lower he went, the worse the wind got..." (ledges four to five). After the claw scene the climb shifts to summary and the tension drains; the fire-in-the-belly check is cute but quiet.
-2. Clicks next: yes, mainly on likeability. Luke is funny and stubborn, the tail-as-third-hand discovery is satisfying, and "In his last year, he hadn't been able to lift the water jug" lands. The decider is wanting to see him finally eat.
-3. Expects: morning, he reaches the grass, finds food, and maybe sees something big that makes the "eat him" part of the blurb real.
-4. Best: the moon over the cloud and the hospital car-park window line. Worst: the last line, "waited for the sun", which closes on stillness instead of a question.
+1. Dip: briefly at "Sheep. In every story he'd ever read, dragons ate sheep." The sheep musing runs four short paragraphs before anything happens. It recovers instantly with the moss vomit and the squeaked "It's moss!" line, which is funny.
+2. Clicks next: yes. The moon-above-the-clouds reveal is the shareable image, and the bleat cut off mid-cry is a clean cliffhanger.
+3. Expects: something big lives in the cloud and eats goats; he's going to meet it while starving.
+4. Best: the cloud sea under the moon, with the hospital car-park puddles line right after. Worst: the sheep paragraph run.
 
 ## C. The "I called it" reader
 
-1. Dip: the rib-lump paragraphs. "A crusted lump, furred over with moss" announced twice is a neon sign; she has called it (treasure or the mother's leftover something) and is mildly annoyed it is that visible.
-2. Clicks next: yes. She did not predict the moss throw-up or the tail being the climbing tool, and the dead mother curled around the egg raises questions (what killed a dragon that size up here?) she wants answered.
-3. Expects: the lump is important and he goes back for it; the dragon hunters from the blurb are behind the mother's death; something big comes to graze on those ledges.
-4. Best: "Oh. So that's what you're for." Worst: the lump plant, and the low-energy ending.
+1. Dip: none severe. Mild at the egg-laid-by-the-dead-dragon logic ("So that was probably what had laid his egg"). He assumed that in ch1 and the text spends a few lines confirming it.
+2. Clicks next: yes. He has a guess he wants confirmed: the "crusted lump furred over with moss" on the rib is clearly planted (a heart crystal, a scale, an item). He suspects Luke will go back for it later. The narrative pointedly moving him away from it is a little loud, so he feels he's already called it, but that makes him want to see if he's right rather than bored.
+3. Expects: the lump on the rib matters (dragon-heart-ish, tying into the book page's "eat their hearts to grow stronger"); the thing in the cloud is the first predator he'll have to hide from; the claw may or may not grow back as a test of his body.
+4. Best: the lip of stone coming away and the single-claw hang. Worst: the lump is telegraphed hard enough to be guessable.
 
-## Verdict reasoning
+## Problems and fixes
 
-All three click next. They name different dips (A and C the rib night, but for different reasons: A the repeated helpless-whimper beat, C the obvious plant; B the late climb), and none would stop. Shared soft spot: the chapter ends on waiting, with no new question or threat.
+1. Repeated beat: the uncontrollable whimper in the ribs echoes ch1's whine into his tail. Fix: cut it to one line, or turn it into something new (he discovers he can't stop it, so he learns to muffle it against the moss, a survival skill), so it advances instead of repeating.
+2. Sheep musing runs slightly long. Fix: compress the four sheep paragraphs to two; keep "If he went for a sheep, the sheep would sit on him."
+3. Rib lump is a touch loud. Optional fix: let it be one detail among others (don't have him deliberately move away from it), so the "I called it" reader isn't sure it's the plant.
+4. "Fire in their bellies" is a stock beat. Optional: keep it but make his test or reaction more his own, or drop it.
 
-## Fixes (recommended, not blocking)
-
-- Ending: give the last beat a hook instead of "waited for the sun". E.g. something moves or calls in the cloud below, or he sees the grass on a lower ledge is cropped short, so something grazes here and it is not small. One line of a sound or sign is enough.
-- Rib night: trim the whimper passage so it does not repeat chapter 1's helpless-whine beat; keep one or two lines of his body doing it on its own and him waiting it out like the bad nights, then move on.
-- The lump: mention it once, not twice (cut "He wriggled lower. It found him there too."), so it reads as texture rather than a signpost.
-- Ledges four to five: one concrete moment (a gust that peels a foot off, or the torn toe forced to bear weight) instead of summary, so the tension holds to the end of the climb.
+No two readers named the same dead stretch; all three would click next.
 
 VERDICT: PASS

@@ -1,17 +1,13 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Continuity delta check, 0002, version c0002v2
+# Continuity delta check, 0002, version c0002v3
 
-Checked the diff (four hunks) against my v1 report, 0001 and the full local context of lines 40-90.
+Checked the diff (two hunks, lines 66 and 214) against my v2 report and the surrounding paragraphs.
 
-1. Removed "first thing this body handed him without a fight" (night vision). No later line depends on it. Fine.
-2. Lily/Mum line (line 51): "Most nights she fought it and Mum had to go in twice. Tonight Mum would probably just stay in there with her." Consistent with 0001 (Lily was at the hospital bedside at his death, Mum and Dad get the phone call). Home in bed by now is plausible and unchanged in setting. No contradiction.
-3. The involuntary sound is now "a thin, high whimper, every time he breathed out" (line 75). This now matches the outline beat and 0001's "thin, squeaky whine", so v1 problem 2 (new low buzz sound) is resolved; it is no longer new canon. Follow-on lines hold: "clamped his jaw shut. It came through his nose instead" works with a breath-out whimper. The only remaining sound references are squeaks (lines 123, 221), consistent with 0001. No leftover "buzz" or "low steady" wording.
-4. Ending of the episode (line 87): it now fades as he warms up instead of stopping all at once; he is curled in the rib shelter out of the draft, so warming is physically plausible. "Heart thumping against the bone" was trimmed to "thumping", no position change.
+1. Whimper line: the explanatory sentence became an italic thought, "Stop. Everything out there can hear that." Same facts: he is hiding, the whimper is involuntary, he clamps his jaw and it comes through his nose. It stays inside his head and knowledge (adult memory, he reasons about being heard). Position, time and body unchanged. No flag.
+2. Ending: the bleat that cuts off remains, and "Nothing else came up" remains. The cut line ("So something down there ate the grass...") only removed the stated inference; the implication stays and still fits the bible (grass pasture below the cloud, a predator). Nothing later referred to that line. Position (back of the ledge, dip) and time (night, waiting for sun) unchanged.
 
-Unchanged from v1 and still open (not blocking): problem 1 (tail jammed into a crack, add a hips-drop motivation, record crude anchor use in mc.md), problem 3 (lower slopes windy), problem 4 (places file says 0002 ends at the cave mouth; it ends on the fifth ledge). Update the "new canon" list: drop the low chest sound; add "involuntary thin whimper on exhale when cold".
-
-No new problems introduced.
+No new canon. No flags.
 
 VERDICT: PASS

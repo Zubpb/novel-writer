@@ -44,3 +44,18 @@ Input: c0008v1 delta reports after the growth revision (NOT PASS: tells; the res
 - reader-sim 1, "she" unexplained (0007 calls the dragon "it" throughout): fixed this time, reversing the earlier rejection of pov-secrets' optional note because two readers now noticed it. One clause at the first look: somewhere on the flight, with her claws in his shoulder, *it* turned into *she* in his head and he couldn't say why. He admits he's guessing; no mothering hint added. "Then at her." became "Then at the dragon." so the switch happens in that line.
 - reader-sim 4, progression fatigue: carried to 0009 (bigger jump owed there), no change here.
 - shape note, 0009 still says "Strength had been 2.76" after the marmot: out of scope for 0008; 0009 must be updated to 3.08 when it is revised.
+
+## Round 2 merge
+
+Input: c0008v2 reports (NOT PASS: fun, tells; the rest PASS). Output: c0008v3 (1,711 story words; paragraph and number checks pass).
+
+- fun 1, "*So much for the larder. Who lets their dinner chew on them?*" composed quip in a moment of terror: fixed. Back to plain reasoning, close to v1 but shorter: *I'm the larder.* had been his theory a few minutes ago (0007's line, said in this hollow); you kept a larder from wandering off, you didn't let it chew on you. "He didn't have a better idea." stays. This keeps series F2 (he tests the theory) and reader-sim 3 (dropped fast: two lines, no "starting to look stupid" stretch), so none of the earlier fixes are undone.
+- tells 1, "Then she rumbled." drum-roll line: fixed; joined to the claw paragraph ("...out of the light, and a rumble came out of her."). The next paragraph carries the sound.
+- tells 2, printouts summary line: fixed. Cut; "He'd opened it with his own teeth, though" became "But he'd opened it with his own teeth." plus his blurt *It went up. It actually went up.* Annoyed (beetles) then proud (blurt), shown not settled. This cuts the hospital-printouts touch from the earlier round; the outline's annoyed-and-proud beat still lands, and the hospital already appears twice in the chapter (bed, night nurse).
+- tells 3, "Not much." verdict fragment: fixed; "A little warmth spread through his chest, thin next to the goat's." (no number).
+- tells 4, "He sat there." timing line: fixed; cut, the ending is now "Her eyes hadn't opened." then "He started counting the scales on her tail."
+- tells optional, "Halfway. / The ground under him moved.": fixed; one sentence ("He was halfway, and could feel the night air on the other side, when the ground under him moved.").
+- tells optional, "A lot bigger." one-line paragraph: fixed; "She was a lot bigger than the goat had been."
+- tells optional, stacked "Most of the marmot... / She was still watching him.": fixed; merged into one line.
+- tells optional, "the hospital bed again": no change; the report says it can stay, and it drives the "No." that follows.
+- Note: tools/lint_chapter.py (suggested by fun) still prints the old anti-AI style hits (he'd, "just", long sentences); ignored, those rules were removed by the author.

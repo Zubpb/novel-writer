@@ -1,16 +1,13 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Fun check (delta), chapter 0002, version c0002v2
+# Fun check (delta), chapter 0002, version c0002v3
 
-Checked the diff against my v1 report. Three hunks touch the chapter:
+Checked the two diff hunks against my v2 report.
 
-1. Night-sight win: the narrator line "It was the first thing this body had handed him without a fight." is cut. The grin now stands alone as the small win, then turns to caution. This removes a narrator-explained beat, which suits the fun rules. Win still lands in action.
-2. Lily line: now "Most nights she fought it and Mum had to go in twice. Tonight Mum would probably just stay in there with her." Stays straight and sad, no joke near Lily or family. Mood respected.
-3. Whimper: now a thin high whimper while cold, fading as he warms. No fun in this beat, correct (fear and cold). The closing line is plainer.
+1. Whimper beat: the narrator explanation is replaced by the thought "*Stop. Everything out there can hear that.*" This is fear and danger, no fun is wanted and none is attempted. It is plain and is in his head, with no wink or composed quip. Fine.
+2. Ending: the "something else ate that" deduction is cut, as my v2 report optionally suggested. The bleat now cuts off, "Nothing else came up", then he backs into the dip. No joke, no mood problem. Fine.
 
-No fun moment removed that mattered. The retellable moment (moss, "It doesn't even fight back!" in squeaks; "the sheep would sit on him") is untouched. No new quip, wink or narrator joke introduced.
-
-Carry-over optional flags from v1, unchanged and not blocking: l.27-29 tooth-size second line states his size as a punchline (optional swap to an action); "which didn't help" tag near the moss squeak (optional cut).
+Big moments: the retellable moment (the moss, "It doesn't even fight back!" as squeaks) is untouched by this diff. No big moment lost its reaction. No rejected humour shape was added.
 
 VERDICT: PASS

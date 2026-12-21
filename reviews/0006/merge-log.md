@@ -67,6 +67,6 @@ Reader-sim (PASS, flags):
 - 2, have him half-register "dragon" on the cliff: rejected again, same reason as round 2 (terror on the cliff, recognition in the quiet ending).
 - 3, trim the ledge retread (L27): rejected; it sets up "stopped testing them" and the before (testing every hold) the progression beat needs. Pace and fun passed it.
 
-Paragraph check: the merges pushed the median to 22, so 17 longer paragraphs were split at existing sentence breaks (full sentences only, no fragment paragraphs, no words changed).
+Paragraph check: the merges pushed the median to 22, so 16 longer paragraphs were split at existing sentence breaks (full sentences only, no fragment paragraphs, no words changed).
 
 Checks: 1,867 story words; paragraph_check ok (median 19); check_numbers ok.

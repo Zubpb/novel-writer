@@ -1,15 +1,13 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Stakes delta check, 0002 (c0002v2)
+# Stakes delta check, 0002 (c0002v3)
 
-Read the role file, my v1 report, the diff and the changed paragraphs (lines 38-100 of the chapter). The diff touches only scene 2.
+Read the role file, my v2 report and the v3 diff. Two changes, both small.
 
-- Grin line: the "first thing this body had handed him without a fight" tail is cut. The grin is now only relief at the toes. Stake and size unchanged. Fine.
-- Lily line: now says Mum will probably stay with her tonight. This adds a small homesickness pull and does not change the scene's stakes or his needs. Fine.
-- The sound: changed from a low buzz in the chest to a thin, high whimper on every out-breath, and the text ties it to cold ("He was just cold"). It is now a plain body reaction to cold, fear and loneliness, which a real person would also have. He clamps his jaw, tells himself to stop, lies rigid and listens for anything that heard it, so the fear of being heard is intact. Size verdict: still right. It fades "as he warmed up a little", so the cold drives the shelter choice and the reaction. Carry-over into the cramps in scene 3 is unaffected.
-- Nothing in the diff removes or shrinks hunger, pain or danger anywhere else. Scenes 1, 3, 4 and 5 are unchanged, so my earlier verdicts stand.
-- The two v1 nits (line 217 beat before the next hold; hunger on the last ledge) were optional and are still open. They do not block a pass.
+- Whimper: the narrator line saying the noise tells everything in earshot where he is hiding became his own thought, "Stop. Everything out there can hear that." The danger link is kept and now sits inside his head as fear driving an action; he still clamps his jaw and it comes out through his nose. The reaction stays the right size and the need (fear pushing him to hide) still drives the behaviour.
+- Ending: the bleat cut off mid-sound stays as the concrete signal that things down there eat each other. The two removed lines (the "something ate the grass, something ate that" summary, and the "the way a sound never stops by itself" tail) only spelled out what the event already shows. He still holds his breath, listens, pushes back into the dip and waits for the sun. Fear still leads to action, and the world still reads as hard through what happens.
+- Carry-over, hunger, injuries and the cliff scene are untouched by the diff.
 
 No new flags.
 

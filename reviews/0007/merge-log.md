@@ -32,3 +32,5 @@ Input: c0007v1 reports. NOT PASS: fun, stakes, continuity. Output: c0007v2 (1,97
 ### New canon for the author (from this merge)
 - The cave mouth has an overhanging brow of rock that hides the cliff above from the ledge.
 - The cut is on the pad of his good front foot (both front feet now hurt).
+
+## Revision: Fix every flag in reviews/0007/rounds/tells-scan.md (the tells check: drum-roll fragments, stacked one-liners, announced feelings, recaps, the narration repeating the Storage line). Merge or cut those lines so the moment before or after carries it; keep paragraphs short but don't make fragment paragraphs for effect. Before editing, copy the chapter to reviews/0007/rounds/old/pre-revise.md; afterwards write diff -u reviews/0007/rounds/old/pre-revise.md chapters/arc-01/0007.md > reviews/0007/rounds/c0007v1.diff. Change nothing else in the story.

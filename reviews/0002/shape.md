@@ -1,21 +1,21 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Shape check, 0002 v2 (c0002v2), delta
+# Shape check, 0002 c0002v3, delta
 
-Read the role file, my v1 report, the diff and the changed paragraphs (lines 42-95). Story only.
+Read role file, v2 report, diff, changed paragraphs and ending. Story only.
 
-**Length:** 1969 story words (`tools/wordcount.py`), down from 1999. Within 1,500-2,000. PASS.
+**Length:** 1957 story words (tools/wordcount.py). Inside 1,500-2,000. PASS.
 
 **Changes checked:**
-- Night-sight grin line shortened to "He grinned before he could stop himself." Payoff beat intact; the "first thing this body handed him" wording is gone, so the v1 payoff quote no longer exists, but the win (he can see in the dark) still lands.
-- Lily line now "Tonight Mum would probably just stay in there with her." Story-wise this adds a small pang about home and does not change shape or pacing. It sits in the same place.
-- Whimper is now "A thin, high whimper, every time he breathed out." This matches the outline wording (the v1 deviation note is resolved). Shock beat intact: he cannot stop it, he lies rigid and listens.
-- Whimper ending: "faded only as he warmed up a little. Then he lay listening..." Gives a cause (warmth) in place of the unexplained sudden stop; scene logic is cleaner and flows into the rib-lump beat.
+- Whimper: the narrator line is now his own italic thought, "*Stop. Everything out there can hear that.*" The stake (noise gives away the hiding spot) is still on the page, and the clamp-jaw beat that follows still has its reason. Nothing lost.
+- Ending: "the way a sound never stops by itself" and the "something else ate that" inference are cut. The bleat still cuts off mid-sound, he listens, nothing else comes. The food-chain implication is now left to the reader. Hook intact: the way down is dangerous, dawn still ahead.
 
-**Ending, opening, hook, payoff:** untouched by the diff (last line and opening unchanged). Hook and payoff from v1 stand (ledge, cliff above cloud, hunger, dawn).
+**Ending:** stops on something concrete in the present (he backs into the dip, eyes on the cloud, "waited for the sun"). A natural pause after something new appeared. No poetic callback or tidy summary; the cut removed the last summing-up line, which is cleaner.
 
-**Pacing:** no new drag; net shorter.
+**Payoff / hook:** unchanged from v2; the climb payoff and the danger below as hook both hold.
+
+**Opening, pacing:** untouched. Cuts are small and speed things up.
 
 No flags.
 

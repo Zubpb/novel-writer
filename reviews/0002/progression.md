@@ -1,19 +1,19 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Progression check, 0002 v2 (delta, CHECKER mode)
+# Progression check, 0002 v3 (delta, CHECKER mode)
 
-Read: role file, my v1 report, c0002v2.diff, the changed paragraphs in the chapter, outline 0002.
+Read: role file, my v2 report, c0002v3.diff, the two changed passages.
 
-Diff touches: (a) the night-sight line "first thing this body had handed him without a fight" cut, grin kept, grin-then-threat turn intact; (b) Lily/Mum line reworded; (c) the sound changed from a low steady chest buzz to a thin high whimper on each exhale, fading as he warms; (d) wording trims.
+Diff: (a) whimper section: the narrated "baby-animal noise ... tells everything where the small, soft thing is hiding" is replaced by his own thought, "*Stop. Everything out there can hear that.*"; (b) ending: the cut-off bleat keeps its sound but loses the trailing "the way a sound never stops by itself", and the line "So something down there ate the grass. And something else, by the sound of it, ate that." is removed.
 
 Checks:
-1. Growth: unchanged. Night sight, tail as third hand, front legs carrying his weight down five ledges, and the torn claw are untouched. The cut night-sight line was only framing; the discovery and its turn into a threat stay, so v1's "trait discovery, not a free gain" reading still holds.
-2. Earned/Felt/Used: climb and tail paragraphs not in the diff. Planned payoffs (0003 Climbing 1, 0006 one-legged pull-over, 0010 claw at molt) unaffected.
-3. The whimper change matches outline beat 3 ("a thin whimper ... the only involuntary part"). The old low steady buzz read like a hidden dragon trait (progression-adjacent seed); the new version is an ordinary cold/fear reaction, so no unplanned power seed is left dangling.
-4. Meaning: the hospital past lines (water jug, "Knees. Wrists. Ribs.") are untouched. The Lily line now reads as his real family wound, no stated feeling.
-5. Numbers: none on the page; unchanged.
+1. Growth: unchanged (night sight, tail as third hand, legs on ledges, torn claw). No growth beat touched.
+2. Earned/Felt/Used: untouched. The whimper is still an involuntary body reaction with the same cost (everything can hear it); the thought now makes him aware of it in his own words, which is a small point of control, not a power gain.
+3. Rhythm / step toward growth: the food-chain inference is no longer spelled out, but the cut-off bleat, the held breath and "nothing else came up" still show grass-eaters below and a predator eating them. The stakes and the path toward a first kill and meal are still implied; it asks the reader to infer. Later chapters still have to pay it back by going down toward the grass. No power-up added, so no menu risk.
+4. Meaning: the thought is short and from his fear, not a composed speech.
+5. Numbers: none on the page.
 
-Flags: none. (v1 optional note about the legs' shaking returning in 0003/0004 still stands as a planner note.)
+Flags: none.
 
 VERDICT: PASS

@@ -1,24 +1,15 @@
-chapter-sha256: cf41cfb852dec6b8dbcb1d08bb758172ce18c99e972422820e23683656605055
+chapter-sha256: 33684ae5aff933ce22aac6911dffe4261392ccfbbca8e0c7540d26e18fc4dbd5
 
-# Meaning check (CHECKER), 0007 "Bait", version c0007v1
+# Meaning check (delta), 0007, version c0007v1
 
-Story only; no wording or prose-style flags.
+Checked: role file, previous report (c0007v2, PASS), the diff, and the changed passages (ending read in full).
 
-## 1. Undercurrent
-Present and carried by action. The chapter is quietly about his want (never helpless again) meeting a force he can't outthink. He does everything right: wins the lump with his own work, reads the bait correctly, and is still picked up by the scruff like a kitten. What he refuses to give up is the one thing he controls: the marmot, held through his first time in the air until his jaw goes numb. Nobody says any of this. The wings "hung against his sides and did nothing" on a boy who loved dragons as the freest thing he could imagine carries the rest without a word. The bait reads on a reread as a mother luring a kitten out of a hole, as planned.
+Most diff hunks only merge one-line paragraphs (head, "numbers", marmot flooded, "He went", "They didn't meet", Inventory empty line). They change no meaning, and the beats stay in place.
 
-## 2. Stated where it should be felt (should-fix, not blocking)
-- "He'd done that. Him, with his own teeth, three goes at it, and something had noticed and given it a name." The outline wants the notice to land on the work "and nobody says so". This line says it. The feeling is true to him (twenty years in a body that couldn't do things), but "He was grinning round a mouthful of rock" already carries it. Fix: cut the line, or keep only "He'd done that." and let the grin do the rest.
+Hunks that touch story:
+- "Storage" aside is cut to "He'd looked straight past it every time. An inventory." Less stated, so fine. The empty-inventory setup is still there for the failed "Put it in!" later.
+- Ending. The two lines "It had waited two days and set out a marmot and carried him off, and now it was lying in the door" and the "A larder... Fattening him up." paragraph are replaced by his thought "Oh god. I'm the larder. It's fattening me up for later." The previous deduction ("You put that out for me. And now you're letting me keep it.", "So what do you want?") stays. The larder guess is still his own wrong-but-plausible reading, inside his head, with fear in plain words. This is stated, but it is a plot guess, not a lesson or summary of feeling. It is earned by the two days of waiting and the bait. The cut line loses nothing, since the reader already holds that fact. No new stated depth, no unearned grief, nothing beyond what he has lived.
 
-## 3. Emotional turn
-Earned. Two nights of siege, the tilt when he stands up, the water that helps "for about as long as it took to lie down", and the meal maths (beetle vs. goat heart vs. a whole animal) make walking into a trap he has correctly named believable. "I know it's a trap. Knowing is the important bit." is his impatience (personality 1) wearing a gamer's confidence, so the loss is his own flaw, not bad luck.
-
-## 4. Feelings fit what he has lived
-Yes. The flight is terror only, kept short. The ending guesses (larder, fattening, food for something smaller) come from nature programmes and fear, and they are the wrong answer in exactly the way a reread wants. The marmot recognised "from the nature programmes" fits the hospital years.
-
-## 5. Shallow spots (optional)
-- He believes the skeleton probably laid his egg (0002), and he slept away from the ribs on purpose because of the whimper. Then he climbs straight onto a rib to loot it and jokes at the skull ("Good thing you're the dead one") with no flicker at all. The detachment is in character (he never knew her; his family is human; he jokes about death), so this isn't a must-fix. Smallest fix, in action only: when he climbs onto the bottom of the rib for the third go, one beat where he notices he is back between the ribs and does it anyway (e.g. he plants his feet and doesn't look at the gap between them). That pays off the night's "a long way from the ribs" instead of dropping it.
-
-No must-fix flags.
+No flags.
 
 VERDICT: PASS

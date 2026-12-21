@@ -1,21 +1,13 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Natural check, 0002 (c0002v2, delta)
+# Natural check, 0002 (c0002v3, delta)
 
-Read: role file, my v1 report, the diff, the changed paragraphs in place.
+Read: role file, previous report, diff, changed paragraphs in context.
 
-## Changed elements
+- Whimper reaction changed to italic thought "Stop. Everything out there can hear that.": NATURAL. Cause is the involuntary whimper he just noticed; the thought is his own immediate reaction and leads straight into clamping his jaw. Same content as before, now in his head instead of narrated explanation. Size fits, no meaning line.
+- Ending bleat cut off, with the "something ate the grass, something else ate that" line removed: NATURAL. The world causes the sound, the reader draws the inference, and the closing "waited for the sun" still follows from him holding his breath and hearing nothing. Removing the deduction leaves no gap and nothing forced.
 
-1. **Grin line trimmed (l.45)**: NATURAL. The cut removes a commentary clause; the grin still comes from the night sight working, and the next line turns it to fear as before.
-
-2. **Lily bedtime line expanded (l.51)**: NATURAL. "Tonight Mum would probably just stay in there with her" is his own inference from what he knows (he is gone, so tonight is not an ordinary night). It is small, stated as a guess, and has no meaning line attached. It also bridges the earlier seam slightly: bedtime ties to the dark and the cold that follows. No forcing.
-
-3. **Sound reverted to a thin whimper that fades as he warms (l.75-89)**: NATURAL. Cause is cold; the stop now has a cause (warming up) instead of an unexplained halt. Matches the outline. His rigid wait and the listening afterward are unchanged and still come from his history and fear.
-
-No new planted elements, system lines or requested beats were added. Nothing else in the chapter changed, so my v1 verdicts on the remaining elements stand.
-
-## Must-fix
-None.
+No new forced beats. Must-fix: none.
 
 VERDICT: PASS

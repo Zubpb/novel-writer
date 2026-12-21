@@ -1,24 +1,17 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Heart check, chapter 0002, version c0002v2 (delta CHECKER)
+# Heart check, chapter 0002, version c0002v3 (delta CHECKER)
 
-Read: heart-check.md, my v1 report, c0002v2.diff, changed paragraphs in context. Story only.
+Read: heart-check.md, my c0002v2 report, c0002v3.diff.
 
-## What changed and how it touches heart
+Checked:
+- Whimper beat: the "baby-animal noise... where the small, soft thing was hiding" line is replaced by the italic thought "Stop. Everything out there can hear that." The involuntary whimper ("he hadn't told it to"), the jaw clamp and the hospital-habit lines around it are untouched. The thought is a plain survival fear, not a statement of what his life means; true to him, no item 5 or 6 problem. Slightly less vulnerable image than before, but the beat's pull (small, scared, alone, body betraying him) is intact.
+- Ending: the removed "the way a sound never stops by itself" and the "something ate the grass, something else ate that" lines are stakes/world beats, not heart beats. The closing image (back into the dip, waiting for the sun) still holds his quiet aftermath.
+- Counting-to-a-hundred hospital habit, Lily/Mum bedtime beat, water jug and morning check are not in the diff, unchanged.
 
-1. Cut "It was the first thing this body had handed him without a fight." Was my v1 cynic fix for item 5/6 (not quite true to chapter 1). Now just "He grinned before he could stop himself." Resolves the flag; no heart loss.
-2. Lily line: "Lily would be in bed by now, at home. Most nights she fought it and Mum had to go in twice. Tonight Mum would probably just stay in there with her." The added last sentence is the aftermath I suggested as optional, done better: it shows what his death did to Mum and Lily (wounds: Lily, Mum and Dad) through one ordinary action, with no stated meaning. Lily is not joked about. It adds a quiet beat of pull and stays inside his head (he knows the bedtime routine firsthand). Cynic: reads as plain and observed, not deep. Minor note, not a flag: "Tonight" implies it is the night of his death, while mc.md CURRENT STATE has him treating Lily as alive "the same age plus however long has passed". "Probably" keeps it as his guess, so it is acceptable; the author can change "Tonight" to "Tonight, maybe" if wanting to keep the time gap open.
-3. Whimper rewrite and "faded only as he warmed up": body/pacing changes, no heart content. The "bad nights" hospital habit line is intact.
+No item drops; no cynic item 5 or 6 zero. Mean stays about 15.5 / 18, above the bar.
 
-The main beats (car park window, water jug, the morning check "Fine, fine, fine. Only the claw.") are untouched.
-
-## Scores
-
-No item drops. Item 7 (aftermath) on the Lily beat improves; cynic 7 goes from 1 to 2, cynic 8 stays 1-2. Ensemble mean about 15.7 / 18, clearing the bar. Cynic scores no item 5 or 6 at 0.
-
-## Must-fix flags
-
-None.
+Flags: none.
 
 VERDICT: PASS

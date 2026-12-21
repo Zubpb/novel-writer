@@ -1,17 +1,14 @@
-chapter-sha256: 17edcfc8832217966dfda5d81d79b8f263669a8ac72013a14f5f6ce47491dacd
+chapter-sha256: 7cd3988257223464d2cd0c0148ee7e20289ee3d343907c00eb3bc84afc1d219f
 
 
-# Pace delta check, 0002 c0002v2
+# Pace delta check, 0002 c0002v3
 
-Checked the diff (four hunks) against my v1 report. paragraph_check: ok (117 paragraphs). Story words 1,969, inside target.
+Read pace-check.md, my v2 report (PASS), the diff and the changed passages. paragraph_check: ok (107 paragraphs, max 62 words). Story words 1,957, inside target (1,500-2,000), 43 under the cap.
 
-1. Grin line (L45): the second sentence ("first thing this body had handed him without a fight") is cut. This is a trim of a restated reaction; the grin and the turn to fear remain. KEEP, no flat-report issue.
-2. Lily paragraph (L51): grew by one sentence ("Tonight Mum would probably just stay in there with her."). It carries heart and his reasoning about home; not dead text. Never-cut item intact.
-3. Sound paragraphs (L75-77): two paragraphs merged into one line, "A thin, high whimper, every time he breathed out." This is the same beat at shorter size, so it resolves nothing new in pace and loses nothing. The whimper wording matches the outline; fear of the sound (L79-89) is untouched.
-4. Waiting-out line (L87): "faded only as he warmed up a little" adds a cause; the listening beat and heartbeat stay. Fine.
+1. Whimper: the two-sentence narration ("baby-animal noise ... where the small, soft thing was hiding") became one italic thought, "Stop. Everything out there can hear that." Same danger beat, same reaction, shorter, and it now shows his head working instead of explaining. The clamped jaw, the noise leaking through his nose and the body-out-of-control paragraph are untouched, so fear stays full size. KEEP.
+2. Bleat: "the way a sound never stops by itself" trimmed. The cut-off bleat still carries the threat and "Nothing else came up" still gives the reader the scary beat. Dead text removed only. KEEP.
+3. Removed "So something down there ate the grass. And something else... ate that." This was a spelled-out inference of what the previous paragraph already shows (bleat cut off, silence). Cutting it removes a repeat, not a reaction; the food-chain point is still readable from the scene and the cliff-of-grass line right before it. The ending still moves into the wait-for-sun line, and a reader has a question to carry on with. Not a Never-cut item. Squash/cut is fine.
 
-My v1 SQUASH suggestions (L39 fold, L93-95 merge) were optional and the merge did not take them; they remain optional suggestions. Squash count still about 2 of 117, well under a quarter.
-
-Opening unchanged (passes). No dead runs introduced or changed. No Never-cut item squashed. No new conflicts.
+Opening unchanged. No dead runs created; no run of three flat statements in the changed areas (the last four lines each add a sound, a reaction or an action). Squash/cut share far below a quarter. No conflicts with other checkers.
 
 VERDICT: PASS
