@@ -4,9 +4,9 @@ He drank from a trickle running down the foot of the cliff until his belly slosh
 
 The cloud took him in, grey and wet, and let him out again into sunlight with the ledges above him.
 
-The first night they had cost him a claw and every bit of strength in his legs. Now they were steps. He went up them without testing a single hold, and his legs never shook once. The only thing that hurt was the torn claw, which he still held up off the rock out of habit.
+The first night this cliff had cost him a claw, and these last ledges had taken every bit of strength left in his legs. Now they were steps. He went up them without testing a single hold. His shoulder pulled at every reach and the cut pad stung on the rock, and he still held the torn claw up off it out of habit, but his legs never shook once.
 
-That, and the itch. It was everywhere, and it hadn't let up since dark.
+What he did have was the itch. It was everywhere, and it hadn't let up since dark.
 
 He kept his eyes on the sky.
 
@@ -20,117 +20,97 @@ He flattened himself to the rock and stopped breathing.
 
 She went round the curve of the mountain without a glance at him.
 
-He counted to fifty, slowly. Then he went.
+He counted to fifty, slowly, and went.
 
 ---
 
-The lip was as narrow as he remembered. He crossed it in a few quick steps, ducked into the crack past the two speckled eggs, and kept going until his tail hit rock.
+The lip was as narrow as he remembered. He crossed it in a few quick steps, ducked into the crack past the two speckled eggs in their scrape against the wall, and kept going until his tail hit rock.
 
 Then he turned round and lay down in the twigs, facing the light.
 
-The two eggs sat between him and the opening.
-
-He looked at them. He looked at the sky. He looked at the eggs.
+He looked from the eggs to the sky and back to the eggs.
 
 *She could be gone an hour.*
 
-He leaned over and bit the nearest one the way he'd bitten it five days ago, hard, his jaw braced for it to turn under his teeth.
+He crept forward and bit the nearest one the way he'd bitten the first one five days ago, hard, his jaw braced for it to turn under his teeth.
 
 It didn't turn. His teeth went straight through.
 
 The shell gave with a crunch that bounced round the crack, and half the egg burst over his chin and down his chest.
 
-He froze with yolk dripping off his jaw and his eyes on the opening, waiting for the scream.
+He froze with yolk dripping off his jaw and his eyes on the opening, waiting for the scream, but none came.
 
-Nothing came.
+*Oh, NOW you break. Last time you nearly cost me my tail!*
 
-*Oh, NOW you break. Last time you cost me my tail!*
+He drank what was left fast, in gulps, eyes on the light, then backed up to the far wall again and licked his chest as far down as his tongue would reach without once looking away from it.
 
-He drank what was left fast, in gulps, eyes on the light, then licked his chest as far down as his tongue would reach without once looking away from it.
-
-After that there was only waiting.
-
-The sun came in at an angle and lay warm across the twigs. He hadn't slept at all last night. A yawn came up out of him so wide his jaw cracked, and he bit it off halfway, and found his eyes had closed.
+Then he waited. The sun came in at an angle and lay warm across the twigs. He hadn't slept at all last night. A yawn came up out of him so wide his jaw cracked, and he bit it off halfway, and found his eyes had closed.
 
 He pressed the torn toe into the twigs until it stung, and kept them open.
 
 ---
 
-The light went.
+A shadow slid across the cloud.
 
-This time he saw her coming. A dark shape against the cloud, getting bigger, wings folding.
+This time he saw her coming. A dark shape, getting bigger, wings folding.
 
-She hit the lip, saw him, and screamed.
+She hit the lip, and the light went, and she saw him and screamed.
 
 In that small space it went through his skull like a drill. She came in after it head first, and her wings caught on the walls and jammed there, half open, scraping stone on both sides.
 
-She couldn't get above him. In here there was no above.
+She couldn't get above him in here.
 
-Her beak came down anyway, and his cheek opened again along the old split. He threw himself forward under it, and the cuts in his shoulder tore hot as he went.
+Her beak came down anyway, and his cheek opened again along the old split. He threw himself forward under it.
 
 Then he was under her head, right up against her chest, where the beak couldn't bend round to reach him.
 
 He jammed his feet into the walls and went for her throat, where the feathers were thin.
 
-His teeth went in.
-
-Five days ago he'd bitten her until his jaw creaked and got nothing. Now his mouth filled up hot and salty with her blood.
+His teeth went in. Five days ago he'd bitten her until his jaw creaked and got nothing, and now his mouth filled up hot and salty with her blood.
 
 She screamed again and wrenched her head up, and his teeth tore out of her throat with a mouthful of feathers.
 
 【Bite Lv. 2】
 
-He had no room for it.
-
-She was backing out. Hopping backwards through the twigs, wings dragging on the walls, towards the lip and the open air, where she'd have room to beat him off the cliff again.
+He had no room for it. She was backing out, hopping backwards through the twigs, wings dragging on the walls, towards the lip and the open air, where she'd have room to beat him off the cliff again.
 
 He went after her before she reached the light.
 
-The first thing he could reach was her neck, from the side, where the feathers had stopped him like boot leather last time. He bit into it.
+The first thing he could reach was her neck, from the side, where the feathers had stopped him like boot leather last time. He bit into it, and they didn't stop him. His teeth went in slowly, hard, a little at a time, as if he were biting through a belt. He kept pushing until they met something that gave.
 
-They didn't stop him.
+She dragged him, and he jammed all four feet into the walls of the crack. The torn claw went in too, and it felt like it was being pulled out by the root again. He left it there, and when she pulled he didn't move.
 
-His teeth went in slowly, hard, a little at a time, as if he were biting through a belt. He kept pushing until they met something that gave.
-
-She dragged him.
-
-He jammed all four feet into the walls of the crack. The torn claw went in too, and it felt like it was being pulled out by the root again. He left it there.
-
-She pulled. He didn't move.
-
-Her neck was twisted round in the narrow part of the crack, her wings were pinned by the walls, and every foot he had was dug into rock. Not dirt this time. Rock didn't come up out of the ground.
+Her neck was twisted round in the narrow part of the crack, her wings were pinned by the walls, and every foot he had was dug into rock, not dirt, and rock didn't come up out of the ground.
 
 She thrashed. Feathers filled the air. One of her talons found his belly and raked it, and he felt the blood run, and he held on.
 
-She pulled harder, and the whole of him shook, and he held on.
-
-She stopped pulling.
-
-She lay there in the twigs, shuddering, with his teeth in her neck.
+She pulled harder, and the whole of him shook, and he held on, until she stopped pulling and lay there in the twigs, shuddering, with his teeth in her neck.
 
 【Clinging Bite Lv. 1】
 
 He didn't read it. His teeth stayed where they were.
 
-The shudders came slower. Then further apart. Then not at all.
+The shudders came slower and further apart, and then stopped.
 
-【EXP +0.44】
+【EXP +0.49】
 
 He kept his jaws locked on her anyway, for a long time, until he was sure she wasn't faking.
 
-*Killing pays now?*
+He let go and lay down beside her in the feathers, because his legs wouldn't do anything else.
+
+He was shaking all over. His cheek was open again, his belly was wet, and the torn toe throbbed like a second heart. He looked down at himself, then at her, and he was the one who looked like he'd lost. He kept looking at her, waiting for her to get up, and she didn't, and slowly it got into his head that she wasn't going to.
+
+*I won.*
+
+A laugh came up out of him, a stupid wheezing one, and hit the cut on his belly and stopped there. He lay with his mouth open in the feathers and laughed anyway, without any sound, at a dead bird.
+
+*And killing pays now?*
 
 The beetle hadn't paid him anything. He had no idea what was different, and no room in his head to wonder.
 
-He let go and lay down beside her in the feathers, because his legs wouldn't do anything else.
+The last egg sat in its scrape against the wall, a tail's length from his nose, speckled and whole. She had backed right past it and never touched it.
 
-He was shaking all over. His cheek was open, his shoulder was open, his belly was wet, and the torn toe throbbed like a second heart. He looked like the one who had lost. He kept looking at her, waiting for her to get up, and she didn't, and slowly it got into his head that she wasn't going to.
-
-The last egg sat in the nest behind her, speckled and whole.
-
-He looked at it for a while.
-
-Then he left it where it was.
+He looked at it for a while, and left it where it was.
 
 ---
 
@@ -144,25 +124,23 @@ It wasn't a jolt like the goat's. It was smaller than that, but it didn't fade. 
 
 Then the wind changed, and the light did too.
 
-Something huge had come down on the cliff outside, and a head filled the opening.
-
-Dull brown scales. Yellow-green eyes.
+Something huge had come down on the cliff outside, and a head with dull brown scales and yellow-green eyes filled the opening.
 
 She'd eaten his marmot.
 
 He dropped flat over the hawk, wings and all, and growled at her through a mouthful of feathers.
 
-Then he ate faster. He tore off pieces far too big and forced them down whole, so the hawk would be inside him before she could take it. One stuck halfway, and he choked and coughed and swallowed it anyway, glaring at her the whole time.
+Then he stopped, with his chest on the hawk, the way he'd lain on the marmot.
 
-She didn't reach in. She couldn't have fitted if she'd tried. Her eye went over the dead hawk, and over the egg behind it, and back to him.
+He'd killed this one himself. He wasn't going to hide it under him.
 
-*Too small for you, is it.*
+He got up off it and went back to eating, sitting up where she could see every bite, facing her.
 
-She waited.
+She didn't reach in. She couldn't have fitted if she'd tried. Her eye went over the dead hawk, and over the egg by the wall, and back to him, and she waited.
 
-He ate until there was no room for any more, and then one mouthful after that, out of spite.
+He ate until there was no room for any more.
 
-【EXP +0.57】
+【EXP +0.59】
 
 Most of the wings were left, and a mess of feathers. He left them. He couldn't have carried a single one.
 
@@ -172,29 +150,27 @@ He climbed slowly. Everything hurt, and his belly was so full it dragged on the 
 
 She never took him by the scruff.
 
+At the bottom he drank at the trickle again. He was too full and too torn up to go anywhere but back under the overhang, and he knew it.
+
 ---
 
 That night she curled round the hollow the way she had before, nose to tail, and he lay inside the ring with his back against the rock.
 
-The burning hadn't stopped.
+The cut on his belly had stuck to the branches under him and pulled every time he breathed. The burning hadn't stopped.
 
 Some time after dark, something along his spine split.
 
-He felt it go, a long dry tearing from his neck halfway down his back, like a seam letting go. It didn't hurt. That was almost worse.
+He felt it go, a long dry tearing from his neck halfway down his back, like a seam letting go. It didn't hurt. He lay very still and waited for it to.
 
 He licked at his foreleg, where the itch was worst, and something came away on his tongue.
 
 He spat it out onto the branches. A scale. A whole one, grey, curled at the edges like a fingernail clipping.
 
-Where it had been there was more of the same nothing colour. Paler. Softer.
-
-*So much for growing into a red one.*
+Where it had been there was more of the same nothing colour, only paler and softer.
 
 He licked the leg again, and two more came off.
 
-He ran his tongue round his teeth to get the taste out of his mouth, and one of them moved.
-
-He went very still.
+He ran his tongue round his teeth to get the taste out of his mouth, and one of them moved, and he went very still.
 
 He tried it again. It rocked in his gum. So did the one beside it.
 
@@ -205,7 +181,7 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 3.48
+EXP: 3.60
 Storage: --
 
 Strength: --
@@ -226,7 +202,7 @@ Under Skills there were two lines he hadn't stopped to read in the crack.
 
 *It's updating. It's just loading. That's all that is.*
 
-Last night Strength had said 3.40. He'd said it to himself half the night.
+Last night he'd said his Strength over to himself half the night.
 
 He let the sheet go. He tested the two teeth with his tongue. They still moved.
 
@@ -234,7 +210,7 @@ He called it up again. The same five gaps.
 
 He let it go, and lay there in the dark with her breathing all round him, and didn't call it up a third time.
 
-The torn claw was throbbing. He brought the foot up to his mouth and worried at it, the way he had every night since the first one, just to have something to do with his teeth.
+The torn claw was throbbing worse than it had all week, ever since he'd forced it into the rock in the crack. It felt loose. He brought the foot up to his mouth and tested it with his tongue, the way he'd tested the teeth.
 
 It came away in his mouth.
 
