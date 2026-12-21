@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0002 "Tail First" (1,969 story words): Luke checks the skull is dead, shelters between its ribs from a cold draft (an unchosen whimper, a crusted lump on a rib), fails to eat moss, follows the draft up a tunnel to the cave mouth above the cloud sea and climbs down tail first; a slip tears a claw half off, and he ends shivering on the fifth ledge waiting for sunrise. Passed all story checks, no open flags. New details in `outlines/0002.md` await the author (0001's are in `outlines/0001.md`). The first versions of chapters 1-5 are in `archive/chapters-v1/`.
+**Last chapter written:** 0003 "Eggs for Breakfast" (1,983 story words): at dawn Luke sees the whole region by daylight and no sign of people, nearly gets blown off the ledge by his own wings, crosses a narrow lip to a hawk's nest and eats most of an egg (small warmth, legs steady, no system line), then the mother beats him off the ledge (shoulder and cheek cut, ribs hurt, fire is only warm air and spit) and he starts down the cliff. Passed all story checks, no open flags. New details in `outlines/0003.md` await the author (0001's and 0002's are in `outlines/0001.md` and `outlines/0002.md`). The first versions of chapters 1-5 are in `archive/chapters-v1/`.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 2 finished (final c0002v2, bookkeeping done); next chapter 3.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 3 finished (final c0003v1, bookkeeping done); next chapter 4.
 
 ## Phase 0 checklist
 

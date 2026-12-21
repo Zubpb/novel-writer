@@ -36,19 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 2 (day 1 night, the long first night after hatching).
+After chapter 3 (day 2, sunrise into early morning).
 
-- **Place:** curled in a dip at the back of a wide ledge, the fifth below the cave mouth, on the side of the central mountain, above the cloud sea, in the dark and the wind. Six ledges are visible below the cave mouth before the cloud; the cliff goes on down into the cloud with grass in its cracks. He has left the cave and the skeleton for good for now.
-- **Body:** newly hatched dragon, cat-sized, pale, thin scales that the wind goes through. The left front claw is torn half off, hanging loose at the root, the toe raw and bleeding. Legs trembling with tiredness but they held him down five ledges. His tail can grip and hold his weight when jammed into a crack. Wings unused. Cold all through: no fire in his belly, shivering hard. He can see in the dark.
-- **Injuries / pain:** the torn claw and raw toe (sharp pain, curled up off the rock). Scraped belly and chin from slides. Cramps from hunger.
-- **Hunger / thirst:** very hungry (cramps). Drank his fill at the pool, then ate moss from the spine and vomited it. Nothing eaten since the egg slime.
+- **Place:** on the ledge just below the one he slept on, at the foot of the cliff below the hawk's nest (the nest is a crack in the cliff a few ledges' traverse along from where he slept, five ledges below the cave mouth). Out of her sight against the rock, about to climb down further. The cloud sea lies below him.
+- **Body:** cat-sized hatchling. Three long talon cuts through the scales on one shoulder (side not said), burning when he moves; cheek split open by her beak, he keeps swallowing blood; sore ribs (every breath catches); torn claw and toe still throbbing. On three legs. Scales did not stop talons or beak.
+- **Hunger / thirst:** ate about two thirds of one egg (lukewarm, slimy, very strong smell). A small steady warmth in the belly and his legs steady, but he is still hungry enough for both other eggs. Last drink: the cave pool.
 - **Items:** none.
-- **Knows:** the skeleton is a grown dragon, long dead (moss in its spine, a tooth bigger than his foot), and he guesses it laid his egg, so nobody is coming back. He knows he can see in the dark, that moss is not food, that the cave had a draft leading to a tunnel and cave mouth, that the cave mouth is above a sea of cloud with six ledges below, grass in the cracks (so something grazes here), and that his tail can be used as a third limb. He does not know the mountain's name, what eats here, or what dragons eat.
-- **Believes:** Lily, Mum and Dad are alive and carrying on (T18): "Lily would be in bed by now", "Mum would probably just stay in there with her". Believes dragons eat sheep (from stories) and that he might not manage a sheep. Does not know whether claws grow back ("Fingernails grew back."). Believes he is tiny and weak ("Either that thing was enormous or I'm really, really small"), but has noticed his legs now hold him where in his last year he could not lift a water jug. Thinks fire should be in a dragon's belly and finds none. Does not know about the thousand years. Does not think about the lump on the rib.
-- **Can do:** climb down rock by testing holds twice, wedge his tail in a crack as an anchor, hook claws, see in the dark, slide down smooth stone, drink. Cannot fly, make fire, eat moss. No skills. No system screen has appeared.
-- **Feeling:** tired and scared, small flashes of stubborn nerve (he went back up a tunnel on purpose, lowered himself down a cliff). Swore at the mountain out loud. A whimper came out of him between the ribs that he did not choose and could not stop (cold, not grief); it frightened him. Waits for the sun.
+- **Knows:** no people, road, smoke or roof visible anywhere from his mountain; his mountain is higher than everything around it; plateaus with forest to the edge and cloud channels between. Only five ledges lie between the cave mouth and his sleeping ledge. His wings open halfway and wind can take him off a ledge. His nostrils are slits that close and open on purpose. His bite does not go through a shell or the hawk's neck; his jaw clicked on the shell. His tail whip caves in an egg but numbs the tip. Fire: warm air and spit, nothing more. A hawk-like parent (twice his length, yellow eyes) guards two remaining eggs; she did not follow him down. Something grazing the grass lower down may be easier prey and probably has no talons.
+- **Believes:** Mum and Dad are alive and arranging his funeral "about now" (T18), Lily sitting through it in black on a school day. Dragons ate birds in every story, so being beaten by one is shameful, "Unless it was just him." Believes he is weak and defective. Thinks the second egg was his to take if she leaves the nest ("She'd have to go hunting sometime"). Still does not know about the thousand years, or that he is not defective.
+- **Can do:** climb and sidestep along narrow ledges in wind, jam a toe in a crack, swallow food he finds disgusting, close nostril slits, hit with his tail (hurts him too), bite (weak). Cannot fly, make fire, or beat a hawk. Skill known to the numbers: Climbing Lv. 1. No system screen has appeared to him.
+- **Feeling:** humiliated, stubborn, and hungry again. Grin and class joke over the egg, then fear and anger at the bird. He does not let go of the eggs, and starts down the cliff anyway.
 
-**Sheet (python3 tools/stats.py sheet --after 0002; not shown to him yet):**
+**Sheet (python3 tools/stats.py sheet --after 0003; not shown to him yet):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -56,13 +55,16 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 0
+EXP: 5
 Storage: --
 
 Strength: 150
-Toughness: 200
+Toughness: 204
 Speed: 300
-Endurance: 150
+Endurance: 156
 Senses: 600
+
+Skills:
+Climbing Lv. 1
 ━━━━━━━━━━━━━━
 ```

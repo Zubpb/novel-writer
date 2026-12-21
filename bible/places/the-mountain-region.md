@@ -30,6 +30,12 @@ No human has ever got into the region. The foster mother is only reachable when 
 - The cave mouth looks out over a flat sea of cloud under a huge white moon; he stands above the cloud. Strong cold wind.
 - Below the mouth the rock falls in at least six broken ledges with grass in the cracks, the gaps two or three body lengths for a cat-sized hatchling, one bulge to cross blind. Loose stones fall out of hearing. The fifth is a wide ledge with a dip at the back that gives some shelter.
 
+## Added by 0003 (daylight view)
+
+- Sunrise from the ledge: flat-topped plateaus, dozens, each with forest running to a cliff edge; cloud moves between them in long slow channels; a waterfall off the nearest plateau turns to mist before it lands; further out the plateaus sit lower until the furthest are half sunk in white, then haze. Nothing is as high as the central mountain. No road, smoke, roof or straight line anywhere.
+- Only five ledges between the cave mouth and the wide dip ledge; the cloud had risen to about one ledge below it by dawn.
+- A hawk-like bird nests in a crack in the cliff along a slick, narrow lip a ledge or so below the dip ledge (white streaks under it); three brown speckled eggs, one eaten. Birds this size and tougher than their look live on the mountain.
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

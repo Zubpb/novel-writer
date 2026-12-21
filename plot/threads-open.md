@@ -34,3 +34,11 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - T05: deliberately not fed. The whimper between the ribs is set apart by cause: "He hadn't decided to make it. He wasn't thinking about anything. He was just cold." (The author rejected the body-pull chain; the foster mother's hum T19 must stay distinct.)
 - T01 / T16: nothing yet. "Weren't dragons supposed to have fire in their bellies? ... It was as cold as the rest of him." is a plain reflex, no thread.
 - Small setups for later: grass on the ledges ("And grass meant something came up here to eat it. Something small, hopefully. Something slow.") pays off in 0003-0004 (the goat); the torn claw ("Fingernails grew back. He had no idea whether claws did.") pays off in the 0010 molt; the tail used as an anchor ("*Oh. So that's what you're for.*") pays off in the climbing skill and Clinging Bite.
+
+## Fed or touched in 0003 (no new thread IDs)
+
+- T18 fed: "Mum and Dad were probably arranging his funeral about now. Lily would have to sit through it in something black, on what should have been a school day." (He thinks of them as in the same day he left.)
+- T16 / T01: not fed. The egg gives warmth only, no system line: "A little warmth came on in his belly, small and steady, like a hand on it."
+- Setup paid off: the grass on the ledges now points at something grazing below: "Below him the cliff went on down, with grass in its cracks. Something had to be eating that grass, and whatever it was, it probably didn't have talons." (pays off in 0004, the goat)
+- Small setups: his bite not going through shell or feathers ("They didn't go in."), pays off in the Clinging Bite / bite growth line; the jaw click ("something low in his jaw clicked, right by his ear") is unexplained; the hollow search for people ("Nothing.") feeds T09/T10-style emptiness and the arc 1 aloneness; fire failing ("Warm air came out. And spit.") is open until his fire appears; the hawk mother and her two remaining eggs ("She'd have to go hunting sometime") is a possible return in 0004-0006.
+- T05: not fed.
