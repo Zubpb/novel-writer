@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 7 (day 5, morning).
+After chapter 8 (day 5, night).
 
-- **Place:** a hollow under a rock overhang on the forested shoulder below the cloud, floor of trampled branches and old gnawed bones, smelling of her. He is at the back, pressed flat over the marmot. The foster mother lies across the only way out with her head on the branches, one eye on him. He has been carried there in her jaws (first time in the air, dangling).
-- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot again; cheek split; sore ribs; torn claw and toe tucked up on one front foot; new cut across the pad of his good front foot. Jaw sore from the lump, then burned and numb from holding the marmot through the flight. Wounds still do not close on their own. Wings folded and useless.
-- **Hunger / thirst:** two days without food (since the beetle), lightheaded; drank at the pool before leaving; the marmot is under his chest, uneaten.
-- **Items:** the marmot carcass (about 4 kg, bigger than he is; over his carry limit, drag only). The lump is back in the dark of the cave, left behind. Storage will not take anything.
-- **Knows:** everything from chapter 6. Plus: the dragon waited at the tunnel top two days and nights, then left food at the mouth; he saw it was bait and took it anyway; she dropped from above, took him by the neck without biting, and flew him down. He knows tearing the crust off the rib gave him a skill, `Bite Lv. 1`, and that the lump itself is worthless and sharp. He knows `Storage` is empty and nothing he thinks goes into it. The cave mouth has an overhanging brow of rock.
-- **Believes:** she is keeping him as a larder, fattening him up. Does not know why she did not bite. Still believes he is defective; does not know the secrets. Mum and Dad, Lily and the funeral: unchanged.
-- **Can do:** everything from chapter 6, plus bite hard enough to tear a crust off bone and hold on to a carcass for the length of a flight. Still cannot bite through hide, feathers or beetle shell, fly, make fire, run with the marmot, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
-- **Feeling:** terror, hunger, stubbornness (he kept the marmot), a hard-edged suspicion; wants to eat and to know what she wants.
+- **Place:** the hollow under the overhang on the forested shoulder below the cloud (her nest: trampled branches, old gnawed bones, her smell). He is at the back against the rock, next to the marmot. She has curled all the way round the hollow against the back wall, nose meeting tail where the way out was; there is no gap. Her tail has just put him back after he climbed halfway over it.
+- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot a third time on her tail; cheek split; sore ribs; torn claw and toe tucked up on one front foot; cut across the pad of his good front foot. Jaw sore, no longer numb. Wounds still do not close on their own. Wings folded and useless. Stomach full and tight from the marmot.
+- **Hunger / thirst:** fed today (about 0.75 kg of marmot, all he could fit; one mouthful would not go down). No drink since the pool before the flight. The rest of the marmot (most of it, bigger than he is) is under him as his hoard; he cannot carry it far.
+- **Items:** most of the marmot carcass in the hollow, dragged to the back (his). The rib lump is still in the dark of the cave, up the mountain. Storage will not take anything.
+- **Knows:** everything from chapter 7. Plus: she is dull dark brown like wet bark, far bigger than the goat, with yellow-green eyes; her toe is as hard as a roof tile and his bite does nothing to it; she did not stop him biting, did not take the marmot, let him eat it and keep the rest; his bite goes through marmot skin when he gets a fold to the back of his jaw; eating the marmot gave 【EXP +0.08】 (Strength 2.76), worth "eight beetles"; there is a small metal pendant on a broken chain among her bones, so people made things here, now or long ago; she is faster than she looks and rumbles low if he goes near it; at night she will not let him leave, and her tail lifts him back without her waking.
+- **Believes:** she ate whoever wore the pendant. The larder theory is wobbling ("starting to look stupid") but he has no better one. Still believes he is defective; does not know the secrets. There are or were people in this world (from last year or a thousand years ago, he cannot tell). Mum and Dad, Lily and the funeral: unchanged. He knows how to lie still in the dark and wait (the night nurse).
+- **Can do:** everything from chapter 7, plus bite through marmot skin and eat a whole animal's worth in one sitting; he can climb a dragon's scales by their edges but not get past her. Still cannot bite scale, hide, feathers or beetle shell, fly, make fire, run with the marmot, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
+- **Feeling:** wary and full, stubborn (the marmot is his), still frightened but no longer sure she will eat him; wants out, or at least to understand what she wants.
 
-**Sheet (python3 tools/stats.py sheet --after 0007; only the `Storage: --` line is shown on the page in 0007, and the notice 【Bite Lv. 1】):**
+**Sheet (python3 tools/stats.py sheet --after 0008; on the page in 0008 only the notice 【EXP +0.08】 and the Strength line):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -55,14 +55,14 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 1.56
+EXP: 1.64
 Storage: --
 
-Strength: 2.70
+Strength: 2.76
 Toughness: 2.95
 Speed: 3.00
-Endurance: 2.47
-Senses: 6.00
+Endurance: 2.53
+Senses: 6.03
 
 Skills:
 Climbing Lv. 2

@@ -36,6 +36,12 @@ No human has ever got into the region. The foster mother is only reachable when 
 - Only five ledges between the cave mouth and the wide dip ledge; the cloud had risen to about one ledge below it by dawn.
 - A hawk-like bird nests in a crack in the cliff along a slick, narrow lip a ledge or so below the dip ledge (white streaks under it); three brown speckled eggs, one eaten. Birds this size and tougher than their look live on the mountain.
 
+## Added by 0008 (her hollow)
+
+- Her hollow under the rock overhang on the forested shoulder below the cloud: floor of trampled, snapped branches in a slope toward the back, old gnawed bones scattered; rock wall at the back; the opening low under the overhang, light comes in under her head. About big enough for her to curl all the way round the inside against the back wall with a gap-less circle (nose to tail) and leave a cat-sized hatchling and a marmot in the middle.
+- Her pendant lies among the bones (T19; shown once in arc 1): small, plain metal, broken chain; no shape or engraving shown.
+- Reading of the world: the chain is the first sign of people made things here, now or a thousand years ago (he cannot tell).
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

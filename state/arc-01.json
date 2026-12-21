@@ -145,5 +145,49 @@
     "skill": "bite",
     "strain": "hard",
     "note": "jaws locked on the marmot through the flight"
+  },
+  {
+    "chapter": "0008",
+    "day": 5,
+    "event": "move_item",
+    "item": "marmot carcass",
+    "from": "carried:jaws",
+    "to": "stash:her nest",
+    "note": "his numb jaw drops it in her nest; the rest becomes his hoard"
+  },
+  {
+    "chapter": "0008",
+    "day": 5,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "limit",
+    "result": "fail",
+    "note": "her toe: nothing"
+  },
+  {
+    "chapter": "0008",
+    "day": 5,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "hard",
+    "note": "through the marmot's skin"
+  },
+  {
+    "chapter": "0008",
+    "day": 5,
+    "event": "eat",
+    "thing": "marmot",
+    "carcass": "marmot-0007",
+    "portion": 0.579,
+    "kg": 0.7495
+  },
+  {
+    "chapter": "0008",
+    "day": 5,
+    "event": "use_skill",
+    "skill": "climbing",
+    "strain": "hard",
+    "result": "fail",
+    "note": "over her tail; the tail puts him back"
   }
 ]
