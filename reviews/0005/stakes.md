@@ -1,18 +1,17 @@
-chapter-sha256: 7deae223e685c20ba00931d4d154be36d064c12126323551a72deb8168b3f50f
+chapter-sha256: c00d705262803ff3e62b2d64f9d52caa8ae48392fbf2a4c109db47ceab161212
 
 
-# Stakes delta re-check, 0005 "Beetle Maths", version c0005v2
+# Stakes delta re-check, 0005, version c0005v3
 
-Checked: v1 report, the diff, and each changed paragraph in context. Whole chapter not needed; no change alters a scene's stake.
+Checked: role file, my v2 report, the v3 diff, and the changed lines in context. Six small trims, no events, numbers or needs changed.
 
-- **Hunger (v1 fix 1):** "and his belly was empty again" is now planted at first light on day 3. It makes the beetle and the planned return to the goat food as well as EXP. Fixed.
-- **Thirst (v1 fix 2):** he now laps at the seep until the grit is too much, and sees his old tracks from that low position, which is the natural way to spot the print. Fixed.
-- **Ribs (v1 fix 3):** "every breath catching on his ribs" after the lizard chase carries the 0004 injury. Fixed.
-- **Night fear:** the bird scene is cut from scene 1, and a slow, heavy leaf-shift is added near dawn, which he waves off as wind while keeping his eyes on the numbers. This keeps the fear of the print alive across the night and sets up the flattened leaves at the end. Size right, shown in what he does, nothing stated. The warm-dirt plant now gets its cold turn ("the dirt at his back started going cold"), so the payoff still lands.
-- **Speed 3.00 line:** adds the reason the lizard loss stings (the goat's boost is already in the number). Drives his anger at the stat, and it is in character. Right size.
-- **Toughness line after the beetle:** his eyes staying on Toughness and re-saying five numbers with two new ones is a small, believable greed beat. Right size.
-- **Other edits** (leaving by the far end of the trunk, the back of the root plate, trimmed repetition and re-checks): no effect on stakes, needs or carry-over.
+- **Keeping score line:** "Nobody had been there to see any of it." Same beat, the *who the hell was keeping score?* thought still lands. Right.
+- **Speed / lizard:** the narrator restatement is cut and the loss to the lizard moves into his own blurt ("I just lost to a lizard!"). The frustration is still his, in the moment. Right.
+- **Waiting after the beetle kill:** listening for the thing that made the footprint is merged into one sentence (nothing came, leaves, a bird far off). The vigilance and the threat of the four-toed foot are still there. Right.
+- **"He thought about that one for a while" removed:** the next paragraph carries the reasoning (lions sleep it off, eat fast, run at the first sound), so his fear still drives the plan. Hunger still pushes him back to the carcass despite the danger. No skipped need.
+- **Flattened leaves:** "waiting for it to turn into something else" keeps the denial. The dread, the hollow wall seen as thin skin, and the end-of-chapter trapped fear are untouched.
+- **Carry-over:** torn shoulder, hunger and fear all persist. No reset.
 
-No new flags. The v1 scene verdicts all still hold.
+No flags.
 
 VERDICT: PASS

@@ -1,23 +1,18 @@
-chapter-sha256: 7deae223e685c20ba00931d4d154be36d064c12126323551a72deb8168b3f50f
+chapter-sha256: c00d705262803ff3e62b2d64f9d52caa8ae48392fbf2a4c109db47ceab161212
 
 
-# Natural (forced) check, chapter 0005, version c0005v2 (delta)
+# Natural (forced) check, chapter 0005, version c0005v3 (delta)
 
-Read: forced-check.md, my v1 report, the diff, and the changed passages in context (l.1-10, 41-75, 130-160, 170-215).
+Read: forced-check.md, my c0005v2 report (passed), the diff, and the changed passages in context (lizard chase and Speed check, the wait after the kill, lion paragraph, hollow wall).
 
-## Changed elements
+The v3 diff only trims and merges: a rephrased "Nobody had been there to see any of it", the Speed paragraph with its explanatory sentence moved into the thought, the wait after the beetle/goat kill merged into one line, one removed "He thought about that one for a while." beat, and a shortened "waiting for it to turn into something else." No event, beat or number moved.
 
-1. **Opening "stared at the dashes" (l.1): NATURAL.** Bridges from 0004's ending (name missing) into the realisation. It is a small beat that follows from what he was just looking at.
-2. **"Playing games and watching" (l.9) and "ever played" (l.33): NATURAL.** A tweak to what he knows; reasonable for a hospital gamer.
-3. **Sheet-return cause (l.57): NATURAL.** This fixes my v1 optional flag: the trick now rests on how it first appeared in 0004. The seam is gone.
-4. **Rustle/bird interruption cut: NATURAL.** One fewer manufactured scare. The danger now comes back through the wind near dawn (l.67), which is a real cause. He keeps his eyes on the numbers, which suits his state. The dirt going cold there sets up the warm-dirt payoff at the end without comment. Not forced.
-5. **Speed 3.00 line (l.92 area): NATURAL.** It is the sheet answering him, and gives the "why did I feel fast" reaction a cause.
-6. **Toughness look (l.141): NATURAL.** One clause, no stated meaning. The sheet's numbers are the only thing he has to watch. It fits his night-long checking habit and has no bolted-on feeling.
-7. **Mud lapping (l.173): NATURAL.** He is empty and thirsty again. Gives a cause for stopping at the mud, so he is looking down when he sees the tracks.
-8. **Root plate wording (l.201): NATURAL.** Clarification only.
-9. **Removed repeat checks after beetle kill, boss simile reworded, belly empty line: NATURAL.** These are trims that reduce staging.
+1. Speed check (l.80-85): NATURAL. Cause on the page: the lizard chase at l.69-77 that he lost. "I just lost to a lizard!" in his thought carries the same beat as the removed sentence.
+2. Wait after the kill (l.107): NATURAL. Merge only; the listening comes from his fear of the four-toed thing.
+3. Lion paragraph (l.150): NATURAL. Removed a filler beat; his hope still comes from needing to reach the goat.
+4. Hollow wall (l.184): NATURAL. Shortened only; trigger (flattened leaves at the roots) unchanged.
+5. "Nobody had been there to see any of it" (l.39): NATURAL. Wording only; still leads to the "who was keeping score" thought.
 
-## Must-fix
-None.
+Must-fix: none.
 
 VERDICT: PASS

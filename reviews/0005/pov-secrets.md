@@ -1,21 +1,20 @@
-chapter-sha256: 7deae223e685c20ba00931d4d154be36d064c12126323551a72deb8168b3f50f
+chapter-sha256: c00d705262803ff3e62b2d64f9d52caa8ae48392fbf2a4c109db47ceab161212
 
 
-# pov-secrets delta check, c0005v2
+# pov-secrets delta check, c0005v3
 
-Read: role file, v1 report, v2 diff, changed paragraphs, 0004 sheet (Speed 3.00).
+Read: role file, my v2 report, the v3 diff. I checked each changed paragraph against what Luke knows.
 
 ## Checked
-- v1 minor POV fixes applied: "playing games and watching other people play them", "ever played" (fits mc.md); "hadn't even killed" (fixes the muddled "either"); "back of the root plate ... which he'd never seen" (removes the far-end ambiguity). Good.
-- New Speed beat (3.00, same as last night, goat-after): uses only numbers he saw (0004 sheet Speed 3.00). His reasoning, no foresight.
-- New Toughness beat: 2.95 and Endurance 2.47 are on the page; he just stares. No explanation, no secret pointed at.
-- New dawn beat (leaves shift "slow and heavy", "Wind.", dirt at his back going cold): he labels it wind and does not look. Hint for T21 is an ordinary detail; it sits close to pointed (slow and heavy, then cold dirt) but he explains it away and the warm-dirt reread at the later footprint scene is still his own inference. Acceptable; if anything is trimmed, trim "slow and heavy".
-- Lapping mud water, checking himself over for holes, "boss with a second phase", added "empty again": all within his knowledge and Earth gamer baseline.
-- Removed lines (bird rustle, extra checks, "Same.") touch no thread.
-- Secrets: nothing contradicts or explains a secret. Original story: no borrowing.
+- "Nobody had been there to see any of it." Same meaning as before, no new knowledge. The "who was keeping score?" line is untouched.
+- Speed paragraph: cut the sentence about what the goat put in his legs. The remaining line and "I just lost to a lizard!" are his own observation and blurt. Nothing new known, no secret pointed at.
+- Waiting beat merged into one sentence (leaves, a bird, nothing came): only what he hears.
+- Cut "He thought about that one for a while.": a beat only, no knowledge removed or added.
+- "He stared at it, waiting for it to turn into something else.": his own perception of the flattened leaves, no foresight. The hollow wall and "something that size could have opened it with one pull" are unchanged.
+- No dragon-mother grief, no family or Lily issue, no Earth-knowledge overreach, nothing borrowed from Shadow Slave, no new canon.
 
 ## Threads
-T01, T16, T21 as in v1; T21 gains the dawn sound/cold dirt. Bookkeeping quotes still need the v1 update.
+Unchanged: T01, T16, T21.
 
 No flags.
 
