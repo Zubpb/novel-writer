@@ -46,3 +46,22 @@ Tells minor:
 - 6, "Name. Then two dashes..." / "Nothing loaded.": **fixed**. "He waited for the dashes after Name to turn into something. They didn't." then *Where's my name?!* (outline ending kept).
 
 Rejected: none. No conflicts between reports.
+
+## Round 2 merge
+
+Input: c0004v2 reports. NOT PASS: fun, tells; the other twelve PASS. Output: c0004v3 (1,878 story words; paragraph_check and check_numbers pass). No earlier fix undone.
+
+Fun must-fix:
+- 1, "*That's MY goat.*" / "*Sort of.*" under the roots: **fixed**. Both lines cut; "*I found that. I was eating that.*" restored as the plain, petty version. Conflict note: these two lines were the round-1 fix for tells 5 ("It annoyed him far more than it should have."), so going back to v1 would undo that fix. Resolution that satisfies both: no narrator verdict and no punchline; the thought is followed by a physical action, "He turned his head back the way he'd come, though all he could see from in here was dirt and roots." (the fun report's own suggestion).
+
+Tells must-fix:
+- 1, "It was raw heart. It had flies on it. His jaw didn't care.": **fixed** (cut). *Why is this good?!* runs straight into "By the fourth mouthful...".
+- 2, "Most of a whole goat." and "it hadn't even had to climb inside": **fixed** (both cut). Now "Nearly all of it was still lying back there, and the thing with that foot was going to come back and crunch up the lot, hide and all." The italic outburst carries the jealousy.
+
+Tells optional, applied (cheap):
+- 3, "His whole snout fitted." alone on a line: **fixed**, merged ("...to check, and the whole of his snout fitted."). *Oh, shit.* is the reaction.
+- 4, "Not dried. Not even sticky.": **fixed**, folded in ("wet and shining, not even sticky yet.").
+- 5, "He was already standing in one.": **kept** as the report advised; with 3 and 4 fixed it now stands alone.
+- 6, "It would take him in the same mouthful as the ribs and never know he'd been there.": **fixed**. Now his own blurted thought, *It wouldn't even notice me. I'd go down with the ribs.*, before *Not again. Not on day two—* (unchanged). Outline beat 5 (he works out what it means for him) kept.
+
+Rejected: none.
