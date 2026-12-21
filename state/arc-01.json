@@ -3,5 +3,14 @@
     "chapter": "0001",
     "day": 1,
     "event": "hatch"
+  },
+  {
+    "chapter": "0002",
+    "day": 1,
+    "event": "use_skill",
+    "skill": "climbing",
+    "strain": "limit",
+    "count": 3,
+    "note": "out of the cave and down the ledges, the torn claw"
   }
 ]

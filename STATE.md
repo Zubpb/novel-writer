@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0001 "Nothing Hurt" (1,983 story words): Luke wakes in the egg with nothing hurting, scrapes out, finds he is a cat-sized pale dragon, bites his tail to prove it is real (he died), and ends crouched in the light watching the dark behind a giant skull. Passed all story checks, no open flags. New details in `outlines/0001.md` await the author. The first versions of chapters 1-5 are in `archive/chapters-v1/`.
+**Last chapter written:** 0002 "Tail First" (1,969 story words): Luke checks the skull is dead, shelters between its ribs from a cold draft (an unchosen whimper, a crusted lump on a rib), fails to eat moss, follows the draft up a tunnel to the cave mouth above the cloud sea and climbs down tail first; a slip tears a claw half off, and he ends shivering on the fifth ledge waiting for sunrise. Passed all story checks, no open flags. New details in `outlines/0002.md` await the author (0001's are in `outlines/0001.md`). The first versions of chapters 1-5 are in `archive/chapters-v1/`.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 1 finished (final c0001v1, bookkeeping done); next chapter 2.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 2 finished (final c0002v2, bookkeeping done); next chapter 3.
 
 ## Phase 0 checklist
 

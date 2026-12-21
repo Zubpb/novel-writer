@@ -24,6 +24,12 @@ No human has ever got into the region. The foster mother is only reachable when 
 - The cave: one crack high in the roof lets one beam of warm daylight down onto the floor; outside it, dim then dark. A black, still pool of very cold drinking water at the edge of the light, and a rock about kitchen-chair high beside it. The egg sat on the floor; the skeleton lies in the dark behind it.
 - Cave air is cold and the floor is bare stone; the shell pieces lie where the egg split.
 
+## Added by 0002 (the way out)
+
+- A cold draft runs along the cave floor from a low gap in a corner the beam never reaches. Behind it a tunnel with a glass-smooth floor slopes steeply up to the cave mouth (a hatchling skids on it; it takes toes spread and hooks dug in).
+- The cave mouth looks out over a flat sea of cloud under a huge white moon; he stands above the cloud. Strong cold wind.
+- Below the mouth the rock falls in at least six broken ledges with grass in the cracks, the gaps two or three body lengths for a cat-sized hatchling, one bulge to cross blind. Loose stones fall out of hearing. The fifth is a wide ledge with a dip at the back that gives some shelter.
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

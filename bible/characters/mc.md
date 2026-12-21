@@ -36,19 +36,19 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 1 (day 1, daylight, first hours after hatching).
+After chapter 2 (day 1 night, the long first night after hatching).
 
-- **Place:** the cave near the top of the central mountain, in the one beam of daylight from a crack in the roof, beside the broken egg pieces. He is crouched and watching the dark behind a huge skull. A black pool and a chair-high rock are nearby. He has not found the tunnel yet.
-- **Body:** newly hatched dragon, about the size of a cat. Pale ash-grey scales, narrow face, long neck, tiny pointed teeth, hooks for nails, long thin pale tail he can't control yet, two small crumpled wings. Voice is a high squeak. Walks on all fours; falls when he tries to stand. Wings lift half an inch and snap open by reflex for half a second when he jumps.
-- **Injuries / pain:** none. Sore tail from biting it twice. Nothing of his old illness: no aching joints, no cough, breathes all the way down. Effort leaves no lasting ache.
-- **Hunger / thirst:** hungry and getting worse (stomach growl, a hunger cramp). He has drunk his fill at the pool. He has eaten nothing but egg slime and licked the shell. Still wet and cold from hatching, partly warmed by the sunbeam.
+- **Place:** curled in a dip at the back of a wide ledge, the fifth below the cave mouth, on the side of the central mountain, above the cloud sea, in the dark and the wind. Six ledges are visible below the cave mouth before the cloud; the cliff goes on down into the cloud with grass in its cracks. He has left the cave and the skeleton for good for now.
+- **Body:** newly hatched dragon, cat-sized, pale, thin scales that the wind goes through. The left front claw is torn half off, hanging loose at the root, the toe raw and bleeding. Legs trembling with tiredness but they held him down five ledges. His tail can grip and hold his weight when jammed into a crack. Wings unused. Cold all through: no fire in his belly, shivering hard. He can see in the dark.
+- **Injuries / pain:** the torn claw and raw toe (sharp pain, curled up off the rock). Scraped belly and chin from slides. Cramps from hunger.
+- **Hunger / thirst:** very hungry (cramps). Drank his fill at the pool, then ate moss from the spine and vomited it. Nothing eaten since the egg slime.
 - **Items:** none.
-- **Knows:** he died in a hospital bed at night with Lily holding his hand and he is now a dragon; it is not a dream (tail bites). He knows the cave has a pool, a crack of daylight and big bones (a spine as thick as a tree trunk, ribs taller than a door, a skull with sockets bigger than him) round where he hatched. He does not yet know whose bones or what they mean, or where the exit is.
-- **Believes:** that Lily, Mum and Dad are alive and grieving right now (T18): Mum "would have had the phone call by now", and he pictures her picking it up in the hall. He thinks he can fly once he gets going ("People flew in dreams all the time") but has seen only a half-second reflex. He thinks his body is "weak-looking".
-- **Can do:** drink, scrape with claws (dug through the egg wall), swallow slime, walk on all fours, glide a half-second from a low drop. No skills. No system screen has appeared.
-- **Feeling:** panicked and relieved by turns, then grief he doesn't say aloud (whining, face in tail), then fear of the skeleton. No sarcasm left at the end, only caution.
+- **Knows:** the skeleton is a grown dragon, long dead (moss in its spine, a tooth bigger than his foot), and he guesses it laid his egg, so nobody is coming back. He knows he can see in the dark, that moss is not food, that the cave had a draft leading to a tunnel and cave mouth, that the cave mouth is above a sea of cloud with six ledges below, grass in the cracks (so something grazes here), and that his tail can be used as a third limb. He does not know the mountain's name, what eats here, or what dragons eat.
+- **Believes:** Lily, Mum and Dad are alive and carrying on (T18): "Lily would be in bed by now", "Mum would probably just stay in there with her". Believes dragons eat sheep (from stories) and that he might not manage a sheep. Does not know whether claws grow back ("Fingernails grew back."). Believes he is tiny and weak ("Either that thing was enormous or I'm really, really small"), but has noticed his legs now hold him where in his last year he could not lift a water jug. Thinks fire should be in a dragon's belly and finds none. Does not know about the thousand years. Does not think about the lump on the rib.
+- **Can do:** climb down rock by testing holds twice, wedge his tail in a crack as an anchor, hook claws, see in the dark, slide down smooth stone, drink. Cannot fly, make fire, eat moss. No skills. No system screen has appeared.
+- **Feeling:** tired and scared, small flashes of stubborn nerve (he went back up a tunnel on purpose, lowered himself down a cliff). Swore at the mountain out loud. A whimper came out of him between the ribs that he did not choose and could not stop (cold, not grief); it frightened him. Waits for the sun.
 
-**Sheet (python3 tools/stats.py sheet --after 0001; not shown to him yet):**
+**Sheet (python3 tools/stats.py sheet --after 0002; not shown to him yet):**
 
 ```
 ━━━━━━━━━━━━━━

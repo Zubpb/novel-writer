@@ -21,6 +21,10 @@
 
 - Her skeleton lies curled around the nest, grey, dusty and mossed over, ancient. (Changed 2026-12-17 after the author called the unexplained version uncharacteristic; Claude's call, author can overrule.) He goes in between the ribs for his own reason, as shelter from the night wind, and once he's curled there a whimper comes out of him that he can't stop or explain. No skull-rubbing, no "passenger" feeling. He doesn't grieve; he thinks of it as "whatever laid the egg".
 
+## Added by 0002
+
+- On the page her skeleton is a grown dragon, long dead, moss in the spine joints, the body curved round the egg place "like a wall"; one cracked upper tooth is bigger than Luke's front foot. Luke guesses it "probably" laid his egg and that nobody is coming back. He shelters between two ribs from a cave draft; the whimper that comes there is put down to cold. A crusted lump on one rib is the T13 spearhead, planted but unnamed, pending the author's OK.
+
 ## Proposed, not confirmed
 
 - An ancient spearhead is stuck in a rib: an object from the time the true dragons fell, and the first thing the system can't read either.
