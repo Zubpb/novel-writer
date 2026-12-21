@@ -1,35 +1,32 @@
-chapter-sha256: 3407943823ff985252b00aa1f6e5e1e31dfa41e61f79aed0928b08e2cd92b480
+chapter-sha256: ea7f5de684f1400071bd6d927b5bcbdb075c9c178391660a9137112c51177ce0
 
-# Reader sim, chapter 0006 "Back Up" (round 1)
+# Reader simulation: chapter 0006 "Back Up" (round c0006v1)
 
 Read: synopsis (book page), summary 0001, chapters 0002-0006 in full.
 
 ## A. The binge reader
-1. Dip: "He knew them. / That was the strange part. His feet found the holds before his eyes did..." (lines 31-43). The "I'm faster going up, I don't trust it" reflection is short but lands while a shadow is supposedly on his tail; he skims to the hawk. Minor, not a stop.
-2. Clicks next: yes. A huge winged, dark-scaled thing parked at the top of his only exit, breathing meat into the cave, and he has no food. That is a hook.
-3. Expects: it's an adult dragon (dark scales, wing, lands on a sheer cliff). Either it smelled a hatchling and is curious/territorial, or it's linked to the dead dragon round his egg. He'll be starved into going out past it, or it will talk/act.
-4. Best: the flank "a wall of dark scales, rising and falling, each scale bigger than his head" and "the way he'd step onto a pavement"; then it taking two steps to match his flat-out climb. Worst: Climbing Lv. 2 popping mid-chase reads close to a convenience beat (he levels exactly on the scariest hold), though the "he hadn't read it" handling softens it.
+1. Dip: "He knew them; his feet found the holds before his eyes did..." (line 27) through "*Easier going up. That's all.*" A retread of ledges we already watched him climb down, before anything new happens. Short, so it only costs a skim. Attention comes back hard at the slap of wind and "Then something hit the cliff below him."
+2. Clicks next: yes. A big dragon that chases him up a cliff and then just sits at his door is not the usual "monster eats the hatchling" beat. He wants to know what it wants, and how Luke eats while it's camped there.
+3. Expects: it's a parent-figure or a territorial adult testing him. Luke has to sneak past it or get fed by it. Probably it's tied to the dead dragon around the egg.
+4. Best: the head "barely more than his own length below him", grit trickling onto it, and it doesn't flinch. Then it takes the cliff "the way he'd take a stair." Worst: "*Why isn't it grabbing me?*" asks the same question chapter 5 ended on ("Why didn't it eat me?"), word for word in spirit, with no new angle on it yet.
 
 ## B. The bus reader
-1. Dip: none real. The hawk lunge (lines 49-59) keeps it moving and the "I'm not running from you... That's different" line is fun.
-2. Clicks next: yes. Wants to know what the breathing thing is and how he eats now.
-3. Expects: a standoff at the tunnel; hunger forces him to the gap; first proper look at the creature, maybe it isn't hostile.
-4. Best: sledging down the glass tunnel on his belly, and the warm meat-smelling breath through the gap. Worst: a couple of confusing lines that made her reread (see problems 2-3).
+1. No real dip. Every section ends on a jolt (the shadow, the hawk, the impact, the level-up, the breathing in the tunnel).
+2. Clicks next: yes. "A real one." and the step towards the gap. He wants Luke to meet it.
+3. Expects: next chapter Luke tries to talk to it or sneak a look, and it does something unexpected (feeds him, or it's hurt, or it's a she).
+4. Best: 【Climbing Lv. 2】 popping up on the bulge where he tore his claw, the scary spot turned into a win with one leg and no shaking. Worst: the slide down the tunnel and squeeze through the gap felt over too quickly for a "safe at last" beat; fine, but flat next to the cliff.
 
 ## C. The "I called it" reader
-1. Dip: "*Why isn't it grabbing me?*" (line 93-97). Chapter 5 already ended on "Why didn't it eat me?" and this chapter asks the same question twice more (line 93, line 139 "It didn't stretch") without adding a new clue. Same question three times across two chapters starts to feel like stalling.
-2. Clicks next: yes, but on credit. Decider: whether the answer to "why won't it eat him" is something other than "it's a dragon and he's a dragon / it's family / it's guarding him". If ch7 confirms that straight, C feels called it.
-3. Expects: it's a living adult dragon, probably connected to the skeleton (mate, sibling, or the killer), and it's herding him back to the cave on purpose. It's the one that ate the goat and slept against his roots to keep him warm.
-4. Best: it following him up without hurry, "the way he'd take a stair." Worst: the repeated "why doesn't it attack" beat.
+1. Dip: "*Why isn't it grabbing me?*" to "*Where am I going to go?*" (lines 89-93). C called this at the end of chapter 5 from the warm dirt and the leaves pressed flat against his wall: the big thing is a dragon and it isn't hunting him. Here the reader sees "a wing", scales "bigger than his head", a creature that flew in and lands on a cliff, while Luke takes until the last page to think "That's a dragon." The reader is a full chapter ahead of the MC on the one big question.
+2. Clicks next: yes, but narrowly. The confirmation itself gives C nothing; what keeps C is the thing C hasn't guessed: why it follows without grabbing, and the breath that "smelled of meat" (did it eat the goat, is it bringing food?).
+3. Expects: it's related to the dead dragon or to Luke's egg, it is watching/guarding him, and it will end up feeding or teaching him. If chapter 7 is "it's friendly and feeds him," C will feel the story did exactly what was signalled.
+4. Best: it stops at the top of the tunnel, can't get further, and doesn't leave; the slow breathing in the dark. Worst: Luke not noticing the wing and scales while the reader does.
 
 ## Problems and fixes
-1. Repeated question (C, mild A). "Why didn't it eat me" from ch5 is re-asked at line 93 and implied again at 139 with no new information. Fix: replace one of the two in-chapter askings with a new observation that complicates it, e.g. Luke noticing it watches the hawk's crack, or that it stops each time he stops: something that gives C a second hypothesis to chew on rather than the same one restated. Not blocking, but ch7 must not answer with the obvious "it's a protective dragon" without a twist.
-2. Line 117: "He jammed his right front foot into the crack" (111) and then "reached up over the swell of the bulge with his right front foot". Same foot doing two jobs; then line 119 "One leg." is unclear (one pull? one leg holding?). Fix: make the reaching foot the left (the torn-toe one can't, so clarify which foot pulls) and change "One leg." to say what is meant, e.g. "in one pull".
-3. Line 99: "the ledge he'd lain flat on two nights ago, licking his toe and swearing at the mountain" reads at first as if he is licking and swearing now. Fix: "the ledge where he'd lain licking his toe two nights ago".
-4. Line 145: "Level with him again, just under him" contradicts itself. Pick one ("Just under him again").
-5. Line 21: "a torn claw and two days getting out of there". He got out in one night; reader B noticed. Fix: "a torn claw and a whole night".
-6. Line 83: "He climbed like he had never climbed in either of his lives." Stock phrasing; the next paragraph already shows it. Cut the line or fold it into the next one.
+1. Repeated question with no new angle (A and C). Chapter 5 ended on "Why didn't it eat me?"; chapter 6 asks "Why isn't it grabbing me?" again in the middle of the climb. Fix: cut lines 89-93 or turn them into a new guess Luke makes from what he sees (e.g. it's herding him home, or it's waiting for him to lead it somewhere), so the question moves forward instead of repeating.
+2. Reader ahead of Luke on "it's a dragon" (C). The wing and flank are on the page at line 69-71, but the word only lands at line 195. Fix: let Luke half-register it on the cliff (scales like his, a wing) and push it away because he can't afford to think about it, so the final "*That's a dragon.*" is him admitting it rather than discovering it late.
+3. Light retread of the ledges at the start of the climb (A). Fix: trim line 27 to one sentence; keep "He stopped testing them" and the speed he notices.
 
-None of the three readers would stop; no shared dead stretch strong enough to fail (A and C dip in different places, though both touch the "climb is easy / why no attack" middle section).
+These are flags, not deal-breakers. All three readers click next, and they don't all name the same dead stretch (A's ledge recap is a different passage from C's lines 89-93; A's "worst" overlaps with C's dip on lines 89-93, which is the problem most worth fixing).
 
 VERDICT: PASS

@@ -43,3 +43,30 @@ Should-fix and optional:
 - heart note (Lv. 2 could hit harder): left to 0007 as the report suggests.
 
 Checks: 1,993 story words; paragraph_check ok; check_numbers ok.
+
+## Revision: Fix every flag in reviews/0006/rounds/tells-scan.md (the tells check: drum-roll fragments, stacked one-liners, announced feelings, recaps, the narration repeating the Climbing number). Merge or cut those lines so the moment before or after carries it; keep paragraphs short but don't make fragment paragraphs for effect. Before editing, copy the chapter to reviews/0006/rounds/old/pre-revise.md; afterwards write diff -u reviews/0006/rounds/old/pre-revise.md chapters/arc-01/0006.md > reviews/0006/rounds/c0006v1.diff. Change nothing else in the story.
+
+All 8 tells-scan flags fixed: "The cave." folded into the sentence before; "He went." became "...and he went anyway."; "That was the strange part." cut, "He knew them;" runs into the holds; the stacked argument and "That was all it was." became the thought *Easier going up. That's all.*; the claw-check one-liners became one sentence; "Above it was the bulge." joined to the ledge paragraph; "He caught the 2 and nothing else." and "He had no room for it." cut; "It didn't stretch." joined to the next line; "He'd climbed flat out. It had taken two steps." cut; the "Scales. Wings. Four toes..." recap cut. The merges pushed the median paragraph to 21 words, so 8 long paragraphs were split at existing sentence breaks (no words changed). The wording is unchanged apart from the flagged lines.
+
+Checks: 1,928 story words; paragraph_check ok (median 19); check_numbers ok.
+
+## Round 1 merge
+
+(New review cycle after the tells revision: reports c0006v1-*, result c0006v2.) Only tells was NOT PASS; the other 13 passed.
+
+Must-fix (tells):
+- 1, L83 "Then nothing. Then another scrape.": fixed, one sentence: "Behind him a long scrape of stone came, a pause, and then another." L85 (the silent stone) still carries that it is following.
+- 2, growth beat L103-L119 built as a drum-roll: fixed. Knob, crack and the body bracing now run in two paragraphs, the stand-alone "It didn't come." is folded in ("The lurch never came."), and "He was on top of the bulge before he'd finished being scared of it." is folded into the pull-over sentence. Conflict with the merge log: tells wanted L115 ("Two nights ago both his front legs had been shaking...") cut, but round 1 (progression) added it as the felt before-and-after. Kept both: the contrast is now a clause in the moment he feels it, "His whole weight hung off that one leg, the leg that had shaken on every ledge two nights ago, and it held still." No narrator lecture, and the felt strength stays.
+- 3, L131-L135 "It didn't shake it off. It didn't flinch." / "It didn't stretch.": fixed, cut to one image: the grit trickles onto its head "and its eyes never left him." The reach line stays; the climb that follows shows it didn't stretch. (The revision's "It didn't stretch. He turned..." merge is superseded by the cut, not undone.)
+- 4, ending restating itself L187-L193: fixed. "He could hear that it couldn't." and "It had settled down there." cut; "It didn't leave" folded into the breathing paragraph, which now ends "the way a thing breathes when it has lain down." Round 1's "long and warm and slow" kept.
+
+Minor (tells), all taken: L13 announcing line cut; L29-31 joined ("...or the wind did, and he stopped testing them."); L49-51 joined ("...and he kept going, faster."); L73 "It hadn't scrabbled or slipped."; L77 "He climbed like he had never climbed in either of his lives." cut, L79 shows it.
+
+Reader-sim (PASS, flags):
+- 1, "*Why isn't it grabbing me?*" repeats 0005's question: fixed now (round 1 rejected it only for word count; there is headroom). The question and "*It isn't in a hurry... Where am I going to go?*" are replaced by a new angle from what he sees: it is only coming up behind him, at his pace, wherever he goes, and he thinks *I'm leading it home.* "He kept climbing. He didn't have another home to lead it to." Moves the fear forward and raises the stakes of the cave without saying what she is. Round 2's kept "not in a hurry" fear is still carried by "It hadn't hurried" and the stair line.
+- 2, have him half-register "dragon" on the cliff: rejected again, same reason as round 2 (terror on the cliff, recognition in the quiet ending).
+- 3, trim the ledge retread (L27): rejected; it sets up "stopped testing them" and the before (testing every hold) the progression beat needs. Pace and fun passed it.
+
+Paragraph check: the merges pushed the median to 22, so 17 longer paragraphs were split at existing sentence breaks (full sentences only, no fragment paragraphs, no words changed).
+
+Checks: 1,867 story words; paragraph_check ok (median 19); check_numbers ok.
