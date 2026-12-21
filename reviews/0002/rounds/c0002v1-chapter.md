@@ -8,7 +8,7 @@ It hit the skull with a crack that went all the way round the cave.
 
 He flattened himself to the stone and waited for something to come out of the dark.
 
-Nothing did. The skull went on staring past him at nothing.
+Nothing came. The skull went on staring past him.
 
 *Okay. Dead. That's dead.*
 
@@ -18,9 +18,7 @@ So that was probably what had laid his egg. Which meant nobody was coming back w
 
 He didn't know what to do with that, so he looked at the teeth instead.
 
-The nearest one hung down out of the upper jaw, cracked along its length. He put his front foot down next to it to compare.
-
-The tooth was bigger.
+The nearest one hung down out of the upper jaw, cracked along its length. He put his front foot down next to it to compare, and the tooth was bigger.
 
 He pulled the foot back under him.
 
@@ -42,13 +40,13 @@ He held a front foot up in front of his face and counted the toes. Then he shut 
 
 Same toes. All there.
 
-He grinned before he could stop himself. It was the first thing this body had handed him without a fight.
+He grinned before he could stop himself.
 
 Then the grin went. If he could see in here, something else might too.
 
 He checked the corners one after another, then the black under the skull's jaw, until he was sure nothing was looking back.
 
-Lily would be in bed by now, at home. She'd be fighting it, the way she always did, and Mum would have to go in twice.
+Lily would be in bed by now, at home. Most nights she fought it and Mum had to go in twice. Tonight Mum would probably just stay in there with her.
 
 The cold came up out of the stone after that.
 
@@ -72,21 +70,15 @@ He crept in between two of the ribs and tucked himself against the far one, and 
 
 The bone was cold, but the moss was dry. He curled up with his tail round his feet.
 
-A sound came out of him.
-
-Not the squeaky whine from earlier. This one was low and steady and came from right down in his chest, and he could feel it buzzing against the bone under him.
-
-He hadn't decided to make it. He wasn't thinking about anything. He was just cold.
+A thin, high whimper came out of him every time he breathed out, and he hadn't told it to.
 
 He clamped his jaw shut. It came through his nose instead.
 
 *Stop it. Stop.*
 
-It didn't.
+It kept coming, so he did the only thing he knew how to do when his body went off on its own. He lay rigid, breathed slowly, and waited for it to pass, the way he'd waited out the bad nights.
 
-So he did the only thing he knew how to do when his body went off on its own. He lay rigid, breathed slowly, and waited for it to pass, the way he'd waited out the bad nights.
-
-It went on for a long time. Then it stopped, all at once, and he lay listening past the ribs for anything that might have heard, his heart thumping against the bone.
+It went on for a long time, and faded only as he warmed up a little. Then he lay listening past the ribs for anything that might have heard, his heart thumping.
 
 When he finally shifted, something on the rib dug into his side. A crusted lump, furred over with moss like everything else.
 
@@ -188,9 +180,7 @@ It held. He hung off it like a third hand while his back feet felt for the next 
 
 The second ledge took him half as long as the first.
 
-He looked at his front legs. They'd held all of him the whole way. They were shaking, but they'd done it.
-
-In his last year, he hadn't been able to lift the water jug on his bedside table.
+He looked at his front legs, still shaking. In his last year he hadn't been able to lift the water jug on his bedside table.
 
 The third ledge was further down, and the rock in between bulged out like a belly before it dropped away. He'd have to go over the bulge backwards, without seeing where his feet were going.
 
@@ -208,11 +198,7 @@ The crack ran sideways under the lip of the bulge, just wide enough for a foot. 
 
 Far below, the loose stone clattered down, and then he couldn't hear it any more.
 
-He hung there, cheek squashed to the cliff, and did the check without meaning to.
-
-Knees. Wrists. Ribs.
-
-Fine, fine, fine. Only the claw.
+He hung there, cheek squashed to the cliff, and did the check without meaning to: knees, wrists, ribs. All fine. Only the claw.
 
 He took the next hold.
 

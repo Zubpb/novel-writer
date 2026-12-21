@@ -8,19 +8,11 @@ First the knees. Then the wrists. Then the weight on his ribs that told him whet
 
 You didn't move until you knew what moving was going to cost.
 
-Today the check came back empty.
+Today the check came back empty: no knees, no wrists, and his ribs felt like ribs, not like something somebody had parked on his chest overnight.
 
-No knees. No wrists. His ribs felt like ribs, not like something somebody had parked on his chest overnight.
+*Okay. That's new.* He didn't trust it.
 
-*Okay. That's new.*
-
-He didn't trust it.
-
-He opened his eyes.
-
-Black.
-
-No green blink of the monitor, no strip of corridor light under the door. He blinked twice to check his eyelids had actually moved.
+He opened his eyes, and it was black. No green blink of the monitor, no strip of corridor light under the door. He blinked twice to check his eyelids had actually moved.
 
 He went to sit up and smacked his forehead on something hard.
 
@@ -32,11 +24,7 @@ And Lily, sitting on the edge of the mattress in her school jumper, gripping his
 
 "You're okay, Lucky," she'd said.
 
-*Box.*
-
 *I'm in a box.*
-
-The thought arrived all at once, and his whole body went cold with it.
 
 They'd thought he was dead and put him in a coffin, and the lid was right there above his face.
 
@@ -48,13 +36,9 @@ It shocked him so much he stopped kicking.
 
 Then he screamed again anyway, until his lungs were empty and he was lying there panting.
 
-He braced for the burn.
+He braced for the burn. Shouting always cost him: a hot ache low in his chest and a cough that wouldn't stop.
 
-Shouting always cost him: a hot ache low in his chest and a cough that wouldn't stop.
-
-It didn't come.
-
-He breathed in, carefully. All the way down, further than he'd been able to breathe in years, and nothing caught. No tickle. No cough.
+It didn't come. He breathed in, carefully, all the way down, further than he'd been able to breathe in years, and nothing caught.
 
 *Hang on.*
 
@@ -146,9 +130,7 @@ There was a pool at the edge of the light, black and still. He set off towards i
 
 The moment his nose touched the water, his body decided for him, and he was drinking. It was so cold his teeth ached, and he kept going until his stomach sloshed.
 
-Then he looked down, and something looked back up.
-
-He jerked away so fast he sat down hard.
+Then he looked down and saw a face in the water, and jerked away so fast he sat down hard.
 
 After a moment he crept back, hoping it had gone.
 
@@ -157,8 +139,6 @@ It hadn't. A narrow face hung in the water: big eyes, a long neck, a row of tiny
 He opened his mouth. It opened its mouth.
 
 He leaned in, and his nose broke the face into ripples.
-
-Luke looked at the broken pieces of shell. Then back at the pool.
 
 His tail started thrashing and slapped the water.
 
@@ -198,7 +178,9 @@ For half a second, his wings snapped partway open on their own. Air caught under
 
 Then they folded, and he hit the floor on his belly and skidded across the stone.
 
-It knocked the wind out of him. When it came back, he lay there on the cold floor and laughed, because his body had just done something it had never done before.
+It knocked the wind out of him. When it came back, he lay there on the cold floor and laughed.
+
+*It held me. For half a second, it held me.*
 
 ---
 
@@ -218,11 +200,7 @@ It stung like mad, all the way up to where it joined his back. He yelped and let
 
 Then he bit down again, harder, and held on until his eyes watered.
 
-When he blinked them clear, he was still lying on cold stone in a cave.
-
-*Oh.*
-
-Not a dream, then.
+When he blinked them clear, he was still lying on cold stone in a cave. Not a dream, then.
 
 He'd really died. In that bed, with the monitor slowing and Lily holding his hand, and she'd been the only one there to see it. Mum and Dad would have had the phone call by now.
 
@@ -246,9 +224,7 @@ He looked round the cave for anything else he could eat, and his eyes went to th
 
 He crept towards them on all fours. Out there, away from the sun, the dark closed in, and he had to feel the last few steps with his claws.
 
-The nearest one was dry and ridged and cold, under a skin of dust. Not rock.
-
-Bone.
+The nearest one was dry and ridged and cold under a skin of dust, and it wasn't rock. It was bone.
 
 He sniffed it. He bit it anyway.
 
@@ -262,6 +238,6 @@ At the near end, a skull lay turned towards him. Its eye sockets were bigger tha
 
 Every scale on his body went flat.
 
-He'd spent hours kicking and squeaking and laughing right next to that thing.
+*I was screaming. I was screaming right next to it.*
 
 He backed away one step at a time until he was in the light again, then crouched there as low and as quiet as he could, and watched the dark behind the skull.

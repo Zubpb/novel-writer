@@ -24,15 +24,9 @@ Two stars were still hanging on in the pale part of the sky. As he watched, one 
 
 He started looking for people without deciding to.
 
-A road. Smoke. A roof. Anything with a square corner.
-
-He went over all of it once. Then again, slowly, plateau by plateau.
-
-Trees. Cliffs. Cloud. Water.
+He went over all of it once, looking for a road or smoke or a roof, anything with a square corner, then again, slowly, plateau by plateau. There were trees and cliffs and cloud and water.
 
 *Come on. One chimney. That's all I'm asking.*
-
-Nothing.
 
 The sun cleared the cloud completely. At home it would be coming up too, over the end of the road.
 
@@ -256,13 +250,9 @@ His shoulder was the worst: three long cuts through the scales, burning every ti
 
 *I just got beaten up by a bird!*
 
-Dragons ate birds. Every story, every game. Dragons didn't get kicked down a cliff by one.
+Dragons ate birds. Every story, every game. Dragons didn't get kicked down a cliff by one. *Unless it's just me.*
 
-Unless it was just him.
-
-He licked the blood off his teeth and thought about that, and didn't like it.
-
-He looked at the rim again. The other two eggs were still up there.
+He licked the blood off his teeth and looked at the rim again. The other two eggs were still up there.
 
 She'd have to go hunting sometime. She'd have to leave them.
 
