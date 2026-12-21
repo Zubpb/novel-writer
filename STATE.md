@@ -38,7 +38,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 10 finished (final c0010v3, bookkeeping done); run 0001-0010 complete.
+Restart run 0001-0010 DONE (2026-12-21). All ten chapters written on the lean story pipeline and sent. Open: 0010 fun flag (three quips), the taste calls under "Decisions waiting on the author". Next: wait for the author.
 
 ## Phase 0 checklist
 
