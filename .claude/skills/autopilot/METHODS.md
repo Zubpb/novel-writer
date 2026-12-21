@@ -20,10 +20,8 @@ Each method lists when to use it, what it is, where its instructions are, and wh
 
 | Method | When | What | Where | Enforced |
 |---|---|---|---|---|
-| Benchmark read and rulebook | Every draft | Read the Shadow Slave reference in full, then apply the 20 rules and line checks | `bible/reference/shadow-slave-ch2.md`, `author-voice/ss-rulebook.md` | chapter.js |
-| Per-paragraph Shadow Slave comparison | Every draft | One agent per 3 paragraphs: the closest benchmark passage, what it does better, and a rewrite | chapter.js | chapter.js |
+| Story planners and natural draft | Every draft | Six planners (foreshadow, meaning, fun, pace, progression, heart), then one writer | `tools/workflows/chapter.js` | chapter.js |
 | Pace pass | Every draft | Each paragraph must earn its place; the opening is checked | `author-voice/pace-check.md` | gate step `pace` |
-| Single rewriter | After the comparisons | One writer merges everything, so the voice stays whole | chapter.js | chapter.js |
 
 ## Check level (the gate, `tools/review_gate.py`)
 
@@ -55,8 +53,7 @@ The whole game system (EXP, levels, stats, skills, combos, multipliers, inventor
 
 ## After the author reacts
 
-- Criticism of any writing: add the lesson to `author-voice/SKILL.md` "Learned from the author", add a lint pattern if it can be caught mechanically (`tools/lint_chapter.py` + `tools/test_lint.py`), add a voice example, and commit, all in the same turn.
-- Rule-learning (`reviews/0001/ss-system/`): an 18-agent paragraph comparison produced the rulebook. A rules-only rewrite scored worse in blind judging, so the direct per-paragraph comparison stays in the pipeline.
+- Criticism of any writing: add the lesson to `author-voice/SKILL.md` ("When the author criticises something") and commit it, in the same turn.
 
 ## Workflow scripts (in the repo, so they survive the session)
 

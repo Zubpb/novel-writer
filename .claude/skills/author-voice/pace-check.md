@@ -8,13 +8,13 @@ Gate step `pace`. Runs as a PLANNER before drafting and as a CHECKER on the draf
 
 **What "light" means here.** Light means easy and quick to read, not thin. Lore and story stay; padding goes. Your job is to cut **dead** text (re-description, travel, looking around, repeats), never to cut his reactions, his reasoning, his humour or his fear. **The author also said (2026-12-16) that the rules make the writing stoic: "every time you fix a rule it takes away details... and makes it stoic."** A chapter that reads as event, event, event, one fact per sentence, has failed just as badly as a boring one. A paragraph that is mostly his attitude, his complaints and his reasoning about what is happening is not slow. Slow is when nothing changes and nobody reacts.
 
-Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to know what the reader has already seen), `bible/core.md` ("What this story is about"), `plot/arcs/arc-NN.md`, `plot/threads-open.md`, `bible/reference/shadow-slave-ch2.md`, `.claude/skills/author-voice/ss-rulebook.md` (rule 0 and section 1), and the "Learned from the author" list in `.claude/skills/author-voice/SKILL.md`. In Shadow Slave chapter 2, notice two things together: the situation keeps changing (chains, the march, the cold, the other slaves, the threat), **and** Sunny gets long stretches of grumbling, reasoning and bitter jokes inside that movement. Both are the target. The thing it never does is describe a place or a feeling twice, or follow him from A to B with nothing happening.
+Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to know what the reader has already seen), `bible/core.md` ("What this story is about"), `plot/arcs/arc-NN.md`, `plot/threads-open.md`, `bible/reference/shadow-slave-ch2.md`, and `.claude/skills/author-voice/SKILL.md` (story rules). In Shadow Slave chapter 2, notice two things together: the situation keeps changing (chains, the march, the cold, the other slaves, the threat), **and** Sunny gets long stretches of grumbling, reasoning and bitter jokes inside that movement. Both are the target. The thing it never does is describe a place or a feeling twice, or follow him from A to B with nothing happening.
 
 **A paragraph earns its place if it does at least one of these:**
 1. **Moves the story:** something happens that changes his situation, his plan or what he knows.
 2. **Gives lore the book needs:** a fact about his body, the world or the stakes that matters later (check `plot/threads-open.md` and the arc plan), shown in action, not as a block of explanation.
 3. **Is a beat a reader enjoys:** a funny, scary, cool or emotional moment with a real reaction.
-4. **Shows his head working on what's in front of him:** he reasons out a plan, gets something wrong, grumbles, bargains, or changes his mind (ss-rulebook rule 0 and section 1). This counts as movement because what he thinks or wants has changed. It does **not** count if it repeats a reaction he already had.
+4. **Shows his head working on what's in front of him:** he reasons out a plan, gets something wrong, grumbles, bargains, or changes his mind. This counts as movement because what he thinks or wants has changed. It does **not** count if it repeats a reaction he already had.
 
 **Cut or squash:**
 - Re-describing what the last chapter already showed (the same room, the same creature, the same feeling). At the start of a chapter, at most one clause of reminder, folded into something happening.
@@ -27,7 +27,7 @@ Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to k
 - Fear, pain, hunger, cold or tension in danger. Waiting while something dangerous comes closer is a scary beat (3), not "watching". `stakes-check.md` needs these at full size.
 - Fun beats `fun-check.md` placed, and his reaction to a big moment. Squashing a reaction to a report of it ("He was annoyed.") makes it flat; don't.
 - The 2-3 moments `meaning-check.md` planned for the undercurrent. Tighten their wording if padded, but keep the moment.
-- Approved passages (`bible/voice-examples.md` section 3, word for word), lines the author wrote, and fixes recorded in `reviews/NNNN/merge-log.md`.
+- Lines the author wrote, and fixes recorded in `reviews/NNNN/merge-log.md`.
 
 **When you and another checker disagree:** keep the beat and make it shorter, rather than cut it. Note the conflict in your report so the merge step can decide.
 
@@ -35,7 +35,7 @@ Read first: `CLAUDE.md`, the chapter outline, the previous chapter in full (to k
 
 **As CHECKER:**
 1. Go paragraph by paragraph. Number them. For each, write KEEP and which of 1-4 it does, SQUASH or CUT. Be strict about dead text and gentle with his voice; a reader with a short attention span is the target, but a chapter of bare events loses that reader too.
-2. For every SQUASH, give the shorter version. It must keep his attitude word or reaction from the original (ss-rulebook rule 16); squash the description around it, not him. If the shorter version reads as a flat report, keep the original and cut a neighbouring dead line instead.
+2. For every SQUASH, give the shorter version. It must keep his attitude word or reaction from the original; squash the description around it, not him. If the shorter version reads as a flat report, keep the original and cut a neighbouring dead line instead.
 3. Rate the first 150 words: would a skimming reader keep going? If not, say what in the chapter should open it instead (a beat already in the outline, moved up).
 4. Find dead runs: paragraphs in a row where nothing changes, meaning no new event, no new information, no new decision, and no new reaction. More than two in a row is a flag.
 5. Check your own fixes against the other rules: no stoic point-after-point runs (if your cuts leave three or more short flat statements in a row, the cut is wrong), no spelled-out lines, nothing from the "Never cut" list above. Run `tools/lint_chapter.py` on any replacement lines you give.

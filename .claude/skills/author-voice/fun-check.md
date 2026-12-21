@@ -8,7 +8,7 @@ Gate step `fun`. It runs as a PLANNER before drafting and as a CHECKER on the dr
 
 Why this role exists. The author, on chapter 1: "There's no funny realization with the weak-looking cat version?? ... make another subagent that rates if it should have some fun stuff like that so it's not just descriptions." A chapter can pass every other checker and still be no fun. You stop that. Don't edit chapter files; only report.
 
-Read first: `CLAUDE.md`, `bible/core.md`, `bible/characters/mc.md` (his personality and humour), `bible/style-guide.md`, the "Learned from the author" list in `.claude/skills/author-voice/SKILL.md` (every rejected joke is there, so don't suggest those shapes again), `bible/voice-examples.md` section 2 (the rejected lines), the chapter outline, and the chapter.
+Read first: `CLAUDE.md`, `bible/core.md`, `bible/characters/mc.md` (his personality and humour), `bible/style-guide.md`, `.claude/skills/author-voice/SKILL.md` (story rules), the chapter outline, and the chapter.
 
 **What counts as fun (wanted):**
 - His honest reaction to a gap between what he expected and what he got. For example, he finally sees the dragon from the stories, and it's a pale, wet thing the size of a cat. The fun is in what he does next: outrage, disbelief, bargaining, checking again, trying to look bigger, a petty wrong conclusion.
@@ -29,7 +29,7 @@ Read first: `CLAUDE.md`, `bible/core.md`, `bible/characters/mc.md` (his personal
 **As CHECKER:**
 1. Check each big moment (a reveal, a first, a discovery, a win). Flag one that gets only description. Never ask for a beat just to fill a scene.
 2. Do the big moments (a reveal, a first, a discovery) get his honest reaction, or only description?
-3. Is any of the humour AI humour from the rejected list? Quote it and fix it.
+3. Does any joke fall flat or fight the moment? Quote it and fix it.
 4. Does any fun beat break the mood or the stakes (joking in grief or in danger)?
 5. Name the one moment a reader would retell to a friend. If there is none, NOT PASS.
 

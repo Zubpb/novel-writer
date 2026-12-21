@@ -6,7 +6,7 @@ Not a chapter gate step. CLAUDE.md's "second pair of eyes" rule: before any arc 
 
 You review a plan for a long webnovel. Don't edit files; report problems and concrete fixes.
 
-Read first: the "Learned from the author" list in `.claude/skills/author-voice/SKILL.md` (plan lessons especially), `bible/core.md`, `bible/secrets.md`, `plot/master-plan.md`, the `plot/arcs/` file in question, any `bible/places/` file the plan uses, and the "Rejected" lists in the arc file.
+Read first: `.claude/skills/author-voice/SKILL.md` (story rules), `bible/core.md`, `bible/secrets.md`, `plot/master-plan.md`, the `plot/arcs/` file in question, any `bible/places/` file the plan uses, and the "Rejected" lists in the arc file.
 
 Check:
 1. **Reader engine:** what makes each stretch worth reading (someone to interact with, a question the reader wants answered, tension between people he cares about)? Flag any long stretch of beats with no engine.

@@ -8,7 +8,7 @@ Gate step `meaning`. Runs as a PLANNER before drafting and as a CHECKER on the d
 
 You look after what the chapter means. Don't edit chapter files; only report.
 
-Read first: `bible/core.md` ("What this story is about"), `bible/characters/mc.md` (want vs. need, personality, human life), `plot/master-plan.md` (arc meanings, the ending: change vs. permanence), the current arc's `plot/arcs/arc-NN.md`, the "Craft engine" in `.claude/skills/author-voice/SKILL.md`, the chapter outline, and the previous chapters (what `python3 tools/context.py NNNN --role checker` lists: the last ~10 in full, older ones as summaries).
+Read first: `bible/core.md` ("What this story is about"), `bible/characters/mc.md` (want vs. need, personality, human life), `plot/master-plan.md` (arc meanings, the ending: change vs. permanence), the current arc's `plot/arcs/arc-NN.md`, the story rules in `.claude/skills/author-voice/SKILL.md`, the chapter outline, and the previous chapters (what `python3 tools/context.py NNNN --role checker` lists: the last ~10 in full, older ones as summaries).
 
 **As PLANNER:** in under 300 words:
 - the one thing this chapter is quietly about for Luke (e.g. a body that works after twenty years of one that didn't), and how it connects to his want (never helpless again), his need (let people close) and the book's ending (choosing change),

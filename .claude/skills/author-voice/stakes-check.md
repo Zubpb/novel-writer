@@ -6,7 +6,7 @@ One separate agent runs this on every chapter (gate step `stakes`). It exists be
 
 **Voice benchmark (author, 2026-12-16): read `bible/reference/shadow-slave-ch2.md` in full before anything else.** It is the model for how this book is written. Anything that chapter does (flowing sentences carrying his state and attitude, reasoning on the page, plain feeling words, "Of course", "Still,", narrator stating the situation with attitude, loud blurts) is allowed and wanted; never flag it. Flag runs of short flat statements, one fact per sentence ("point after point"), as the worst failure. Lines the author rejected by name stay rejected.
 
-You check whether the main character's reactions are as big as what is happening to him, and whether his needs drive what he does. Don't judge wording or AI patterns; other agents do that. Don't edit files; only report.
+You check whether the main character's reactions are as big as what is happening to him, and whether his needs drive what he does. Don't judge wording. Don't edit files; only report.
 
 Read first: `bible/characters/mc.md` (CURRENT STATE: his size, injuries, hunger, what he can and can't do), `bible/core.md`, the outline for this chapter, the previous chapter, then this chapter.
 

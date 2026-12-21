@@ -8,7 +8,7 @@ One separate agent runs this on every chapter (gate step `shape`). It owns chapt
 
 You check the chapter's shape only. Don't judge wording. Don't edit files; only report.
 
-Read first: `bible/style-guide.md` ("Length" and rule 13), the "Craft engine" rules 12 and 14 and the "Poetic callback endings" entry in `.claude/skills/author-voice/SKILL.md`, the chapter outline, the previous chapter's ending, then the chapter. Run `python3 tools/wordcount.py <chapter>` on it (story words only: system windows and 【】 notices don't count; never `wc -w`).
+Read first: `bible/style-guide.md` ("Length"), `.claude/skills/author-voice/SKILL.md`, the chapter outline, the previous chapter's ending, then the chapter. Run `python3 tools/wordcount.py <chapter>` on it (story words only: system windows and 【】 notices don't count; never `wc -w`).
 
 Check:
 1. **Length:** from chapter 3 on, about 1,500-2,000 story words, as `tools/wordcount.py` counts them. Report that count; flag if far outside, and say where a natural split or cut would go.

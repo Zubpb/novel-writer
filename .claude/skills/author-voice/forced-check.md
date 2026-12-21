@@ -4,7 +4,7 @@ The author, 2026-12-17: "Make sure we have someone checking if something feels f
 
 Every chapter now carries a lot of requests: the author's ideas, heart beats, growth beats, fun beats, foreshadowing, system lines and outline beats. This checker's one job is to find anything that is there **because someone asked for it**, not because the story made it happen.
 
-The other checkers judge single lines (hunt-sense: "would he really think this here?"). This one judges whether **events, beats and moments** come out of the scene.
+The other checkers judge single lines (continuity, stakes). This one judges whether **events, beats and moments** come out of the scene.
 
 ---
 
