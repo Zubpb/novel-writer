@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0009 "Room Service" (1,992 story words): Luke finds she ate his marmot, refuses the goat lump she chewed for him, fails three times to hold the bank against her with better and better root holds, then eats the lump facing the rock (+0.80 EXP, Strength 3.40, Toughness 3.43, Endurance 3.01); his skin starts to itch (first molt signs); at dawn she flies off and he sets out to eat the hawk. Passed all story checks, no open flags. New details in `outlines/0009.md` await the author.
+**Last chapter written:** 0010 "Round Two" (1,900 story words): Luke climbs to the hawk's crack, bites an egg, kills her by biting her throat and then her neck and holding on with all four feet braced (Bite Lv. 2, Clinging Bite Lv. 1, +0.44), eats her (+0.57) while the foster mother waits and follows him down without touching him; that night the first molt starts (scales and two teeth loose, stat lines `--`, a new claw tip). Open flag: fun (three quips the checker wanted cut: "So much for jewel colours", "Too small for you, is it", "Last time you nearly cost me my tail"). New details in `outlines/0010.md` await the author.
 **Published up to:** none
 
 ## Working on now
@@ -38,7 +38,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 9 finished (final c0009v3, bookkeeping done); next chapter 10.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 10 finished (final c0010v3, bookkeeping done); run 0001-0010 complete.
 
 ## Phase 0 checklist
 

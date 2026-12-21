@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 9 (dawn of day 7, just leaving the hollow).
+After chapter 10 (night of day 7, inside her ring under the overhang).
 
-- **Place:** leaving her hollow under the overhang on the forested shoulder below the cloud, heading for water first, then up to the hawk's crack above the cloud. She has flown off hunting (first time she left him alone). The bank beside the overhang has a raw square hole where the third root came out.
-- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot a fourth time in the third root hold; cheek split; sore ribs; torn claw and toe on one front foot, burned when he dug in; cut pad on the good front foot. Wounds still do not close on their own. Wings folded and useless. Tired from three failed holds. Skin itching along spine and jaw, a few grey leg scales lifted at the edges with paler skin under (the first signs of the molt; he does not know what it is). Stomach holds the chewed goat lump (about 0.14 kg).
-- **Hunger / thirst:** fed yesterday evening (goat lump, cold). Very thirsty: no drink since the pool before the flight, tongue "like a sock".
-- **Items:** none. The marmot is gone (she ate it). The rib lump is still in the dark of the cave. Storage will not take anything.
-- **Knows:** everything from chapter 8. Plus: she ate his marmot and brought a goat; she chews food and puts it in front of him; she puts him back every time, by scruff, root or ground; her teeth do not pinch; she will not let him leave and will not let him go hungry; a deep root bitten across at the back of the jaw with all four feet dug in holds against her pull (though she can shove the ground itself); her chewed goat lump gave 【EXP +0.80】 while the first goat gave 1.50 (he cannot tell why: because she chewed it, a smaller bite, a worse goat); Strength was 2.70 when he first saw it, 2.76 yesterday, 3.40 now; bigger things seem to pay more; the hawk is the one thing that beat him fairly and lives above the cloud.
-- **Believes:** the larder idea is no longer stated; he treats her as something he cannot beat or leave and that feeds him like a patient. Wants to earn his own food and not be fed. Still believes he is defective; does not know the secrets. He still thinks the pendant belonged to someone she ate. Mum and Dad, Lily and the funeral: unchanged. He does not know what the itch means.
-- **Can do:** everything from chapter 8, plus hold a deep root with jaws and feet (practice only, no skill notice yet). Still cannot bite scale, hide, feathers or beetle shell, fly, make fire, move her, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
-- **Feeling:** furious and humiliated (he ate out of her mouth and it paid him his best gain), stubborn, itching and sleepless, petty on purpose: he will go and eat the hawk.
+- **Place:** her hollow under the overhang on the forested shoulder below the cloud, lying inside the ring of her curled body, back against the rock. The hawk's crack above the cloud is behind him; the last hawk egg is still there, whole.
+- **Body:** cat-sized hatchling, mid-molt (first molt, never named by him). Skin split along the spine from neck to halfway down the back; grey scales coming off on his tongue with paler, softer skin under; two teeth loose in the gum, more may follow. Talon cut across the belly (stuck to the branches, pulls when he breathes); cheek split reopened; shoulder cuts not mentioned but still there; sore everywhere. The torn claw has come away; a new pale tip is under it. Wings folded and useless. Stomach full (0.69 kg of hawk).
+- **Hunger / thirst:** full. Drank at the trickle at the cliff foot before and after.
+- **Items:** none. The rib lump is still in the dark of the cave. Storage will not take anything.
+- **Knows:** everything from chapter 9. Plus: he can win a fight he picks (the crack, the back wall, facing the light); his teeth go through egg shell, her throat and her neck feathers now; holding on with jaws and four feet braced on rock works; killing pays (he does not know why the beetle did not); the foster mother waits and does not help when he has won, and does not carry him down; the sheet can go blank (all five stat lines `--`) and he does not know why. He has seen 【Bite Lv. 2】 and 【Clinging Bite Lv. 1】 and read neither in the moment.
+- **Believes:** he won on his own; the sheet is "updating, loading" (he is afraid it is not); a body that comes apart means something is wrong (twenty years of new symptoms); still defective, still a captive he cannot beat or leave; does not know the secrets; still thinks the pendant belonged to someone she ate. He has not worked out that the molt is growth. Mum and Dad, Lily and the funeral: unchanged.
+- **Can do:** everything from chapter 9, plus bite through egg shell, thin throat skin and neck feathers (Bite Lv. 2), latch on with jaws and braced feet (Clinging Bite Lv. 1), climb his old ledges without testing holds. Still cannot bite scale, hide or beetle shell (not yet tried after the molt), fly, make fire, move her, or beat anything of her size. Skills: Climbing Lv. 2, Bite Lv. 2, Clinging Bite Lv. 1.
+- **Feeling:** proud and shaking, then afraid and checking: he called the sheet up twice and will not look a third time; he keeps testing the two loose teeth with his tongue.
 
-**Sheet (python3 tools/stats.py sheet --after 0009; on the page in 0009 only the notice 【EXP +0.80】 and the Strength, Toughness and Endurance lines):**
+**Sheet (python3 tools/stats.py sheet --after 0010; on the page in 0010 the full sheet at the end, five stat lines `--`):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -55,17 +55,18 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 2.44
+EXP: 3.48
 Storage: --
 
-Strength: 3.40
-Toughness: 3.43
-Speed: 3.00
-Endurance: 3.01
-Senses: 6.03
+Strength: --
+Toughness: --
+Speed: --
+Endurance: --
+Senses: --
 
 Skills:
 Climbing Lv. 2
-Bite Lv. 1
+Bite Lv. 2
+Clinging Bite Lv. 1
 ━━━━━━━━━━━━━━
 ```

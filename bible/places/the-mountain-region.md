@@ -77,3 +77,5 @@ No human has ever got into the region. The foster mother is only reachable when 
 
 - An earth bank stands beside the overhang, stuffed with tree roots from the trees on top, "sticking out of the dirt like wires out of a wall": thin pale roots near the surface, a leg-thick root running along the ground, a neck-thick root diving deep at a slant into the foot of the bank. Bare hard earth on the slope in front. After day 6 there is a raw square hole in the bank where she heaved a slab loose into the hollow.
 - Long-haired goats with curling horns graze nearby (she kills one at dawn on day 6). There is no water in the hollow; Luke's water is elsewhere on the slope (not shown).
+
+- (0010) The hawk's crack is now empty: the hawk is dead and eaten there; about 0.5 kg of wings and feathers are left on the twig floor and one speckled egg sits whole in its scrape against the wall (the other was eaten by Luke). The crack is narrow enough that a hawk coming in head first jams her wings on both walls; it is too small for the foster mother's head to enter. A trickle of water runs down the rock at the foot of the cliff (where he drinks before and after the climb).

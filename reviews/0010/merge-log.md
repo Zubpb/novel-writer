@@ -26,3 +26,18 @@ Should-fix / minor:
 - shape ("She'd eaten his marmot." stumble): kept; the growl and the new marmot callback right after make it the reason. 
 - progression optional (beetle line): no change; the line already says it.
 - reader-sim 5 (EXP 0.03 off page): rejected, by outline plan check fix 4; check_numbers allows it.
+
+## Round 2 merge
+
+Input: c0010v2 reports. NOT PASS: fun only. All others PASS. Output: c0010v3 (1,900 story words; paragraph and number checks pass).
+
+Conflict handled: the round 1 stakes fix (the win must land) is kept, and fun's objection to how it was worded is met. Several PASS reports (reader-sim, heart, natural, pace) liked "I won" and the silent laugh, so the beat stays; only the composed parts go.
+
+Must-fix:
+- fun 1 ("He told her lying down." narrator wink): FIXED. Cut it and the failed head-lift line that set it up. The belly cut still stops him in the body: "his belly was wet" just before, and the laugh "hit the cut on his belly and stopped there".
+- fun 2 ("*I won. You threw me off a cliff, and I won.*" built-contrast callback): FIXED as the version that fits both sides. Now just "*I won.*": a plain blurt at what's in front of him, so the win still lands (stakes round 1 not undone) with no composed contrast. The cliff grudge is still carried by the fight itself (the lip, "beat him off the cliff again").
+- fun 3 (keep the laugh short, no explaining): kept as is; two sentences, body only, ends "at a dead bird" without comment.
+
+Optional, not applied:
+- stakes optional 2 (shoulder cuts tear during the drag): rejected, round 1 cut the shoulder tear from the fight as a repeated tic (series/reader-sim); putting it back would flip that fix.
+- stakes optional 1 (fear beat when she lands) and 3 (extra action between sheet checks): not applied; optional, and this round was kept to the one must-fix area so passed roles only need a diff re-check.
