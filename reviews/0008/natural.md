@@ -1,23 +1,19 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Natural check, delta, chapter 0008, version c0008v2
+# Natural check, delta, chapter 0008, version c0008v3
 
-Read: role file, my v1 report, the diff, and the changed paragraphs (plus 0004/0005/0007 for the beetle and larder references).
+Read: role file, my v2 report, the diff, changed passages, and ch0007 for the larder callback.
 
-## Changed elements
-- Marmot slides to the open floor nearer her, he passes it on the way to the toe, toe "as long as the marmot": NATURAL. Gives the marmot a reason to sit mid-floor and makes the later creep out to it a real risk. Consistent.
-- Bite beat tightened, larder callback ("A larder", from 0007 line 229): NATURAL. Real cause, his own earlier theory failing after the bite does nothing. Not a meaning line.
-- Hollow tipping when he stands (callback to 0007 cave tilt): NATURAL, caused by two days of hunger, one sentence.
-- "Eight beetles": NATURAL and correct. Beetle = EXP +0.01 (0005), marmot +0.08. His grievance now comes from his own measure. Goat comparison trimmed to one quick turn (my v1 nit addressed).
-- Spite mouthful now tied to her watching: NATURAL.
-- Head lift "to look at him over it": NATURAL, fixes my v1 nit; the pendant light is now a by-product of her attention.
-- Hoard-comparison line cut: fine, joke carried by the "One necklace?" line.
-- Claw brushing his nose, shaking legs after the rumble: NATURAL, size fits.
-- She curls round the hollow against the back wall: NATURAL, clearer mechanics.
-- Shoulder cuts tear on the scale climb (cuts from 0003, torn again 0006/0007): NATURAL, continuity-consistent.
-- Ending trimmed to "Then he started counting the scales on her tail.": NATURAL.
+- "She was a lot bigger than the goat": NATURAL. Wording only, no beat.
+- Larder line ("I'm the larder." theory, then "you kept a larder from wandering off"): NATURAL. The theory is planted in ch0007 line 211, so the callback has a cause: she lets him chew her foot, which contradicts it. His reasoning follows from what he sees. No seam.
+- Warmth "thin next to the goat's": NATURAL. Same content, ties to the earlier goat EXP.
+- Marmot/beetles: "But he'd opened it with his own teeth. It went up. It actually went up." NATURAL. Cause is the number he just saw; the meaning comes from his printout past; slightly more direct but not bolted on.
+- Merged "Most of the marmot was still there, and she was still watching him": NATURAL, wording only.
+- Necklace/rumble merge ("...out of the light, and a rumble came out of her"): NATURAL. Trigger (the claw taking the chain) still directly precedes the rumble; no beat lost.
+- "He was halfway ... when the ground under him moved": NATURAL. Same cause and timing as before.
+- Final "He started counting the scales on her tail": NATURAL. Removes a "Then" seam; the trailing beat still follows from the tail lowering him.
 
-No new forced beats; both v1 nits resolved.
+No new forced element introduced.
 
 VERDICT: PASS

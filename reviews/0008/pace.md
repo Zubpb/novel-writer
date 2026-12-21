@@ -1,19 +1,17 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Pace delta re-check, 0008 (c0008v2)
+Read: pace-check.md, my c0008v2 report, c0008v3.diff, the changed passages.
 
-Read: pace-check.md, my v1 report, c0008v2.diff, changed paragraphs. 1,761 story words (target 1,500-2,000). paragraph_check: ok (94 paragraphs, max 75).
+Checked each v3 change:
+- "She was a lot bigger" : merges two short sentences, same beat. KEEP.
+- Larder line: now ties back to his earlier theory and gives his reasoning (a larder is kept from wandering off). Adds his head working (4), one short paragraph, replaces a joke line of the same length class. No dead run.
+- "thin next to the goat's": tightens the warmth line, keeps the comparison to the goat. KEEP.
+- Marmot reaction: shortened to "It went up. It actually went up." His reaction and the numbers-going-up payoff are kept with attitude, not squashed flat.
+- Marmot/watching merge, claw/rumble merge, halfway/tail merge, final "He started counting the scales": all join one-line paragraphs; no beat, reaction or fear lost; no new events.
 
-Checked:
-- Opening: now has the marmot sliding down toward her, nearer her than him. Still event-first; passes.
-- Merged P6-P7, P14, "Nothing happened"/"Still nothing" cut, P34-P35 and P55 squashes applied. Dead text gone.
-- New larder paragraphs ("A larder..." / "starting to look stupid"): the theory is in 0007 (line 229). It moves his reasoning forward instead of repeating "worse". KEEP 4.
-- New "hollow tipped the way the cave had" beat: one short line, small physical cost, keeps the eating start from being flat. KEEP.
-- Spite mouthful now has a reason (she's watching); beetles line gives the number he reacts to; goat/printouts comparison kept, one reaction. KEEP 3/4.
-- Marmot-bigger-than-hoard line cut; fine, "Mine" beat unaffected.
-- Added: claw near-miss, shaking legs after the rumble, shoulder cuts tearing on the climb, curl-round description. Each carries fear/pain or a changed situation; the curl-round paragraph is a little longer (75 words) but sets the geometry the climb needs. KEEP.
-- Reactions and fear beats are not squashed flat. No dead run of three paragraphs. Squash/cut count well under a quarter.
+Opening (first 150 words) unchanged and passes. No dead runs of 3+ paragraphs. No new SQUASH/CUT. No "Never cut" item touched.
+paragraph_check: ok (81 paragraphs, max 75). Length: 1711 story words, in the 1,500-2,000 target.
 
 Flags: none.
 

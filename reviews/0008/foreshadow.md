@@ -1,22 +1,19 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Foreshadow delta check (CHECKER), 0008 "Two Hoards", c0008v2
+# Foreshadow delta check (CHECKER), 0008, c0008v3
 
-Read: role file, my v1 report, the v1->v2 diff, and the changed paragraphs plus the pendant and tail scenes in the current chapter.
+Read: role file, my v2 report, the v3 diff, the changed paragraphs.
 
-## What changed vs. my job
-- Opening/marmot positioning, toe-bite, larder callback, shaking-legs and shoulder-cut beats: no plants, no secrets touched. The marmot now lies on the open floor, nearer her than him, which also settles the v1 continuity side note.
-- Cut lines "Nobody had told this one." and "His hoard was bigger than hers.": neither carried a plant. The tiny-hoard joke still lands through "That's your hoard? One necklace?" followed by "He was lying on most of a marmot."
-- Pendant scene (T19): unchanged in substance. Same details (small, metal, thin chain snapped at one end), same misreading ("You ate someone"), same denial (claw hooks it under her chest, hoard-guarding rumble). Only change is "a scale brushed his nose" instead of "wind flattened him", still ordinary. Nothing matchable or engraved; no hum, forehead touch or scars added. The "put it round their neck" line is as in v1 (optional, accepted).
-- Circle and tail: she now curls "against the back wall, her nose meeting her tail"; he is boxed in with rock behind him. The tail still lifts him over and sets him by his marmot without her eyes opening (T21 care-as-threat, and the setup for the later tail-smooths-LUKE beat). Intact.
-- "Scales" counting ending: shortened, no foreshadow impact.
+Checked:
+- "I'm the larder" line (replaces the "So much for the larder" line): his own theory, then a doubt. Reasoning on the page, no new canon, no contradiction with any secret or the plan. Not a hint.
+- EXP/warmth lines ("thin next to the goat's", "It went up. It actually went up."): numbers unchanged from v2. The hospital-printout line was cut, so nothing here leans on his past in a way that needs checking.
+- Pendant (T19): the claw hooks the chain, the pendant slides under her chest, and a rumble follows. Same beats as v2, merged into one sentence. Still an ordinary object moving in the scene. It does not point at itself any more than before.
+- Tail-care plant (T21): untouched. The tail still carries him over and drops him by the marmot, and he still counts the scales on it.
+- "She was a lot bigger", "halfway... when the ground under him moved", and the merged marmot beats are rhythm/merge edits only.
 
-## 1-5
-1. Contradictions with secrets or plan: none.
-2. Too-pointed hints: none new.
-3. Plants in: T19 (both showings), T21, people-thread first sign, small tail setup. All still read as ordinary.
-4. Missed chances: none.
-5. Threads touched: T19 planted; T21 fed; T01/T16 lightly (EXP +0.08). Same as v1.
+No contradictions with the future plan, no too-pointed hints, no new canon introduced.
+
+Threads touched: T19, T21, T01/T16 (light), people thread (unchanged).
 
 VERDICT: PASS

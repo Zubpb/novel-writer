@@ -1,25 +1,18 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Series check delta: 0008 "Two Hoards" (c0008v2) against 0005, 0006, 0007
+# Series delta check: 0008 (c0008v3 diff)
 
-Read: series-check.md, my v1 report, c0008v2.diff, the whole chapter, and the end of 0007.
+Read: series-check.md, my v2 report, the v3 diff and the changed passages in context.
 
-## v1 flags, re-checked
+Checked each change against the series job:
+- "She was a lot bigger" and the "warmth ... thin next to the goat's" tweak: wording only. The goat comparison is one phrase, not a repeated beat.
+- Larder line: now "I'm the larder" as his earlier theory, then "you kept a larder from wandering off". Callback to 0007 stays valid; it is used once in this chapter and adds a small turn on his view of her. No repeated wording.
+- Marmot number beat: "It went up. It actually went up." Same story content as v2 (his own effort made the number rise), only shortened. Not a repeat of the 0004 goat or 0005 beetle beats.
+- Paragraph merges (marmot/watching, chain rumble, halfway on the tail, ending line): layout only. Chain and rumble, tail ride and the scale-counting ending are all still there, so the pendant/bones thread is fed and the chapter's movement is intact.
 
-- F1 (beetle-reaction replay): fixed. The re-check and "That's it?" are gone. The indignation now comes from a new comparison ("Eight beetles... worth eight beetles!") and still lands on "it moved" and "annoyed and proud". It grows from 0005 instead of repeating it.
-- F2 (fourth "why isn't it acting" chapter): fixed. "Not in a hurry" and "Why aren't you doing anything?" are cut. After the toe bite he tests 0007's larder theory ("You kept a larder from wandering off. You didn't let it chew on you") and it gets shakier. The thought moves.
-- F3 (continuity with 0007's ending): fixed. He no longer backs deeper; he stays with his back to the rock where 0007 left him. The marmot rolls out onto the open floor nearer her, so "past the marmot" to the toe and the later walk out to eat make sense.
-- F4 (her size measures): fixed. The toe is measured against the marmot, the scale-size comparison is gone, and the wind-flattening is replaced by a scale brushing his nose.
-- Tics: "like a dog with a rope" swapped for a plain head-wrench. "For a long time" and "He looked at it" lines removed. "Tucked up" is now once (the torn toe on the charge). The closing line no longer opens with a third "looked at".
+Loop test unchanged: he eats from her kill under her eyes, Strength moves, he finds evidence of people. Different shape from 0005-0007. No new repeated beats, tics or dropped threads.
 
-## New checks
-
-- Loop test: shape unchanged (held in her nest, fights, eats in front of her, finds the pendant, tries to escape, is put back). The containment ending is still the third in a row (0006, 0007, 0008). It escalates (the tail handles him, the circle closes), and 0009's feeding beat is meant to break it. Noted, not a fail.
-- Movement: unchanged. First full look at her, the pendant and people, bite gets through skin with EXP +0.08 and Strength 2.76, and her first touch of him.
-- Continuity added by the merge: the circle now has her coming in under the overhang and curling against the back wall, with the rock behind him. This fits 0007's setup. The shoulder cuts tearing on the climb match the earlier wounds.
-- Threads and blind-reader guesses: unchanged from v1, no new flags.
-
-No new flags.
+No flags.
 
 VERDICT: PASS

@@ -1,22 +1,18 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Stakes delta check, 0008 (c0008v2)
+# Stakes delta check, 0008 (c0008v3)
 
-Read: stakes-check.md, my v1 report, c0008v2.diff, the changed paragraphs in context.
+Read: stakes-check.md, my c0008v2 report (pass), the v3 diff, and the changed paragraphs in context (opening through the failed bite). Checked 0007 for the larder theory.
 
-## The three v1 should-fixes
-1. Starvation back in his body (hunger drives eating): done. "his mouth flooded" at the smell, and on standing "the hollow tipped the way the cave had. He stood with his legs spread until it came level." Matches the end of 0007. Resolved.
-2. Fear in the body after the claw and rumble: done. "on legs that wouldn't go straight... lay there shaking". The claw now brushes his nose (scale), still a close call. Resolved.
-3. Shoulder cuts during the tail climb: done. "On the third pull the cuts in his shoulder tore hot again, and he hung there with his teeth shut." Resolved.
+- "A lot bigger" merge: size of the threat unchanged.
+- Larder line: "I'm the larder" is his own earlier fear from 0007 ("Oh god. I'm the larder. It's fattening me up for later."), so the callback is true to what he lived through. It now makes the failed bite sharper: his theory of why she keeps him alive doesn't fit, so the danger is still unresolved and the hammering heart still stands. Fear size right. "He didn't have a better idea" still follows.
+- Warmth line "thin next to the goat's": comparison to the goat reward keeps the small payoff. No change to hunger or reward proportion.
+- Reward beat: blurt kept; "It went up. It actually went up." keeps the pride, and ties to his hospital-numbers history. Right size.
+- Merged "Most of the marmot was still there, and she was still watching him": the dragging and full stomach/sore jaw carry-over after it is intact.
+- Chain/rumble merge: the claw hook, chain sliding under her chest and the rumble still happen in the same order; his fear when frozen is unaffected.
+- Halfway on the scales / cuts tearing hot: carry-over of shoulder cuts kept. Ending (tail lift, no escape) unchanged.
 
-## Other changes
-- Marmot now rests nearer her than him, so the toe attack crosses the gap past the marmot and past her foot, which raises the risk and the cost of the bite. Stake is the same or higher. Fine.
-- Compressed wait after the bite: his heart shaking him is kept, the larder doubt ("starting to look stupid. He didn't have a better one") carries the unease. Fear still the right size.
-- Spite mouthful now cued by her watching; the "eight beetles" blurt keeps the XP disappointment in proportion.
-- Her coiling round the hollow now has the rock behind him and her nose meeting her tail at the exit: the trap is still total, escape attempt and the tail lifting him back unchanged in stakes.
-- Cut lines (hoard comparison, "Nobody had told this one", looking-at-the-tail-for-a-long-time) are tone beats; no stakes content lost.
-
-No new missing needs, no carry-over resets, the world still reads as hard through his body and plans.
+No needs, pain, fear or carry-over lost or reset. No flags.
 
 VERDICT: PASS

@@ -1,24 +1,24 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Fun check (CHECKER), 0008 v2
+# Fun check (CHECKER), c0008v3
 
-## Big moments
-1. **First full look at her (l.11-27).** Terror, not fun, and rightly so: he is trapped and in danger. The real gap (books promised jewel colours, she's wet bark) is noted plainly and left alone, and his reaction goes to the thing that matters, her stillness ("*That's worse. That's so much worse.*"). Right call for the mood. No beat wanted here.
-2. **The toe bite (l.29-49).** Works. Everything he has, "like biting a roof tile", and her eyes stay on the spot he'd just left, then move to him as if she'd only now noticed he'd gone. The comedy is all in what she doesn't do. His petty stubbornness drives it ("not getting me lying down"). No quip in danger.
-3. **Eating as a point (l.63-93).** The best fun in the chapter. He eats to spite her, then sits with one last mouthful he can't swallow, cheeks full, eyes watering, and lets it fall out. Comedy in action, true to him (stubborn, petty), and the reader sees the sulk without being told.
-4. **The sheet (l.97-113).** "*Eight beetles. I risked my life for this marmot, and it's worth eight beetles!*" is an honest, loud, petty blurt about what's right in front of him. That's the target shape. The printouts line then turns it real without speechifying.
-5. **Two hoards (l.117-167).** "*Mine.*" while sprawled on it, then "*That's your hoard? One necklace?*" Plain, his own words, and it comes from his book knowledge. The joke comes first and then he works out what it means (people, "*You ate someone.*"), so the comedy turns to dread at the right moment. The rumble kills all fun after it, correctly.
-6. **The tail (l.183-201).** He puts real effort into the escape (the hospital night-rounds patience, shoulder tearing), and the tail calmly lifts him and puts him back by his marmot, eyes closed. Funny because of how little it costs her. Good ending fact.
+## Big moments and his reaction
+- **First full look at her:** gets a reaction, not only description ("*That's worse. That's so much worse.*", then the hospital-bed link and "*you're not getting me lying down.*"). Right mood: scared, no joke. Good.
+- **Toe bite:** the comedy is all in action. He gives it everything, "like biting a roof tile", wrenches his head, and "She didn't even look down", then her eyes find him "as if she'd only now noticed he'd gone somewhere." Strong, and it isn't explained.
+- **Eating to make a point:** petty and real. He eats with his eyes on her, refuses to look like he's enjoying it, and the last mouthful won't fit and falls out. That's a body not doing what he means. Good.
+- **The notice:** "*I risked my life for this marmot, and it's worth eleven beetles!*" is a loud, honest blurt at a real gap, followed by the grudging "*It actually went up.*" Works.
+- **Two hoards:** "*Mine.*" while he lies spread on the marmot, then "*That's your hoard? One necklace?*" Funny, and it turns cold on "*You ate someone.*" The joke ends before the threat, so the mood holds.
+- **Ending:** the tail lifts him over and sets him back beside his marmot with her eyes shut, and he starts counting scales. It's a concrete, slightly funny fact, and he's not getting out.
 
-## Mood / stakes
-No fun beat in pain or danger. No humour near Lily, family or his illness (the night-nurse and printout lines are used straight, not for a laugh). No rejected shapes (no narrator winks, no "of course", no stock lines aimed at objects).
+## Moment a reader would retell
+He climbs halfway over the sleeping dragon's tail, and the tail carries him back to the middle and drops him next to his marmot, and she never opens her eyes. (Runner-up: he bites her toe as hard as he can and she doesn't even look down.)
 
-## Optional (not must-fix)
-- l.143 "He was lying on most of a marmot." This is the narrator setting up the contrast for him, which sits close to "built contrast". It still lands, because it's a plain fact the reader can see. If you want it in action instead: "He shifted his weight on the marmot." (Same idea, now shown through what he does.)
-- l.201 "Then he started counting the scales on her tail." It's unclear on purpose: he could be planning the next climb or just passing the hours the way he did in hospital. Stubborn-for-another-try reads as more fun and more Luke. If the author wants that clearer: "Then he started counting the scales on her tail, looking for the lowest one." Swap only if the ambiguity bothers a reader-sim.
+## Mood and stakes
+No fun beat during pain or danger. The tail climb has the shoulder tearing and no joke, which is right. The rumble scene has no joke. Nothing is near Lily or his family.
 
-## Retell moment
-The tail: he climbs her in the dark for ages, gets halfway, and the tail picks him up and puts him back next to his marmot without her waking. The runner-up is him spite-eating until a mouthful falls back out of his cheeks.
+## Flags (none must-fix)
+1. Nit. "He was lying on most of a marmot." stands alone as its own paragraph right after "*That's your hoard? One necklace?*" On its own line it reads like the narrator delivering the punchline, which is a built contrast. Fix in story terms: make it something he does. Fold it into the line before it as an action, e.g. "He shifted his legs further over the marmot.", or cut it, since the reader already has him lying on it from "*Mine.*" Optional.
+2. Nit, for the numbers or tells role and not fun: "eleven beetles" is arithmetic on the system number. It's a reaction rather than a repeat, so fun keeps it. Leave the call to `check_numbers.py`/tells.
 
 VERDICT: PASS

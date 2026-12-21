@@ -1,19 +1,16 @@
-chapter-sha256: 53267af1a454e47ad5eb7a5ac513bd2048f387d2966b54f2255ce1ed2016ef97
+chapter-sha256: bb379c4489fdd3ca4ae3bb236c85da377760f2728a4c098f4214f281dcda5db4
 
 
-# Heart check delta, chapter 0008, version c0008v2
+# Heart check delta, chapter 0008, version c0008v3
 
-Read: heart-check.md, my v1 report, c0008v2.diff, and the changed paragraphs in context (lines 23, 105-115, 177).
+Read: heart-check.md, my c0008v2 report, c0008v3.diff.
 
 Checked:
-- Beat 1 (helpless, things got done to you): kept intact, merged into the paragraph before "No." The wound still drives the toe bite. Still plain memory, not a meaning line. Unchanged score.
-- Beat 2 (printouts): "And it had moved. All his life the numbers on the printouts had only ever gone the wrong way." is intact. The preceding joke is now "Eight beetles. I risked my life for this marmot, and it's worth eight beetles!", which keeps his coping humour and sets up the contrast better. Cut: "He checked it again, in case it had misread" and "decided he was both". The ending "annoyed or proud" stays unresolved, which is fine for a small beat. Slight loss of the re-check gesture, but the beat still lands and nothing is stated. The optional v1 aftermath suggestion was not taken; it was optional.
-- Beat 3 (night nurse): untouched, line 177.
-- New physical beats (shoulder cuts tearing hot, legs not going straight, shaking) add cost, not meaning claims. No new wound references, no named feelings, no invented backstory. Lily and parents still absent, correctly.
-- Removed lines ("Nobody had told this one", "His hoard was bigger than hers", "He looked at it") were not heart beats.
+- Printouts beat: "But he'd opened it with his own teeth. *It went up. It actually went up.*" replaces the "all his life the numbers on the printouts had only ever gone the wrong way" line. The growth-meaning payoff stays (why this stat moving matters to him), now carried by his own thought rather than narration. The explicit hospital-printout link is gone, so the wound is implied (earlier chapters set it up) instead of named; it is a bit less specific on item 2 but cleaner on item 5 (no sentence explaining his life). The thought is a reaction, not a "he realised" line. Holds.
+- Larder line: "*I'm the larder.* That had been his theory a few minutes ago. But you kept a larder from wandering off. You didn't let it chew on you." Reasoning in his own voice, no wound content, true to him. Fine.
+- Warmth line, rumble merge, halfway merge, ending trim, "a lot bigger": no heart content touched. The ending still stops on him counting her scales, quiet and alone.
+Scores: small beat, mean about 13.5/18 against the bar of 9; items 1, 5, 6 non-zero for all three readers (cynic included).
 
-Scores: no change to any item. Mean stays about 14/18 against the small-beat bar of 9. Items 1, 5, 6 non-zero for all three readers; the cynic gives 5 and 6 above 0.
-
-Flags: none. Note for 0009 as before: it owns the "being fed" echo; add at most one more hospital touch.
+Flags: none. Optional: if the author wants the wound sharper, "the numbers had only ever gone the wrong way" could return in one clause, but not required.
 
 VERDICT: PASS

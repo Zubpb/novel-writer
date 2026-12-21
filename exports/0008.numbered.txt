@@ -2,13 +2,13 @@ P1: His jaw gave out first.
 
 P2: He didn't decide it. The numbness that had held him through the whole flight turned all at once into pins and needles, his teeth slid out of the fur on their own, and the marmot rolled out from under his chest. It slid down the slope of trampled branches and stopped on the open floor, nearer her than him.
 
-P3: He stared at it. Then at her.
+P3: He stared at it. Then at the dragon.
 
-P4: She hadn't moved.
+P4: She hadn't moved. Somewhere on the flight, with her claws in his shoulder, it had turned into she in his head, and he couldn't have said why.
 
 P5: He stayed where he was, his back against the rock. With his face out of the fur at last, he could see all of her, or as much of her as fitted in the opening.
 
-P6: She was bigger than the goat had been. A lot bigger. The goat had been the biggest animal he'd ever seen up close, and she could have carried it the way she'd carried him.
+P6: She was a lot bigger than the goat had been. The goat had been the biggest animal he'd ever seen up close, and she could have carried it the way she'd carried him.
 
 P7: Her scales were a dull dark brown, like wet bark, with no shine on them at all. Every book he'd ever read had given dragons jewel colours.
 
@@ -18,7 +18,7 @@ P9: She didn't growl. She didn't do anything. She lay across the way out with he
 
 P10: That's worse. That's so much worse.
 
-P11: She could look at him for as long as she liked and then do whatever she was going to do, and he couldn't stop any of it. He knew that feeling. He knew exactly how it went. You lay there and things got done to you.
+P11: She could look at him for as long as she liked and then do whatever she was going to do, and he couldn't stop any of it. It was the hospital bed again, with people standing over it deciding things.
 
 P12: No.
 
@@ -42,9 +42,9 @@ P21: He let go and backed away from the toe without turning round, all the way t
 
 P22: She didn't snap. She didn't even pull the foot back.
 
-P23: A larder. That had been his theory, a few minutes ago. You kept a larder from wandering off. You didn't let it chew on you.
+P23: I'm the larder. That had been his theory a few minutes ago. But you kept a larder from wandering off. You didn't let it chew on you.
 
-P24: The larder idea was starting to look stupid. He didn't have a better one.
+P24: He didn't have a better idea.
 
 ***
 
@@ -70,130 +70,104 @@ P34: He changed his grip. Opened his jaw as wide as it would go, got a fold of s
 
 P35: It held. He bit harder, and his jaw started to shake.
 
-P36: The skin gave.
+P36: The skin gave with a small pop, and his teeth sank into meat.
 
-P37: It went with a small pop, and his teeth sank into meat.
+P37: He froze with his mouth full, waiting to see if that was allowed.
 
-P38: He froze with his mouth full, waiting to see if that was allowed.
+P38: She didn't move, so he ate, and not like someone who was hungry. He ate like someone making a point, tearing and gulping with his eyes on her, ripping out mouthfuls bigger than he could chew.
 
-P39: She didn't move.
+P39: It was still warm in the middle. It was the best thing he had ever tasted, and he didn't stop to think about that, because she was watching and he wasn't going to look like he was enjoying it.
 
-P40: He ate.
+P40: His belly tightened. He kept going.
 
-P41: He didn't eat like someone who was hungry. He ate like someone making a point, tearing and gulping with his eyes on her, ripping out mouthfuls bigger than he could chew.
+P41: His belly went hard and round, and his breath got short, and he kept going.
 
-P42: It was still warm in the middle. It was the best thing he had ever tasted, and he didn't stop to think about that, because she was watching and he wasn't going to look like he was enjoying it.
+P42: She was still watching, so he tore off one more mouthful, got it into his mouth, and couldn't swallow it. There was no room for it anywhere. He sat there with it in his cheeks, his eyes watering, until he gave up and let it fall out.
 
-P43: His belly tightened. He kept going.
+P43: A little warmth spread through his chest, thin next to the goat's.
 
-P44: His belly went hard and round, and his breath got short, and he kept going.
+P44: 【EXP +0.11】
 
-P45: She was still watching, so he tore off one more mouthful, got it into his mouth, and couldn't swallow it. There was no room for it anywhere. He sat there with it in his cheeks, his eyes watering, until he gave up and let it fall out.
+P45: He blinked it away and called up the sheet, and went straight for the numbers he'd learned by heart.
 
-P46: A little warmth spread through his chest. Not much.
-
-P47: 【EXP +0.08】
-
-P48: He blinked it away and called up the sheet, and went straight for the numbers he'd learned by heart.
-
-P49: ━━━━━━━━━━━━━━
-Strength: 2.76
+P46: ━━━━━━━━━━━━━━
+Strength: 3.08
 ━━━━━━━━━━━━━━
 
-P50: Strength had moved. Barely.
+P47: I risked my life for this marmot, and it's worth eleven beetles!
 
-P51: Eight beetles. I risked my life for this marmot, and it's worth eight beetles!
-
-P52: The goat had been free, though. This one he'd taken off a doorstep with something waiting over it, held on to through the whole flight, and opened with his own teeth.
-
-P53: And it had moved. All his life the numbers on the printouts had only ever gone the wrong way.
-
-P54: He couldn't work out whether he was annoyed or proud.
+P48: But he'd opened it with his own teeth. It went up. It actually went up.
 
 ***
 
-P55: Most of the marmot was still there.
+P49: Most of the marmot was still there, and she was still watching him.
 
-P56: She was still watching him.
+P50: He got his teeth into its scruff again, braced his feet, and dragged it, a length at a time, all the way to the back of the hollow. His full stomach sloshed. His jaw creaked.
 
-P57: He got his teeth into its scruff again, braced his feet, and dragged it, a length at a time, all the way to the back of the hollow. His full stomach sloshed. His jaw creaked.
+P51: When it was against the rock he climbed on top of it and lay down on it, all four legs spread, and looked at her over the top.
 
-P58: When it was against the rock he climbed on top of it and lay down on it, all four legs spread, and looked at her over the top.
+P52: Mine.
 
-P59: Mine.
+P53: She lifted her head off the branches to look at him over it.
 
-P60: She lifted her head off the branches to look at him over it.
+P54: Daylight came in under it, a slice of it that had been blocked all morning, and lit the floor of the hollow between them: the old bones, the snapped branches, and something small in among the bones that shone the way nothing else in here did.
 
-P61: Daylight came in under it, a slice of it that had been blocked all morning, and lit the floor of the hollow between them. The old bones. The snapped branches.
+P55: He stretched his neck to see. It was metal, smaller than his foot, with a thin chain trailing off it, kinked and snapped through at one end.
 
-P62: Something in the bones caught the light.
+P56: His first thought came straight out of the books.
 
-P63: He stretched his neck to see. It was small, smaller than his foot, and it was metal. It shone the way nothing else in here did. A thin chain trailed off it, kinked and snapped through at one end.
+P57: Dragons hoard shiny things.
 
-P64: His first thought came straight out of the books.
+P58: He looked at it. He looked around the rest of the hollow. Bones and branches. That was it.
 
-P65: Dragons hoard shiny things.
+P59: That's your hoard? One necklace?
 
-P66: He looked at it. He looked around the rest of the hollow. Bones and branches. That was it.
+P60: He was lying on most of a marmot.
 
-P67: That's your hoard? One necklace?
+P61: Then he looked at the chain again.
 
-P68: He was lying on most of a marmot.
+P62: Chains didn't grow. Somebody had made that. Somebody had sat somewhere and joined the little links together, one at a time, and hung that thing on it, and put it round their neck.
 
-P69: Then he looked at the chain again.
+P63: People. Here, somewhere. Or once. He couldn't tell when. It could have been lying in these bones since last year, or for a thousand years. He didn't know how fast metal went dull in this world, or whether it did.
 
-P70: Chains didn't grow. Somebody had made that. Somebody had sat somewhere and joined the little links together, one at a time, and hung that thing on it, and put it round their neck.
+P64: You ate someone.
 
-P71: So there were people here. Or there had been.
+P65: He was on his feet before he'd thought about it, off the marmot and creeping towards the glint, nose out. He wanted to see it properly.
 
-P72: He couldn't tell when. It could have been lying in these bones since last year, or for a thousand years. He didn't know how fast metal went dull in this world, or whether it did.
+P66: She moved faster than anything that big should be able to.
 
-P73: And it was lying among the bones she'd eaten.
+P67: A front foot came past him, so close that a scale brushed his nose. One claw hooked into the chain, and the whole thing slid away across the bones and went in under her chest, out of the light, and a rumble came out of her.
 
-P74: You ate someone.
+P68: It wasn't loud. It was low, so low he felt it more than heard it. It came up through the floor and into his belly and buzzed in his ribs like a lorry going past a window.
 
-P75: He was on his feet before he'd thought about it, off the marmot and creeping towards the glint, nose out. He wanted to see it properly.
-
-P76: She moved faster than anything that big should be able to.
-
-P77: A front foot came past him, so close that a scale brushed his nose. One claw hooked into the chain, and the whole thing slid away across the bones and went in under her chest, out of the light.
-
-P78: Then she rumbled.
-
-P79: It wasn't loud. It was low, so low he felt it more than heard it. It came up through the floor and into his belly and buzzed in his ribs like a lorry going past a window.
-
-P80: He went back to his marmot on legs that wouldn't go straight. He climbed on to it and lay there shaking, and didn't look at the place under her chest again.
+P69: He went back to his marmot on legs that wouldn't go straight. He climbed on to it and lay there shaking, and didn't look at the place under her chest again.
 
 ***
 
-P81: By dark she had moved.
+P70: By dark she had moved.
 
-P82: He didn't see her do it. He'd shut his eyes for a moment, on the marmot, with his belly full, and when he opened them the opening was gone. She'd come in under the overhang and curled herself round the hollow against the back wall, her nose meeting her tail where the way out had been. Rock behind him, dull scales everywhere else, him and his marmot in the middle. There wasn't a gap anywhere.
+P71: He didn't see her do it. He'd shut his eyes for a moment, on the marmot, with his belly full, and when he opened them the opening was gone. She'd come in under the overhang and curled herself round the hollow against the back wall, her nose meeting her tail where the way out had been. Rock behind him, dull scales everywhere else, him and his marmot in the middle. There wasn't a gap anywhere.
 
-P83: He lay still and listened to her breathe.
+P72: He lay still and listened to her breathe.
 
-P84: He was good at this. He'd had years of lying in the dark listening for the night nurse's rounds, knowing which footsteps meant someone was coming in and which meant they'd gone. He waited.
+P73: He was good at this. He'd had years of lying in the dark listening for the night nurse's rounds, knowing which footsteps meant someone was coming in and which meant they'd gone. He waited.
 
-P85: Her breathing slowed. It got long and even. It slowed again.
+P74: Her breathing slowed. It got long and even. It slowed again.
 
-P86: He gave it a lot longer.
+P75: He gave it a lot longer.
 
-P87: Then he got up off the marmot.
+P76: Then he got up off the marmot.
 
-P88: The lowest part of the wall was her tail, where it came round and lay over her own back feet. It was still higher than him. He reached up, hooked his good claw into the edge of a scale, and pulled.
+P77: The lowest part of the wall was her tail, where it came round and lay over her own back feet. It was still higher than him. He reached up, hooked his good claw into the edge of a scale, and pulled.
 
-P89: He went up it slowly, the way he'd gone up the cliff. Claw in, weight up, back feet scrabbling for the next scale. His stomach dragging. On the third pull the cuts in his shoulder tore hot again, and he hung there with his teeth shut until he could go on. The edges of the scales were sharp enough to hold.
+P78: He went up it slowly, the way he'd gone up the cliff. Claw in, weight up, back feet scrabbling for the next scale. His stomach dragging. On the third pull the cuts in his shoulder tore hot again, and he hung there with his teeth shut until he could go on. The edges of the scales were sharp enough to hold.
 
-P90: Halfway. He could feel the night air on the other side.
+P79: He was halfway, and could feel the night air on the other side, when the ground under him moved.
 
-P91: The ground under him moved.
+P80: The tail came up off her feet, him on it, smooth and slow. He grabbed on with every claw he had. It swung him through the air across the hollow, lowered him, and tipped him off onto the branches, right next to his marmot.
 
-P92: The tail came up off her feet, him on it, smooth and slow. He grabbed on with every claw he had. It swung him through the air across the hollow, lowered him, and tipped him off onto the branches, right next to his marmot.
+P81: Then it went back to where it had been.
 
-P93: Then it went back to where it had been.
+P82: Her eyes hadn't opened.
 
-P94: Her eyes hadn't opened.
-
-P95: He sat there.
-
-P96: Then he started counting the scales on her tail.
+P83: He started counting the scales on her tail.
