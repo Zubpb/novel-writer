@@ -51,3 +51,11 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - T05: not fed. The cough that doesn't come is a body fact, not a pull: "Nothing came." (heart beat, no comment).
 - T18: not fed.
 - Small setups: his teeth skid off the goat hide, "the click went off low in his jaw, right by his ear, the same as on the egg" (jaw click still unexplained; pays off in the 0011 hide bite after the molt). The birds that go up "all at once, shrieking" a long way back along the slope are something big moving, never explained here. "I found that. I was eating that." is his petty stubbornness, not a thread. The cough heart beat pays off later as lungs that no longer fail him.
+
+## Fed or touched in 0005 (final text c0005v2)
+
+- T01 fed: "*Fine. You're glitching. You looked inside for a dragon and found some guy off a hospital ward in there. I'd crash too.*"; EXP has "no second number to fill up to"; Level, Class, Storage are dashes, Storage gets no comment.
+- T16 fed: killing the beetle gave nothing, eating it "【EXP +0.01】"; "Killing it had got him nothing. Swallowing it had got him that. And the goat, which he hadn't even killed ... had paid a hundred and fifty times as much."
+- T21 fed: "Pressed down on top of them was a footprint as big as the one by the goat's head."; the prints follow his trail to the tree; "But the leaves were pressed flat in a patch bigger than the goat, right up against the root plate."; "All night, the dirt at his back had been warm."; "*Why didn't it eat me?*" (She lay against his hollow all night and left him alone; the reread payoff is that she was guarding him.)
+- Small setups: the sheet has no marked lines or ranges (he reads it like blood results; the system never tells him what is good); `Climbing Lv. 1` ("*Then who the hell was keeping score?*") pays off when the system's source is revealed and in the climbing skill growth; Speed 3.00 lost to a lizard (the sheet is honest about him); the beetle's soft underside and his bite failing on shell feed the Bite growth in 0007; the thin dirt wall of the hollow, "enough that something that size could have opened it with one pull".
+- T05: not fed. T18: not fed.

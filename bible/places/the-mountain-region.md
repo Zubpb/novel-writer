@@ -44,8 +44,8 @@ No human has ever got into the region. The foster mother is only reachable when 
 
 ## Added by 0005
 
-- The grassy shoulder below the cloud has a seep: water leaks out of the slope and turns the ground to black mud for a few strides, partway between the fallen tree and the goat carcass; a rock sits in the middle of the mud.
-- Fallen tree: its roots stand as a dirt-and-root wall on leaf litter (which keeps no prints); small animals on the slope include a brown lizard (tail-length, very fast) and black shiny beetles (toe-length, hard shell, soft underside).
+- The grassy shoulder below the cloud has a seep: water leaks out of the slope and turns the ground to black mud for a few strides, partway between the fallen tree and the goat carcass.
+- Fallen tree: its roots stand as a thin dirt-and-root wall on leaf litter (which keeps no prints), with a flattened patch of leaves behind it where the foster mother lay all night; small animals on the slope include a brown lizard (tail-length, very fast) and black shiny beetles (toe-length, hard shell, soft underside).
 
 ## Open
 

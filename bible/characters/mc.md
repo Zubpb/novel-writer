@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 4 (day 2, afternoon into evening).
+After chapter 5 (day 3, morning).
 
-- **Place:** hidden in the gap under the roots of a fallen tree on the grassy, forested shoulder of his own mountain, a long way along the slope from the goat carcass, which is out of sight behind the curve of the mountain. Back wedged against the dirt, tail dragged in after him.
-- **Body:** cat-sized hatchling. Three talon cuts on one shoulder, now crusted with dirt and dried blood, itching, not bleeding; cheek split (he has been swallowing blood all morning); sore ribs, every breath stabs when he runs; torn claw and toe still tucked up, he runs on three legs. His wounds did not close on their own. He is hot through and shaking with the warmth, but the cough did not come when he ran.
-- **Hunger / thirst:** stuffed with raw goat heart and blood (about a quarter of the goat's worth of heart and blood, 0.214 kg), the first full belly of his life here; drank from the trickle at midday. Day 2 food: two thirds of a hawk egg and the goat heart.
+- **Place:** on the grassy, forested shoulder of his mountain, standing behind the root plate of the fallen tree where he slept, backing away from a patch of flattened leaves. The goat carcass is a way off along the slope, out of sight; the seep of black mud lies between.
+- **Body:** cat-sized hatchling. Three talon cuts on one shoulder, crusted, itching; cheek split; sore ribs (breath catches when he runs); torn claw and toe still tucked up, he runs on three legs. Wounds still do not close on their own. The goat's heat is gone from him.
+- **Hunger / thirst:** hungry again by first light. Ate one beetle (0.005 kg), swallowed whole, no warmth. Lapped at the seep, grit in his teeth.
 - **Items:** none.
-- **Knows:** the cloud sinks onto the mountain by midday; below it lies a wide grassy shoulder with forest and a trickle of water. Goats here are bigger than a horse, with horns each thicker than he is. His teeth cannot get through a goat's hide (same click in the jaw as on the egg), but he can eat from inside an opened carcass. Something with a four-toed, heel-padded foot wide enough for him to lie in killed the goat today and cracked the leg bone for marrow; it will probably come back for the rest, and it would not notice him. Something large moves back along the slope (forest birds went up all at once). Eating the heart was followed by a line `【EXP +1.50】` in front of his eyes and, under the roots, a full sheet of lines that stay and move with his eyes. He has read only the top: `Name: --`, nothing after it. Last chapter's knowledge still holds (no people visible, hawk guards two eggs, fire is warm air and spit).
-- **Believes:** the lines are either his brain (he first thought dizziness) or something he has no word for yet; he has not worked it out. He is annoyed that the thing with the big foot will get the rest of the goat ("I found that. I was eating that."). Mum and Dad, Lily and the funeral: unchanged from chapter 3. He does not know about the thousand years, or that he is not defective.
-- **Can do:** everything from chapter 3, plus eat raw meat from inside a carcass, run flat out on three legs far further than his ribs should allow (no cough), squeeze into tight gaps under roots. Still cannot bite through hide or feathers, fly, make fire, or beat a hawk. Skill known to the numbers: Climbing Lv. 1 (on the sheet; he has not read it). He has not yet read below the Name line.
-- **Feeling:** terror of the print, then stubborn annoyance at losing the goat, then bewilderment: the sheet came up in front of his face and has no name on it.
+- **Knows:** he has a status screen and can bring it up by thinking hard about himself; it fades when his mind wanders. It has no ranges and no marked lines. The five numbers in the middle (Strength to Senses) he has by heart. Eating gives EXP, killing alone gave nothing; a beetle paid 0.01 against the goat's 1.50 ("a hundred and fifty beetles to make one goat"), so size of the meal matters. Speed 3.00 lost to a lizard. `Climbing Lv. 1` exists though nobody saw him climb. Beetle shells beat his teeth, the underside is soft. The thing with the four-toed foot followed his trail from the goat to the tree, went round the same ground he did, and lay down in a patch of leaves bigger than the goat right against his hollow, then left. His hollow wall is a thin skin of dirt it could have opened with one pull. Still no people visible, hawk guards two eggs, fire is warm air and spit.
+- **Believes:** the sheet glitches on his Race because a hospital ward guy is in there where a dragon should be; EXP has nowhere to go (no target). The goat's remaining meat is worth far more than bugs, and the monster may be asleep off its meal until the afternoon. He cannot explain why it did not eat him. Mum and Dad, Lily and the funeral: unchanged. He does not know about the thousand years, or that he is not defective.
+- **Can do:** everything from chapter 4, plus bring the sheet up and read it, tell a hard shell from a soft underside, kill a beetle by flipping it. Still cannot bite through hide, feathers or beetle shell from above, fly, make fire, or beat a hawk or catch a lizard. Skill on the sheet: Climbing Lv. 1.
+- **Feeling:** euphoria and the old habit of waiting for the numbers to drop, then stubborn greed for the goat, then fresh terror: something big knows where he sleeps and did not hurt him, and he cannot choose between hiding and open ground.
 
-**Sheet (python3 tools/stats.py sheet --after 0004; on the page in 0004, he has read only the Name line):**
+**Sheet (python3 tools/stats.py sheet --after 0005; on the page in 0005 he reads all of it, then only EXP, Toughness and Endurance after the beetle):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -55,13 +55,13 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 1.55
+EXP: 1.56
 Storage: --
 
 Strength: 2.70
-Toughness: 2.94
+Toughness: 2.95
 Speed: 3.00
-Endurance: 2.46
+Endurance: 2.47
 Senses: 6.00
 
 Skills:

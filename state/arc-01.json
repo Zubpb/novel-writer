@@ -75,5 +75,32 @@
     "portion": 0.25,
     "kg": 0.214,
     "note": "inside the opened ribs: the heart and blood"
+  },
+  {
+    "chapter": "0005",
+    "day": 3,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "hard",
+    "note": "the beetle fight"
+  },
+  {
+    "chapter": "0005",
+    "day": 3,
+    "event": "kill",
+    "thing": "beetle",
+    "with": [
+      "bite"
+    ],
+    "strain": "hard"
+  },
+  {
+    "chapter": "0005",
+    "day": 3,
+    "event": "eat",
+    "thing": "beetle",
+    "carcass": "beetle-0005",
+    "portion": 1,
+    "kg": 0.005
   }
 ]
