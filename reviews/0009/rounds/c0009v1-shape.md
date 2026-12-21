@@ -1,19 +1,23 @@
-chapter-sha256: fcdea7d77362a700e13a283e30aff30bd0a533cc1b02bf78e4cee0d5c80d06d3
+chapter-sha256: 8a34228bad4e58b6906256bca7290f8f1eab3590b962e29f1e3d3f84e17350b0
 
-# Shape check, ch 0009 (c0009v1)
+# Shape check, ch 0009 (c0009v1, delta)
 
-**Length:** 1,962 story words (`tools/wordcount.py`; 6 system lines not counted). Inside 1,500-2,000, near the top. No split needed. If later fixes add words, the cut is the line "He looked at it again. Still 3.40." plus the line after the slab, "He sat on his slab of dirt and looked at her, and then at the hole, and then at her." (about 30 words; neither carries story).
+Checked: role file, previous report, diff, changed paragraphs (marmot smear, lump, root holds, sheet block, ending).
 
-**Ending: PASS.** It closes on a concrete act in the present: "He got up, stiff and itching, and climbed out over the place where her tail had been." / "*You, bird. I'm going to eat you.*" That is the decision, in his words, as he leaves, which is what the outline asks for. It is not a callback or a summary line.
+**Length:** 1,998 story words (tools/wordcount.py). Inside 1,500-2,000, 2 under the cap. No room for additions.
 
-**Payoff: PASS.** `【EXP +0.80】` and three sheet lines (Strength 2.76 to 3.40, "The biggest jump since that goat"). A new fact: the second goat paid 0.80 against the first goat's 1.50, and he can't say why ("*Because she chewed it?*"). A change: the lifted scales with "something paler" under them. The root holds also escalate, and each one is a better plan of his own.
+**Ending: PASS.** Still ends on a concrete act: he climbs out, "*You, bird. I'm going to eat you.*" The merged morning paragraph ("She'd gone hunting and left him.") keeps the present-tense stakes; no callback or summary.
 
-**Hook: PASS.** She's gone, he's alone for the first time since 0007, and he is going after the hawk, the one thing that "had beaten him in a fair fight". The molt signs make the reader ask what happens to his body mid-fight.
+**Payoff: PASS.** +0.80 EXP and the sheet jump (Strength 4.36, Toughness 3.69, Endurance 3.72) remain, and the 0.80-vs-goat-on-grass puzzle is intact ("Hang on. The goat on the grass gave me way more than that. It's the same goat!").
 
-**Opening: PASS.** 0008 ends "Then he started counting the scales on her tail." 0009 opens "Somewhere past two hundred scales he lost count", which picks up exactly there.
+**Hook: PASS.** "Bigger things paid more. He needed something big he could get on his own" still leads causally to the hawk.
 
-**Pacing: PASS.** The chapter runs a full day and a night with no walking around. The lump refusal moves fast (turned to the wall, then the foot, the branch, then he leaves), and the three root holds each change something: a thin root snaps out, a thick root gets torn up, and then a deep root holds, so she moves the whole slab. That is the contest the outline wanted, and it doesn't come across as a loop. Thirst gives the eating a cause in the scene ("It was wet, though."). The itch is kept short. Nothing important is rushed. One small point (optional, not must-fix): the gap between "*Fine. I'm resting.*" and "By evening" skips the rest of the afternoon, but the thirst line covers it.
+**Opening: PASS.** Unchanged.
 
-No must-fix flags.
+**Pacing: PASS.** Changes are merges of one-line paragraphs; no beat removed that mattered. The "added it up" list became one sentence and still carries the reasoning.
+
+Note (non-blocking): "his Strength had grown by half" since 2.70; 4.36 is about +61%. Loose but not wrong in feel; "by more than half" would be exact.
+
+No flags.
 
 VERDICT: PASS

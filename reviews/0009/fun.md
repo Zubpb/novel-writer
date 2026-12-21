@@ -1,17 +1,15 @@
-chapter-sha256: 02e2910786a124edc4d83dd9a9f791f2c5dd0d9b9c8e0504f8de2be2693534ba
+chapter-sha256: 8a34228bad4e58b6906256bca7290f8f1eab3590b962e29f1e3d3f84e17350b0
 
 
-# Fun check (CHECKER, delta), chapter 0009, version c0009v3
+# Fun check (CHECKER, delta), chapter 0009, version c0009v1
 
-Checked the diff against my v2 report. All changes are small and none touch a fun beat's shape.
+Read my v3 report, the diff and the changed paragraphs.
 
-- "furious, his belly still tight with marmot": plain physical detail, no joke, no narrator wink. The marmot reveal and the blurt stay as they were.
-- Lump / root drop points moved to "under the lump's branch": placement only. The chewed-lump comedy (steaming at him) is untouched.
-- Cut "Dark and knobbly and old" and "nice and slow": fewer words, the strolling beat still shows in action.
-- Third root "as thick as his neck": plain size fix, the contest still escalates (thin, surface, deep slanted).
-- "a raw square hole in the bank" replaces "the shape of him": the cheating blurt that follows still lands; the hole line is now plain description with no gag lost.
-- Sheet line "Yesterday... nearly as far": numbers only, no humour involved.
+- Paragraph merges (marmot smear, "She didn't go away", lump steaming, "pulled, and he didn't come", root grab, "still wet"): fewer one-line beats, same content. The steaming lump and the held-root contest still show in action. No joke lost, none added.
+- "Her teeth hadn't pinched him at all": plain, no wink.
+- Sheet numbers changed (4.36 / 3.69 / 3.72) and the comparison lines rewritten: numbers and logic only. The new blurt "*Hang on. The goat on the grass gave me way more than that. It's the same goat!*" is a plain, offended reaction to what is in front of him, in a low-stakes moment (no danger, no grief). Not a quip, no narrator tag, no callback. Fine.
+- Closing paragraph merged: plain planning, no humour, no mood break.
 
-Retellable moment (third hold, shoved slab, "That's cheating") is intact. No joke added in grief, danger or near the illness. No rejected humour shape introduced.
+Retellable moment (third hold, shoved slab, "That's cheating") is untouched. No rejected humour shape introduced; nothing joking near danger, grief or illness.
 
 VERDICT: PASS

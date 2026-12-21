@@ -1,34 +1,26 @@
-chapter-sha256: 02e2910786a124edc4d83dd9a9f791f2c5dd0d9b9c8e0504f8de2be2693534ba
+chapter-sha256: 8a34228bad4e58b6906256bca7290f8f1eab3590b962e29f1e3d3f84e17350b0
 
 
-# Pace check, 0009 v3 (delta re-check)
+# Pace delta re-check, 0009 v1 (CHECKER)
 
-Read: role file, v2 report, v3 diff, changed paragraphs in context.
+Checked: previous report (PASS, 2 suggested squashes), the diff, all changed paragraphs in context, the opening (unchanged), tools/paragraph_check.py (ok, max 64) and tools/wordcount.py (1,998 story words, in range).
 
-## Checked
-- Goat paragraph: added clause "his belly still tight with marmot" folds a fact (he is fed, so the lump later is a choice) into the existing beat. No new paragraph. KEEP (2/3).
-- Three placement edits ("at the foot of the branch, under the lump", "under the lump's branch"): continuity fixes to where he is set down, no length added, no new beat.
-- Trims: "Dark and knobbly and old" cut, "nice and slow" cut. Dead description removed; his action and attitude (strolling as if only looking) stay.
-- Root size "as thick as his body" to "as thick as his neck": concrete measure at a decision point, same length.
-- "a raw square hole in the bank": replaces the shape-of-him line, same fun beat ("That's cheating") intact.
-- Numbers: "Yesterday, after the marmot" and "nearly as far": same job, same length.
-
-## Opening
-Unchanged, still passes.
+## What changed and pace effect
+- Merges of one-line fragments (marmot smear, "She didn't go away", lump steams, root grab, "She took the root", "He didn't come", wet lump): same beats, fewer dead lines. Each beat and reaction survives; no flat report results.
+- P73-type squash (never hurt him) resolved: second "not even a little" shortened; P41 note handled.
+- Sheet scene: "Still 3.40" idle beat gone (my second suggestion taken). The number recap is now one paragraph, then the sting ("biggest jump since that goat... out of a dragon's mouth"), then his outraged reaction ("Hang on... It's the same goat!") and the unresolved guesses. His head working (4) and a reaction beat are kept; the contradiction stays a question, not a lecture. Numbers themselves come from the scripts, not judged here.
+- Morning beat: the four-line "added it up" list is folded into one paragraph; the reasoning (can't get past her, her food pays less, bigger things pay more) still leads straight into the hawk decision. Keeps his reasoning, reads fast, not stoic.
 
 ## Dead runs
-None. Edits add or remove no paragraphs.
-
-## Squash/Cut count
-0 required.
-
-## Length and paragraphs
-tools/wordcount.py: 1,992 story words (in range). tools/paragraph_check.py: ok (max 61).
+None. No run of three paragraphs without a new event, fact, decision or reaction.
 
 ## Never-cut items
-Fear, pain, hunger and the heart beat untouched. Fun beats intact.
+Fear/thirst/itch intact; heart beat (tray/turn to wall) untouched; fun beats (fish, statue, "That's cheating") untouched; meaning moment intact. Nothing squashed flat.
+
+## Opening
+Unchanged, passes.
 
 ## Conflicts
-None.
+None. (Continuity checker should confirm 4.36/3.69/3.72 and "grown by half" against state/script numbers; not a pace matter.)
 
 VERDICT: PASS

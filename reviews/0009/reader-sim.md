@@ -1,35 +1,39 @@
-chapter-sha256: 02e2910786a124edc4d83dd9a9f791f2c5dd0d9b9c8e0504f8de2be2693534ba
+chapter-sha256: 8a34228bad4e58b6906256bca7290f8f1eab3590b962e29f1e3d3f84e17350b0
 
 
-# Reader simulation: chapter 0009 "Room Service" (v3)
+# Reader simulation: chapter 0009 "Room Service" (round 1)
 
 Read: synopsis (after ---), summaries 0001-0004, chapters 0005-0009 in full.
 
-## A. The binge reader
-1. Dip: "The third time he thought about it properly." (l.105-109). It's the third try-to-leave in a row and it opens with an explanation of root physics. The binge reader skims it, then gets pulled back by the slab of earth ("like a statue being delivered"), which pays it off.
-2. Clicks next: yes. The molt (pale scales under the grey) is a power-up tease, and the hawk rematch is a goal with a score to settle.
-3. Expects: the molt finishes partway through the hawk hunt or just before it, he comes out tougher, and he ambushes the hawk instead of going at her head on. The dragon may turn up to watch or to clean up.
-4. Best: the dragon ripping the root out of the bank with him hanging off it "like a fish". Worst: the 0.80 puzzle (l.183-189). This reader shouts "it wasn't the heart" at once. Luke went over exactly that in ch5 ("he'd only eaten the heart... the rest had to be worth more"), yet his list of guesses here doesn't include it. He looks slower than the reader on a point he set up himself.
+## A. The binge reader (hundreds of monster-MC progression novels)
 
-## B. The bus reader
-1. Dip: slight at the opening of the root section (l.69-71). That's two chapters running of "he tries to leave, she puts him back" (the tail climb in ch8, the roots here). Each try escalates and is funny, so it holds, but only just.
-2. Clicks next: yes. He finally leaves on his own, and "You, bird. I'm going to eat you." is a clear, petty, fun goal.
-3. Expects: he goes back up the cliff to fight the hawk, probably gets hurt again, and the dragon comes looking for him.
-4. Best: "You ate my marmot. That was mine! I carried that through a cloud. With my face!" Worst: the stretch where he turns away from the lump, climbs the branch and walks out (l.49-65). It's good, but it's the third scene in two chapters where her answer to everything is to calmly put him back.
+1. Dip: "The third time he thought about it properly." The first two root escapes are funny, but the third opens with a paragraph of planning (which root, which part of the jaw, head sideways) before the payoff. A knows the rule of three is coming and skims the setup. The payoff (the doormat-sized slab "like a statue being delivered") brings A straight back, so it is a short dip, not a dead stretch.
+2. Clicks next: YES. The numbers finally talk back: the same goat paid 1.50 from the heart and 0.80 chewed, and A wants the rule. The shedding itch with something paler underneath is a clear progression tease (a molt, a new form), and the hawk is a revenge fight A has wanted since chapter 3.
+3. Expects: a rematch with the hawk, probably won with Bite and the new strength, or nearly lost and saved by the dragon. The molt finishes soon and changes his scale colour.
+4. Best: the slab of earth sliding into the hollow with him still locked on the root. Worst: the "Hang on... Because she chewed it? Because it was a smaller bit? Because this goat was worse?" list reads like the author showing the open question rather than Luke feeling it.
+
+## B. The bus reader (one chapter at a time, drops at samey or slow)
+
+1. Dip: none that would make B stop. The closest is the stat block and the paragraph after it ("He knew yesterday's numbers by heart. Strength had moved several times further..."), which is maths on a phone screen. It is short and lands on a punchline, so B gets through it.
+2. Clicks next: YES. The chapter is a run of jokes with a feeling under them (turning his face to the wall like a hospital patient refusing a tray), and it ends on "You, bird. I'm going to eat you." B wants to see the little guy try it.
+3. Expects: he climbs to the hawk's crack, gets into a fight, and the big dragon turns up partway through or finds him after.
+4. Best: "For years someone else had held the spoon." and him turning to the rock while she keeps pushing the lump after him; it is funny and sad at once. Worst: the water problem ("his tongue felt like a sock") arrives in the evening out of nowhere after a whole day of physical effort, so it feels added to get him out of the hollow rather than lived.
 
 ## C. The "I called it" reader
-1. Dip: none in particular. This reader has been ahead of Luke since ch7 ("she's mothering him, not fattening him"), and this chapter mostly confirms it: chewed-up food, gentle teeth, the tail putting him back. What keeps them going is the dramatic irony ("Her teeth hadn't pinched... and didn't think about it") and the hospital-spoon wound that explains why he refuses it.
-2. Clicks next: yes. The question they want answered is whether Luke ever admits what she's doing, and what the necklace among her bones means.
-3. Expects: the hawk fight goes badly and she rescues him, which forces him to see her as more than a jailer. (They'd count that as "called it" and be mildly let down if it plays out exactly like that.)
-4. Best: eating the cold lump with his back turned and then staying facing the rock. The emotional beat lands without being stated. Worst: the hawk decision (l.215-217). He's just worked out that "bigger things paid more", yet he picks the hawk, which is far smaller than a goat and about as big as the marmot that paid him 0.08. "It's petty. I know it's petty" half covers it, but the logic says goat, not hawk.
+
+1. Dip: "*Oh god. I'm the larder.*" carried over into this chapter. C called "she is raising him" from the moment the teeth didn't close on the ledge in chapter 7, and this chapter is almost entirely proof of it (chewed meat, carrying him back gently, the tail lifting him back in while asleep). Luke still half-believes the larder idea. That is fine as dramatic irony, but C wants either Luke to catch up or the story to show a reason she is wrong to trust. The necklace from chapter 8 is not mentioned at all here, which C notices because it was the only thing in this story C couldn't predict.
+2. Clicks next: YES, narrowly. What decides it: she left him alone and he walked out. C did not expect the chapter to end with her gone, and wants to know whether she is testing him, whether she will come back to an empty hollow, and whether the hawk fight goes badly.
+3. Expects: she will arrive in time to save him from the hawk (C would be disappointed by that), or she will watch and not step in (C would be pleased).
+4. Best: the ending turn: she goes hunting and he chooses the petty revenge over escape. Worst: the three escapes all ending the same way ("she just put him back") is predictable in shape, even though each payoff is funny.
 
 ## Problems and fixes
-1. The 0.80 guesses skip the obvious one (l.185-187). Add "it wasn't the heart" to his list, or have him look at the lump and not be sure which part it was, so he isn't behind the reader on his own ch5 reasoning.
-2. The hawk logic is thin (l.215-221). Tie the choice to something besides size: she's the only big thing within reach that he knows where to find, or he wants a kill that's his and not handed to him. Or have him admit it's the wrong maths and do it anyway. Then "It's petty" carries the beat instead of the numbers arguing against it.
-3. Samey risk across ch8-9 (try to leave, get put back). It holds this time because the root tries escalate and he finally leaves at the end. Don't repeat the pattern in ch10.
-4. Small continuity point (l.35): "one of the long-haired ones with curling horns" assumes the reader has seen that kind before. The ch4 goat was described by its size, flat teeth and thick horns, not long hair. "Same kind of goat" (l.183) then rests on that. Either describe it as the same sort as the first or drop "long-haired".
-5. Outside this chapter: the ch4 summary says EXP +150 / Strength 270, while ch5 onward uses 1.50 / 2.70. A reader working from memory won't notice, but the summary file is on a different scale from the text.
 
-No two readers would stop reading, and no two named the same dead stretch.
+1. Third root escape has a slow setup paragraph. Fix: cut the planning paragraph to two short lines (deep root, back teeth, head sideways), and let the reader see the method through the action.
+2. The "Because she chewed it? Because it was a smaller bit?..." list sounds like a checklist. Fix: keep one guess and his annoyance, drop the rest; the question stays open without spelling it out.
+3. Thirst appears suddenly in the evening. Fix: plant it once in the morning or after the first escape (dry mouth from the bark and soil he spat out), so "tongue like a sock" pays off something already felt.
+4. The necklace (the one real mystery from chapter 8) is absent. Fix: one glance at the place under her chest, or noticing it isn't there when she leaves, keeps that thread alive for C. Optional.
+5. Luke's "larder" belief is lagging behind the reader. Not a block for this chapter, because his food refusal gives him an emotional reason to resist seeing it, but the next chapter or two should either move his belief or give the reader a real reason to doubt her.
+
+No two readers named the same dead stretch, and all three would click next.
 
 VERDICT: PASS

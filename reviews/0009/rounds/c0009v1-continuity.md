@@ -1,34 +1,22 @@
-chapter-sha256: fcdea7d77362a700e13a283e30aff30bd0a533cc1b02bf78e4cee0d5c80d06d3
+chapter-sha256: 8a34228bad4e58b6906256bca7290f8f1eab3590b962e29f1e3d3f84e17350b0
+# Continuity delta check, c0009v1 (vs. previous pass c0009v3 in old/)
 
-# Continuity check, 0009 (c0009v1)
+Checked: the diff, the changed paragraphs in the chapter, `tools/stats.py sheet --after 0008/0009`, log --chapter 0009, 0004 (first sheet), 0008 (marmot sheet), outline 0009.
 
-Checked against: mc.md CURRENT STATE (after 0008), outline 0009, chapters 0006-0008 in full, 0003-0005 for the hawk, the goat, the fallen tree and the earlier sheets, `tools/stats.py log --chapter 0009` and `sheet --after 0004..0008`.
+## What the diff changes and the result
+- **Sheet numbers (the one substantive change).** Now Strength 4.36 / Toughness 3.69 / Endurance 3.72. These match `stats.py sheet --after 0009` exactly and outline 0009. The old v3 values (3.40/3.43/3.01) were stale against the engine; this fixes that. Previous values (3.08/2.73/2.76) match the engine after 0008 and the 0008 page.
+- **"Since the first time he'd seen it, under the fallen tree, his Strength had grown by half."** First sight was 2.90 (0004, confirmed); 2.90 to 4.36 is +50%. Correct. (My earlier report's 2.70 was wrong; 2.90 is right.)
+- **"Strength had moved several times further than the whole marmot had pushed it"**: marmot +0.18 to 3.08 per the page/engine, goat +1.28; about 7x. Fine. "The other two nearly as far": +0.96 and +0.96 against +1.28; fine.
+- **EXP +0.80 and the 0.80 vs first goat 1.50 puzzle:** the explicit numbers were removed from the page, leaving "Hang on. The goat on the grass gave me way more than that." Still consistent with 0004 (+1.50) and the log (#24, +0.80). The suspicion stays rough.
+- **Closing paragraph:** "her food ... paid less than the goat on the grass, which still beat everything else he'd eaten put together." Holds: first goat 1.50 versus beetles, marmot (+0.11) and the rest. The old "paid him half" is gone; no new claim.
+- **Hawk lead-in** unchanged in fact (0003 fair fight, 0006 scream).
+- **Dawn departure:** merged into one paragraph, same events (she leaves at dawn of day 7, wings twice). No change in position or time.
+- **Other edits** (marmot smear, steam lump, root grabs, "She took the root instead", "pulled, and he didn't come", wet lump, "pinched him at all") are line merges with no change of fact, position, body or object state. Lump still on the branch, still wet, positions unchanged; the root sequence is the same.
 
-Engine match: `【EXP +0.80】`, Strength 3.40, Toughness 3.43, Endurance 3.01 all match the log and the sheet after 0009. 2.70 under the fallen tree (0004) and +1.50 for the first goat (0004) are right. The thirst line (no drink since the cave pool) is right. The hawk in the crack screaming at him on the way back up matches 0006. Waking to find her lying in the opening again fits 0008's ending (curled round, then gone out to hunt while he slept). Scruff carry instead of a tail carry follows the blind-reader fix.
+## Flags
+None new. The v3 optional small flags (horns eaten but bones left; slab direction) are unchanged and non-blocking.
 
-## Problems
+## New canon
+None added by this revision.
 
-1. **He "knows by heart" a number he never saw (must fix).**
-   "Yesterday those had been 2.76, 2.95 and 2.53. He knew them by heart."
-   Endurance went 2.47 -> 2.53 with the marmot in 0008, but 0008 put only the Strength line on the page ("Strength had moved. Barely."). The last Endurance the reader saw, and that Luke memorised, is 2.47 (0005). A reader who checks the numbers sees 2.53 come out of nowhere, and "by heart" makes it a claim about his memory.
-   Fix (smallest): "Yesterday those had been 2.76 and 2.95, and Endurance 2.47 the last time he'd bothered to look." Or drop the old Endurance and keep only the two he did see. Do not touch 0008.
-
-2. **The torn front toe disappears during the holds (minor).**
-   Second hold: "Front claws hooked under." Third: "He dug all four feet into the earth ... claws in to the toe, legs locked."
-   Since 0003 one front foot has a torn claw and toe he keeps tucked up (still so in 0008 and mc.md). He now puts full weight and claws in with it and feels nothing, while the shoulder cuts do get a pain line. Fix: give the bad foot one clause in the third hold (it goes in anyway and burns, or he braces with the heel of it), or make the second hold "his good claw and the heel of the bad foot".
-
-3. **Where the bank and the third root are (minor clarity).**
-   "The earth under the overhang was bare and hard, and the bank above it was stuffed with roots" / third root "diving into the ground at a slant" / "there was a hole in the bank the shape of him" / the slab "slid backwards across the floor into the hollow ... It stopped against the branches."
-   The overhang is rock (0007); "the bank above it" reads as above the overhang, out of reach. The third root goes into "the ground", but the hole is "in the bank". A reader can't quite place the clod he rides back in on. Fix: set the bank once as beside the opening ("the earth bank next to the overhang"), and keep the third root in that bank, low down, so the hole "in the bank" matches.
-
-No problems found with: position through the day (opening, goat, fork of the branch, out past her shoulder each time), time (day 6 waking, afternoon third hold, evening eating, night itch, dawn of day 7 departure), the marmot's loss (smear, tufts of fur), wounds (shoulder tears again, good front foot used for digging), her never hurting him, and the plan at the end.
-
-## New canon facts to accept or reject
-- She hunts a second goat of the same kind; it is called "long-haired" (0004 never mentioned the coat).
-- She chews a lump from deep in the chest (part of the heart, per the log) and feeds it to him; it gives +0.80.
-- His molt's first signs: tight itching skin along the spine and jaw, a few grey scales on his legs lifting at the edges with something paler under them.
-- She can move earth with a shove (a doormat-sized slab of the slope); she huffs through her nose (her first sound of the day).
-- She flies off to hunt at dawn of day 7 and leaves him alone in the hollow.
-- Note for 0010: still no water since the pool on day 5 morning, apart from the wet lump.
-
-VERDICT: NOT PASS
+VERDICT: PASS
