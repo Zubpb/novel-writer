@@ -1,18 +1,16 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
-# Continuity delta check, 0006, version c0006v3
+# Continuity delta check, 0006, version c0006v3 (diff vs c0006v2)
 
-Read: role file, my v2 report, the diff, the closing scene in context (cave hollow to end).
-
-Change: "Doesn't make it family. Makes it a bigger version of me that eats meat." replaced by "A real one."; the meat-smell line now follows a two-step move toward the gap and a retreat; "His stomach clenched on nothing anyway."
+Read: role file, my v2 report, the diff in full. Changes are merges and small cuts; no scene added, moved or reordered.
 
 Checked:
-- Position: he is in the hollow inside the spine curve, furthest from the gap. Two steps toward the gap, then back "down in the hollow" before the breath finishes: traceable, he never leaves the cave, still at "the edge of the light" at the end.
-- Time/air: the breath coming down the tunnel through the gap matches the earlier draft pushes (warm, meat smell). Still one beetle since the goat (0005).
-- Body: neck stretched out, no injury or flight contradiction.
-- Canon: "A real one" fits his knowledge (skeleton dead, only other dragon seen). The removed "not family" line is no longer in the chapter (grep for family/bigger version: no hits), so the v2 canon note about him not treating her as family is dropped; no dangling reference. No new facts or names added.
-- The v2 minor flag (toes on the dip vs ledge edge, toe size) is unchanged by this diff and remains optional.
+- Position/movement: route order unchanged (dip, ledge where he licked his toe, bulge, crack and knob, head just below, next stretch, tunnel). The ledge-then-bulge sentence is merged but still places him on the ledge before the bulge. The dragon still follows "just under him again, a little to one side", at his pace.
+- Time/body: "first night" backwards over the bulge and "two nights ago" ledge unchanged. Torn claw and the knob "his back foot had found while he hung by the claw that tore" is consistent with the earlier fall. Cut line "he noticed, and he didn't like it" removes a reaction only; the easy climb is still flagged by the *Easier going up* thought.
+- Objects/creatures: cut lines ("Its toes could have closed round him...", "He didn't look. He couldn't afford to.", "He didn't have another home to lead it to") add or remove no facts; the dragon's size/threat still carried by "One stretch of its neck would reach him" and the pull-off-the-rock line. Stone falling and cracking below is unchanged.
+- Canon: no new names, creatures or rules. "Round as a doorknob" simile dropped; no canon impact.
+- Clarity: the reader can still picture the bulge, the sideways crack under the lip, the knob below it, and the dragon's head below him.
 
 No new problems.
 

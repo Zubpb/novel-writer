@@ -1,21 +1,19 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
 # pov-secrets delta check, 0006 (c0006v3)
 
-Read: role file, my v2 report, c0006v3.diff, the changed paragraphs in context (the end of the chapter, from the scrape in the tunnel to the last line).
+Read: role file, my v2 report, c0006v3.diff, the changed paragraphs in context.
 
-## What changed
-"*Doesn't make it family. Makes it a bigger version of me that eats meat.*" became "*A real one.*", then a short beat where he steps two paces toward the gap with his neck stretched, flinches back at the next hot meaty breath, and the hunger line is reworded.
+## What changed (story-relevant)
+Mostly paragraph merges and trims. Cuts: "and he noticed, and he didn't like it"; "He didn't look. He couldn't afford to."; "He didn't have another home to lead it to."; "Its toes could have closed round him and the top of the bulge together."; "He knew this one too."; the doorknob simile; "As he watched..." merged into one paragraph. Added: "tugged at it twice before he trusted it"; "From below it swelled out of the cliff like a belly, with a pale scar along its lip where the stone had broken under him."; "and it hadn't hurried to get there."
 
 ## Checks
-1. Only what he knows: clean. Curiosity and the lunge toward the gap are things he does and feels on the spot. No narrator foresight; the dragon is still "it".
-2. Feelings fit his life: clean. Wonder at seeing a live dragon fits a hatchling who has only seen a dead one. No grief or kinship for a mother he never knew.
-3. Secrets: my v2 soft flag (the word "family" next to the big dragon, tipping the 0008 turn and T21) is resolved. Nothing in the new lines says or points at kinship or guarding. "A real one" and the pull toward the gap read as awe, and the immediate retreat keeps the predator reading. Not too pointed.
-4. Threads: no change from v2. T21 is still fed by the same beats (it follows, keeps pace, doesn't grab, settles at the tunnel mouth). The step toward the gap is a small extra tell in the same direction (he is drawn to it), ordinary on first read.
+1. Only what he knows: clean. All additions are observations of the cliff or its behaviour. No narrator foresight.
+2. Feelings fit his life: clean. "Leading it home" survives (the cave), now without the "no other home" line; nothing touches Earth, a mother, or Lily.
+3. Secrets: clean. The follower still keeps pace, does not grab, stays under him, eyes on him; "it hadn't hurried" is ordinary observation. Cutting "toes could have closed round him" slightly lowers the pointed threat-ability but changes no secret. T21 and T11 unexplained and uncontradicted.
+4. Threads: T21 still fed ("big enough to pull him off the rock with one toe, and it hadn't"; "*I'm leading it home.*"; follows at his pace; "it hadn't hurried"). Bookkeeping: T21 entry should not quote the cut "He didn't have another home to lead it to." T11 untouched.
 5. Original story: fine.
-
-Carried-over, non-blocking continuity notes from v2 (chin slide "first day" vs first night; toes over the dip's edge vs the ledge's edge) are outside this diff and were not re-examined.
 
 No flags.
 

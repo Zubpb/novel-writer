@@ -1,18 +1,16 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
 # Progression delta re-check, 0006 (c0006v3)
 
-Read: role file, v2 report, v3 diff.
+Read: role file, v2 report, c0006v3.diff, the changed paragraphs and the bulge/notice section.
 
-The only change is at the end of the chapter, at the first sight of the live dragon. The italic thought is replaced by "*A real one.*". He takes two steps towards the gap and then backs down into the hollow. The hunger line is reworded to "His stomach clenched on nothing anyway. He'd eaten one beetle since the goat."
-
-Checked:
-1. Growth: unchanged. `【Climbing Lv. 2】` and the body-felt before/after against 0002 are untouched.
-2. Earned, felt and seen, used: unchanged. The diff does not touch the climb, the bulge or the notice.
-3. Rhythm: unchanged. There is still one gain notice and no menu. The hunger line still sets up a meal need for 0007.
-4. Meaning: the new reaction is an instinctive pull towards the dragon, followed by a retreat. It is not a growth reaction and it makes no claim about growth. The 0007 carry-forward stands: he opens the sheet, finds Climbing Lv. 2, and the numbers-only-got-worse meaning lands in his own head.
-5. Numbers: no sheet values in the diff. No change.
+The diff is paragraph merging and trims (wind lines joined, the doorknob line cut, the "couldn't afford to" and "another home" lines cut, the toes-could-close line cut). Checked against the progression job:
+1. Growth: unchanged. The Climbing Lv. 2 notice still lands after the bulge, one notice, no menu.
+2. Earned and felt: the braced body at the crack ("everything in him went stiff before he'd asked it to") and the old-failure contrast (the knob his back foot found while hanging by the torn claw, the sideways crack) are kept, just compressed.
+3. Used: the climb up the known holds in one morning's descent time is kept; "He was up it before his breath had properly run out" still shows the gain against the earlier failure.
+4. Meaning: "he noticed, and he didn't like it" is cut. The distrust of easy gains is now carried only by "Easier going up. That's all." and the "I'm leading it home" stakes line. Thinner, but the gain was not framed as a triumph and nothing contradicts his character. Not a flag.
+5. Numbers: no sheet values changed or added.
 
 No flags.
 

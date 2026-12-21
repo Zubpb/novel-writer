@@ -70,3 +70,28 @@ Reader-sim (PASS, flags):
 Paragraph check: the merges pushed the median to 22, so 16 longer paragraphs were split at existing sentence breaks (full sentences only, no fragment paragraphs, no words changed).
 
 Checks: 1,867 story words; paragraph_check ok (median 19); check_numbers ok.
+
+## Round 2 merge
+
+(Reports c0006v2-*, result c0006v3.) Only tells was NOT PASS; the other 13 passed.
+
+Must-fix (tells):
+- 1, L97 "He didn't look. He couldn't afford to.": fixed, cut. L95 (the silent stone) now runs straight into "It was big enough to pull him off the rock with one toe..."
+- 2, L103 "He kept climbing. He didn't have another home to lead it to.": fixed, the summary sentence cut (heart also offered this as optional). "*I'm leading it home.*" (round 1 fix) is kept and stands alone; "He kept climbing anyway" now opens the ledge sentence, so there is no one-line closer.
+- 3, L37 "and he noticed, and he didn't like it": fixed, sentence ends at "run out". *Easier going up. That's all.* and the waiting-for-his-legs line carry the outline's "notices, doesn't trust it" (progression's felt gain stays).
+
+Optional (tells):
+- L7: taken, joined to the gust paragraph.
+- L145 "It hadn't hurried.": partly taken. Merged into one sentence, but the not-hurrying is kept ("...and it hadn't hurried to get there") because round 1 relied on it to carry the cut "not in a hurry" fear, and outline beat 4 asks for it.
+- L149 "He didn't look down again.": taken, folded into the stair sentence.
+- L119 "The lurch never came.": rejected. Round 1 folded it in as a clause on purpose, and reader-sim A asks to keep it; it is the moment his body learns the hold is safe, and L123 is the leg, not the hold.
+
+Reader-sim (PASS, flags):
+- 1, the bulge recap slows the chase: taken in part. Four paragraphs became two (the dark first night, the belly shape and scar, the crack and the knob), so the before stays for the Lv. 2 beat but the walk-through is shorter.
+- 2, the ledge stretch and the hard-to-follow hold test: the hold-testing line stays (round 1 decision: it is the "before" for progression and sets up "stopped testing them"), but it is reworded for clarity ("tugged at it twice before he trusted it"). The L37 cut also shortens the stretch.
+- 3, think "dragon" on the cliff: rejected a third time, same reason as before (terror on the cliff, recognition in the quiet ending).
+- 4, non-hostility spelled out twice (L99 and L139): taken. L99 stays (it sets up *I'm leading it home.*, a round 1 fix); at L139 "Its toes could have closed round him and the top of the bulge together" is cut, leaving only the outline's "One stretch of its neck would reach him."
+
+Bookkeeping notes (foreshadow, pov-secrets): plot/threads-open.md T21 still quotes old lines ("Why isn't it grabbing me?", "It didn't stretch"); update to "It was big enough to pull him off the rock with one toe, and it hadn't." / "*I'm leading it home.*" / "its eyes never left him" at bookkeeping.
+
+Checks: 1,810 story words; paragraph_check ok (median 20); check_numbers ok.

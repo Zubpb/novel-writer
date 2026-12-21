@@ -1,34 +1,22 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
-# Heart check, 0006 v3 (CHECKER, delta)
+# Heart check, 0006 c0006v3 (CHECKER, delta)
 
-Read: heart-check.md, my v2 report, c0006v3.diff, the ending of the chapter (from "Up the tunnel, something scraped" to the end). Bar is still the small beat (9/18, items 1, 5, 6 not 0).
+Read: heart-check.md, my c0006v2 report (PASS), c0006v3.diff.
 
-## What changed that touches my job
+## Checked
 
-Only the ending beat. The thought "Doesn't make it family. Makes it a bigger version of me that eats meat." is replaced by "*A real one.*", then: "He was two steps towards the gap before he knew he had moved, his neck stretched out to see. The next breath came down the tunnel, hot and thick with meat, and he was back down in the hollow before it had finished." The hunger line is kept ("His stomach clenched on nothing anyway. He'd eaten one beetle since the goat."), as is the closing image of him listening at the edge of the light.
+Story-relevant changes in the diff:
+- Cut "He didn't have another home to lead it to." This is the line I flagged as optional and possibly on-the-nose. "*I'm leading it home.*" now stands alone, followed by "He kept climbing anyway". The wound (alone, nowhere else) stays implied through the cave being the only home. Shown, not stated: better than before. Items 1, 5, 6 unaffected.
+- Cut "and he noticed, and he didn't like it" and "He didn't look. He couldn't afford to." Both were small beats of self-commentary; removing them loses no pull. The growth contrast (up before his breath ran out; unshaking leg on the bulge) is still in the scene.
+- Cut "Its toes could have closed round him..." Reduces menace redundancy only; the one-stretch-of-neck line remains.
+- Remaining edits are merges and trimmed description (bulge, hold-testing, dragon following "the way he'd take a stair"). The hold-testing and the claw memory stay, so the earned detail holds.
 
-## Check
-
-- Wound: the v2 beat stated a stance on family in a joke. The v3 beat shows the same wound (alone, the only other dragon he has seen is the dead one he sits inside) through an involuntary step toward the live one, then the retreat. It is shown, not stated (item 5 improves). No claim of feeling for a mother he never knew; it is pull and curiosity, which fits CLAUDE.md "stay inside the MC's head".
-- Earned: the dead dragon he crouches in is set up since 0002; the line "the one he was crouched inside, and that one was dead" is kept right above it.
-- Aftermath: the retreat into the hollow, the hunger, and the quiet listening carry it. Nothing rushes into a joke. The cynic loses a dry line but gains nothing melodramatic; no line states meaning.
-- Growth meaning (shaking leg contrast, Lv. 2 notice) is untouched by this diff.
-- No new canon. Lily not involved.
-
-## Ensemble scores (items 0-8)
-
-| Reader | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Total |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Progression fan | 2 | 1 | 2 | 1 | 2 | 2 | 2 | 1 | 2 | 15 |
-| Overgeared reader | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 15 |
-| Cynic | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 1 | 1 | 13 |
-
-Mean 14.3, above the bar of 9. No 0 on items 1, 5, 6.
+No new canon, nothing against what he has lived through. The small beat still lands; scores from v2 stand (mean about 14, no 0 on items 1, 5, 6; cynic reader sees no melodrama).
 
 ## Flags
 
-None must-fix. Story note only: the first "A real one." is a short italic thought; if it reads as hollow "deep" emphasis to the author, the step toward the gap already carries it alone.
+None.
 
 VERDICT: PASS

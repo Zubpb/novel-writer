@@ -1,16 +1,16 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
 # Series check, 0006 (c0006v3), delta re-check
 
-Read: series-check.md, my v2 report, the v3 diff, the changed paragraphs in context (ll.190-215).
+Read: series-check.md, my c0006v2 report, the c0006v3 diff (against c0006v2-chapter.md), changed passages in context.
 
 ## What I checked
-- The diff replaces the rejected thought "Doesn't make it family. Makes it a bigger version of me that eats meat." with "A real one.", a pull towards the gap (two steps, then back at the next hot meat-smelling breath), and the hunger line.
-- Repeated beats: the step-toward-then-retreat is new for this chapter and is not a reuse of 0003-0005 (no earlier chapter has him drawn toward a living dragon). No loop change; chapter shape unchanged (0006 is still the up/chase chapter).
-- Movement: dragon identified, siege and hunger set up for 0007, still intact. Dropping the "family" thought also resolves my v2 minor flag 2 (the word no longer arrives a chapter before 0007/0008 mother-seeming behaviour), so T19/T21 payoff stays clean.
-- Wording: "smelled of meat" echo now reduced; "meat" appears once in the new paragraph plus the earlier mention, my v2 flag 1 is largely cleared. "A real one" does not duplicate a phrase from 0003-0005.
-- Continuity: "one beetle since the goat" unchanged and matches 0005. Pull toward her fits his lonely state and does not pre-empt 0008.
+- Most of the diff merges paragraphs and trims; no event, beat or number changes.
+- Story-content changes: (1) Cut "he noticed, and he didn't like it" after the easy climb; the "Easier going up. That's all." thought stays, so the quiet hint stays. (2) Cut "He didn't look. He couldn't afford to." and "He didn't have another home to lead it to." The "I'm leading it home." thought stays and still sets up the siege; it is still the only use of "home" in the chapter, no tic. (3) Cut "He knew this one too" and the doorknob simile at the bulge; the crack and knob are still there, so the callback to the first night's fall (set up in ch 0003) is kept. (4) Cut "Its toes could have closed round him...", merged the "It was right there" lines, and the "He didn't look down again" line is merged into the previous paragraph. The dragon's reach and unhurried pace are still shown.
+- Repeated beats and loop test: unchanged (up/chase, pursuer at his pace, siege set up). Movement intact (dragon identified, siege at the gap, hunger, pull toward her).
+- Open threads: hawk, torn toe, shoulder cuts, beetle/goat hunger all unchanged. Nothing forgotten.
+- Blind-reader guess check: unchanged.
 
 No flags.
 

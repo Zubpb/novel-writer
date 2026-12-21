@@ -1,16 +1,20 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
 # Foreshadow delta check, 0006 (c0006v3)
 
-Read: role file, my v2 report, the v3 diff, the changed paragraphs in context (end of the chapter).
+Read: role file, my c0006v2 report, the c0006v3 diff.
 
-Change: the line "Doesn't make it family. Makes it a bigger version of me that eats meat." is gone. In its place: "*A real one.*", then he moves two steps toward the gap with his neck stretched out, the next breath (hot, thick with meat) sends him back down into the hollow, and his stomach clenches "anyway".
+Story-relevant changes in the diff:
+- Cut "He didn't look. He couldn't afford to.", "He didn't have another home to lead it to.", "Its toes could have closed round him and the top of the bulge together." and "he noticed, and he didn't like it". "I'm leading it home." stays, and "it hadn't... only coming up behind him, at his pace", "its eyes never left him", "One stretch of its neck would reach him", and the stair-step climb all stay. The T21 reread (a guard keeping pace, not grabbing) is intact; the cuts make the beat less pointed, not more.
+- The cut "he noticed, and he didn't like it" removes a small hint that climbing felt too easy. The "*Easier going up. That's all.*" beat remains; nothing in the plan depends on the removed clause.
+- Bulge, knob, crack, torn claw, hawk grudge, meat-smelling breath, tunnel settling: merged or tightened, same content.
+- All other changes are paragraph merges and wording.
 
-1. Contradictions with secrets or plan: none. Secret 3 is untouched (no family word near the skeleton). She is still unseen in full; 0008's first full look is intact. The meat-smell fits his reading of her as a predator.
-2. Too-pointed hints: the one flagged in v2 (the "family" line) is removed, which settles that flag. The new "A real one." and the reflex step toward the gap read as awe or curiosity from a hatchling who has only ever seen a dead dragon; he flinches back at once on the smell, so it stays inside "she is a predator". It does not tell the reader she will matter to him. On a reread the pull toward her is a light, fitting plant.
-3. Planted items from v2 (T21 keeping pace and not grabbing, settling at the mouth, hawk crack, torn claw, ribs/lump T13 unmentioned): not touched by the diff.
+1. Contradictions with secrets or plan: none.
+2. Too-pointed hints: none new.
+3. Plants still present: T21, hawk grudge, tunnel slide, meat smell, one-beetle hunger, T19 first "dragon" thought. She is still not seen whole.
 4. Missed chances: none.
-5. Threads touched: T21 (unchanged), Secret 3 (lightly, unchanged). No new thread. T13, T18, T19 still not fed.
+5. Threads touched: T21, Secret 3 (lightly, unchanged), T19. Bookkeeping note carried over: threads-open quotes for 0006 should use "I'm leading it home." and "its eyes never left him", not the old lines.
 
 VERDICT: PASS

@@ -1,18 +1,19 @@
-chapter-sha256: c9f2380338e9c777fdbd468dd7b9ec6aa014e77ded4e919d854547ad447a8019
+chapter-sha256: 720aec98f5433a082fcea38b5c5d35b552c6fa153208007df5f2896155d43dce
 
 
-# Pace check, 0006 v3 (CHECKER, delta)
+# Pace check, 0006 c0006v3 (CHECKER, delta)
 
-Checked: the diff against v2 and the ending in context (from "It didn't leave, either." to the close).
+Checked: the v3 diff and the changed paragraphs against my v2 report.
 
-- Change: the dry "Doesn't make it family..." line is replaced by "*A real one.*", plus a new paragraph (two steps towards the gap, neck stretched, back down before the breath finished), and the hunger line is folded into the next paragraph.
-- New paragraph: moves the story (1) and is a real reaction (3, curiosity beating fear, then fear winning). It is a physical beat, not a repeat of "That's a dragon." or "A live one."; the reaction is new (he moves toward it). Net: one paragraph added, one joke-verdict line swapped for a shorter one. Hunger line kept with "anyway", so the smell/hunger tie stays.
-- "A real one." follows "A live one." closely; same idea twice, but it is a three-word thought that sets up the lunge toward the gap. Minor; not a dead run. Optional squash: fine as is.
-- Opening unchanged, still PASS. Dead runs: none; last five paragraphs each add something (recognition, contrast, impulse and retreat, hunger, settle and listen).
-- Paragraph length: ok (98 paragraphs, max 67 words).
-- Length: 1,993 story words, under the 2,000 cap (7 to spare). Any further addition needs a paired cut.
-- Squash count: 0 required. Nothing on the never-cut list squashed.
-
-Conflicts: none for pace. Voice/continuity own the removed "family" line and whether "A real one." fits his head.
+- Gust paragraphs merged into one: same content, no dead run.
+- Foot-on-lip line ("tugged at it twice before he trusted it") and "He was up it before his breath had properly run out." Dropped "he noticed, and he didn't like it"; the unease is still carried by the next line, the thought "Easier going up. That's all.", so no reaction is flattened.
+- Cut "He didn't look. He couldn't afford to." The fear stays in the surrounding beats (the object cracking off below, "I'm leading it home."). Cut "He didn't have another home to lead it to."; the realisation is intact in the thought and the climb continues, merged with the ledge line. Stakes unchanged.
+- Bulge intro condensed from four paragraphs to two (belly, pale scar, sideways crack, knob): same facts, less looking-around. Good squash. Bulge fear reaction (everything in him went stiff) untouched.
+- Dragon at the bulge: cut the toes-could-close line; "One stretch of its neck would reach him." keeps the threat.
+- Closing beat: the dragon climbing at ease, "hadn't hurried", the stair simile and "he didn't look down again" kept, merged into two paragraphs. Scary beat intact.
+- Opening unchanged, PASS. No dead run of three or more; no never-cut item flattened; no stoic run created.
+- Paragraph length: paragraph_check ok (95 paragraphs, max 39 words).
+- Length: 1,810 story words (target 1,500-2,000).
+- Squash count: 0. Conflicts: none.
 
 VERDICT: PASS
