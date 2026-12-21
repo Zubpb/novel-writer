@@ -1,0 +1,28 @@
+# 0010 merge log
+
+## Round 1 merge
+
+Input: c0010v1 reports. NOT PASS: stakes, continuity. All others PASS with optional notes. Output: c0010v2 (1,936 story words; paragraph, number checks pass). No earlier merges, so nothing was flipped back.
+
+Must-fix:
+- stakes 1 (the win lands flat): FIXED. After it sinks in that she isn't getting up, he tries to lift his head to tell her, his belly cut drops him flat, and he tells her lying down: "*I won. You threw me off a cliff, and I won.*", then a soundless wheezing laugh that the cut stops. "Killing pays now?" now comes after the feeling (also covers meaning's should-fix on the same point). "Looks like he lost" kept, now seen by him (heart optional note 2).
+- continuity 1 (where the last egg is): FIXED. The eggs sit in a scrape against the wall by the entrance (said when he goes in); after the fight the last egg is "in its scrape against the wall, a tail's length from his nose... She had backed right past it and never touched it"; the foster mother's eye goes "over the egg by the wall". One position, from both sides, and it survives the fight. Egg bite now "crept forward" / "backed up to the far wall again" to match.
+- continuity 2 ("The light went" before he sees her): FIXED. Now "A shadow slid across the cloud." then he sees her coming; the light goes only as she hits the lip.
+
+Should-fix / minor:
+- stakes 2 (climb resets wounds): FIXED. Shoulder pulls at every reach, cut pad stings, torn claw held up; legs still never shake.
+- stakes 3 (night resets wounds): FIXED. Belly cut stuck to the branches, pulling with each breath, before the burning.
+- continuity 3 ("bitten it five days ago"): FIXED, "the way he'd bitten the first one five days ago".
+- continuity 4 (tail): FIXED, "Last time you nearly cost me my tail!"
+- continuity 5 (claw torn higher up): FIXED, "this cliff had cost him a claw, and these last ledges had taken every bit of strength left in his legs".
+- continuity 6: no change needed.
+- series (guarding food from her, third replay) + reader-sim 1 (spite-eating): FIXED in a way that keeps the outline beat (growl, she doesn't reach in, she waits): he drops flat over the hawk and growls, then stops, because he killed this one himself and won't hide it like the marmot, and eats sitting up facing her. Cut the bolt-and-choke paragraph and "one mouthful after that, out of spite". Rejected the series option of her pulling her head out: the outline has her wait at the opening.
+- series / reader-sim 2 (shoulder "tore hot" tic): FIXED, cut from the fight; shoulder dropped from the after-fight wound list (belly rake is the new wound).
+- reader-sim 3 ("That was almost worse."): FIXED, now "He lay very still and waited for it to."
+- heart 1 / pov-secrets / reader-sim 4 ("growing into a red one" not set up): FIXED, "*So much for jewel colours.*" (ties to 0008's jewel colours line).
+- natural 14 (why back in her nest): FIXED, at the foot of the cliff he drinks again and is "too full and too torn up to go anywhere but back under the overhang, and he knew it".
+- natural 18 (invented claw habit): FIXED, the claw throbs worse since he forced it into the rock in the crack, feels loose, he tests it with his tongue the way he tested the teeth.
+- pace P16 (eggs placed twice): FIXED, cut "The two eggs sat between him and the opening."
+- shape ("She'd eaten his marmot." stumble): kept; the growl and the new marmot callback right after make it the reason. 
+- progression optional (beetle line): no change; the line already says it.
+- reader-sim 5 (EXP 0.03 off page): rejected, by outline plan check fix 4; check_numbers allows it.
