@@ -49,3 +49,19 @@ Output: c0010v1 (1,890 story words; paragraph_check and check_numbers pass). Old
 - (A) Kill notice 【EXP +0.44】 -> 【EXP +0.49】; eat notice 【EXP +0.57】 -> 【EXP +0.59】; molt sheet EXP 3.48 -> 3.60 (rest of the sheet unchanged, matches `sheet --after 0010`). Prose "Last night Strength had said 3.40" (stale, and a repeated system number) -> "Last night he'd said his Strength over to himself half the night." Egg notice 【EXP +0.03】 still left off page (allowed).
 - (B) Cut "*So much for jewel colours.*" (the pale new scale and the two more coming off carry it) and "*Too small for you, is it.*" (now "...and back to him, and she waited.").
 - (C) Tells: merged or cut drum-roll fragments and stacked one-liners: "That, and the itch."; "Then he went."; "He looked at the eggs. He looked at the sky. He looked at the eggs."; "Nothing came."; "After that there was only waiting."; "In here there was no above."; "His teeth went in." / "Five days ago..."; "He had no room for it." / "She was backing out."; "They didn't stop him."; "She dragged him."; "She pulled. He didn't move."; "Not dirt this time."; "She stopped pulling."; "The shudders came slower. Then further apart. Then not at all."; "Then he left it where it was."; "Dull brown scales. Yellow-green eyes."; "Paler. Softer."; "He went very still." Each merged into the sentence next to it; no story change. Kept "*I won.*" and "She'd eaten his marmot." (kept by earlier rounds on purpose).
+
+## Round 1 merge
+
+(Post-revision cycle.) Input: c0010v1 reports. NOT PASS: tells only. All others PASS. Output: c0010v2 (1,839 story words; paragraph_check and check_numbers pass). Nothing in earlier merges is undone: "*I won.*", the laugh, "She'd eaten his marmot.", the hawk-not-hidden beat and the egg position stay.
+
+Must-fix:
+- tells 1 ("The five numbers he'd learned by heart were gone..."): FIXED, cut. The sheet's `--` carries it; the "*It's updating*" thought and "Last night he'd said his Strength over to himself half the night" show his reaction.
+- tells 2 ("Under Skills there were two lines he hadn't stopped to read"): FIXED, cut. The skills sit in the window and popped up in the fight.
+
+Should-fix / optional:
+- tells 3 ("He called it up again. The same five gaps."): FIXED, now "He called it up again, and nothing on it had changed." Keeps the outline beat (called up twice, not a third time). Also merged "He let the sheet go. He tested... They still moved." into one sentence.
+- tells 4 (mid-fight "not dirt, and rock didn't come up out of the ground"): FIXED, sentence ends at "dug into rock".
+- tells 5 (one-line "She never took him by the scruff."): FIXED by joining it to the end of the climbing paragraph, wording kept verbatim because it is the author's line from the outline (so tells' reworded clause was not used).
+- tells 6 ("There was no mess." drum-roll): FIXED, one sentence: "...braced for the raw red mess that had been under it for six days, and found instead the hard, pale tip of a new one."
+- reader-sim optional 2 (fight goes to plan): not applied; optional, and the reader-sim itself recommends keeping it as is.
+- pace optional (restore the two cut quips): rejected; the revision cut them on purpose for the fun checker.
