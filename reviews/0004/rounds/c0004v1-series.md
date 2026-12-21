@@ -1,57 +1,60 @@
-chapter-sha256: efd1212d73271ba92dc1ec61ddd6b8fdf0c08139b989c016ce464833665697af
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 # Series check, 0004 (c0004v1), against 0001-0003
 
-Read: 0001-0003 in full, 0004, outlines/0004.md, plot/arcs/arc-01.md (rejected list), plot/threads-open.md, reviews/plot/blind-reader-1..3.md and judge file. Story only; no wording-style flags.
+Read: series-check.md, author-voice SKILL.md, outlines/0004.md, bible/characters/mc.md, chapters 0001-0003 in full, plot/arcs/arc-01.md (rejected list, growth plan), plot/threads-open.md, reviews/plot/blind-reader-1..3.
 
 ## 1. Repeated beats
 
-- **L77 + L81 "*No. Absolutely not.*" then he squeezes in between ribs.** This is the exact beat of 0002 L63-71 (looks at the teeth, "*No. Absolutely not.*", then crawls in between the dragon's ribs anyway). Same refusal, same action, two chapters apart; a reader will feel the copy. L107 (rubbing on the rib "before he remembered what the rib was attached to") echoes it a third time.
-  Fix (story): make the repeat turn. Either have him notice it ("Second set of ribs in two days. At least these had something in them.") so the echo becomes his own joke and shows he is getting used to this world, or drop the "Absolutely not" refusal and have him go straight in because hunger has already won the argument it lost in 0002. Recommended: the second (shows change: he doesn't argue any more), and keep L107.
-- **L83-89 gag, clamp the jaw, keep it down.** Same beat as the egg in 0003 L181-183 ("his throat tried to send it back... clamped his jaw and swallowed until it stayed"). It does turn here (L93 *Why is this good?!*: he likes it), so it passes, but trim the gag to one line so the turn arrives faster and the reader doesn't feel the egg scene replaying.
-- **L69 stomach cramp folds him up.** Fourth chapter in a row with the "cramp folds him, he waits it out" beat (0001 L205, 0002 L97-101, 0003 L5 and L71). Here he is standing over food, so the cramp has nowhere to go. Fix: cut it, or make hunger pull him to the hole instead of folding him (he's already leaning in before he decides).
-- **Teeth skid with the jaw click (L53).** Deliberate repeat of the egg failure, and the outline needs it as the "before" for 0011; it turns at once (he goes in through the ribs). Fine.
-- **Opening climb down (L3-15).** Third chapter running with cliff descent, but it's short, adds blind cloud, and lands on new ground. Fine.
+- **Teeth skid off something (L45-49).** Third time in four chapters: the bone in 0001 ("His teeth skidded off"), the egg in 0003 (the jaw click), now the hide. It turns: he can't get through the outside, so he goes in through the ribs, and that is the payoff. Keep it. Note for the planner: arc-01.md says the skid is "shown only in ch 4", but it is also on the page in 0001 and 0003. This must be the last skid before the 0011 hide bite, or it becomes a running gag. Not must-fix.
+- **Squeezing in between two ribs (L73).** 0002 had him creep in between two dragon ribs to get out of the draft. This time the ribs hold food instead of shelter, and the rib-rub line at L93 ("before he remembered what the rib was attached to") makes it a joke. That is a real turn. Keep.
+- **Gag, clamp the jaw, it stays down (L77).** This is the 0003 egg beat almost step for step ("his throat tried to send it back... clamped his jaw and swallowed until it stayed"). It doesn't turn: the turn is already in "*Why is this good?!*". Fix: cut the gag and the clamp, and let his body take to the heart straight away while his head is disgusted. The goat then plays against the egg (the egg he forced down; this he can't stop eating), and the horror is that he likes it. Small. Recommended, not blocking.
+- **His foot measured against a giant's body part (L137-139).** 0001 had eye sockets bigger than him, 0002 had the tooth bigger than his foot ("Either that thing was enormous or I'm really, really small"), and now the toe print. It escalates: the giant is alive, close, and was here today, and the beat leads to real fear rather than a joke. Keep. Planner: no more "measure yourself against a giant thing" beats in 0005-0008.
+- **Hunger at the sight of food (L67 "His mouth flooded anyway").** 0002 "His mouth watered anyway", 0003 "His mouth flooded so fast". He reacts the same way to every food in three chapters. Fine here because the food is disgusting. Next time, vary what his hunger makes him *do*.
+- **Going flat and listening after a scare (L57-59, L179-181).** Present in 0002, 0003 and 0004. It is natural animal behaviour and the birds at L183 turn it. Keep.
 
-## 2. Repeated wording / tics (counts 0001 / 0002 / 0003 / 0004)
+## 2. Repeated wording (counts for ch1/2/3/4; noted only where it repeats a story beat)
 
-- "?!" thoughts at big moments: 1 / 0 / 2 / 3 (L43 "That's a goat?!", L93 "Why is this good?!", L253 "Where's my name?!"). Three in one chapter makes the big reactions all one shape. Keep L253 (the ending) and L93; change L43 to a statement or a plain question.
-- Going flat to hide ("went flat", "flattened himself", "threw himself flat", "every scale went flat"): 1 / 1 / 3 / 1 (L65). OK this chapter.
-- "His mouth flooded": 0 / 0 / 1 / 1 (L75). Minor; vary if touched.
-- "Shit": 0 / 2 / 1 / 1. Fine. "Swore": 0 / 1 / 1 / 0. Fine.
+- "anyway" 2/3/0/4. "flat" 3/4/4/5. "mouth flooded/watered" 0/1/1/1. "Shit" 0/4/1/1: one per chapter at the big scare. 0004's "*Oh, shit.*" at the tooth marks is earned. Planner: 0005 shouldn't have a "shit" at its scare as well.
+- "swore" 0/1/1/0. Good.
+None of these block.
 
 ## 3. Loop test
 
-- 0001: wakes in an egg, finds the body, ends watching a giant skull in the dark.
-- 0002: hungry and cold, finds the way out, climbs down and gets hurt (claw), ends cold on a ledge.
-- 0003: hungry, finds food (eggs), eats, the food's owner beats him, ends going down away from her.
-- 0004: hungry, finds food (goat), eats, the food's owner's traces terrify him, runs and hides, ends on the sheet.
+- 0001: wakes healthy in a strange body, explores, finds a giant skeleton, ends hiding and watching the dark.
+- 0002: wants warmth and food, moss fails, climbs out, tears a claw, ends waiting on a ledge.
+- 0003: wants food, steals an egg, the owner attacks, he is hurt, ends going down.
+- 0004: wants food, scavenges a giant's kill, finds the owner's fresh sign, flees unhurt, and the system arrives.
 
-0003 and 0004 share a spine (hungry, food belongs to something bigger, he flees). It is turned, not looped: this time he eats his fill, he isn't hurt, the threat is never seen (dread instead of a fight), he is on new ground, and a new presence arrives (the system). L101 even has him name the pattern ("the last meal on this mountain had come with a bird attached"). PASS on the loop test, with a batch warning: 0005 is planned around food again (the beetle, the lizard he loses to Speed). A third "goes for food, something goes wrong" chapter in a row would be a loop. 0005 should lead with the sheet and the footprints on top of his tracks (a new kind of problem: he's being followed), with food as the side beat, not the spine.
+0003 and 0004 share the backbone "food that belongs to something bigger, eat, danger, retreat". The turns are real, though. He wins the meal outright, the threat never shows itself (dread instead of a fight), nobody hurts him, and a new kind of presence arrives at the end (the sheet). The series-check rule names a new presence as the way to break a loop, so this passes.
+**Forward warning (planner, not this chapter):** 0005 is planned around another food attempt (the lizard lost to Speed, the beetle). That would make four food-driven chapters in a row. 0005's driver should be the sheet and working out its rule, with the food as the test. It must not be another "hungry, go find food".
 
 ## 4. Movement
 
-Clear and lasting: the system exists (EXP 155, Strength nearly doubled, empty Name/Race fields, T01 planted), he is off the cliff on liveable ground with water, and he knows something huge hunts here (T21). PASS.
+Yes, and plenty that will still matter in five chapters. The system now exists, and he has seen the EXP notice and the sheet. A huge predator lives on his slope and knows this goat (T21, the foster mother). His wounds don't heal by themselves. His body no longer fails him like his old one did (the missing cough). He is on new ground, the grassy shoulder by the forest, with the cliff behind him. PASS.
 
 ## 5. Open threads
 
-- Rib lump (T13, planted 0002): all three blind readers flagged it as owed. Quiet in 0003 and 0004 for good reason (he's left the cave). It hits three chapters quiet at 0005; not a flag yet, but 0005-0006 should give it one passing touch (e.g. a thought of the cave as somewhere to go back to) so it doesn't look forgotten. Do not pay it off early.
-- Hawk and her two eggs: one chapter quiet, he's walked away. Fine.
-- Family / Lily (T18): fed 0001-0003; 0004 has only the cough beat. Fine for one chapter.
-- Torn claw: kept alive (L175). Fire: not touched, fine.
+- Hawk and her two eggs (0003): kept alive at L87 ("the last meal on this mountain had come with a bird attached"). Enough.
+- Rib lump T13 (0002): quiet in 0003 and 0004, two chapters. It is planned for 0007, so not overdue yet. Flag it if 0005-0006 also skip it.
+- Family/Lily T18: last in 0003. One quiet chapter is fine in an action chapter.
+- The jaw click: echoed at L45. Alive.
+Nothing looks forgotten.
 
 ## 6. Blind-reader guesses
 
-- "Something big nearly eats him and he hides" (readers 1 and 3, high): delivered in a different way. The big thing never appears; he hides from a footprint and a cracked bone. Turned. OK.
-- "Meat sits better than the egg, bigger warmth" (reader 1): delivered as predicted, but the meat is scavenged, not killed, and it triggers the system, which two readers bet against. Turned. OK.
-- "Wounds close overnight" (all three): broken (L23-27, L209).
+- Reader 3 (high): "something big (big cat, giant goat, wyvern-ish thing) nearly eats him. He survives by hiding." 0004 has a giant goat and him hiding. But the goat is the meal, not the threat, and the threat never appears. Only one reader guessed it, and it lands differently. No flag.
+- Readers 1-3 expected no system screen (low to medium-high). Broken, as the outline planned.
+- "Wounds close overnight" (all three): broken at L19-21.
+- "First real kill is something small, a lizard": broken (no kill, scavenged from a giant).
 
-## Flags summary (none blocking)
+## Must-fix
 
-1. L77: repeat of 0002's "*No. Absolutely not.*" then into the ribs. Drop the refusal (he goes straight in, hunger has won), or have him note the second set of ribs.
-2. L69: fourth cramp-folds-him beat in four chapters; cut or turn it into hunger pulling him forward.
-3. L83-89: trim the gag to one line so it doesn't replay the egg.
-4. L43: one of three "?!" reactions; make it a plain line.
-5. Batch note for 0005: don't make it a third food-goes-wrong chapter; lead with the sheet and being followed.
+None.
+
+## Recommended (not blocking)
+
+1. L77: drop the gag and the clamp-jaw (a copy of the 0003 egg). Let his body take to the heart at once while his head is disgusted.
+2. Planner: make 0005's driver the sheet, not hunger, to avoid a fourth food loop. Retire the teeth-skid and the "measure yourself against a giant" beats until their payoffs.
 
 VERDICT: PASS

@@ -1,19 +1,19 @@
-chapter-sha256: efd1212d73271ba92dc1ec61ddd6b8fdf0c08139b989c016ce464833665697af
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 # Shape check, 0004 (c0004v1)
 
-**Length: PASS.** `tools/wordcount.py`: 1,947 story words (18 system lines not counted). Inside 1,500-2,000, near the top; no room to add, nothing needs cutting.
+**Length:** 1884 story words (`tools/wordcount.py`; 18 system lines not counted). Inside 1,500-2,000. PASS.
 
-**Ending: PASS.** Ends on the sheet, the first new thing in his world that stays: he reads `Name: --`, waits "in case it was still loading", and "*Where's my name?!*". Concrete, in the present, a new thing just arrived. No summary, no deep line, no sleep.
+**Opening:** 0003 ends with him turning his back on the crack and starting down towards the grass. 0004 opens "By midday the cloud had sunk onto the mountain, and he was climbing down through it blind". Clean pickup, time jump is small and stated. The blood smell in the cloud gives the descent a pull at once. PASS.
 
-**Payoff: PASS.** Several: first real meal (the heart), the warmth turning the burn into an itch, the run where "the cough" never comes, the first `【EXP +150】`, and the full sheet. New facts: his wounds don't heal on their own; something with a foot he can lie in owns this slope and cracks bones for marrow.
+**Ending:** stops on something new in the present: the sheet has arrived, he reads the Name line first, "Nothing loaded." / "*Where's my name?!*". A concrete moment, not a summary or a deep line, and not a random cut mid-action. PASS.
 
-**Hook: PASS.** Two pulls: what is this sheet (empty name, `Race: ???`), and the bone-cracker that "would be back for the rest", with him hiding a slope away.
+**Payoff:** several. A win (first real meal, the heart, warmth spreading, cuts itch instead of burn), new facts (wounds don't self-heal; animals here are huge; the first `【EXP +1.50】`; the footprint and fresh marrow-cracked bone), and a change (the body runs past where the cough always came; the full sheet). PASS.
 
-**Opening: PASS.** 0003 ends with him starting down the cliff on three legs; 0004 opens "By midday the cloud had come up to meet him, and he was climbing down into it blind." Clean pickup, same hurt state (shoulder, cheek, ribs, the toe), time jump is small and stated.
+**Hook:** two strong ones. The sheet itself (empty Name, "Race: ???", unread Skills line) and the thing with the foot still out there, with the birds going up "a long way back along the slope". PASS.
 
-**Pacing: PASS.** The descent is short (two dead-end ledges, out in a few lines). Goat, meal, notice, tooth marks, footprint, run each turn something over; the fear beat is given its full size before he moves, and the run is brief but lands the cough beat. The quiet stretch under the roots ("I found that. I was eating that.", the light going amber, checking himself) is the one slow patch, but each line is his head working and it sets the sheet's arrival on "while he was doing it", which the outline wants. No fix needed.
+**Pacing:** shape is discovery, dread, run, new arrival, as the outline plans. Descent and water are short. The goat beats move; the fear beat gets room ("He told his legs to run. They shook and stayed where they were.") without dragging. The resentment beat ("*I found that. I was eating that.*") is a brief, earned breather before the sheet. Nothing rushed past that matters. No flags.
 
-Minor, optional (not must-fix): "Nothing came." is used for the cough and again for listening under the roots; in story terms the second one blurs the cough beat's echo. If touched, let the under-roots line be about the slope ("Nothing big moved.") so "nothing came" belongs only to the cough.
+Must-fix: none.
 
 VERDICT: PASS

@@ -26,3 +26,5 @@ Rejected:
 - Progression, foreshadow and series batch notes for 0005 (felt size of the Strength jump, root hiding place not "leaves", 0005 not a third food chapter, T13 touch): **not for this chapter**, carried to the 0005 planner.
 
 No flips: this is the first merge.
+
+## Revision: The author changed the system display to small numbers with decimals. Replace every system line in the chapter (the 【EXP +...】 notice and the sheet window) with the exact current engine output: python3 tools/stats.py log --chapter 0004 for the notice and python3 tools/stats.py sheet --after 0004 for the sheet. If any prose sentence quotes one of those numbers, update it to match. Change nothing else. python3 tools/check_numbers.py must pass.

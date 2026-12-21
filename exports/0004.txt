@@ -94,7 +94,7 @@ Getting in had been easy. Getting out, he had to suck his stomach in, and the bo
 
 His feet hit the grass. He wobbled and planted them wide.
 
-【EXP +150】
+【EXP +1.50】
 
 He blinked, and it was gone.
 
@@ -209,14 +209,14 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 155
+EXP: 1.55
 Storage: --
 
-Strength: 270
-Toughness: 294
-Speed: 300
-Endurance: 246
-Senses: 600
+Strength: 2.70
+Toughness: 2.94
+Speed: 3.00
+Endurance: 2.46
+Senses: 6.00
 
 Skills:
 Climbing Lv. 1

@@ -1,37 +1,40 @@
-chapter-sha256: efd1212d73271ba92dc1ec61ddd6b8fdf0c08139b989c016ce464833665697af
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 # Stakes check, 0004 (c0004v1)
 
-## Scene 1: down through the cloud, the water (lines 3-27)
-- **Stake:** "If I put a foot wrong in this grey I fall, and I'm hurt, hungry and thirsty."
-- **Size:** right. Two dead-end ledges, shoulder dragging, belly to the rock; the legs going loose on flat ground is the right relief. Open cuts after a night ("Apparently not.") is the right size.
-- **Missing needs:** hunger is absent for the whole descent (he ended 0003 cramping and "still hungry enough for both" eggs). It only returns at the smell (line 31). Minor.
-- **Carry-over:** shoulder, swallowing blood, thirst: yes.
+Read: stakes-check.md, author-voice SKILL.md, mc.md, outline 0004, chapters 0001-0003, this chapter. Prose style not judged.
 
-## Scene 2: the goat and eating inside it (lines 29-111)
-- **Stake:** "Food at last, but something opened this, and it might be standing over it."
-- **Size:** right. Approaches low because of the smell, goes flat and listens when he sees the opened chest, gags, eats anyway, knows the killer could come back and keeps eating because the last meal came "with a bird attached". Hunger plainly beats disgust and fear. This is exactly the fix the author asked for after old 0002.
-- **Missing needs:** none.
-- **Carry-over:** the jaw click from the egg, the split cheek drawing flies, two thirds of one egg: all carried.
+## Scene 1: down through the cloud, the grassy shoulder
+- **Stake:** get off the cliff in blind cloud on three legs and a torn claw without falling, and find water and food that a hawk isn't sitting on.
+- **Size:** right, slightly small. The blind climb is one line ("belly to the rock"). After nearly being blown off the ledge in 0003, a blind descent on a torn claw would cost him something. Pace keeps it short, which the outline asks for, so this is optional.
+- **Needs:** thirst handled (drinks, shoulder pulls). The blood smell pulls him down faster: hunger driving action. Good.
+- **Carry-over:** the open cuts sting in the water; the "dragon healing" guess is broken on the page. Good.
 
-## Scene 3: the notice, the bone, the footprint, the run (lines 113-191)
-- **Stake:** "Something that cracks goat bones for the marrow was here today, it'll be back, and I'm smaller than the scraps."
-- **Size:** mostly right. The footprint beat is full size: cold in the belly, frozen legs that won't obey, every moving patch of grass looks like it, raw "Not here. This can't be where you start". The run carries the ribs and shoulder; the cough that doesn't come is one action, no comment.
-- **Slightly small:** lines 139-147. He finds fresh tooth marks his whole snout fits in, says "Oh, shit," and then calmly limps round to the head to study tracks. The body does nothing between the realisation and the investigation. The reason he gives (which way did it go) is fine, but a cat-sized thing would first check the slope.
-- **Carry-over:** three legs, toe tucked up, stuffed stomach sloshing, ribs stabbing: yes.
+## Scene 2: the goat and the meal
+- **Stake:** eat now, inside something another animal killed and may come back to.
+- **Size:** right. He goes flat when he sees the ribs, listens, and only his stomach gets him up again. He gags and eats anyway; the outline's "so hungry he'd eat the carcass" note from the author is met head-on. He keeps eating with the danger in mind, and gives a reason ("the last meal ... had come with a bird attached").
+- **Needs:** hunger beats disgust and fear, as it should. The teeth skid gives a clear physical "before" (click by the ear, hair not even flattened).
+- **Carry-over:** flies go for the split cheek; the egg's click repeats; the bird's hit to the head is used to explain away the EXP line. Good.
 
-## Scene 4: under the roots, the sheet (lines 187-253)
-- **Stake:** "Is it coming? Did the run open the cuts? And what is this thing in my eyes?"
-- **Size:** right. He listens for anything big, checks his wounds, and the petty resentment over the lost goat is true to him and earned by time passing. The sheet gets a real physical reaction (jerk back, root in the neck, eyes shut, turning his face). Ending on the empty name is the right size.
-- **Minor:** the fear fades quickly to annoyance (line 199) with dusk falling and the bone-cracker still somewhere on this slope. One body beat of fear surviving into the evening would keep it from reading as reset.
-- **Carry-over:** cuts crusted and itching, ribs the same, cheek: yes.
+## Scene 3: the bone, the footprint, the run
+- **Stake:** his life. Something that cracks goat bones for marrow, with a foot he could lie in, was here today and will come back.
+- **Size:** right. He works it out without comfort ("smaller than the scraps"), his legs won't go, every moving patch of grass looks like something coming, he runs with a full sloshing belly and keeps checking behind. The heart beat (the cough that doesn't come) is one action, no comment, and doesn't soften the fear.
+- **Needs:** fear drives everything; he doesn't stop for anything. Good.
+- **Carry-over:** ribs stab, shoulder pulls, toe tucked up, three legs. Good.
 
-## World feels hard
-Yes, through the body and plans: his teeth fail on the hide, the horns are thicker than he is, his foot doesn't fill one toe mark, he loses nearly the whole goat. Never stated by the narrator.
+## Scene 4: under the roots, the sheet
+- **Stake:** stay hidden until the thing is gone; then, what are these lines?
+- **Size:** right. He stops breathing when the birds go up, listens for anything big, checks his wounds. The pettiness about the goat is his trait (mc.md 2) and comes after the fear has had its time, not instead of it. The reaction to the sheet (jerks back, shuts eyes, turns his face into the dirt, it follows) is big enough and physical.
+- **Carry-over:** shoulder crusted and itching, not healed; the warmth from the meal peaks. Good.
 
-## Fixes (none must-fix)
-1. **Line 139-147 (should):** before "He needed to know which way it had gone", add one body action: he drops flat on the bone and looks up the slope and along the treeline before moving. Then the track search reads as the nervy act it is.
-2. **Line 199 (optional):** when the goat comes back into his head, have a sound outside (a branch, wind in the roots) stop him breathing for a moment first; then the annoyance. Keeps the fear from resetting at dusk.
-3. **Lines 3-21 (optional):** one physical hunger touch during the descent (a cramp on a ledge that makes him stop), so the stomach carried over from 0003 is felt before the smell.
+## The world feels hard
+Yes, through his body: teeth fail on hide, cuts don't close, a footprint he can't fill one toe of, a goat bigger than a horse. Nothing is stated by the narrator.
+
+## Fixes (all optional, none must-fix)
+1. "By midday the cloud had sunk onto the mountain, and he was climbing down through it blind, belly to the rock..." Missing: the torn claw on the climb. Smallest fix: one clause where the bad toe takes his weight on a hold he can't see and he has to find another. Body, not a stated feeling.
+2. After the run (under the roots), he is soaked in goat blood from the ribs ("back feet slipping in the blood", face in it). A real person who just worked out a predator is coming back for that carcass would notice he smells exactly like it. Smallest fix: when he checks himself over, he finds his chest and face tacky with the goat's blood and scrubs his face in the dirt, then stops and lies still because scrubbing makes noise. Raises the stake in the waiting scene at almost no word cost. Author's or drafter's call.
+3. "He went on towards the smell low in the grass, because a smell like that usually had something standing over it." The reason is right but he then walks up on the carcass without looking for that something until he sees the ribs. Optional: one beat where he stops and checks the slope before going closer (he already "stopped dead" at the shape; the check could ride on that line).
+
+No must-fix flags. Reactions match the size of events, hunger and fear drive his choices, and injuries carry over from 0003.
 
 VERDICT: PASS

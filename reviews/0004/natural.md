@@ -1,24 +1,37 @@
-chapter-sha256: b10115e9aa1cbb6d73d8f0e69bbaee86b0db6cd87b8da38328f5df6675833783
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 
-# Natural check, delta, chapter 0004, version c0004v2
+# Natural check (forced-check.md), 0004, version c0004v1
 
-Read: forced-check.md, my v1 report, the v2 diff, the changed paragraphs in the chapter, and outline 0004 (beats 1, 2, 5).
+Read: forced-check.md, outlines/0004.md, author-voice SKILL.md, bible/characters/mc.md, chapters 0001-0003, chapter 0004.
 
-## Changed elements
+## Element by element
 
-1. **Blood smell now arrives in the cloud, before the grass (opening).** NATURAL. Cause: the wind turns and brings it up the slope, and his hunger makes him climb faster. This feeds the later "went on towards the smell" and the trickle running "the same way the smell was coming from", so the goat is found because of the smell and the stakes are laid early. Nothing is squeezed in. The old three-ledge dead-end gag is gone, which removes a beat that was only a joke.
-2. **Standing on the grass, one drink, cuts check, "dragons shrugged off swords".** NATURAL. Same causes as v1 (thirst, cold water on the cuts). With the smell already known, going down beside the trickle toward it is motivated.
-3. **"That's a goat?" and "That is the inside of a goat." (toned down).** NATURAL. Size fits better.
-4. **Hide skid on the back instead of the belly; stomach pulls him up to the hole; shortened gagging and first bite.** NATURAL. Hunger is the cause of going back to the ribs, and the cost is still on the page (gag, flies, clamped jaw). The skid still has a clear physical picture for 0011.
-5. **"Not again. Not on day two—" (replaces "This can't be where you start").** NATURAL. It comes from what he has lived (he already died once, and this is the second day). It is a raw cut-off thought, not a quip, and it drops the gamer-meta line. Matches "gamer reflex at most once, raw".
-6. **Cough echo cut ("There was no cough in it").** NATURAL. The heart beat is now carried by the action alone (head turns, nothing comes, he keeps running), as the outline asked. This was my optional v1 note, now applied.
-7. **New: forest erupts in birds, far back along the slope, then settles.** NATURAL. Cause: something large moving through the forest, which is exactly what he was listening for. It lands right after "Wind. His heart.", when he is hiding and straining to hear. The size is small (birds, no sight of anything), it answers the dread engine, and it gives the goat-resentment beat the right pressure (the thing is back at the carcass). No seam: it is something the world does, not something he thinks. Minor nit, not a flag: he is wedged at the back of the roots and sees "a long way back along the slope", which is a stretch of view but plausible through the gap.
-8. **Checking himself over trimmed to the shoulder.** NATURAL. Smaller, no loss.
+1. **Down through the cloud, onto the shoulder (beat 1).** NATURAL. Cause: he is already climbing down from 0003; the smell of blood coming up on the wind pulls him faster and gives the rest of the walk a direction. Kept short, as planned.
+2. **Water and the open cuts (wounds don't heal).** NATURAL. He twists to look only because drinking pulls the shoulder and the cold water makes the cuts sting. The "dragons shrug off swords" expectation comes from his books, true to Luke. Right size.
+3. **The goat's size, the sheep callback.** NATURAL. Echoes his own sheep thought in 0002 ("a sheep would sit on him"); comes from what he sees.
+4. **Teeth skid off the hide (the 0011 "before").** NATURAL. Hunger is the cause, the back leg is the nearest bit, the second try higher up is what a person would do. The same jaw click as on the egg is a callback the reader has seen, not a statement. Clear physical picture, as the outline asks.
+5. **Finding the opened chest; eating inside the ribs, the heart (beat 2, taste call "she left him the heart").** NATURAL. He walks round looking for a softer spot, a real cause. He goes flat first (fear before hunger), then hunger wins. The gagging, the flies, and the reasoning for overeating ("the last meal came with a bird attached") are all his. The heart is just what's left; nothing points at a gift. Good.
+6. **The warmth, bigger than the egg's.** NATURAL. Direct effect of the meal, measured against the egg the reader saw. The itch instead of burn is small and physical. Rubbing the shoulder on the rib "before he remembered what the rib was attached to" is a fun beat that comes out of the situation.
+7. **First system notice `【EXP +1.50】` (beat 3, T16).** NATURAL. It arrives at the end of the meal, at the moment the warmth is strongest; his doubt is earned (dizzy, stuffed, hit by a bird that morning, 0003 is a morning chapter). "I didn't kill anything!" is a gamer reaction, the one game reflex, and short.
+8. **Foot slides into the groove, the tooth marks (beat 4).** NATURAL. This is the physical cause the outline wanted; it isn't a convenient object, it's the bone he was standing next to all along (the chapter set it in the grass beside the ribs, line 55). Snout-in-the-groove check is something he would do.
+9. **The footprint.** NATURAL. He goes to look for tracks for a reason ("which way it had gone"), at the soft ground by the trickle. "He was already standing in one" turns his own search into the shock. The lost trail (grass sprung back) keeps the dread open without explaining.
+10. **The fear at full size, legs not working, the run (beat 5, the author's request).** NATURAL. The reasoning is his and not comforting ("smaller than the scraps", "never know he'd been there"). The freeze, then throwing himself forward, matches "scared for his life". Size fits the trigger.
+11. **Heart beat: the cough that doesn't come.** NATURAL. Trigger is real (breath starts coming hard while running); setup is in 0001 line 53. It is a body habit, the head turning aside before his mind catches up, which is why it still fires after 0001's discovery. No comment, no memory. Good.
+12. **Runs further than his ribs should; squeezes under roots "more easily than he'd expected".** NATURAL. Felt, not stated; the ribs still stab, so the gain doesn't come free.
+13. **The birds going up back along the slope.** NATURAL. It answers the question he is listening for, keeps the dread going, and is never explained. Small and cheap; not a seam.
+14. **"I found that. I was eating that."** NATURAL. Petty and stubborn per mc.md, arrives once his breathing slows and the fear has room to turn into annoyance; the right moment for it.
+15. **Warmth returns, the sheet appears (beat 6, T01).** NATURAL, borderline. Cause: the meal's warmth peaking while his attention is on his own body, which the chapter has kept alive (warmth at the meal, itch, the run). The second, bigger wave hours later reads as digestion. Acceptable.
+16. **Reading the Name line first "the way he'd always read his test results".** NATURAL. Hospital wound carried by an action, small, no explanation. The wait "in case it was still loading" and the end line are his.
 
-Other elements are unchanged from v1 and still hold.
+## Not forced, but worth a look (not must-fix)
 
-## Must-fix
-None.
+- **Line 41, "all he'd eaten since he hatched was two thirds of one egg."** In 0002 (line 113-115) he ate about half a clump of moss off the dead dragon's spine. A careful reader may notice. Fix: "all he'd eaten since he hatched was a mouthful of moss and two thirds of one egg." (Continuity, flagged for the merge.)
+- **Line 147, "It had eaten the best bits and wandered off."** He is saying this while standing next to the heart it left, which he just ate. Luke isn't wrong to think it (he can't know a predator's taste), and on a reread it quietly supports the "she left him the heart" taste call. Keep, but the merge could make it "It had eaten what it wanted and wandered off" if a reader checker trips on it.
+- **The sheet reaction (lines 227-243).** He knew "EXP" from games at the meal, but now a full stat sheet with Strength and Skills is hanging in front of him and he never thinks the obvious gamer word for it. It's covered by him reading top-down and stopping at the Name line, so it isn't forced; just don't let 0005 open as if he hadn't seen the rest.
+
+## Requested beats that could not happen naturally
+
+None. Every outline beat, the heart beat, the growth beat and both plants have a cause in the scene.
 
 VERDICT: PASS

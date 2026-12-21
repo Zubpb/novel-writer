@@ -1,22 +1,20 @@
-chapter-sha256: b10115e9aa1cbb6d73d8f0e69bbaee86b0db6cd87b8da38328f5df6675833783
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 
-# Shape check delta, 0004 (c0004v2)
+# Shape check, 0004 (c0004v1)
 
-Read: role file, v1 shape report, v2 diff, the changed paragraphs (opening descent, run, under-the-roots stretch, sheet and ending).
+**Length:** 1884 story words (`tools/wordcount.py`; 18 system lines not counted). Inside 1,500-2,000. PASS.
 
-**Length: PASS.** `tools/wordcount.py`: 1,884 story words (v1 was 1,947). Inside 1,500-2,000.
+**Opening:** 0003 ends with him turning his back on the crack and starting down towards the grass. 0004 opens "By midday the cloud had sunk onto the mountain, and he was climbing down through it blind". Clean pickup, time jump is small and stated. The blood smell in the cloud gives the descent a pull at once. PASS.
 
-**Ending: PASS, unchanged.** Still ends on `Name: --`, "He waited, in case it was still loading." and "*Where's my name?!*". Concrete, present, new thing arrived.
+**Ending:** stops on something new in the present: the sheet has arrived, he reads the Name line first, "Nothing loaded." / "*Where's my name?!*". A concrete moment, not a summary or a deep line, and not a random cut mid-action. PASS.
 
-**Payoff: PASS, unchanged.** Meal, warmth, first EXP, the sheet; the bone-cracker foot.
+**Payoff:** several. A win (first real meal, the heart, warmth spreading, cuts itch instead of burn), new facts (wounds don't self-heal; animals here are huge; the first `【EXP +1.50】`; the footprint and fresh marrow-cracked bone), and a change (the body runs past where the cough always came; the full sheet). PASS.
 
-**Hook: PASS, stronger.** The new birds-go-up beat under the roots ("a whole stretch of forest went up in birds at once, shrieking... Nothing else moved that he could see") gives the bone-cracker a live presence at the carcass while he hides, on top of the sheet pull. It also fixes the v1 "Nothing came" echo: "Nothing came." now belongs only to the cough beat.
+**Hook:** two strong ones. The sheet itself (empty Name, "Race: ???", unread Skills line) and the thing with the foot still out there, with the birds going up "a long way back along the slope". PASS.
 
-**Opening: PASS.** Still picks up from 0003's cliff descent; the early blood smell now seeds the goat before he reaches it and ties the descent to the scene, no continuity break (smell, then "same way the smell was coming from", then the carcass).
+**Pacing:** shape is discovery, dread, run, new arrival, as the outline plans. Descent and water are short. The goat beats move; the fear beat gets room ("He told his legs to run. They shook and stayed where they were.") without dragging. The resentment beat ("*I found that. I was eating that.*") is a brief, earned breather before the sheet. Nothing rushed past that matters. No flags.
 
-**Pacing: PASS.** The two dead-end ledges are cut, so the descent is leaner. The merged gag/swallow paragraph and the shortened shoulder check lose nothing story-wise. The cough beat is intact ("Nothing came."), only the redundant "no cough in it" line is gone.
-
-No flags.
+Must-fix: none.
 
 VERDICT: PASS

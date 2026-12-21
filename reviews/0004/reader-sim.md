@@ -1,39 +1,38 @@
-chapter-sha256: b10115e9aa1cbb6d73d8f0e69bbaee86b0db6cd87b8da38328f5df6675833783
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
 
-# Reader simulation, chapter 0004 (round c0004v2)
+# Reader simulation, chapter 0004 (round 1)
 
-Read: synopsis (book page), chapters 0001-0004 in full, per `tools/context.py 0004 --arc 01 --role reader`.
+Read: book page (after ---), chapters 0001-0004 in full, as listed by `tools/context.py 0004 --arc 01 --role reader`.
 
-## A. The binge reader (hundreds of monster-MC progression novels)
+## A. The binge reader (hundreds of monster-reincarnation / progression novels)
 
-1. Attention dip: "The light between the roots went yellow, then amber." through "I found that. I was eating that." The hide under the roots is a wait-and-listen beat they have read a thousand times. The birds going up gives a jolt, but the paragraphs after it (goat regret, checking the shoulder) feel like idling before the payoff they can see coming. They skim it rather than quit.
-2. Clicks next: YES. The status screen finally arrived, with odd numbers (Senses 600, the rest ~250-300, EXP 155 not 150, Race ???). They want the next chapter to explain the stats and what gives EXP.
-3. Expects: the screen gets explored next chapter (what is Senses, why no name/level, what "Storage" is); eating hearts/insides gives EXP, so he will start hunting or scavenging for kills; the big footprint predator shows up properly soon.
-4. Best: "【EXP +150】" right after he crawls out of the goat, then "I didn't kill anything!" Worst: the screen being dismissed as dizziness for a page; genre readers know exactly what it is, so the delay reads as a stall, though a short one.
+1. Attention dip: "He went for the nearest back leg and bit." through "*Great. I can't open eggs, and I can't open meat.*" This is the third chapter running where his teeth fail on something (moss came back up in ch2, the egg and the hawk's neck in ch3, now the hide). The jaw click is a straight repeat of ch3. He skims it as "weak MC can't bite, got it". It's short, so it costs a dip, not a drop.
+2. Clicks next: YES. The status screen is the hook he has been waiting four chapters for, and Senses 6.00 standing out against stats of about 3 is the kind of number he reads twice. He wants to know what the stats mean and how fast they grow.
+3. Expects: eating hearts (or kills) gives EXP; the blank name slot gets filled when he names himself; levels and skills unlock soon; the bone-cracking predator shows up within an arc.
+4. Best: the tooth groove his whole snout fits into, then standing in a toe print he can't fill. Worst: the hide-biting repeat. Small extra itch: "EXP +1.50" and then "EXP: 1.55" on the screen. He notices the 0.05 and can't tell if it's a clue or a typo.
 
-## B. The bus reader (casual, one chapter at a time on a phone)
+## B. The bus reader (casual, one chapter at a time on the phone)
 
-1. Attention dip: the same root-hollow stretch, mildly ("He lay there with his chest heaving" to "It annoyed him far more than it should have"). Short sentences keep it moving; the birds keep them reading.
-2. Clicks next: YES. A game-style window just popped up and he has no name on it. That's the thing they want answered.
-3. Expects: he reads the stats next chapter and maybe names himself (Lucky?); the big monster comes back for the goat.
-4. Best: crawling inside the goat's ribs to eat, "Why is this good?!", and the extra bite "out of spite". Worst: none bad; the shoulder-crust check under the roots is the flattest paragraph.
+1. Attention dip: none worth naming. The chapter opens with the smell of blood and keeps moving: carcass, eating, the floating text, the tracks, the run, the birds going up, the screen.
+2. Clicks next: YES. The ending is a status screen with his name missing and him shouting "Where's my name?!". That's funny and it's a clear question.
+3. Expects: next chapter explains the screen a bit, he messes with it, and the big monster comes back for the goat.
+4. Best: "*Why is this good?!*" and the "one more anyway, out of spite" bite. He's finally winning at something, and it's gross and funny. Worst: the stretch in the roots before the screen ("The light between the roots went yellow, then amber..." and the self-check) is a little slow on a phone, but it's only three short paragraphs.
 
 ## C. The "I called it" reader
 
-1. Attention dip: none real. They lean in at the tooth marks and the footprint ("His front foot sat inside one toe mark, and didn't fill it."), which is the best escalation so far.
-2. Clicks next: YES, but with a smaller margin. They called the system the moment the warmth after the egg was described in ch3 and the heart-eating line on the book page, so the reveal itself is no surprise. What keeps them is the 155 vs 150 discrepancy (egg gave 5?) and Race ???, which they want to test against their theory (dragon-heart lore from the book page: hearts give power; he will get far more from hearts than from eggs).
-3. Expects: EXP comes from eating, scaled by what he eats (hearts best); the footprint beast returns and he either flees again or steals from its kills; his name field fills when he picks a name.
-4. Best: the cough reflex that never comes while he runs ("ready, the way it always went when the cough came. Nothing came."). Worst: the birds rising far back along the slope with no follow-through; it reads as a placeholder threat.
+1. Attention dip: "A warmth came on in his belly, like after the egg. / It didn't stay small." By now she has the rule: eat, then warmth, then he gets better. The book page says people eat dragon hearts to grow stronger, so the moment he climbs in for the heart she calls that it'll power him up. It does, almost line by line. The EXP pop-up confirms what she guessed rather than surprising her.
+2. Clicks next: YES, but only just. What decides it is the leftover strangeness, not the power-up: why there's EXP for a kill he didn't make, why Race is "???", and the blank name. She wants to see whether the screen is something other than the usual game window.
+3. Expects: the heart is the key, so hearts are his progression path and the mirror of the hunters who eat dragon hearts on the book page. The predator returns while he's near the carcass. The name gets filled in by whatever he calls himself, or whatever Lily called him ("Lucky").
+4. Best: the cough reflex firing mid-run ("ready, the way it always went when the cough came. / Nothing came."). She didn't see that coming and it lands. Worst: the heart giving power, which the book page all but told her.
 
-## Verdict reasoning
+## Problems and fixes
 
-All three click next. Two readers (A and B) named the same soft stretch, the root-hollow wait, but both rated it a skim/mild dip, not a dead stretch that loses them; the birds and the status screen carry it. This is a soft spot, not a fail.
+1. Third "his teeth can't get through" beat in a row (moss, egg, hawk, now hide), with the jaw click copied from ch3. Fix: cut the second bite ("He tried higher up, along the back...") and the repeated click. Keep one bite that skids, then go straight to circling the goat. Or swap the failure for a new kind of weakness (he can't move the leg to reach a soft spot) so it isn't the same beat again.
+2. "EXP +1.50" then "EXP: 1.55" with nothing said about it. Readers who track numbers will read it as an error unless the 0.05 is meant to point somewhere (the egg?). If it's deliberate, give him a half-second of noticing it in the next chapter. If it isn't, make the numbers match.
+3. Heart equals power is easy to guess from the book page. It's not a reason to fail, because the genre wants it, but the chapter leans on the warmth too plainly ("like after the egg"). Fix: let the mystery do the work. Keep "EXP? For what? I didn't kill anything!" up front (it's the best question in the chapter), and keep the next chapters off a simple "every heart = more EXP" pattern.
+4. Minor: the wait in the roots before the screen (light going amber, checking the shoulder) could lose a line so the screen arrives sooner.
 
-## Fixes (optional, not blocking)
-
-- Root hollow: trim the waiting by 2-4 short paragraphs (e.g. merge "The light between the roots went yellow, then amber" with the shoulder check, or cut the shoulder-crust paragraph, since the itch already showed healing in the goat scene). Get to the second warmth and the full screen faster.
-- Birds rising: either let him catch one more sign of the beast (a sound, a smell on the wind) or cut it, so it doesn't read as a dangling threat. Keeping it is fine if the next chapter pays it off.
-- EXP dismissal: keep it to the two lines it is; do not lengthen it in revision.
+All three readers click next. They don't share a dead stretch (A: the hide-biting; B: none, at most the root wait; C: the warmth/power-up beat).
 
 VERDICT: PASS

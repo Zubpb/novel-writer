@@ -1,33 +1,34 @@
-chapter-sha256: efd1212d73271ba92dc1ec61ddd6b8fdf0c08139b989c016ce464833665697af
+chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
 
-# Progression check (CHECKER), chapter 0004, version c0004v1
+# Progression check, chapter 0004 (c0004v1), CHECKER mode
 
-Read: progression-check.md, chapter 0004, outline 0004, chapters 0001-0003, author-voice SKILL.md, bible/power-system.md, bible/system-math.md (relevant sections), bible/characters/mc.md, `tools/stats.py log --from 0001 --after 0004`, `tools/stats.py sheet --after 0004` (and `--after 0003` for the before values).
+Read: chapter 0004, outline 0004, author-voice SKILL.md, progression-check.md, bible/characters/mc.md, bible/power-system.md, chapters 0001-0003, `stats.py log --from 0001 --after 0004`, `stats.py sheet --after 0004` and `--after 0003`.
 
-## 1. Growth this chapter: yes, the batch's first big jump
-EXP 5 to 155 (`【EXP +150】`), Strength 150 to 270, Toughness 204 to 294, Endurance 156 to 246. Speed and Senses unchanged, as planned (Speed is what costs him the lizard in 0005).
+## 1. Growth this chapter
+Yes, the first big jump of the book: EXP 0.05 to 1.55, Strength 1.50 to 2.70, Toughness 2.04 to 2.94, Endurance 1.56 to 2.46. After three chapters of failures (egg he couldn't bite, hawk's feathers, torn claw) this is the right moment for it.
 
-## 2. Earned: yes
-His teeth fail on the hide (the same jaw click as the egg, so the failure is a repeat, not a new excuse), and he gets the meal only by climbing into a fresh kill's ribcage, gagging, with the owner possibly near. Nerve and disgust pay for it. It is scavenged, but the risk is real and on the page (fresh marrow, the footprint), so it doesn't read as free.
+## 2. Earned
+Yes. His teeth fail on the hide (same click as the egg). He has to squeeze inside a giant's fresh kill, gagging, flies in his cheek wound, and he keeps eating while knowing the killer may return. Risk plus nerve plus a clever choice (eat from the opened inside). Not free.
 
-## 3. Felt and seen: yes
-- Felt: the heat spreading into all four legs and the shoulder, burn turning to itch; the long run where his chest gives out far later than his old life (and far later than chapter 2, where swearing alone ran him out of breath); the roots giving "far more easily than he'd expected"; the second warmth peaking while he hides.
-- Seen: the notice once at the meal (doubted, which is right for a first appearance), then the full sheet at the peak. Big jump, proper moment.
+## 3. Felt and seen
+- Felt: warmth far bigger than the egg's, down all four legs, the shoulder burn turns to itch; the run on three legs with the cough that never comes (Endurance, tied to his old body, done as one action); he runs much further than his ribs should let him; a root bends and the dirt gives under his shove (Strength). The second warmth peak, hot right through and shaking, gives the sheet a physical moment.
+- Seen: `【EXP +1.50】` at the meal, doubted, then the full sheet at the end. The big jump gets a proper moment.
+- Minor note (not must-fix): the reader can't see the jump as a jump on the sheet, since this is the first sheet and there's no "before". That's fine for now. 0005 should give him or the reader a way to read the numbers as "more than before" (for example the next notice after a tiny meal, set against this +1.50), so the size of this gain lands in hindsight.
 
-## 4. Used: set up correctly
-The hide skid has a clear picture ("The hair where he'd bitten wasn't even flattened"), which is the "before" 0011 needs. The torn claw on three legs is still present for 0006's climb payoff. Nothing gained here is left unusable.
+## 4. Used
+Set up per the outline: 0006 (climbing over the spot where he hung by the torn claw) and 0011 (biting through goat hide after the molt, against the clear skid picture here). The root shove and the long run already show the gain a little in this chapter. No flag; later checkers should make sure 0006 actually stages the comparison.
 
-## 5. Rhythm: good
-0001-0003 were tiny (one egg, +5, an unseen Climbing rank). 0004 is the big jump; 0005 is planned as the tiny teaching step. No power-up in every scene: one meal, one notice, one sheet.
+## 5. Rhythm
+0001-0003: tiny gains and failures (Climbing Lv. 1 counted off-page, egg +0.05). 0004: the big jump. 0005 planned as the tiny teaching gain. Good small, small, big, small shape; no menu feel, nothing picked.
 
-## 6. Meaning: fits, kept quiet
-He doesn't stop to celebrate (he's running for his life, which is right). The one link to his life is "the way he'd always read his results", which ties the sheet to twenty years of hospital printouts without a speech. The bigger meaning beat (numbers going up for the first time) is correctly left for 0005, when he actually reads the stats.
+## 6. Meaning
+His reaction is grounded in his life: the cough reflex from chapter 1 (one action, no comment), reading the sheet "the way he'd always read his test results", waiting "in case it was still loading". No speech about getting stronger. The EXP doubt ("I didn't kill anything!") fits a gamer who has just been hit on the head. True to Luke.
 
-## 7. Numbers: match
-Every sheet line matches `python3 tools/stats.py sheet --after 0004` exactly (EXP 155, Strength 270, Toughness 294, Speed 300, Endurance 246, Senses 600, Climbing Lv. 1, `--` fields, Race ???). The notice `【EXP +150】` matches log event #8. No gain exceeds the engine.
+## 7. Numbers
+Every sheet value in the chapter matches `python3 tools/stats.py sheet --after 0004` exactly (EXP 1.55, Strength 2.70, Toughness 2.94, Speed 3.00, Endurance 2.46, Senses 6.00, Climbing Lv. 1). The notice `【EXP +1.50】` matches log event #8. "Two thirds of one egg" matches 0003 ("About two thirds left"). Speed unchanged at 3.00, which sets up the lizard he misses in 0005.
 
-## Flags (none must-fix)
-1. (Note for 0005, not this chapter.) This is the first sheet anyone has seen, so the reader has no "before" for Strength 270; the near-doubling is invisible on the page. The reader can only work out EXP 155 - 150 = 5 from the egg. Fix in 0005's reading of the sheet: let him (and the reader) feel the size of the change through the body against chapter 3 (the egg shell, the hawk's neck), not through an old number he never saw. Nothing to change in 0004.
-2. (Optional.) The roots beat ("far more easily than he'd expected") is the chapter's one direct Strength moment and it works. If a reviser wants it a touch sharper, he could notice the root bend under a shove that, that morning, would not have moved a bird's egg; only if it stays one line and doesn't break "doesn't stop to think about it".
+## Flags
+None must-fix.
+- Optional (for 0005, not this chapter): give the reader a way to see this jump as big, as in point 3.
 
 VERDICT: PASS
