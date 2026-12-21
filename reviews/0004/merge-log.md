@@ -30,3 +30,19 @@ No flips: this is the first merge.
 ## Revision: The author changed the system display to small numbers with decimals. Replace every system line in the chapter (the 【EXP +...】 notice and the sheet window) with the exact current engine output: python3 tools/stats.py log --chapter 0004 for the notice and python3 tools/stats.py sheet --after 0004 for the sheet. If any prose sentence quotes one of those numbers, update it to match. Change nothing else. python3 tools/check_numbers.py must pass.
 
 ## Revision: The growth numbers were rebalanced (engine data changed; the event log did not). (1) Replace every system line in this chapter (notices and sheet windows) with the exact current engine output: python3 tools/stats.py log --chapter 0004 for notices and python3 tools/stats.py sheet --after 0004 (with --only for a partial sheet, or the point between events for a mid-chapter sheet) for windows. (2) Fix every prose sentence that quotes or implies one of those numbers (a stat value, a ratio like 'eight beetles', 'nearly double') so it matches the new engine values; never repeat a system number in the narration, show his reaction instead (python3 tools/check_numbers.py must pass). (3) Apply .claude/skills/author-voice/tells-check.md to the lines you touch: no drum-roll fragments. Change nothing else in the story.
+
+## Round 1 merge
+
+Input: c0004v1 reports (this run). NOT PASS: tells only; all thirteen other checkers PASS. Output: c0004v2 (1,891 story words; paragraph_check and check_numbers pass). No earlier fix undone; the cough beat from the earlier merge is kept, only re-shaped.
+
+Tells must-fix:
+- 1, stacked verdict lines at the tooth marks ("Those were tooth marks." / "Whatever had done this had done it today."): **fixed**. Both cut. The "today" realisation is now his own panicked thought, tied to his day: *It was here this morning. While I was getting hit by a bird, it was down here eating.* Then he pulls his snout out and goes for tracks.
+- 2, "Nothing came." (cough beat): **fixed**. Merged into one paragraph of action: he waits for the cough, it doesn't come, his head swings back while his legs keep going. Heart beat kept.
+- 3, "More of them this time. And they stayed.": **fixed**. One sentence: "the lines were back in front of his eyes, more of them, and this time they didn't go away."
+
+Tells minor:
+- 4, "The warm, full feeling ... turned over into something cold.": **fixed** (cut; "He didn't take his foot out of the toe." carries it).
+- 5, "It annoyed him far more than it should have.": **fixed**. Now his voice: *That's MY goat.* / *Sort of.*
+- 6, "Name. Then two dashes..." / "Nothing loaded.": **fixed**. "He waited for the dashes after Name to turn into something. They didn't." then *Where's my name?!* (outline ending kept).
+
+Rejected: none. No conflicts between reports.
