@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0008 "Two Hoards" (1,761 story words): Luke bites his dragon's toe (nothing), eats the marmot in front of her (+0.08 EXP, Strength 2.76) and lies on the rest as his hoard; a pendant on a snapped chain lies among her bones (he reads it as someone she ate; she rumbles when he goes near); at night she circles the hollow and her tail puts him back when he tries to climb out. Passed all story checks, no open flags. New details in `outlines/0008.md` await the author.
+**Last chapter written:** 0009 "Room Service" (1,992 story words): Luke finds she ate his marmot, refuses the goat lump she chewed for him, fails three times to hold the bank against her with better and better root holds, then eats the lump facing the rock (+0.80 EXP, Strength 3.40, Toughness 3.43, Endurance 3.01); his skin starts to itch (first molt signs); at dawn she flies off and he sets out to eat the hawk. Passed all story checks, no open flags. New details in `outlines/0009.md` await the author.
 **Published up to:** none
 
 ## Working on now
@@ -38,7 +38,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 8 finished (final c0008v2, bookkeeping done); next chapter 9.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 9 finished (final c0009v3, bookkeeping done); next chapter 10.
 
 ## Phase 0 checklist
 

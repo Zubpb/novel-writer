@@ -86,3 +86,11 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - T01: not fed (the sheet shows only Strength; `Race: ???` etc. not read).
 - T13: not fed. T05, T18: not fed. T12: not fed. T20: not fed.
 - Small setups: the hospital's night nurse's rounds (his lying-still skill; the reader gets one hospital touch); the old printouts (his numbers only went the wrong way before); her scales "dull dark brown, like wet bark" (no jewel colours); the rumble felt in his ribs (before the hum, T19, after 0010); the tail that returns him (0009: the smothering); his bite through skin (2.97 against 2.5) pays off in 0011's goat hide.
+
+## Fed or touched in 0009 (final text c0009v3)
+
+- T21 fed (the foster mother): she chews the goat and drops the lump in front of him; pushes it after him each time he backs off; her teeth lift him by the scruff and "Her teeth hadn't pinched. Not even a little. He noticed that, and didn't think about it."; she never leaves him: "She didn't go away."; at dawn "Her head came round and looked at him for a long moment" before she flies off. Reread: a mother feeding a kitten that won't eat, and letting it try. His misreading: a smothering captor he must outgrow. The marmot "eaten" is a clearing-out of the nest on a reread.
+- T16 fed: eating gives EXP again, "【EXP +0.80】", against the first goat's 1.50: "*Because she chewed it? Because it was a smaller bit? Because this goat was worse?*" (the "same food wears out" rule builds later). Strength 3.40.
+- T01 fed (lightly): the sheet shows only the three moved lines; no new reaction to Name/Race.
+- T18: not fed. T19: pendant not mentioned (rule: shown at most twice, done). T05, T12, T13, T20: not fed.
+- Small setups: the three root holds (jaws plus four feet) pay off as `【Clinging Bite Lv. 1】` and the hawk hold in 0010; the itch and the lifted grey scales with something paler under them pay off in the 0011 molt ("a scab that was ready to come off"); the shoulder cuts torn a fourth time (0010 should hurt him somewhere new or let the molt deal with them); the hawk "in a crack above the cloud" returns in 0010; the hospital tray, one clause: "For years someone else had held the spoon." (T18 / the wound of being fed); "*Not the eggs, this time.*" (the hawk's grudge becomes personal).

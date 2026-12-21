@@ -72,3 +72,8 @@ No human has ever got into the region. The foster mother is only reachable when 
 - The rib lump came from low on one of the mother's ribs (rust-stained, pitted bone where it was torn off). The lump itself lies in the dark at the back of the cave.
 - A hollow under a rock overhang on the forested shoulder below the cloud: deep and dim, floor of snapped and trampled branches, old gnawed bones, smelling of the foster mother's meat smell; one opening, across which she lies.
 - Marmots live here (brown, blunt-faced, round-eared, fatter than a hatchling).
+
+## Added by 0009 (the hollow and its bank)
+
+- An earth bank stands beside the overhang, stuffed with tree roots from the trees on top, "sticking out of the dirt like wires out of a wall": thin pale roots near the surface, a leg-thick root running along the ground, a neck-thick root diving deep at a slant into the foot of the bank. Bare hard earth on the slope in front. After day 6 there is a raw square hole in the bank where she heaved a slab loose into the hollow.
+- Long-haired goats with curling horns graze nearby (she kills one at dawn on day 6). There is no water in the hollow; Luke's water is elsewhere on the slope (not shown).

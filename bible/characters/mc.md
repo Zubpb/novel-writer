@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 8 (day 5, night).
+After chapter 9 (dawn of day 7, just leaving the hollow).
 
-- **Place:** the hollow under the overhang on the forested shoulder below the cloud (her nest: trampled branches, old gnawed bones, her smell). He is at the back against the rock, next to the marmot. She has curled all the way round the hollow against the back wall, nose meeting tail where the way out was; there is no gap. Her tail has just put him back after he climbed halfway over it.
-- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot a third time on her tail; cheek split; sore ribs; torn claw and toe tucked up on one front foot; cut across the pad of his good front foot. Jaw sore, no longer numb. Wounds still do not close on their own. Wings folded and useless. Stomach full and tight from the marmot.
-- **Hunger / thirst:** fed today (about 0.75 kg of marmot, all he could fit; one mouthful would not go down). No drink since the pool before the flight. The rest of the marmot (most of it, bigger than he is) is under him as his hoard; he cannot carry it far.
-- **Items:** most of the marmot carcass in the hollow, dragged to the back (his). The rib lump is still in the dark of the cave, up the mountain. Storage will not take anything.
-- **Knows:** everything from chapter 7. Plus: she is dull dark brown like wet bark, far bigger than the goat, with yellow-green eyes; her toe is as hard as a roof tile and his bite does nothing to it; she did not stop him biting, did not take the marmot, let him eat it and keep the rest; his bite goes through marmot skin when he gets a fold to the back of his jaw; eating the marmot gave 【EXP +0.08】 (Strength 2.76), worth "eight beetles"; there is a small metal pendant on a broken chain among her bones, so people made things here, now or long ago; she is faster than she looks and rumbles low if he goes near it; at night she will not let him leave, and her tail lifts him back without her waking.
-- **Believes:** she ate whoever wore the pendant. The larder theory is wobbling ("starting to look stupid") but he has no better one. Still believes he is defective; does not know the secrets. There are or were people in this world (from last year or a thousand years ago, he cannot tell). Mum and Dad, Lily and the funeral: unchanged. He knows how to lie still in the dark and wait (the night nurse).
-- **Can do:** everything from chapter 7, plus bite through marmot skin and eat a whole animal's worth in one sitting; he can climb a dragon's scales by their edges but not get past her. Still cannot bite scale, hide, feathers or beetle shell, fly, make fire, run with the marmot, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
-- **Feeling:** wary and full, stubborn (the marmot is his), still frightened but no longer sure she will eat him; wants out, or at least to understand what she wants.
+- **Place:** leaving her hollow under the overhang on the forested shoulder below the cloud, heading for water first, then up to the hawk's crack above the cloud. She has flown off hunting (first time she left him alone). The bank beside the overhang has a raw square hole where the third root came out.
+- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot a fourth time in the third root hold; cheek split; sore ribs; torn claw and toe on one front foot, burned when he dug in; cut pad on the good front foot. Wounds still do not close on their own. Wings folded and useless. Tired from three failed holds. Skin itching along spine and jaw, a few grey leg scales lifted at the edges with paler skin under (the first signs of the molt; he does not know what it is). Stomach holds the chewed goat lump (about 0.14 kg).
+- **Hunger / thirst:** fed yesterday evening (goat lump, cold). Very thirsty: no drink since the pool before the flight, tongue "like a sock".
+- **Items:** none. The marmot is gone (she ate it). The rib lump is still in the dark of the cave. Storage will not take anything.
+- **Knows:** everything from chapter 8. Plus: she ate his marmot and brought a goat; she chews food and puts it in front of him; she puts him back every time, by scruff, root or ground; her teeth do not pinch; she will not let him leave and will not let him go hungry; a deep root bitten across at the back of the jaw with all four feet dug in holds against her pull (though she can shove the ground itself); her chewed goat lump gave 【EXP +0.80】 while the first goat gave 1.50 (he cannot tell why: because she chewed it, a smaller bite, a worse goat); Strength was 2.70 when he first saw it, 2.76 yesterday, 3.40 now; bigger things seem to pay more; the hawk is the one thing that beat him fairly and lives above the cloud.
+- **Believes:** the larder idea is no longer stated; he treats her as something he cannot beat or leave and that feeds him like a patient. Wants to earn his own food and not be fed. Still believes he is defective; does not know the secrets. He still thinks the pendant belonged to someone she ate. Mum and Dad, Lily and the funeral: unchanged. He does not know what the itch means.
+- **Can do:** everything from chapter 8, plus hold a deep root with jaws and feet (practice only, no skill notice yet). Still cannot bite scale, hide, feathers or beetle shell, fly, make fire, move her, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
+- **Feeling:** furious and humiliated (he ate out of her mouth and it paid him his best gain), stubborn, itching and sleepless, petty on purpose: he will go and eat the hawk.
 
-**Sheet (python3 tools/stats.py sheet --after 0008; on the page in 0008 only the notice 【EXP +0.08】 and the Strength line):**
+**Sheet (python3 tools/stats.py sheet --after 0009; on the page in 0009 only the notice 【EXP +0.80】 and the Strength, Toughness and Endurance lines):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -55,13 +55,13 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 1.64
+EXP: 2.44
 Storage: --
 
-Strength: 2.76
-Toughness: 2.95
+Strength: 3.40
+Toughness: 3.43
 Speed: 3.00
-Endurance: 2.53
+Endurance: 3.01
 Senses: 6.03
 
 Skills:

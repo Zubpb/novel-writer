@@ -189,5 +189,36 @@
     "strain": "hard",
     "result": "fail",
     "note": "over her tail; the tail puts him back"
+  },
+  {
+    "chapter": "0009",
+    "day": 6,
+    "event": "lose_item",
+    "item": "marmot carcass",
+    "from": "stash:her nest",
+    "note": "she ate the rest of his marmot in the night"
+  },
+  {
+    "chapter": "0009",
+    "day": 6,
+    "event": "use_skill",
+    "skill": [
+      "bite",
+      "climbing"
+    ],
+    "strain": "limit",
+    "result": "fail",
+    "count": 3,
+    "note": "teeth in a root, all four feet braced; she pulls him free anyway"
+  },
+  {
+    "chapter": "0009",
+    "day": 6,
+    "event": "eat",
+    "thing": "mountain goat",
+    "carcass": "goat-0009",
+    "portion": 0.16,
+    "kg": 0.1372,
+    "note": "her chewed lump: part of the heart"
   }
 ]
