@@ -1,37 +1,38 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
-# Reader simulation, chapter 0010 "Round Two" (v3)
+# Reader simulation: chapter 0010 "Round Two" (v3)
 
-Read: synopsis (book page), L1 summaries 0001-0005, chapters 0006-0010 in full.
+Read: book page, L1 summaries 0001-0005, chapters 0006-0010 in full, per `tools/context.py 0010 --arc 01 --role reader`.
 
 ## A. The binge reader
 
-1. Attention dip: barely. A short sag at "After that there was only waiting." (the yawn and pressing the toe into the twigs). It is two paragraphs and it pays off by putting him on edge when she arrives, so it costs little. The descent ("He climbed slowly. Everything hurt...") reads as a quick bridge, not a dip.
-2. Clicks next: yes. The sheet going blank ("Strength: --") plus loose teeth and a new claw is a proper evolution hook. A wants to see the new numbers.
-3. Expects: a full molt over the next chapter, new scales and teeth, the stats coming back higher (or recalculating), maybe the Race line filling in.
-4. Best: the crack fight. He planned it ("The lip's where she wins"), her wings jam, he gets under the beak, and "Clinging Bite Lv. 1" is earned straight from the root-holding failures of chapter 9 ("Not dirt this time. Rock didn't come up out of the ground."). Visible, earned power-up. Worst: small numbers nit. Popups were 1.56 + 0.08 + 0.80 + 0.44 + 0.57 = 3.45, the sheet says 3.48, and the egg he eats this chapter shows no popup. A numbers reader will assume the egg paid 0.03 silently, but every other meal got a line, so it looks like a slip.
+1. Attention dip: "Then he waited. The sun came in at an angle..." A short lull. Waiting in the nest and nearly falling asleep is something this reader has seen in every ambush scene, and they skim it. It is short (four lines), so they don't lose the thread.
+2. Clicks next: **Yes.** The ending decides it. Scales coming off, loose teeth, a new claw, and the stat block going to dashes is a moult, but a blanked sheet is a new twist on the genre's usual "level up" screen. They want to see what comes back.
+3. Expects: a moult or evolution over the next chapter or two, the stats coming back much bigger, maybe Race or Name filling in. The brown dragon guards him while he's helpless.
+4. Best: the rematch payoff. The egg that took a tail-whip in ch3 now crunches at the first bite, and the neck that stopped him "like boot leather" now gives. The progression you can feel, without needing numbers. Worst: the post-kill "*And killing pays now?*" beat, which raises the question and drops it right away ("no room in his head to wonder"). This reader tracks the EXP rules and wants one more line of him chewing on it.
 
 ## B. The bus reader
 
-1. Attention dip: none in this chapter. Short scenes, a clear goal from the end of chapter 9, a fight, a cool "I'm not hiding it" beat, then a creepy-fun night.
-2. Clicks next: yes. "His stats are gone and his teeth are falling out" is a phone-screen cliffhanger.
-3. Expects: he's shedding into a bigger/stronger form; the brown dragon will be there for it and maybe that's why she's keeping him.
-4. Best: "Oh, NOW you break. Last time you nearly cost me my tail!" and the egg bursting over his chin, funny and shows he got stronger without a number. Also him sitting up and eating the hawk in front of her. Worst: "Then he left it where it was." about the last egg. B doesn't connect it to chapter 3 (that was summary-level memory) and it reads as a pause with no reason. Minor.
+1. Attention dip: none that stops them. The fight in the crack moves fast. A light wobble at "She'd eaten his marmot. He dropped flat over the hawk...": the jump from her arriving to the marmot grudge reads a little abruptly on a phone. It's funny once they get it.
+2. Clicks next: **Yes.** A fun beat they want more of: the petty-revenge kill paid off, he's growing teeth and claws back, and something is happening to his body tonight.
+3. Expects: he wakes up changed (a different colour, bigger, maybe a new skill). The big dragon is clearly mothering him and he'll have to admit it soon.
+4. Best: "*No. I killed this one.*" He gets off the hawk and eats facing her, sitting up. It's a good character beat that pays off the marmot fight. Worst: the line "What he did have was the itch" at the start reads oddly ("did have" against what?) and the climbing opener is mostly recap of ch6.
 
 ## C. The "I called it" reader
 
-1. Attention dip: the opening climb ("The first night this cliff had cost him a claw...") because C knew from chapter 9's last line he'd win this fight, so the approach has little doubt in it. It moves fast enough to survive.
-2. Clicks next: yes. C called the molt from chapter 9 ("Under its edge there was something paler"), and the scales and teeth are what C expected, but C did not call the stats going blank, nor the dragon showing up at the crack to watch and then escort him down without grabbing him. Those two are fresh. "And killing pays now?" (beetle kill paid nothing, hawk kill paid) is a rule question C wants answered.
-3. Expects: the molt resets/reveals the stats; the "killing pays" rule ties to how strong the prey is relative to him, or to the system only counting real fights; the brown dragon is raising him and will start letting him off the leash.
-4. Best: "She never took him by the scruff." A quiet change in the relationship C didn't see coming after three chapters of being carried back. Worst: the molt itself is telegraphed; only the blank sheet saves it.
+1. Attention dip: the opening climb ("The first night this cliff had cost him a claw... Now they were steps"). The cliff got easier in ch6 already, so "he's stronger now" isn't news. They called the hawk leaving on cue and him getting into the crack.
+2. Clicks next: **Yes.** They had the moult figured out from the ch9 itch, but the sheet going blank, with even his memorised Strength gone, is something they didn't call. They want to know whether it means a race change or something worse. The new claw under the old one is a good last image.
+3. Expects: a skin shed into a new scale colour (they suspect not grey: "the same nothing colour, only paler"), stat reset or big jump, and Race "???" resolving. They expect the brown dragon is not his mother but has adopted him, and the necklace in her bones (ch8) means people come later.
+4. Best: the final turn from loose teeth to the new pale claw tip. It flips fear into hope in one line. Worst: the brown dragon escorting him down the cliff "a little below and to one side". It's a repeat of the ch6 image and her motive is starting to feel obvious. They called "she's protecting him" two chapters ago, so the book needs to start paying that thread off with something they didn't guess.
 
-## Verdict reasoning
+## Problems and fixes
 
-All three click next. No shared dead stretch (A's waiting moment and C's opening climb are different and both short).
+1. (Minor, A) "*And killing pays now?*" is dropped in one line. Fix: give it one more beat, e.g. he compares it to the beetle (the beetle kill gave nothing, this kill gave 0.49) and lands on a guess, even a wrong one. Readers who track the rules will want the guess on the page.
+2. (Minor, B) "She'd eaten his marmot. He dropped flat..." is abrupt. Fix: tie the thought to the action, e.g. "She'd taken his marmot. She wasn't having this." and then the drop.
+3. (Minor, B/C) The opening climb repeats ch6's "the cliff is easy now" point, and "What he did have was the itch" doesn't follow from anything. Fix: cut the climb to two lines and open on the itch or the plan.
+4. (Watch, C) The brown dragon's "protect, wait, escort" pattern is now in four chapters in a row. It isn't a problem in this chapter, but the next chapter or two should give her a turn the reader didn't call.
 
-Problems (minor, none blocking):
-- EXP total 3.48 vs popups summing to 3.45; the egg gives no popup. Fix: either show a small "【EXP +0.03】" after he drinks the egg, or make the sheet read 3.45.
-- The left egg reads as unexplained to a reader who doesn't hold chapter 3 in memory. Fix (optional): one beat of why, in story terms, e.g. a glance that links it to his own shell, without stating a feeling.
+No dead stretch is named by two readers. All three would click next.
 
 VERDICT: PASS

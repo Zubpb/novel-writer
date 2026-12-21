@@ -1,4 +1,4 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
-paragraphs: 107, median 15, mean 18, <=25 words 78%, max 70
+paragraphs: 84, median 19.5, mean 22, <=25 words 67%, max 70
 paragraphs: ok

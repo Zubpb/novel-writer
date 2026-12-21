@@ -1,13 +1,17 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # Foreshadow delta check, chapter 0010, version c0010v3
 
-Read: role file, v2 report, v3 diff, the changed paragraph (victory beat after the hawk stops moving).
+Read: role file, my v2 report (PASS), the v3 diff.
 
-- Change: the lines "He tried to lift his head to tell her so... He told her lying down." are cut, and the thought "*I won. You threw me off a cliff, and I won.*" is trimmed to "*I won.*". The silent laugh at a dead bird stays.
-- Effect on plants: none. The cliff callback to 0003 was a flavour line, not a plant or payoff; the 0003 hawk-kick is still canon and the kill still follows from it. T01, T16 (EXP question, no theory offered) and T21 (hawk eye going to egg and him, foster-mother, no reaching in) are untouched. Secret #4 and the 0011 molt/colourless-scale plan untouched. Torn-claw and teeth payoffs untouched.
-- No contradiction with any secret or the future plan. No pointed hints added. Threads touched unchanged from v2: T01, T16, T21, secret #4.
+Checked:
+- Egg crack: two sentences merged into one. Wording only; the bite, the shell giving way and the silent opening are unchanged.
+- Hawk in the crack: "She couldn't get above him in here" became the thought "She can't get over me in here." Same fact, now in his head. It is a fight-tactics observation about the hawk, not a hint at the dragon-mother thread. No new canon, no contradiction.
+- Mother's arrival: "wind changed ... something huge had come down" became "the wind gusted in and the light went dark, and he looked up into a head with dull brown scales and yellow-green eyes". Same description, same beat. T21 (she stays beside and below, never carries him) is untouched. Nothing about her is revealed beyond what v2 already showed.
+- "She'd eaten his marmot" now joins the next sentence; "No. I killed this one." replaces the narrated line. His protectiveness over the kill reads as the same ordinary habit as before; nothing is spoiled or newly pointed.
+
+Threads touched, unchanged from v2: T01, T16, T21, secret #4, torn-claw and loose-teeth payoffs.
 
 No flags.
 

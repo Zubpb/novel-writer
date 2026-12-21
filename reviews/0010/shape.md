@@ -1,16 +1,18 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # Shape check, 0010 (c0010v3, delta)
 
-Checked: the diff (one passage in the post-kill beat) and the surrounding lines. The merge cut "He tried to lift his head to tell her so... He told her lying down." and shortened the thought to "*I won.*". Run: tools/wordcount.py gives 1900 story words (v2: 1934), inside 1,500-2,000.
+Checked: role file, v2 report, the diff, and the changed paragraphs in context (egg-bite, crack thought, hawk-scene arrival). tools/wordcount.py: 1834 story words, inside 1,500-2,000.
 
-Length: PASS, 1900.
-Opening: unchanged. PASS.
-Ending: unchanged, still "the hard, pale tip of a new one." PASS.
-Payoff: the win still lands: "*I won.*" then the soundless laugh at a dead bird. Kill beat, eating-in-the-open change and the new claw all intact. PASS.
+Changes: the egg-bite sentences merged; two narrated lines turned into italic thoughts ("She can't get over me in here.", "No. I killed this one."); the "wind changed / something huge came down" beats collapsed into one sentence where he looks up mid-mouthful, with the marmot line joined to his drop over the hawk.
+
+Length: PASS, 1834.
+Opening: untouched. PASS.
+Ending: untouched (new claw tip). PASS.
+Payoff: kill, eating, loose teeth, new claw intact; the "No. I killed this one." thought keeps the hide-the-kill-vs-face-her turn clear. PASS.
 Hook: unchanged. PASS.
-Pacing: the cut removes a small stalling beat (trying to lift his head); the flow from "slowly it got into his head that she wasn't going to" into "*I won.*" is cleaner. Nothing rushed past. PASS.
+Pacing: the arrival is quicker and still lands; the mother's presence, the marmot reveal and his reaction all stay in order. PASS.
 
 No flags.
 

@@ -1,27 +1,15 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
-# Fun check (CHECKER), c0010v3
+# Fun check (CHECKER, delta), c0010v3
 
-## Big moments
-- The egg goes through (before-and-after): gets a reaction. Good.
-- First bite goes in: one felt line (blood in his mouth), no fun beat, right for danger.
-- The kill: the wheezing, soundless laugh "at a dead bird" that hits the belly cut. Honest, bitter, in action. Best beat in the chapter.
-- "*And killing pays now?*": honest confusion at the system, plain. Good.
-- Foster mother at the opening: he drops flat over the hawk growling through feathers, then gets up off it because he killed this one himself and eats sitting up where she can see every bite. Petty and proud, shown in action. Good.
-- Molt / sheet: fear handled as behaviour (checking, tongue on teeth, "It's just loading"). Right mood, no joke needed, except the line flagged below.
+Checked: role file, my v2 report, the diff and the hawk/crack passages in context.
 
-## Retell moment
-Laughing without sound at a dead bird with his belly torn open, then, when the dragon's head fills the crack, lying on the kill to hide it, stopping, and eating it in front of her instead.
+- Egg bite: two paragraphs merged into one sentence. Plain action, no joke touched.
+- Crack: "She couldn't get above him in here." became the thought `*She can't get over me in here.*`. It is a tactical read in danger, plain, not a quip. No fun beat in a danger moment. Fine.
+- Hawk/marmot: the opening now reads "halfway through a mouthful when the wind gusted in and the light went dark". The "She'd eaten his marmot" beat and the growl through a mouthful of feathers are kept, now in one paragraph. The pettiness (growling at her over his stolen marmot while sitting on the hawk) is intact and shown in action. `*No. I killed this one.*` replaces the narrator line "He wasn't going to hide it under him." That is better: his own plain thought, no narrator wink, no punchline. The sit-up-and-eat-facing-her action still carries the beat.
+- Retell moment (silent laughing at the dead bird, hiding the kill, stopping, eating it in front of her) is unchanged and still lands.
 
-## Must-fix
-1. `*So much for jewel colours.*` (molt scene). A callback quip to 0008's setup, in the beat the outline and mc.md keep free of humour: a new symptom read through twenty years of illness ("the humour stops near his illness"). It turns his fear into a shrug for one line and fights the heart beat. Fix: cut the line. "Where it had been there was more of the same nothing colour. Paler. Softer." already shows it; go straight to "He licked the leg again, and two more came off."
+No rejected humour shapes introduced. No beat lost or moved into grief or danger.
 
-2. `*Too small for you, is it.*` (foster mother at the opening). A composed one-liner taunt; per this role's blind-spot rule an uncertain quip counts as one. The pettiness is already carried by what he does (refusing to hide the kill, eating where she can see every bite, facing her). Fix: cut the line, so "Her eye went over the dead hawk, and over the egg by the wall, and back to him." runs into "She waited."
-
-## Should-fix (not blocking)
-3. `*Oh, NOW you break. Last time you nearly cost me my tail!*` The first half is the right honest reaction to the gap right in front of him. The second half is a callback to 0003 built for the joke, and an exaggeration (the tail only went numb). Fix: `*Oh, now you break.*` and stop.
-
-No joking in the fight, the bleed-out or the molt fear apart from flag 1. No rejected shapes in the action beats.
-
-VERDICT: NOT PASS
+VERDICT: PASS

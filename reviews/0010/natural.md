@@ -1,18 +1,15 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # Natural check (delta), chapter 0010, version c0010v3
 
-Read: forced-check.md, my v2 report, c0010v3.diff, and the changed paragraph with the lines around it.
+Read: forced-check.md, my v2 report, c0010v3.diff, the changed passages (egg bite, crack fight, hawk and mother arrival).
 
-## What changed
-The failed attempt to lift his head and tell her, plus "I won. You threw me off a cliff, and I won.", became a single thought: "*I won.*"
-
-## Checks
-- "I won." comes straight after the slow realisation that she is not getting up. Cause is in the scene. Size is right: shorter and plainer than before, with no meaning line and no restated grudge.
-- The silent laugh still stops against the belly cut. The cut was set up earlier in the chapter, so the seam holds. The laugh no longer depends on the removed "told her lying down" beat.
-- The cliff grudge from 0003 is no longer spelled out here. That loses a small callback but nothing forced remains. Nothing downstream relies on it: "And killing pays now?" and the beetle line follow fine.
-- No new beat, object or reaction was added. No heart, growth or fun beat is affected.
+## Checked
+- Egg bite: two paragraphs joined into one sentence. Same beat, same cause (his bite goes through where he braced for resistance). No change.
+- "She can't get over me in here." now an italic thought in place of narration: same beat, directly triggered by her wings jamming in the crack. Matches the chapter's other italic thoughts (lines 13, 15, 33, 41); no seam.
+- Mother arrival: "Then the wind changed" / "Something huge had come down" replaced by a mid-mouthful interruption with the same head description. Cause is the same (she arrives at the opening). "She'd eaten his marmot" now follows at once; still a natural reaction to seeing her, and his growl and flattening over the hawk come straight from it. No new event, no change of size.
+- "He'd killed this one himself. He wasn't going to hide it under him." became the italic "No. I killed this one." Same beat, same trigger (he catches himself lying on the kill as he did with the marmot); it is also the first spoken-in-head echo of "I won", which gives the emotion earlier cause. No bolted-on meaning line.
 
 ## Flags
 None.

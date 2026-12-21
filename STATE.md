@@ -38,7 +38,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 DONE (2026-12-21). All ten chapters written on the lean story pipeline and sent. Open: 0010 fun flag (three quips), the taste calls under "Decisions waiting on the author". Next: wait for the author.
+Restart run 0001-0010 DONE (2026-12-21), then revised: growth rebalance, tells fixes, ch9 ick lines cut, ch10 quips cut. All ten pass the gate and were resent. Next: wait for the author.
 
 ## Phase 0 checklist
 

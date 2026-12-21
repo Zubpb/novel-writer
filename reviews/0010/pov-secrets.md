@@ -1,14 +1,17 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # 0010 c0010v3: point of view and secrets delta check
 
-Read: role file, my v2 report, c0010v3.diff, the changed paragraph.
+Read: role file, my v2 report, c0010v3.diff.
 
-- The merge cuts "He tried to lift his head to tell her so... He told her lying down." and trims the thought "I won. You threw me off a cliff, and I won." to "I won." Only removal and shortening; nothing new is added.
-- Point of view: "I won." is his own conclusion from the fight he just lived. No foresight, no outside knowledge. The silent laugh at a dead bird is unchanged.
-- Secrets: nothing touched. The cut "threw me off a cliff" line was his own reading of 0006, so losing it removes nothing that hinted at a secret and adds nothing. No dragon-mother or Lily material. Secret #1 ("Killing pays now?") unaffected.
-- Original story: nothing borrowed from Shadow Slave.
+- Egg bite: two paragraphs merged into one sentence. Same events he felt and saw. No new knowledge.
+- "She couldn't get above him in here." became the thought "*She can't get over me in here.*" It is his own tactical reasoning from what he sees (her wings jammed on the walls). No narrator foresight.
+- Arrival of the head: merged into one sentence ("the wind gusted in and the light went dark, and he looked up into a head with dull brown scales and yellow-green eyes"). Everything is seen from where he is. It drops the narrator's "Something huge had come down on the cliff", which removes a piece of outside knowledge, so it is cleaner. "She'd eaten his marmot" is unchanged in meaning.
+- "He'd killed this one himself. He wasn't going to hide it under him." became "*No. I killed this one.*" It is his own thought and fits what he lived.
+- Feelings: nothing about a dragon mother or Lily touched. No grief added. His relation to her stays what he has observed.
+- Secrets: nothing touched or added. No pointed hints.
+- Original story: nothing borrowed.
 
 Threads: unchanged from v2 (T01, T16, T21 fed; secret #4 touched quietly).
 

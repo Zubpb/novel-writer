@@ -1,17 +1,15 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # Stakes delta check, 0010 (c0010v3)
 
-Read: stakes-check.md, my v2 report, c0010v3.diff, the changed paragraph in context.
-
-Change: in scene 4 (after the kill) the beat where he tries to lift his head and the belly cut pulls him flat, plus "He told her lying down" and the longer thought, are cut to the single thought "I won."
+Read: stakes-check.md, my v2 report, c0010v3.diff, and the changed paragraphs in the chapter (egg crunch, crack fight, hawk meal and mother's arrival).
 
 Checked:
-- Scene 4 stake and size: still right. He is shaking, cheek open, belly wet, torn toe throbbing, looks like the one who lost, and waits for her to get up. The wheezing laugh that hits the belly cut and stops, and him lying in the feathers, still carry the injury and the barely-won state.
-- Carry-over: the belly cut is still felt in the next line, so no reset. The lost "pulled flat" beat was a small extra body beat, not the only one; the scene's size is unchanged.
-- Needs and world hardness: untouched. Scenes 1-3 and 5-6 unchanged, so the v2 verdicts stand.
+- Egg bite: two sentences merged. Braced jaw, shell giving way, yolk, freezing and waiting for the scream are all intact. No stake or reaction lost.
+- Crack fight: "She couldn't get above him in here" became his thought "*She can't get over me in here.*" Still tied to the jammed wings, the beak still comes down, cheek reopens, he throws himself forward. The thought is his reasoning under attack, so the fear stays in his actions. Size right.
+- Hawk meal: the warmth and burning itch carry over. Arrival now catches him mid-bite, which is more immediate than the old "wind changed" beat. Guarding the hawk with a growl through a mouthful of feathers, then stopping and deciding not to hide the kill, is intact, now as his own thought. Hunger still drives him (he keeps eating in front of her). Her waiting and not reaching in keeps the danger readable through his posture. Carry-over fine.
 
-No new flags. The three optional v2 suggestions are unaffected by this diff.
+No new flags.
 
 VERDICT: PASS

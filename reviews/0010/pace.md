@@ -1,20 +1,20 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
 # Pace delta check, 0010 (c0010v3), CHECKER
 
-Read: role file, my v2 report, the diff, the changed region (aftermath after the kill).
+Read: role file, my v2 report, the diff, the changed regions (egg crunch, walls scene, hawk meal and mother's arrival).
 
 ## Change
-Three paragraphs ("He tried to lift his head to tell her so...", "He told her lying down.", "*I won. You threw me off a cliff, and I won.*") became one line, "*I won.*". The "wanted to tell her" detour is gone. The paragraph before it already carries exhaustion and waiting for her to get up; "I won" now lands right after it, then the silent laugh and "And killing pays now?" follow unchanged.
+- Egg crunch: two short paragraphs merged into one. Beat intact, no new information.
+- Walls scene: flat narration "She couldn't get above him in here" became his thought "*She can't get over me in here.*" Same beat, now in his head. KEEP (4).
+- Hawk meal: "wind changed / something huge came down / head filled the opening" merged into one sentence with "halfway through a mouthful"; the "She'd eaten his marmot" line joined to his dropping flat over the hawk; "He'd killed this one himself. He wasn't going to hide it under him." became "*No. I killed this one.*". Reveal, his reaction and the decision all stay, with fewer paragraphs. No dead text added, nothing squashed flat; his reaction to the marmot is kept.
 
 ## Checks
-- P: "*I won.*" KEEP 3/4. It is his triumph reaction, kept at full size, not squashed to a report. It is short because the shaking paragraph before it did the setup.
-- Dead runs: none. The aftermath still changes each paragraph (exhaustion, triumph, painful laugh, beetle question, egg).
-- No new dead text; net removal of a repeated beat (lift head, tell her).
-- Never-cut items: the "I won" reaction, the laugh and "Killing pays now?" all remain. The cut dropped "You threw me off a cliff", a small fun/defiance line; flagging only as a possible conflict with the fun check, optional to restore as a half-line if that checker wants it. Not a pace issue.
-- SQUASH/CUT: the same single optional suggestion as v2 (the "At the bottom he drank" line), 1 of 107 paragraphs.
-- Length: 1,900 story words (target 1,500-2,000). Paragraph check: ok (max 70).
-- Opening unchanged; v2 opening verdict stands.
+- Opening unchanged; earlier opening verdict stands.
+- No dead runs, no new SQUASH or CUT, no Never-cut item squashed.
+- Length: 1,834 story words (target 1,500-2,000). Paragraph check: ok (max 70, median 19.5).
+
+No conflicts to report.
 
 VERDICT: PASS

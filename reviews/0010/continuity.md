@@ -1,20 +1,20 @@
-chapter-sha256: dd749300aad6cf5d4b56457d82af6569f0aa4d65d30c06526b44ec7592dabfa8
+chapter-sha256: 342581103ee7fd0fb671afb6a639de75da0db90be8beb8912fa7a83cb26164a5
 
 
-# Continuity delta check, 0010 "Round Two", version c0010v3
+# Continuity delta check, 0010, version c0010v3
 
-Read: role file, my v2 report, c0010v3.diff, lines 112-140 of the chapter, plus a grep of every lie/lay/flat/lift/get-up line.
-
-The diff only removes three lines (he tries to lift his head to tell her, the belly cut pulls him flat, "He told her lying down.") and shortens the thought to "*I won.*" Nothing else changed.
+Read: role file, my v2 report, c0010v3.diff, chapter lines 30-66 and 100-140.
 
 ## Checked
 
-- Position: he is already lying beside her in the feathers (line 119) before the cut paragraphs, and he stays lying through the laugh (line 125). Removing "pulled him flat" leaves no gap; he never stood up in between.
-- Body: the belly cut is still established before its later use (line 118 "his belly was wet"), and line 125 still refers to "the cut on his belly", so the wound persists from the talon hit through to the night scene. The torn claw and open cheek in line 118 are untouched.
-- Time and objects: no change to the day count, eggs, the last egg, or the hawk's state.
-- Canon and new facts: the change adds nothing and removes nothing from my v2 new-canon list. The thought "I won" no longer says "You threw me off a cliff", which still matches 0003 and 0009 either way (nothing depends on it).
-- Flags 1-3 from v2 (the "two lines" Skills nit, eggs "in their scrape", the trickle place fact) are in lines outside this diff and are unchanged, so they stay as non-blocking notes.
+- Egg bite: two paragraphs merged into one sentence. Same facts: teeth through shell, crunch, half the egg over chin and chest. No change.
+- Hawk in the crack: "She couldn't get above him" became the thought "She can't get over me in here." Same physics (wings jammed, tiny space); now in his head, which matches his knowledge.
+- Eating scene: wind change and arrival rewritten as "halfway through a mouthful when the wind gusted in and the light went dark". Still mid-meal after the warmth/burning, so order of events is unchanged. The big head (dull brown scales, yellow-green eyes) fills the opening; later "She couldn't have fitted" and her eye sweeping hawk and egg stay consistent. "She'd eaten his marmot" and the growl through a mouthful of feathers still work; he is already eating, so the mouthful is now explained. The chest-on-hawk beat and "*No. I killed this one.*" keep the same logic (he hid the marmot under him before; this kill is his). The marmot comes from earlier chapters, unchanged by this edit.
+- Dropped "Something huge had come down on the cliff outside": the reader still gets the size and position from the head filling the opening. No continuity fact lost.
 
-No new problems.
+## New canon facts
+None added or removed.
+
+No problems.
 
 VERDICT: PASS
