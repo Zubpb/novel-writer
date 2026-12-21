@@ -33,6 +33,11 @@ The author: "remove all of our AI rules and keep the workflow that makes sure it
 - System text uses the house format (`bible/system-format.md`), and every number comes from the engine.
 - Names (skills, items, creatures) are plain, clear, and sized to his power. Claude picks them with `naming-panel.md`.
 
+## Learned from the author (since the restart)
+
+- **Ch9 ick (2026-12-21):** "Then the other number caught up with him. / The first goat had given him 1.50. This one gave 0.80. Same kind of goat, nearly half." The narration repeated the system's numbers, and used drum-roll fragments to do it. The window carries the number; the narration shows his reaction. One small checker covers this (`tells-check.md`), and `check_numbers.py` fails any system number repeated in the narration.
+- **Weak to strong has to be felt (2026-12-21):** after nine chapters he was only about one stat point stronger, against a human at 10, and the author didn't feel the climb. Growth has to show in bigger, visible steps.
+
 ## When the author criticises something
 
 Write the lesson here in the same turn, as a story rule, and commit it.

@@ -122,6 +122,17 @@ def check(path, events=None, data=None):
         w.apply(events[k - 1], k - 1)
         worlds[k] = copy.deepcopy(w)
     report, ok = [], True
+    # Narration never repeats the system's numbers (system-format "never narrate the numbers again"; author,
+    # 2026-12-21: "The first goat had given him 1.50. This one gave 0.80." gave the author the ick).
+    inside = False
+    for no, line in enumerate(text.splitlines(), 1):
+        if F.is_bar(line):
+            inside = not inside; continue
+        if inside or F.is_notice(line):
+            continue
+        for m in re.finditer(r"(?<![\w.])\d+\.\d{2}(?!\d|\.\d)", line):
+            ok = False
+            report.append(f"line {no}: narration repeats a system number ({m.group(0)}): let the window/notice carry it and show his reaction instead")
     if fmt:
         ok = False
         report.append("system text breaks the house format (bible/system-format.md, tools/sysfmt.py):")
