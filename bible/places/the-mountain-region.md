@@ -19,6 +19,11 @@ No human has ever got into the region. The foster mother is only reachable when 
 
 - 0004: below the cloud line (the cloud sinks onto the mountain by midday on day 2) the central mountain has a wide, sloping grassy shoulder with forest along one side and a trickle of water running across it between stones. Goats there are bigger than a horse, with flat yellow teeth and curled horns each thicker than Luke's body, and hide a hatchling's teeth can't get through. Something with a four-toed foot (a print a hatchling could lie in) kills them and cracks their leg bones for the marrow.
 
+## Added by 0001 (the cave)
+
+- The cave: one crack high in the roof lets one beam of warm daylight down onto the floor; outside it, dim then dark. A black, still pool of very cold drinking water at the edge of the light, and a rock about kitchen-chair high beside it. The egg sat on the floor; the skeleton lies in the dark behind it.
+- Cave air is cold and the floor is bare stone; the shell pieces lie where the egg split.
+
 ## Leaning (from discussion, not final)
 
 - The strongest beings live there because her power soaked into the land when she raised it; for a thousand years everything there has fed on it (XP is growth taken from what you kill and eat).

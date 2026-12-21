@@ -36,4 +36,33 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-Restart 2026-12-21: the book is being rewritten from chapter 1. Before chapter 1: Luke is dying in hospital (chapter 1 is his death and rebirth). Each chapter's bookkeeping replaces this section.
+After chapter 1 (day 1, daylight, first hours after hatching).
+
+- **Place:** the cave near the top of the central mountain, in the one beam of daylight from a crack in the roof, beside the broken egg pieces. He is crouched and watching the dark behind a huge skull. A black pool and a chair-high rock are nearby. He has not found the tunnel yet.
+- **Body:** newly hatched dragon, about the size of a cat. Pale ash-grey scales, narrow face, long neck, tiny pointed teeth, hooks for nails, long thin pale tail he can't control yet, two small crumpled wings. Voice is a high squeak. Walks on all fours; falls when he tries to stand. Wings lift half an inch and snap open by reflex for half a second when he jumps.
+- **Injuries / pain:** none. Sore tail from biting it twice. Nothing of his old illness: no aching joints, no cough, breathes all the way down. Effort leaves no lasting ache.
+- **Hunger / thirst:** hungry and getting worse (stomach growl, a hunger cramp). He has drunk his fill at the pool. He has eaten nothing but egg slime and licked the shell. Still wet and cold from hatching, partly warmed by the sunbeam.
+- **Items:** none.
+- **Knows:** he died in a hospital bed at night with Lily holding his hand and he is now a dragon; it is not a dream (tail bites). He knows the cave has a pool, a crack of daylight and big bones (a spine as thick as a tree trunk, ribs taller than a door, a skull with sockets bigger than him) round where he hatched. He does not yet know whose bones or what they mean, or where the exit is.
+- **Believes:** that Lily, Mum and Dad are alive and grieving right now (T18): Mum "would have had the phone call by now", and he pictures her picking it up in the hall. He thinks he can fly once he gets going ("People flew in dreams all the time") but has seen only a half-second reflex. He thinks his body is "weak-looking".
+- **Can do:** drink, scrape with claws (dug through the egg wall), swallow slime, walk on all fours, glide a half-second from a low drop. No skills. No system screen has appeared.
+- **Feeling:** panicked and relieved by turns, then grief he doesn't say aloud (whining, face in tail), then fear of the skeleton. No sarcasm left at the end, only caution.
+
+**Sheet (python3 tools/stats.py sheet --after 0001; not shown to him yet):**
+
+```
+━━━━━━━━━━━━━━
+Name: --
+Race: ???
+Class: --
+Level: --
+EXP: 0
+Storage: --
+
+Strength: 150
+Toughness: 200
+Speed: 300
+Endurance: 150
+Senses: 600
+━━━━━━━━━━━━━━
+```

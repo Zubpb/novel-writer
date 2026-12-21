@@ -27,4 +27,4 @@
 
 ## CURRENT STATE
 
-Dead (skeleton in the hatching cave).
+Dead (skeleton in the hatching cave). As shown in 0001: a spine as thick as a tree trunk curving round the place he hatched, ribs taller than a door along the cave wall, a skull with eye sockets bigger than Luke, turned towards him. Dust over it, moss where it touches the floor. Luke has not yet worked out whose it is.
