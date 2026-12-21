@@ -26,12 +26,38 @@ EXP notice (【EXP +150】); prose that only says a number ("the goat gave 150")
 
 Engine values in formulas (Power, hardness, means, kg, multipliers) are not display values and stay as they are.
 
+REBALANCE (2026-12-21, the early-growth rebalance): when the DATA changes (tools/game/data/), the same planned events
+give new numbers, and every quote of the old numbers must follow. `rebalance --from REV` replays the planned log
+(fixtures/planned-ch01-11.json, without its number-pinning expects) under the data files as they were at git
+revision REV and under the data files now, event by event, and pairs up what each version showed at the same point:
+  - fenced sheet blocks: the point whose old sheet holds every line of the block, rendered again from the new data;
+  - a stat value after a stat's name ("Strength 2.70", "Toughness 2.94 to 2.95"), in two decimals or the retired x100;
+  - "by heart (276, 295, 253)": the remembered values, matched to the stat names before them;
+  - EXP: notices, "EXP 1.55", "EXP 0.05 to 1.55", "(2.47;" after a notice, and gains quoted as "+0.44";
+  - "mean 3.79" (his mean at a point), the molt-proximity percent ("76%"), and the hawk-fight rows of
+    system-math 5.3 (win and loss percents to one decimal, rounded ones like "47%", and "bracing adds 2.9 points");
+  - hardness quoted next to its material's name ("throat (3.0)", "hide 5.5"), for materials whose hardness changed;
+  - finally any two-decimal token (bite powers like "3.74", EXP like "0.08") whose old value meant exactly one thing
+    and whose new value differs. A token whose old value meant two things (Endurance 2.47 and EXP 2.47) is only ever
+    replaced in one of the contexts above.
+A replaced value is never replaced twice. Prose that only implies a number ("nearly double", "eight beetles") is
+not touched: `rebalance` lists it as a warning for a person to fix from the engine's numbers.
+Run `rebalance` once, on files that still quote the old numbers: a new value that happens to equal some other old
+value would be mapped again on a second run (the check below can't tell those apart either).
+`rebalance-check --from REV FILE...` exits 1 if a file still quotes an old value that changed (unique tokens only).
+
 Usage: python3 tools/game/regen_display.py check  FILE...   exit 1 if a file quotes an old-format display value
        python3 tools/game/regen_display.py write  FILE...   rewrite the files in place
+       python3 tools/game/regen_display.py rebalance --from REV FILE...         rewrite quotes of old numbers
+       python3 tools/game/regen_display.py rebalance-check --from REV FILE...   exit 1 if old numbers are left
+       python3 tools/game/regen_display.py tables      print the engine's tables for system-math 2.1, 5.3 and 8
 """
+import copy
 import pathlib
 import re
+import subprocess
 import sys
+import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -328,7 +354,389 @@ def old_values_left(text, worlds):
     return left
 
 
+# ---------------------------------------------------------------- rebalance: old data -> new data, same events
+
+ROOT = HERE.parent.parent
+DATA_FILES = ("rules", "creatures", "skills", "combos", "stages", "classes", "items", "people")
+MARK_OPEN, MARK_CLOSE = "\x00", "\x01"            # around a replaced value while the passes run: never replaced twice
+TOKEN2 = r"(?<![\d.,\x00])\d{1,3}(?:,\d{3})*\.\d\d(?![\d\x01])"          # a two-decimal token: 3.74, 1,234.56
+
+
+def data_at(rev):
+    """The data files as they were at git revision `rev`, loaded by the engine."""
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix="regen-data-"))
+    for name in DATA_FILES:
+        r = subprocess.run(["git", "show", f"{rev}:tools/game/data/{name}.json"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            sys.exit(f"git show {rev}:tools/game/data/{name}.json failed: {r.stderr.strip()}")
+        (tmp / f"{name}.json").write_text(r.stdout, encoding="utf-8")
+    return E.Data(tmp)
+
+
+def plan_events():
+    """The planned log without the expects that pin numbers (they hold one version's values); stage expects stay."""
+    return [e for e in samples.planned_ch01_11() if not (e["event"] == "expect" and e.get("what") in ("stat", "exp"))]
+
+
+class Map:
+    """old display string -> new display string; an old string that meant two different new ones is ambiguous."""
+
+    def __init__(self, name):
+        self.name, self.m, self.bad = name, {}, set()
+
+    def add(self, old, new):
+        if old in self.m and self.m[old] != new:
+            self.bad.add(old)
+        self.m.setdefault(old, new)
+
+    def get(self, old):
+        return None if old in self.bad else self.m.get(old)
+
+    def changed(self):
+        return {k: v for k, v in self.m.items() if k not in self.bad and k != v}
+
+
+def _fight_rows(data, evs):
+    """The hawk-fight rows of system-math 5.3 (and PlannedBatch.test_calibration_table) for one data version."""
+    def idx(ch, event, thing=None, note=None):
+        for i, e in enumerate(evs):
+            if e["chapter"] == ch and e["event"] == event and (thing is None or e.get("thing") == thing) \
+                    and (note is None or note in e.get("note", "")):
+                return i
+        raise KeyError((ch, event, thing, note))
+
+    def upto(i):
+        return E.replay(evs, data, upto=i + 1)
+
+    def run(w, b, cond=(), sit=(), named=None):
+        a = E.fighter_him(w, named=named, conditions=list(cond))
+        r = E.simulate(a, E.fighter_creature(data, b, situations=list(sit)))
+        return r["win"] * 100, r["loss"] * 100
+    w03, pre = upto(idx("0003", "eat", "hawk egg")), upto(idx("0010", "eat", "hawk egg"))
+    turn = upto(idx("0010", "use_skill", note="second latch"))
+    after = E.replay(evs, data)
+    bc, jam = ["bite", "climbing"], ["wings_jammed"]
+    rows = {"0003 lip": run(w03, "hawk"), "0003 crack": run(w03, "hawk", (), jam), "lip": run(pre, "hawk"),
+            "crack": run(pre, "hawk", (), jam), "braced": run(pre, "hawk", ["braced"], jam, bc),
+            "turn": run(turn, "hawk", ["braced"], jam, bc), "0011 ledge": run(after, "hawk"),
+            "0011 braced": run(after, "hawk", ["braced"], (), bc)}
+    return rows
+
+
+class Rebalance:
+    def __init__(self, old_data, new_data):
+        self.old, self.new = old_data, new_data
+        evs = plan_events()
+        ow, nw = E.World(old_data), E.World(new_data)
+        self.pairs = []
+        self.stat = {s: Map(s) for s in F.STATS}
+        self.exp_total, self.exp_gain, self.mean, self.power, self.pct = (Map(n) for n in ("EXP", "gain", "mean", "power", "%"))
+        for i, e in enumerate(evs):
+            ow.apply(e, i)
+            nw.apply(e, i)
+            if "him" not in ow.actors:
+                continue
+            o, n = ow.him, nw.him
+            ro, rn = ow.records[-1], nw.records[-1]
+            if ro["exp"] is not None and ro["exp"] >= 1:
+                self.exp_gain.add(E.fmt_exp(ro["exp"]), E.fmt_exp(rn["exp"]))
+            self.exp_total.add(E.fmt_exp(o.exp), E.fmt_exp(n.exp))
+            if not o.molting() and not n.molting():
+                for s in F.STATS:
+                    self.stat[s].add(E.fmt_stat(o.stats[s]), E.fmt_stat(n.stats[s]))
+                    self.stat[s].add(old_stat(o.stats[s]), E.fmt_stat(n.stats[s]))      # the retired x100 display
+                self.mean.add(f"{E.mean(o.stats):.2f}", f"{E.mean(n.stats):.2f}")
+                for named in (["bite"],):
+                    self.power.add(f"{ow._bite_power(o, named):.2f}", f"{nw._bite_power(n, named):.2f}")
+                for a, b in zip(ow.carry_limits(o), nw.carry_limits(n)):                  # jaws carry, drag (kg)
+                    self.power.add(f"{a:.2f}", f"{b:.2f}")
+            if o.molting() and n.molting():                                           # soft bite inside the window
+                self.power.add(f"{ow._bite_power(o, ['bite']):.2f}", f"{nw._bite_power(n, ['bite']):.2f}")
+            po, pn = E.proximity(ow), E.proximity(nw)
+            if not o.molting():
+                self.pct.add(f"{round(po['frac'] * 100)}%", f"{round(pn['frac'] * 100)}%")
+            self.pairs.append((copy.deepcopy(ow), copy.deepcopy(nw)))
+        fo, fn = _fight_rows(old_data, evs), _fight_rows(new_data, evs)
+        for k in fo:
+            for j in (0, 1):
+                self.pct.add(f"{fo[k][j]:.1f}%", f"{fn[k][j]:.1f}%")
+                self.pct.add(f"{round(fo[k][j])}%", f"{round(fn[k][j])}%")
+        gap = lambda r: f"{round(r['braced'][0], 1) - round(r['crack'][0], 1):.1f}"     # noqa: E731 (as the rows read)
+        self.bracing = (gap(fo), gap(fn))
+        # materials whose hardness changed: (words before the number, old, new)
+        self.hard = []
+        for ck, c in old_data.creatures.items():
+            for mk, m in c.get("materials", {}).items():
+                nm = new_data.creatures.get(ck, {}).get("materials", {}).get(mk)
+                if nm and nm["hardness"] != m["hardness"]:
+                    self.hard.append((mk, m["hardness"], nm["hardness"]))
+        count = {}
+        for c in old_data.creatures.values():
+            for m in c.get("materials", {}).values():
+                count[m["hardness"]] = count.get(m["hardness"], 0) + 1
+        self.hard_unique = [(o, n) for _, o, n in self.hard if count[o] == 1]
+        # unique two-decimal tokens: an old value that meant exactly one thing and changed
+        meaning = {}
+        for mp in [*self.stat.values(), self.exp_total, self.exp_gain, self.mean, self.power]:
+            for k, v in mp.m.items():
+                if re.fullmatch(TOKEN2, k):
+                    meaning.setdefault(k, set()).add(None if k in mp.bad else v)
+        self.unique = {k: next(iter(v)) for k, v in meaning.items() if len(v) == 1 and None not in v and next(iter(v)) != k}
+        self.ambiguous = sorted(k for k, v in meaning.items() if len(v) > 1 and any(x != k for x in v if x))
+
+    # --- passes
+    def regen_block(self, lines):
+        fields = []
+        for line in lines:
+            if not line.strip() or line.strip() in (F.SKILLS_HEADING, F.BAR):
+                continue
+            got = parse_line(line)
+            if got is None:
+                return None
+            fields.append(got)
+        if len(fields) < 2 and not any(f in F.FIELDS for f, _ in fields):
+            return None
+        for ow, nw in reversed(self.pairs):
+            have = E.sheet_lines(ow)
+            have.update({n: r for n, r in have.pop("_skills")})
+            if all(have.get(f) == v for f, v in fields):
+                only = [f for f, _ in fields]
+                full = set(only) >= set(F.FIELDS)
+                return E.render_sheet(nw, only=None if full else only).split("\n")
+        return None
+
+    def run(self, text):
+        changes = []
+
+        def mark(old, new, why):
+            if old != new:
+                changes.append(f"{why}: {old} -> {new}")
+            return MARK_OPEN + new + MARK_CLOSE
+
+        # 1. fenced sheet blocks
+        parts = text.split("```")
+        for k in range(1, len(parts), 2):
+            lines = parts[k].strip("\n").split("\n")
+            new = self.regen_block(lines)
+            if new is not None and new != lines:
+                parts[k] = "\n" + "\n".join(new) + "\n"
+                changes.append(f"sheet block -> engine ({len(new)} lines)")
+        text = "```".join(parts)
+
+        def prose(fn):
+            nonlocal text
+            ps = text.split("```")
+            for k in range(0, len(ps), 2):
+                ps[k] = fn(ps[k])
+            text = "```".join(ps)
+
+        # 2. a stat's values after its name, up to the next stat name, line end, table cell or sentence end
+        def stat_span(part):
+            def fix(m):
+                stat, span = m.group(1), m.group(2)
+
+                def sub(v):
+                    new = self.stat[stat].get(v.group(0))
+                    return v.group(0) if new is None else mark(v.group(0), new, stat)
+                return stat + re.sub(rf"(?<![\d.,\x00])(?:\d+\.\d\d|\d{{1,3}}(?:,\d{{3}})*)(?![\d\x01]|\.\d)", sub, span)
+            return re.sub(rf"\b({STAT_NAMES})\b((?:(?!\b(?:{STAT_NAMES})\b)[^\n|);:]){{0,600}}?)(?=\b(?:{STAT_NAMES})\b|[\n|);:]|\. |$)",
+                          fix, part)
+        prose(stat_span)
+
+        # 3. "by heart (a, b, c)": the values belong to the last stat names before it on the line
+        def heart(part):
+            def fix(m):
+                vals = [v.strip() for v in m.group(1).split(",")]
+                line_start = part.rfind("\n", 0, m.start()) + 1
+                names = re.findall(rf"\b({STAT_NAMES})\b", part[line_start:m.start()])
+                if len(names) < len(vals):
+                    return m.group(0)
+                names = names[-len(vals):]
+                out = []
+                for n, v in zip(names, vals):
+                    new = self.stat[n].get(v.strip(MARK_OPEN + MARK_CLOSE))
+                    if new is None:
+                        return m.group(0)
+                    out.append(mark(v, new, f"{n} by heart"))
+                return "by heart (" + ", ".join(out) + ")"
+            return re.sub(r"by heart \(([\d., ]+)\)", fix, part)
+        prose(heart)
+
+        # 3b. "the 1.50 he hatched with": the last stat named before it on the line, at hatching
+        def hatched(part):
+            def fix(m):
+                line_start = part.rfind("\n", 0, m.start()) + 1
+                names = re.findall(rf"\b({STAT_NAMES})\b", part[line_start:m.start()])
+                new = self.stat[names[-1]].get(m.group(1)) if names else None
+                return (mark(m.group(1), new, f"{names[-1]} at hatching") if new else m.group(1)) + m.group(2)
+            return re.sub(rf"({TOKEN2})( (?:he|you) hatched with)", fix, part)
+        prose(hatched)
+
+        # 4. EXP: notices, "EXP x (to y)", a running total right after a notice, "+x" gains
+        def exp(part):
+            part = re.sub(rf"【EXP \+({TOKEN2})】",
+                          lambda m: "【EXP +" + (mark(m.group(1), self.exp_gain.get(m.group(1)), "notice")
+                                                if self.exp_gain.get(m.group(1)) else m.group(1)) + "】", part)
+
+            def tot(m):
+                v = m.group(2)
+                new = (self.exp_gain if "+" in m.group(1) else self.exp_total).get(v)
+                return m.group(1) + (mark(v, new, "EXP") if new else v)
+            part = re.sub(rf"(\bEXP:? \+?)({TOKEN2})", tot, part)
+            part = re.sub(rf"((?:\bto|of a hidden) )({TOKEN2})",
+                          lambda m: m.group(1) + (mark(m.group(2), self.exp_total.get(m.group(2)), "EXP")
+                                                  if self.exp_total.get(m.group(2)) and re.search(r"EXP[^.\n]{0,12}$", part[:m.start()]) else m.group(2)), part)
+            part = re.sub(rf"(\bEXP unchanged \()({TOKEN2})(?=\))",
+                          lambda m: m.group(1) + (mark(m.group(2), self.exp_total.get(m.group(2)), "EXP")
+                                                  if self.exp_total.get(m.group(2)) else m.group(2)), part)
+            part = re.sub(rf"(【EXP \+[^】]*】`? \()({TOKEN2})(?=[);,])",
+                          lambda m: m.group(1) + (mark(m.group(2), self.exp_total.get(m.group(2)), "EXP after a notice")
+                                                  if self.exp_total.get(m.group(2)) else m.group(2)), part)
+            part = re.sub(rf"(?<![\w\x00])\+({TOKEN2})",
+                          lambda m: "+" + (mark(m.group(1), self.exp_gain.get(m.group(1)), "gain")
+                                           if self.exp_gain.get(m.group(1)) else m.group(1)), part)
+            return part
+        prose(exp)
+
+        # 5. his mean, percents, bracing
+        def misc(part):
+            part = re.sub(rf"(\bmean )({TOKEN2})",
+                          lambda m: m.group(1) + (mark(m.group(2), self.mean.get(m.group(2)), "mean")
+                                                  if self.mean.get(m.group(2)) else m.group(2)), part)
+            part = re.sub(r"(?<![\d.,\x00])(\d{1,3}(?:\.\d)?%)",
+                          lambda m: mark(m.group(1), self.pct.get(m.group(1)), "percent") if self.pct.get(m.group(1)) else m.group(1), part)
+            o, n = self.bracing
+            part = re.sub(rf"(bracing adds ){re.escape(o)}( points?)", lambda m: m.group(1) + mark(o, n, "bracing") + m.group(2), part)
+            return part
+        prose(misc)
+
+        # 6. hardness next to its material's name; a hardness that belongs to one material only, anywhere
+        def hard(part):
+            for o, n in self.hard_unique:                                             # "against 5.5": only the hide is 5.5
+                part = re.sub(rf"(\bagainst ){re.escape(_hfmt(o))}(?![\d]|\.\d)",
+                              lambda m: m.group(1) + mark(_hfmt(o), _hfmt(n), "hardness"), part)
+            for word, o, n in self.hard:
+                part = re.sub(rf"(\b{re.escape(word)}\b[^\d\n\x00]{{0,25}}?\(?)(?<![\d.]){re.escape(_hfmt(o))}(?![\d]|\.\d)",
+                              lambda m: m.group(1) + mark(_hfmt(o), _hfmt(n), f"{word} hardness"), part)
+            return part
+        prose(hard)
+
+        # 7. two-decimal tokens whose old value meant exactly one thing
+        def uniq(part):
+            return re.sub(TOKEN2, lambda m: mark(m.group(0), self.unique[m.group(0)], "unique value")
+                          if m.group(0) in self.unique else m.group(0), part)
+        prose(uniq)
+        text = text.replace(MARK_OPEN, "").replace(MARK_CLOSE, "")
+        return text, changes
+
+    def left(self, text):
+        """Old values that changed and still appear (unique tokens, fight percents, changed-material hardness)."""
+        out = []
+        now = {v for mp in [*self.stat.values(), self.exp_total, self.exp_gain, self.mean, self.power] for v in mp.m.values()}
+        for k, part in enumerate(text.split("```")):
+            if k % 2:
+                continue
+            out += [m.group(0) for m in re.finditer(TOKEN2, part) if m.group(0) in self.unique and m.group(0) not in now]
+            out += [m.group(1) for m in re.finditer(r"(?<![\d.,])(\d{1,3}\.\d%)", part) if m.group(1) in self.pct.changed()]
+            for word, o, n in self.hard:
+                out += [m.group(0) for m in re.finditer(rf"\b{re.escape(word)}\b[^\d\n]{{0,25}}?\(?(?<![\d.]){re.escape(_hfmt(o))}(?![\d]|\.\d)", part)]
+        return out
+
+
+def _hfmt(h):
+    """A hardness as the docs write it: 3.0, 5.5, 3.75, 35."""
+    return str(int(h)) if float(h).is_integer() and h >= 10 else (f"{h:.1f}" if round(h, 1) == h else f"{h:g}")
+
+
+IMPLIED = re.compile(r"\b(?:(?:nearly|almost|more than|over|about) (?:double|twice|half|\w+ times)|\w+ beetles)\b", re.I)
+
+
+def rebalance_main(args):
+    if len(args) < 3 or args[0] != "--from":
+        sys.exit(__doc__)
+    rev, files = args[1], args[2:]
+    rb = Rebalance(data_at(rev), E.Data())
+    bad = False
+    for f in files:
+        p = pathlib.Path(f)
+        text = p.read_text(encoding="utf-8")
+        if sys.argv[1] == "rebalance":
+            new, changes = rb.run(text)
+            if new != text:
+                p.write_text(new, encoding="utf-8")
+            print(f"{f}: {len(changes)} change(s)")
+            for c in changes:
+                print("  " + c)
+            for m in IMPLIED.finditer(new):
+                line = new[:m.start()].count("\n") + 1
+                print(f"  warning: line {line} implies a number ('{m.group(0)}'): check it against the new values by hand")
+            text = new
+        left = rb.left(text)
+        if left:
+            bad = True
+            print(f"{f}: old values left: " + "; ".join(left))
+    if rb.ambiguous:
+        print("note: old values that meant two things (replaced only in context): " + ", ".join(rb.ambiguous))
+    sys.exit(1 if bad else 0)
+
+
+def spec_tables():
+    """The engine-printed tables of bible/system-math.md 2.1, 5.3 and 8 (and the facts quoted around them), as markdown."""
+    D = E.Data()
+    evs = plan_events()
+    out = []
+    w = E.World(D)
+    total = 0
+    out.append("## 2.1 worked example (planned log)\n")
+    out.append("| Ch | Day | Event | M before | rel | n | Portion (kg) | EXP | Total |\n|---|---|---|---|---|---|---|---|---|")
+    for i, e in enumerate(evs):
+        w.apply(e, i)
+        r = w.records[-1]
+        if r["exp"] is None:
+            continue
+        m = re.match(r"M ([\d.]+), rel ([\d.]+), n (\d+)", r["derived"][0])
+        c = D.creature(e["thing"])
+        raw = c["G"] * (0.4 if e["event"] == "kill" else 0.6) * float(e.get("portion", 1)) * float(m.group(2)) \
+            / (1 + (D.rules["exp"]["step_weak"] if c["P"] < float(m.group(1)) else D.rules["exp"]["step_strong"]) * int(m.group(3)))
+        total += r["exp"]
+        por = f"{e['portion']} ({e['kg']})" if e["event"] == "eat" else ""
+        out.append(f"| {e['chapter']} | {e['day']} | {e['event']} {e['thing']} (G {c['G']}, P {c['P']:g}) | {m.group(1)} | "
+                   f"{m.group(2)} | {m.group(3)} | {por} | {raw:.2f} → **{r['exp']}** | {total} |")
+    out.append("\nSheet values (as shown), after each chapter:")
+    for ch in ("0003", "0004", "0005", "0008", "0009", "0010", "0011"):
+        ww = E.replay(evs, D, upto=E.index_after_chapter(evs, ch))
+        L = E.sheet_lines(ww)
+        p = E.proximity(ww)
+        out.append(f"- after {ch}: EXP {L['EXP']}; " + ", ".join(f"{s} {L[s]}" for s in F.STATS)
+                   + f"; mean {E.mean(ww.him.stats):.2f}; {round(p['frac'] * 100)}% to the next molt ({p['band']})")
+    out.append("\n## 5.3 calibration (10,000 runs, seed 1)\n")
+    rows = _fight_rows(D, evs)
+    for k, (win, loss) in rows.items():
+        out.append(f"- {k}: win {win:.1f}%, loss {loss:.1f}%")
+    out.append("\n## 8 trajectory (sample diet from ch 11)\n")
+    world, snaps = samples.arc1_world()
+    out.append("| After ch | EXP | Stage | Str | Tou | Spd | End | Sen | Mean | ×adult |\n|---|---|---|---|---|---|---|---|---|---|")
+    for ch in ("0003", "0004", "0009", "0010", "0011", "0015", "0020", "0025", "0030", "0040", "0050", "0060"):
+        h = snaps[ch].him
+        out.append(f"| {ch} | {h.exp:,} | {h.stage} | " + " | ".join(f"{h.stats[s]:.1f}" for s in F.STATS)
+                   + f" | {E.mean(h.stats):.2f} | {E.mean(h.stats) / 10:.2f} |")
+    first = {}
+    for ch in sorted(snaps):
+        first.setdefault(snaps[ch].him.stage, ch)
+    best = min(c for c, x in snaps.items() if max(x.him.stats.values()) >= 10)
+    mean10 = min(c for c, x in snaps.items() if E.mean(x.him.stats) >= 10)
+    out.append(f"\nmolts: { {k: v for k, v in first.items() if k} }; best stat passes 10.00 in {best}; mean passes 10.00 in {mean10}")
+    h = world.him
+    out.append("ch 60 sheet: " + ", ".join(f"{s} {E.fmt_stat(h.stats[s])}" for s in F.STATS) + f"; mean {E.mean(h.stats):.2f}; EXP {E.fmt_exp(h.exp)}")
+    return "\n".join(out)
+
+
 def main():
+    if len(sys.argv) >= 2 and sys.argv[1] == "tables":
+        print(spec_tables())
+        return
+    if len(sys.argv) >= 2 and sys.argv[1] in ("rebalance", "rebalance-check"):
+        return rebalance_main(sys.argv[2:])
     if len(sys.argv) < 3 or sys.argv[1] not in ("check", "write"):
         sys.exit(__doc__)
     worlds = snapshots()

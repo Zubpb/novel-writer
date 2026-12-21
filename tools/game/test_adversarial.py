@@ -18,14 +18,14 @@ sys.path.insert(0, str(HERE))
 import engine as E  # noqa: E402
 
 STATS = ["Strength", "Toughness", "Speed", "Endurance", "Senses"]
-HATCHLING = {"Strength": 1.5, "Toughness": 2.0, "Speed": 3.0, "Endurance": 1.5, "Senses": 6.0}   # spec 1
-PER_POINT = [0.020, 0.015, 0.011, 0.008, 0.006]                                                    # spec 3.3
-STAGE_AT = [0, 320, 720, 1500, 2600]
+HATCHLING = {"Strength": 0.5, "Toughness": 0.8, "Speed": 1.5, "Endurance": 0.6, "Senses": 3.5}   # spec 1 (rebalance 2026-12-21)
+PER_POINT = [0.040, 0.020, 0.012, 0.008, 0.006]                                                    # spec 3.3
+STAGE_AT = [0, 320, 720, 1300, 2050]
 MULT = [None,
-        {"Strength": 1.30, "Toughness": 1.25, "Speed": 1.15, "Endurance": 1.15, "Senses": 1.10},
-        {"Strength": 1.15, "Toughness": 1.30, "Speed": 1.15, "Endurance": 1.15, "Senses": 1.20},
-        {"Strength": 1.15, "Toughness": 1.15, "Speed": 1.30, "Endurance": 1.20, "Senses": 1.10},
-        {"Strength": 1.20, "Toughness": 1.20, "Speed": 1.15, "Endurance": 1.20, "Senses": 1.15}]
+        {"Strength": 1.35, "Toughness": 1.45, "Speed": 1.50, "Endurance": 1.45, "Senses": 1.35},
+        {"Strength": 1.25, "Toughness": 1.35, "Speed": 1.25, "Endurance": 1.25, "Senses": 1.30},
+        {"Strength": 1.20, "Toughness": 1.20, "Speed": 1.30, "Endurance": 1.25, "Senses": 1.20},
+        {"Strength": 1.25, "Toughness": 1.25, "Speed": 1.15, "Endurance": 1.20, "Senses": 1.15}]
 MOLT_DAYS = [0, 1, 2, 3, 4]
 MASS = [2.5, 5, 9, 22, 45]
 
@@ -158,9 +158,9 @@ class Rounding(unittest.TestCase):
         self.assertEqual(E.fmt_int(2671), "2,671")
 
     def test_stats_kept_unrounded_inside(self):
-        w = run(CH[:14])                                    # through the marmot (Senses +0.032)
-        self.assertAlmostEqual(w.him.stats["Senses"], 6.032, places=12)
-        self.assertEqual(E.sheet_lines(w)["Senses"], "6.03")
+        w = run(CH[:14])                                    # through the marmot (11 EXP x 0.04 x 0.2: Senses +0.088)
+        self.assertAlmostEqual(w.him.stats["Senses"], 3.588, places=12)
+        self.assertEqual(E.sheet_lines(w)["Senses"], "3.59")
 
     def test_exp_rounded_once_per_event_not_cumulative(self):
         # beetle kill 0.4 -> 0 and beetle eat 0.6 -> 1: total 1, not round(1.0)=1 by luck; check each event
@@ -184,30 +184,30 @@ class WorkedExample(unittest.TestCase):
             g = hand_exp(G, P, h.M(), act, portion, 1, n)
             want.append((i, g))
             h.feed(g, FEEDS[kind])
-        self.assertEqual([g for _, g in want], [5, 150, 0, 1, 8, 125, 3, 42, 46])   # spec table 2.1
+        self.assertEqual([g for _, g in want], [7, 150, 0, 1, 11, 125, 3, 45, 39])   # this older sample's events
         w = run(CH)
         self.assertEqual([w.records[i]["exp"] for i, _ in want], [g for _, g in want])
-        self.assertEqual(w.him.exp, 380)
-        self.assertEqual(h.exp, 380)
+        self.assertEqual(w.him.exp, 381)
+        self.assertEqual(h.exp, 381)
         for s in STATS:
             self.assertAlmostEqual(w.him.stats[s], h.s[s], places=9)
-        # 0011, after the molt window: 5.25 / 4.66 / 4.11 / 3.82 / 7.28
+        # 0011, after the molt window: 7.49 / 6.21 / 3.64 / 6.29 / 6.13
         w2 = run(CH + [ev("0011", 7, "expect", what="stage", value=1)])
-        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
-        self.assertEqual([shown(h.s[s]) for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
+        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["7.49", "6.21", "3.64", "6.29", "6.13"])
+        self.assertEqual([shown(h.s[s]) for s in STATS], ["7.49", "6.21", "3.64", "6.29", "6.13"])
 
     def test_sheet_after_0004_and_0009(self):
         w = run(CH[:8])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["2.70", "2.94", "3.00", "2.46", "6.00"])
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["2.90", "2.71", "1.50", "2.57", "3.50"])
         w = run(CH[:16])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["3.76", "3.70", "3.00", "3.28", "6.03"])
-        self.assertEqual(E.sheet_lines(w)["EXP"], "2.89")
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["5.08", "4.23", "1.50", "4.26", "3.59"])
+        self.assertEqual(E.sheet_lines(w)["EXP"], "2.94")
 
     def test_kill_crossing_uses_old_rate_then_multiplies(self):
         w = run(CH[:21])                       # through the hawk kill
         pre = run(CH[:20]).him.stats
         for s in STATS:
-            gain = 42 * 0.020 * FEEDS["hawk"].get(s, 0)
+            gain = 45 * PER_POINT[0] * FEEDS["hawk"].get(s, 0)
             self.assertAlmostEqual(w.him.stats[s], (pre[s] + gain) * MULT[1][s], places=9)
         self.assertEqual(w.him.stage, 1)
         self.assertTrue(w.him.molting())
@@ -215,13 +215,13 @@ class WorkedExample(unittest.TestCase):
 
     def test_notices_at_the_kill(self):
         w = run(CH[:21])
-        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +0.42】", "【Bite Lv. 1】", "【Clinging Bite Lv. 1】"])
+        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +0.45】", "【Bite Lv. 1】", "【Clinging Bite Lv. 1】"])
         self.assertEqual(w.records[8]["notices"], [])              # beetle kill gave 0: silence
 
     def test_proximity_after_0009(self):
         p = E.proximity(run(CH[:16]))
-        self.assertEqual(p["band"], "close")                       # 289 of 320 = 90.3%
-        self.assertAlmostEqual(p["frac"], 289 / 320)
+        self.assertEqual(p["band"], "close")                       # 294 of 320 = 91.9%
+        self.assertAlmostEqual(p["frac"], 294 / 320)
 
     def test_kill_and_eat_counted_separately_party_share(self):
         D = fresh()
@@ -244,20 +244,20 @@ class Repeats(unittest.TestCase):
         got = [r["exp"] for r in w.records[1:]]
         h, want = Hatchling(), []
         for n in range(8):
-            g = hand_exp(10, 1.0, h.M(), "eat", 1, 1, n)
+            g = hand_exp(5, 0.5, h.M(), "eat", 1, 1, n)
             want.append(g)
             h.feed(g, {"Speed": 0.5, "Toughness": 0.5})
-        self.assertEqual(want, [2, 1, 1, 1, 1, 1, 1, 0])           # spec 2.1
+        self.assertEqual(want, [1, 1, 1, 0, 0, 0, 0, 0])           # spec 2.1
         self.assertEqual(got, want)
 
     def test_lizard_kills_wear_out(self):
         w = run([HATCH] + [ev("0002", 1, "kill", thing="lizard") for _ in range(5)])
-        self.assertEqual([r["exp"] for r in w.records[1:]], [1, 1, 1, 1, 0])
+        self.assertEqual([r["exp"] for r in w.records[1:]], [1, 0, 0, 0, 0])
 
     def test_step_boundary_P_equals_M_is_strong(self):
         D = fresh()
-        D.creatures["probe"] = {"P": 2.8, "G": 100, "mass": 0.01, "feeds": {"Senses": 1.0}}
-        self.assertEqual(sum(HATCHLING.values()) / 5, 2.8)
+        D.creatures["probe"] = {"P": sum(HATCHLING.values()) / 5, "G": 100, "mass": 0.01, "feeds": {"Senses": 1.0}}
+        self.assertAlmostEqual(D.creatures["probe"]["P"], 1.38)    # P == M exactly
         # first kill with a tiny party share gives 0 EXP (M unchanged), second kill sees n = 1 at P == M
         w = run([HATCH, ev("0002", 1, "kill", thing="probe", party_share=0.01), ev("0002", 1, "kill", thing="probe")], D)
         self.assertEqual(w.records[1]["exp"], 0)
@@ -273,9 +273,11 @@ class Repeats(unittest.TestCase):
 
     def test_rel_clamps(self):
         w = run(CH[:6])
-        self.assertEqual(w.records[5]["exp"], 5)        # egg: 0.5 / 2.8 clamps up to 0.25 -> 4.5 -> 5
+        self.assertEqual(w.records[5]["exp"], 7)        # egg: 0.5 / 1.38 = 0.362, no clamp -> 6.52 -> 7
+        w = run(CH[:19])
+        self.assertEqual(w.records[18]["exp"], 3)       # second egg: 0.5 / 3.73 clamps up to 0.25, n 1 -> 4.5 / 1.5 = 3
         w = run(CH[:8])
-        self.assertEqual(w.records[7]["exp"], 150)      # goat: 25 / 2.82 clamps down to 2.5
+        self.assertEqual(w.records[7]["exp"], 150)      # goat: 25 / 1.44 clamps down to 2.5
 
     def test_grinding_1000_lizards(self):
         evs, day, k = [HATCH], 1, 0
@@ -288,12 +290,13 @@ class Repeats(unittest.TestCase):
         w = run(evs)
         h = Hatchling()
         for n in range(1000):
-            h.feed(hand_exp(10, 1, h.M(), "kill", 1, 1, n), {"Speed": 0.5, "Toughness": 0.5})
-            h.feed(hand_exp(10, 1, h.M(), "eat", 1, 1, n), {"Speed": 0.5, "Toughness": 0.5})
-        self.assertEqual(h.exp, 12)
-        self.assertEqual(w.him.exp, 12)
+            h.feed(hand_exp(5, 0.5, h.M(), "kill", 1, 1, n), {"Speed": 0.5, "Toughness": 0.5})
+            h.feed(hand_exp(5, 0.5, h.M(), "eat", 1, 1, n), {"Speed": 0.5, "Toughness": 0.5})
+        self.assertEqual(h.exp, 4)
+        self.assertEqual(w.him.exp, 4)
         self.assertEqual(day, 143)                      # spec says 144 days; 1000 / 7 = 142.9 -> day 143
-        self.assertEqual(two(w.him.M(w.data)), "2.85")
+        self.assertEqual(two(w.him.M(w.data)), two(h.M()))
+        self.assertEqual(two(h.M()), "1.41")
         self.assertEqual(w.him.stage, 0)
 
 
@@ -402,7 +405,7 @@ class Chain(unittest.TestCase):
                          attack=BITE, traits=stage_traits(1))
         self.assertAlmostEqual(v, st * 1.10 * 1.30, places=12)
         self.assertEqual(f["C"], 1.0)                       # Clinging Bite never adds to Power
-        self.assertEqual(f"{v:.4f}", "7.5069")
+        self.assertEqual(f"{v:.4f}", "10.7173")
 
     def test_A2_hold_braced_and_unbraced(self):
         D = fresh()
@@ -410,7 +413,7 @@ class Chain(unittest.TestCase):
         kw = dict(ranks={"bite": 1, "climbing": 2, "hold_fast": 1}, named=["bite", "climbing"], attack=BITE, traits=stage_traits(1))
         v, _ = E.resolve(D, "hold", st, conditions=["braced"], **kw)
         self.assertAlmostEqual(v, st * 1.20 * 1.15 * 1.20, places=12)
-        self.assertEqual(f"{v:.4f}", "8.6933")
+        self.assertEqual(f"{v:.4f}", "12.4111")
         v, f = E.resolve(D, "hold", st, **kw)               # not braced: no Climbing, no Clinging Bite, no grip trait
         self.assertEqual((f["K"], f["C"], f["B"]), (1.0, 1.0, 1.0))
 
@@ -494,17 +497,17 @@ class Chain(unittest.TestCase):
         D = fresh()
         st = run(CH).him.stats["Strength"]
         kw = dict(ranks={"bite": 1}, named=["bite"], attack=BITE, traits=stage_traits(1))
-        self.assertGreaterEqual(E.resolve(D, "power", st, **kw)[0], 5.5)                        # goat hide, after window
-        self.assertLess(E.resolve(D, "power", st, states=["molting"], **kw)[0], 5.5)           # inside: skid
+        self.assertGreaterEqual(E.resolve(D, "power", st, **kw)[0], 9.0)                        # goat hide, after window
+        self.assertLess(E.resolve(D, "power", st, states=["molting"], **kw)[0], 9.0)           # inside: skid
         p = lambda s, r, n: E.resolve(D, "power", s, ranks={"bite": r}, named=["bite"], attack=BITE, traits=stage_traits(n))[0]
-        self.assertEqual(f"{p(13.6, 3, 3):.2f}", "22.98")
-        self.assertEqual(f"{p(13.6, 6, 3):.2f}", "28.29")
-        self.assertEqual(f"{p(13.6, 10, 3):.2f}", "35.36")
-        self.assertEqual(f"{p(22.0, 2, 4):.2f}", "42.24")
+        self.assertEqual(f"{p(18.3, 3, 3):.2f}", "30.93")                                       # leg bone 45: no
+        self.assertEqual(f"{p(18.3, 6, 3):.2f}", "38.06")                                       # no
+        self.assertEqual(f"{p(18.3, 10, 3):.2f}", "47.58")                                      # yes, only at Bite 10
+        self.assertEqual(f"{p(25.7, 2, 4):.2f}", "49.34")                                       # stage 4: yes
         g = lambda s, r, n: E.resolve(D, "grip", s, ranks={"climbing": r}, named=["climbing"], conditions=["braced"], traits=stage_traits(n))[0]
-        self.assertEqual(f"{g(13.6, 3, 3):.2f}", "21.22")
-        self.assertEqual(f"{g(13.6, 5, 3):.2f}", "24.48")
-        self.assertEqual(f"{g(22.0, 3, 4):.2f}", "40.04")
+        self.assertEqual(f"{g(18.3, 3, 3):.2f}", "28.55")                                       # cling 40: no
+        self.assertEqual(f"{g(18.3, 5, 3):.2f}", "32.94")                                       # no
+        self.assertEqual(f"{g(25.7, 3, 4):.2f}", "46.77")                                       # stage 4: yes
 
 
 # ---------------------------------------------------------------- 6. stages: one big meal, several at once (3.1)
@@ -521,7 +524,7 @@ class BigMeals(unittest.TestCase):
         h = Hatchling()
         h.feed(330, {"Strength": 1.0})
         self.assertEqual(w.him.stage, 1)
-        self.assertAlmostEqual(w.him.stats["Strength"], (1.5 + 330 * 0.02) * 1.3)
+        self.assertAlmostEqual(w.him.stats["Strength"], (0.5 + 330 * 0.04) * 1.35)
         self.assertAlmostEqual(w.him.stats["Strength"], h.s["Strength"])
         self.assertEqual(w.records[1]["notices"], [{"who": "him", "text": "【EXP +3.30】"}])   # nothing at a molt
         self.assertTrue(w.him.molting())
@@ -535,26 +538,26 @@ class BigMeals(unittest.TestCase):
         # window ends at the start of day 3 + 1
         w = run([HATCH, ev("0002", 3, "eat", thing="titan", carcass="t", portion=1, kg=0.4),
                  ev("0003", 4, "expect", what="molting", value=False)], D)
-        self.assertEqual(E.sheet_lines(w)["Strength"], shown((1.5 + 6.6) * 1.3))
+        self.assertEqual(E.sheet_lines(w)["Strength"], shown((0.5 + 13.2) * 1.35))
         self.assertAlmostEqual(w.him.stomach_room, 0.3 * 5)
 
     def test_three_stages_in_one_meal(self):
-        D = self.titan(1100)                                # 1650 EXP: crosses 320, 720 and 1500
-        s0 = 1.5 + 1650 * 0.02
+        D = self.titan(1100)                                # 1650 EXP: crosses 320, 720 and 1300 (not 2050)
+        s0 = 0.5 + 1650 * 0.04
         base = [HATCH, ev("0002", 10, "eat", thing="titan", carcass="t", portion=1, kg=0.4)]
-        exp_at = {10: (1, True, s0 * 1.3), 11: (2, True, s0 * 1.3 * 1.15), 12: (2, True, s0 * 1.3 * 1.15),
-                  13: (3, True, s0 * 1.3 * 1.15 * 1.15), 15: (3, True, s0 * 1.3 * 1.15 * 1.15),
-                  16: (3, False, s0 * 1.3 * 1.15 * 1.15)}
+        exp_at = {10: (1, True, s0 * 1.35), 11: (2, True, s0 * 1.35 * 1.25), 12: (2, True, s0 * 1.35 * 1.25),
+                  13: (3, True, s0 * 1.35 * 1.25 * 1.2), 15: (3, True, s0 * 1.35 * 1.25 * 1.2),
+                  16: (3, False, s0 * 1.35 * 1.25 * 1.2)}
         for day, (stage, molting, st) in exp_at.items():
             evs = base + ([ev("0003", day, "expect", what="exp", value=1650)] if day > 10 else [])
             w = run(evs, D)
             self.assertEqual((day, w.him.stage, w.him.molting()), (day, stage, molting))
             self.assertAlmostEqual(w.him.stats["Strength"], st, places=9)
-            self.assertEqual(E.sheet_lines(w)["Speed"], "--" if molting else shown(3.0 * 1.15 * 1.15 * 1.30))
+            self.assertEqual(E.sheet_lines(w)["Speed"], "--" if molting else shown(1.5 * 1.50 * 1.25 * 1.30))
         # jumping straight to a far day closes all three windows in order
         w = run(base + [ev("0003", 40, "expect", what="stage", value=3)], D)
         self.assertFalse(w.him.molting())
-        self.assertAlmostEqual(w.him.stats["Toughness"], 2.0 * 1.25 * 1.30 * 1.15)
+        self.assertAlmostEqual(w.him.stats["Toughness"], 0.8 * 1.45 * 1.35 * 1.20)
         self.assertAlmostEqual(w.him.stomach_room, 0.3 * 22)
 
     def test_meal_inside_a_queued_window_uses_the_started_stage(self):
@@ -564,7 +567,7 @@ class BigMeals(unittest.TestCase):
         g = w.records[2]["exp"]
         self.assertGreaterEqual(g, 1)
         before = run([HATCH, ev("0002", 10, "eat", thing="titan", carcass="t", portion=1, kg=0.4)], D).him.stats["Speed"]
-        self.assertAlmostEqual(w.him.stats["Speed"] - before, g * 0.015 * 0.5)   # stage 1's rate
+        self.assertAlmostEqual(w.him.stats["Speed"] - before, g * 0.020 * 0.5)   # stage 1's rate
 
     def test_second_crossing_in_window_is_queued_not_refused(self):
         D = self.titan(220)
@@ -613,7 +616,7 @@ class Skills(unittest.TestCase):
     def test_kill_credit_one_rank_one_use(self):
         w = run(CH[:21])
         self.assertEqual(w.him.practice["bite"], 10)                    # 8 + 13.5 capped at rank 1's 10
-        self.assertAlmostEqual(w.him.practice["climbing"], 22 + 3 + 0.25 * 42)   # 35.5 < 40, under the cap
+        self.assertAlmostEqual(w.him.practice["climbing"], 22 + 3 + 0.25 * 45)   # 36.25 < 40, under the cap
         self.assertEqual(w.him.practice["hold_fast"], 10)
         # no uses left that day: no credit
         evs = [HATCH, ev("0002", 1, "use_skill", skill="bite", strain="hard", count=3),
@@ -660,13 +663,13 @@ class Inventory(unittest.TestCase):
     def test_his_carry_and_drag(self):
         w = run(CH[:8])
         carry, drag = w.carry_limits(w.him)
-        self.assertAlmostEqual(carry, 2.5 * 2.7 * 0.4)
-        self.assertAlmostEqual(drag, 3 * 2.5 * 2.7 * 0.4)
+        self.assertAlmostEqual(carry, 2.5 * 2.9 * 0.4)
+        self.assertAlmostEqual(drag, 3 * 2.5 * 2.9 * 0.4)
         w = run(CH[:12])                                     # the 4 kg marmot: over carry, under drag
         self.assertTrue(any("carry" in x for x in w.records[11]["warnings"]))
         D = fresh()
         D.items["rock"] = {"name": "rock", "kg": 5.0, "tags": []}
-        with self.assertRaises(E.GameError):                 # 5 kg > drag 4.5 kg at the start
+        with self.assertRaises(E.GameError):                 # 5 kg > drag 1.5 kg at the start
             run([HATCH, ev("0002", 1, "gain_item", item="rock", where="carried:jaws")], D)
         run([HATCH, ev("0002", 1, "gain_item", item="rock", where="stash:cave")], D)   # stashes weigh nothing on him
 
@@ -710,14 +713,14 @@ class Combat(unittest.TestCase):
         w = run(CH[:5])                                       # the hawk fight comes before the egg
         a, b = E.fighter_him(w), E.fighter_creature(w.data, "hawk")
         x = E.expected(a, b)
-        acc, dod = 0.6 * 3 + 0.4 * 6, 0.7 * 3 + 0.3 * 6
-        hacc, hdod = 0.6 * 10 + 0.4 * 8, 0.7 * 10 + 0.3 * 8
-        deals = acc / (acc + hdod) * 1.5 ** 2 / (1.5 + 3)
-        takes = hacc / (hacc + dod) * 4.8 ** 2 / (4.8 + 2.0)
+        acc, dod = 0.6 * 1.5 + 0.4 * 3.5, 0.7 * 1.5 + 0.3 * 3.5
+        hacc, hdod = 0.6 * 9.5 + 0.4 * 7, 0.7 * 9.5 + 0.3 * 7
+        deals = acc / (acc + hdod) * 0.5 ** 2 / (0.5 + 4.5)
+        takes = hacc / (hacc + dod) * 4.8 ** 2 / (4.8 + 0.8)
         self.assertAlmostEqual(x["a_deals"], deals)
         self.assertAlmostEqual(x["a_takes"], takes)
-        self.assertEqual((f"{deals:.3f}", f"{takes:.3f}"), ("0.154", "2.380"))      # spec 5.3 table
-        self.assertAlmostEqual(a.value("hp"), 5 * 2 + 5 * 1.5)
+        self.assertEqual((f"{deals:.3f}", f"{takes:.3f}"), ("0.010", "3.299"))      # this older sample (the plan's row is spec 5.3)
+        self.assertAlmostEqual(a.value("hp"), 5 * 0.8 + 5 * 0.6)
 
     def test_hit_clamp_and_damage(self):
         D = fresh()
@@ -737,7 +740,7 @@ class Combat(unittest.TestCase):
         self.assertNotEqual(r1, r3)
         full = E.simulate(*mk())
         self.assertEqual((full["n"], full["seed"]), (10000, 1))
-        self.assertEqual(f"{full['win']:.3f}", "0.818")       # spec 5.3 calibration, seed 1
+        self.assertEqual(f"{full['win']:.3f}", "0.940")       # this older sample, seed 1
 
     def test_replay_byte_for_byte(self):
         a = [E.render_sheet(run(CH[:i])) for i in range(2, len(CH) + 1)]
@@ -787,7 +790,7 @@ class Invalid(unittest.TestCase):
         self.assertEqual(len(w.records[1]["warnings"]), 1)
 
     def test_expect_passes_when_right(self):
-        run([HATCH, ev("0002", 1, "expect", what="stat", stat="Strength", value=1.5),
+        run([HATCH, ev("0002", 1, "expect", what="stat", stat="Strength", value=0.5),
              ev("0002", 1, "expect", what="skill", skill="hold_fast", value=0)])
 
     def test_cli_validate_on_real_log(self):

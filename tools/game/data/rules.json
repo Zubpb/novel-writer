@@ -24,7 +24,7 @@
   "him": {
     "name": "",
     "race": "???",
-    "hatchling": {"Strength": 1.5, "Toughness": 2.0, "Speed": 3.0, "Endurance": 1.5, "Senses": 6.0},
+    "hatchling": {"Strength": 0.5, "Toughness": 0.8, "Speed": 1.5, "Endurance": 0.6, "Senses": 3.5},
     "attacks": [{"name": "bite", "W": 1.0, "tags": ["natural", "tooth"], "hold": true}],
     "carry_per_strength": 2.5,
     "drag_factor": 3.0,
@@ -95,6 +95,6 @@
 
   "tasks": {
     "_doc": "Hardness checks that aren't a creature's material (system-math 4.7).",
-    "cling to her back for days": {"roll": "grip", "hardness": 30, "conditions": ["braced"]}
+    "cling to her back for days": {"roll": "grip", "hardness": 40, "conditions": ["braced"]}
   }
 }

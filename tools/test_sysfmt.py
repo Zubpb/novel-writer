@@ -335,7 +335,7 @@ class PlanningDocs(unittest.TestCase):
     def test_check_sees_old_values_in_plain_text(self):
         for bad in ('stops on "Race: Unreadable" first', "name blank, race unreadable, no class",
                     'shows "race: unreadable" and', "Strength: 3.4 in prose", "notice `[EXP +3]` here",
-                    "Strength: 150 in prose", "the sheet said Strength 270", "notice `【EXP +150】` here", "EXP 155 on the sheet"):
+                    "Strength: 150 in prose", "the sheet said Strength 290", "notice `【EXP +150】` here", "EXP 157 on the sheet"):
             with tempfile.TemporaryDirectory() as t:
                 p = pathlib.Path(t) / "x.md"
                 p.write_text("Plan.\n\n" + bad + "\n", encoding="utf-8")
@@ -345,10 +345,10 @@ class PlanningDocs(unittest.TestCase):
 
     def test_write_turns_the_x100_display_into_decimals(self):
         """regen_display rewrites the retired x100 display from the engine (author, 2026-12-21)."""
-        old = ("Gain: `【EXP +150】` (EXP 155), Strength 150 to 270, Toughness 294 to 295. Bite 1, day 3.\n\n"
-               "```\nEXP: 155\n\nStrength: 270\n```\n")
-        new = ("Gain: `【EXP +1.50】` (EXP 1.55), Strength 1.50 to 2.70, Toughness 2.94 to 2.95. Bite 1, day 3.\n\n"
-               "```\n" + win("EXP: 1.55", "", "Strength: 2.70") + "\n```\n")
+        old = ("Gain: `【EXP +150】` (EXP 157), Strength 50 to 290, Toughness 271 to 273. Bite 1, day 3.\n\n"
+               "```\nEXP: 157\n\nStrength: 290\n```\n")
+        new = ("Gain: `【EXP +1.50】` (EXP 1.57), Strength 0.50 to 2.90, Toughness 2.71 to 2.73. Bite 1, day 3.\n\n"
+               "```\n" + win("EXP: 1.57", "", "Strength: 2.90") + "\n```\n")
         with tempfile.TemporaryDirectory() as t:
             p = pathlib.Path(t) / "x.md"
             p.write_text(old, encoding="utf-8")

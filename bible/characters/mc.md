@@ -55,7 +55,7 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 3.48
+EXP: 3.60
 Storage: --
 
 Strength: --
