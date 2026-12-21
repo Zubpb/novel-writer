@@ -65,3 +65,15 @@ Should-fix / optional:
 - tells 6 ("There was no mess." drum-roll): FIXED, one sentence: "...braced for the raw red mess that had been under it for six days, and found instead the hard, pale tip of a new one."
 - reader-sim optional 2 (fight goes to plan): not applied; optional, and the reader-sim itself recommends keeping it as is.
 - pace optional (restore the two cut quips): rejected; the revision cut them on purpose for the fun checker.
+
+## Round 2 merge
+
+(Post-revision cycle.) Input: c0010v2 reports. NOT PASS: tells only. All others PASS. Output: c0010v3 (1,834 story words; paragraph_check and check_numbers pass). Nothing in earlier merges is undone: "*I won.*", the laugh, "She'd eaten his marmot.", the hawk-not-hidden beat, the egg position and the outline's scruff line stay.
+
+Must-fix:
+- tells 1 (drum-roll before the foster mother arrives, "Then the wind changed..." plus "She'd eaten his marmot." as a punchline paragraph): FIXED. Cut the "Then..." lead-in paragraph; the arrival now hits him mid-bite in one paragraph (gust, light goes, he looks up into the head with dull brown scales and yellow-green eyes). Conflict with reader-sim (which named "She'd eaten his marmot." its best line) and earlier rounds that kept it: met by keeping the exact words but folding them into the start of his reaction paragraph, as the reason he drops flat and growls, which is what tells asked for.
+
+Optional, applied (small, in the same spirit, no story change):
+- tells 2 ("She couldn't get above him in here." narrator verdict): now his thought, "*She can't get over me in here.*"
+- tells 3 (composed "He'd killed this one himself. He wasn't going to hide it under him."): now the blurt "*No. I killed this one.*" The beat (stops hiding it, eats facing her) is kept, as reader-sim and round 1 series fix wanted.
+- tells 4 ("It didn't turn. His teeth went straight through." stacked): merged with the crunch sentence into one.
