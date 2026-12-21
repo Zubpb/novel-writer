@@ -2,7 +2,7 @@
 
 ## Round 1 merge
 
-Input: c0010v1 reports. NOT PASS: stakes, continuity. All others PASS with optional notes. Output: c0010v2 (1,936 story words; paragraph, number checks pass). No earlier merges, so nothing was flipped back.
+Input: c0010v1 reports. NOT PASS: stakes, continuity. All others PASS with optional notes. Output: c0010v2 (1,934 story words; paragraph, number checks pass). No earlier merges, so nothing was flipped back.
 
 Must-fix:
 - stakes 1 (the win lands flat): FIXED. After it sinks in that she isn't getting up, he tries to lift his head to tell her, his belly cut drops him flat, and he tells her lying down: "*I won. You threw me off a cliff, and I won.*", then a soundless wheezing laugh that the cut stops. "Killing pays now?" now comes after the feeling (also covers meaning's should-fix on the same point). "Looks like he lost" kept, now seen by him (heart optional note 2).

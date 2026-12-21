@@ -220,5 +220,64 @@
     "portion": 0.16,
     "kg": 0.1372,
     "note": "her chewed lump: part of the heart"
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "use_skill",
+    "skill": "climbing",
+    "strain": "easy",
+    "note": "the climb to the crack, easy now"
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "eat",
+    "thing": "hawk egg",
+    "carcass": "egg-2",
+    "portion": 1,
+    "kg": 0.06
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "use_skill",
+    "skill": [
+      "bite",
+      "climbing"
+    ],
+    "strain": "limit",
+    "note": "first latch on her throat, braced; she tears free"
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "use_skill",
+    "skill": [
+      "bite",
+      "climbing"
+    ],
+    "strain": "limit",
+    "note": "second latch, her neck, braced"
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "kill",
+    "thing": "hawk",
+    "with": [
+      "bite"
+    ],
+    "strain": "limit",
+    "note": "she stops moving in his jaws"
+  },
+  {
+    "chapter": "0010",
+    "day": 7,
+    "event": "eat",
+    "thing": "hawk",
+    "carcass": "hawk-0010",
+    "portion": 0.8903,
+    "kg": 0.6899
   }
 ]
