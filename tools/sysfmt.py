@@ -2,10 +2,11 @@
 
 House format (bible/system-format.md, the decisions at the top):
   - a sheet, full or partial, sits between two bars of 14 ━ (U+2501), each bar on its own line;
-  - a one-line notice is in lenticular brackets on its own line: 【EXP +80】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】;
+  - a one-line notice is in lenticular brackets on its own line: 【EXP +0.80】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】;
   - a skill or combo is "Name Lv. N" (rank 1-10), on the sheet and in its notice; the nameless skill is "??? Lv. N";
-  - an empty field shows --, his Race shows ???; stats are whole numbers (the engine value x100),
-    every number has commas from 1,000;
+  - an empty field shows --, his Race shows ???; stats and EXP have exactly two decimals (author, 2026-12-21:
+    a stat is the engine value, Strength: 1.50; EXP is the engine's / 100, EXP: 1.55, 【EXP +0.01】; a notice of
+    +0.00 is never shown); Level, Storage and skill ranks are whole numbers; every number has commas from 1,000;
   - inside a window, the skill group starts with the heading line "Skills:" (nothing after the colon), full or
     partial sheet; no skill lines, no heading. "Skills:" is valid only there.
 
@@ -29,7 +30,8 @@ BAR = BAR_CHAR * BAR_LEN
 OPEN, CLOSE = "【", "】"
 EMPTY = "--"
 RACE_UNKNOWN = "???"
-STAT_SCALE = 100            # a sheet shows the engine value x100 as a whole number (display only)
+EXP_SCALE = 100             # EXP shows as the engine's whole EXP / 100 with two decimals (display only, 2026-12-21)
+DECIMALS = 2                # stats and EXP always show exactly two decimals
 EXP_LABEL = "EXP"
 HEAD = ["Name", "Race", "Class", "Level", EXP_LABEL, "Storage"]
 STATS = ["Strength", "Toughness", "Speed", "Endurance", "Senses"]
@@ -42,6 +44,8 @@ MAX_NOTICE_RUN = 3
 
 N = r"(?:0|[1-9]\d{0,2}(?:,\d{3})*)"                       # whole number, commas from 1,000
 NPOS = r"(?:[1-9]\d{0,2}(?:,\d{3})*)"                       # same, at least 1
+D = rf"(?:{N}\.\d{{2}})"                                     # two decimals, commas from 1,000: 1.50, 1,234.56
+DPOS = rf"(?!0\.00(?!\d))" + D                               # same, never 0.00
 WORD = r"[A-Z][A-Za-z'-]*"
 SK = rf"(?:{WORD}(?: {WORD})*|\?\?\?)"                       # skill or combo name; ??? for the skill nobody can name
 R = r"(?:10|[1-9])"                                         # rank
@@ -51,13 +55,13 @@ FIELD_RE = {
     "Race": re.compile(rf"^Race: (?:{re.escape(RACE_UNKNOWN)}|Human)$"),
     "Class": re.compile(rf"^Class: (?:{EMPTY}|{WORD}(?: {WORD})*)$"),
     "Level": re.compile(rf"^Level: (?:{EMPTY}|{N})$"),
-    EXP_LABEL: re.compile(rf"^{EXP_LABEL}: {N}(?: of {N})?$"),
+    EXP_LABEL: re.compile(rf"^{EXP_LABEL}: {D}(?: of {D})?$"),
     "Storage": re.compile(rf"^Storage: (?:{EMPTY}|{N} of {N})$"),
 }
-STAT_RE = re.compile(rf"^(?:{'|'.join(STATS)}): (?:{EMPTY}|{N})$")
+STAT_RE = re.compile(rf"^(?:{'|'.join(STATS)}): (?:{EMPTY}|{D})$")
 SKILL_RE = re.compile(rf"^({SK}) Lv\. ({R})$")
 NOTICE_RE = [
-    ("exp", re.compile(rf"^{OPEN}{EXP_LABEL} \+{NPOS}{CLOSE}$")),
+    ("exp", re.compile(rf"^{OPEN}{EXP_LABEL} \+{DPOS}{CLOSE}$")),
     ("skill", re.compile(rf"^{OPEN}({SK}) Lv\. ({R}){CLOSE}$")),
     ("level", re.compile(rf"^{OPEN}Level [1-9]\d*{CLOSE}$")),
 ]
@@ -105,7 +109,7 @@ def skill_line(name, rank):
     """The one shape of a skill or combo: skill_line('Climbing', 2) -> 'Climbing Lv. 2'; a nameless one is ???."""
     return f"{name or SKILL_UNNAMED} {LV} {rank}"
 WRONG_BRACKETS_RE = re.compile(
-    r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d+|:\s*\d+"
+    r"^[\[\(<{「『〔［〖]\s*(?:EXP\b.*|Level\b.*|Stage\b.*|Molt\b.*|Evolution\b.*|[A-Z][A-Za-z' -]{0,25}\s*:\s*\d[\d,.]*|:\s*\d+"
     r"|(?:[A-Z][A-Za-z' -]{0,25}|\?\?\?)\s*Lv\.?\s*\d+)\s*[\]\)>}」』〕］〗]$",
     re.I)
 MARKUP = " \t>*_‘’'\"“”`"
@@ -322,8 +326,15 @@ def _why_bad_window_line(line):
         return "Race shows ??? (\"Unreadable\" is retired)"
     if val == "":
         return f"an empty field shows {EMPTY}, never a blank"
-    if re.search(r"\d\.\d", val):
-        return "a value with decimals: stats show as whole numbers (the engine value x100)"
+    if name in STATS or name == EXP_LABEL:
+        nums = re.findall(r"\d[\d,.]*", val)
+        if nums and all(re.fullmatch(r"[\d,]+", x) for x in nums):
+            return (f"old format: {'stats show' if name in STATS else 'EXP shows'} exactly two decimals "
+                    f"({'Strength: 1.50' if name in STATS else 'EXP: 1.55'}); the whole-number x100 display is retired")
+        if any(not re.fullmatch(r"[\d,]+\.\d\d", x) for x in nums):
+            return "stats and EXP show exactly two decimals (1.50, 0.01, 1,234.56)"
+    elif re.search(r"\d\.\d", val):
+        return f"{name or 'this field'} is a whole number (no decimals)"
     if re.search(r"\d{4,}", val):
         return "numbers from 1,000 need commas"
     if val in ("-", "—", "N/A", "none", "None", "[blank]"):
@@ -451,15 +462,19 @@ def format_problems(text):
                 out.append((i + 1, "no spaces before or after a notice"))
             if not is_notice(s):
                 inner = s[1:-1]
-                why = f"not a notice the system gives (【EXP +N】, 【{skill_line('Skill', 'N')}】, 【{skill_line('', 'N')}】, 【Level N】)"
+                why = f"not a notice the system gives (【EXP +N.NN】, 【{skill_line('Skill', 'N')}】, 【{skill_line('', 'N')}】, 【Level N】)"
                 if re.match(r"^\s*(stage|molt|evolution)", inner, re.I):
                     why = "the system shows nothing at a molt (no stage or molt notice)"
-                elif re.search(r"\d\.\d", inner):
-                    why = "a value with decimals in a notice"
+                elif re.match(r"^EXP\s*\+\s*0(?:\.0*)?$", inner):
+                    why = "no notice for 0 EXP (silence): +0.00 is never shown"
+                elif re.match(r"^EXP\s*\+\s*[\d,]+$", inner):
+                    why = "old format: an EXP notice shows two decimals (【EXP +1.50】, 【EXP +0.01】); the whole-number display is retired"
+                elif re.match(r"^EXP\s*\+\s*[\d,]*\.\d(?:\d{2,})?$", inner):
+                    why = "an EXP notice shows exactly two decimals (【EXP +1.50】)"
                 elif re.search(r"\d{4,}", inner):
                     why = "numbers from 1,000 need commas"
-                elif re.match(r"^EXP\s*\+\s*0$", inner):
-                    why = "no notice for 0 EXP (silence)"
+                elif re.search(r"\d\.\d", inner) and not inner.startswith("EXP"):
+                    why = "a skill rank or level is a whole number (no decimals)"
                 elif _skillish(inner.strip()):
                     why = f"a skill notice is 【Name Lv. N】, rank 1-10 (【{skill_line('Climbing', 2)}】, 【{skill_line('', 1)}】)"
                 out.append((i + 1, why))
@@ -491,7 +506,7 @@ def format_problems(text):
             else:
                 out.append((i + 1, "【】 only around a whole notice on its own line (never inside a sentence)"))
         elif WRONG_BRACKETS_RE.match(s):
-            out.append((i + 1, f"wrong brackets: a notice is {OPEN}...{CLOSE} (e.g. 【EXP +80】)"))
+            out.append((i + 1, f"wrong brackets: a notice is {OPEN}...{CLOSE} (e.g. 【EXP +0.80】)"))
         elif BAR_CHAR in line:
             out.append((i + 1, f"━ is only for the bars of a window ({BAR_LEN} ━ on a line of their own), never in a sentence"))
         elif SKILLS_LOOSE_RE.match(s) and not SKILLS_LOOSE_RE.match(s).group(1).strip(".!?, "):
@@ -509,5 +524,5 @@ def render_window(lines):
 
 
 def notice(text):
-    """The notice for its inner text: notice('EXP +80') -> '【EXP +80】'."""
+    """The notice for its inner text: notice('EXP +0.80') -> '【EXP +0.80】'."""
     return f"{OPEN}{text}{CLOSE}"

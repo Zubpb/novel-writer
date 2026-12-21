@@ -22,5 +22,5 @@
   {"chapter": "0010", "day": 6, "event": "kill", "thing": "hawk", "with": ["bite", "climbing"], "strain": "limit"},
   {"chapter": "0010", "day": 6, "event": "eat", "thing": "hawk", "carcass": "hawk-0010", "portion": 0.89, "kg": 0.69},
   {"chapter": "0011", "day": 7, "event": "expect", "what": "stage", "value": 1},
-  {"chapter": "0011", "day": 7, "event": "expect", "what": "stat", "stat": "Strength", "value": "525"}
+  {"chapter": "0011", "day": 7, "event": "expect", "what": "stat", "stat": "Strength", "value": "5.25"}
 ]

@@ -39,9 +39,11 @@ good = ("He woke, and it was there.\n\n" + E.render_sheet(w) + "\n\nHe read it t
 r = lint(good)
 if r.returncode != 0 or "0 hit(s)" not in r.stdout:
     bad.append("a clean chapter with engine sheets and a notice got lint hits:\n" + r.stdout)
-for text, words in (("x\n\n[EXP +80]\n", "wrong brackets"), ("x\n\n━━━━━━━━━━━━━━\nStrength: 3.40\n━━━━━━━━━━━━━━\n", "decimals"),
+for text, words in (("x\n\n[EXP +0.80]\n", "wrong brackets"), ("x\n\n━━━━━━━━━━━━━━\nStrength: 340\n━━━━━━━━━━━━━━\n", "old format"),
+                    ("x\n\n━━━━━━━━━━━━━━\nStrength: 3.4\n━━━━━━━━━━━━━━\n", "exactly two decimals"),
+                    ("x\n\n【EXP +80】\n", "old format"),
                     ("x\n\n━━━━━━━━━━━━━━\nName:\n━━━━━━━━━━━━━━\n", "empty field shows --"),
-                    ("x\n\nStrength: 340\n", "outside a window")):
+                    ("x\n\nStrength: 3.40\n", "outside a window")):
     r = lint(text)
     if r.returncode != 1 or "SYSTEM FORMAT" not in r.stdout or words not in r.stdout:
         bad.append(f"lint should fail {text!r} with '{words}':\n{r.stdout}")

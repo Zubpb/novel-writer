@@ -10,7 +10,7 @@ Binding rules this design serves (`power-system.md`): growth is the main pleasur
 
 ## 1. Stats
 
-Five stats, kept as they are. **On every sheet, human or not, a stat shows as a whole number: the engine value ×100** (`fmt_stat`: the engine's 3.40 shows as `340`, a level-14 hunter's 38 as `3,800`; display only, the math never sees it). In this file, formulas, Power, hardness, means and the trajectory tables use the engine value; anything quoted as a sheet line or labelled "sheet values" is the display. The house format for every system line (bars around sheets, 【】 notices, `--` for an empty field, `???` for his race) is `bible/system-format.md`, checked by `tools/sysfmt.py`.
+Five stats, kept as they are. **On every sheet, human or not, a stat shows as the engine value with two decimals** (`fmt_stat`: the engine's 3.4 shows as `3.40`, a level-14 hunter's 38 as `38.00`, an untrained adult as `10.00`; display only, the math never sees it). **EXP shows as the engine's whole EXP ÷ 100 with two decimals** (`fmt_exp`, author 2026-12-21: the goat's 150 shows as `【EXP +1.50】`, his 155 as `EXP: 1.55`, a beetle's 1 as `【EXP +0.01】`). Level, Storage and skill ranks stay whole. In this file, formulas, Power, hardness, means and the trajectory tables use the engine value; anything quoted as a sheet line or labelled "sheet values" is the display. The house format for every system line (bars around sheets, 【】 notices, `--` for an empty field, `???` for his race) is `bible/system-format.md`, checked by `tools/sysfmt.py`.
 
 | Stat | What it drives in the engine |
 |---|---|
@@ -77,7 +77,7 @@ EXP = round_half_up( G × share × portion × party_share × rel × rep )
 - **One carcass, one n.** All the eat events from one carcass (several parts, several days, her leftovers or his own kill) share one `n`: the log gives each carcass an id (`carcass`), and only the first eat of a new carcass adds 1. Eggs are one carcass each.
 - **Kinds** are data keys (`hawk`, `mountain goat`). Her leftovers are `eat mountain goat` with a portion, never a separate kind. Humans are keyed by class and level band (`human/hunter/10-14`), so a bandit doesn't wear out "humans" as one food.
 - Eggs and carrion can only be eaten.
-- **Rounding.** EXP is whole by rule. The product is first rounded to 9 decimals (with `Decimal`, which removes float noise such as 2.4999999999), then rounded half up to a whole number. This is the only rounding before display.
+- **Rounding.** EXP is whole by rule. The product is first rounded to 9 decimals (with `Decimal`, which removes float noise such as 2.4999999999), then rounded half up to a whole number. This is the only rounding before display. Everything in this file counts EXP in these whole engine units; the page shows it ÷ 100 with two decimals (`fmt_exp`: 150 → `1.50`).
 
 **How EXP turns into stats** (his only; humans grow by level):
 ```
@@ -102,7 +102,7 @@ gain to stat s = EXP (the rounded number) × per_point(stage held before the eve
 | 0010 | 7 | kill hawk (G 70, P 6) | 3.788 | 1.584 | 0 | | **44** | 291 |
 | 0010 | 7 | eat hawk | 3.964 | 1.514 | 0 | 0.8903 (0.6899, stomach full; about 0.5 kg of her left, mostly wings and feathers) | **57** → first molt (crosses 320) | 348 |
 
-Sheet values (as shown, ×100): after 0004 Strength 270, Toughness 294, Speed 300, Endurance 246, Senses 600; after 0005 Toughness 295, Endurance 247; after 0008 Strength 276, Endurance 253, Senses 603; after 0009 Strength 340, Toughness 343, Speed 300, Endurance 301, Senses 603 (EXP 244 of a hidden 320: 76%, the "itching" band); after 0010 the stat lines show `--` (molt window); after the molt (shown in 0011) Strength 495, Toughness 432, Speed 438, Endurance 351, Senses 752.
+Sheet values (as shown): after 0004 Strength 2.70, Toughness 2.94, Speed 3.00, Endurance 2.46, Senses 6.00; after 0005 Toughness 2.95, Endurance 2.47; after 0008 Strength 2.76, Endurance 2.53, Senses 6.03; after 0009 Strength 3.40, Toughness 3.43, Speed 3.00, Endurance 3.01, Senses 6.03 (EXP 2.44 of a hidden 3.20: 76%, the "itching" band); after 0010 the stat lines show `--` (molt window); after the molt (shown in 0011) Strength 4.95, Toughness 4.32, Speed 4.38, Endurance 3.51, Senses 7.52.
 
 ### 2.2 What a thing is worth (the hidden rule)
 
@@ -137,7 +137,7 @@ Growth isn't spread evenly through a body. For every creature over 0.5 kg:
 
 ### 2.4 Levels (humans only)
 
-EXP fills toward `to_next(L) = 100 × (L + 1)²`, then the level goes up and the leftover carries over (several levels in one meal is possible). Human sheets show `EXP: 9,212 of 22,500`.
+EXP fills toward `to_next(L) = 100 × (L + 1)²`, then the level goes up and the leftover carries over (several levels in one meal is possible). Human sheets show the same numbers ÷ 100: `EXP: 92.12 of 225.00`.
 
 How it plays out (first time, alone, from the reference script). The level is held for both events, so this is a yardstick, not a replay: at level 0 the kill (400) already takes a person to level 1, the eat then reads M 12 and gives 500, and the pair is 900, not 1,000 (the engine does it that way; `test_adversarial.py`).
 
@@ -152,7 +152,7 @@ Eating the dragon as well adds its parts (2.3) on top, part by part. Beasts stop
 
 ### 2.5 His sheet and the notices
 
-The counter's label is **EXP** (author's word, twice). On a human sheet EXP fills toward a level (`of 22,500`); on his there's nothing after the number, so it only climbs and never resets.
+The counter's label is **EXP** (author's word, twice). On a human sheet EXP fills toward a level (`of 225.00`); on his there's nothing after the number, so it only climbs and never resets.
 
 ```
 ━━━━━━━━━━━━━━
@@ -160,23 +160,23 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 155
+EXP: 1.55
 Storage: --
 
-Strength: 270
-Toughness: 294
-Speed: 300
-Endurance: 246
-Senses: 600
+Strength: 2.70
+Toughness: 2.94
+Speed: 3.00
+Endurance: 2.46
+Senses: 6.00
 
 Skills:
 Climbing Lv. 1
 ━━━━━━━━━━━━━━
 ```
 
-- The sheet sits between two bars of 14 `━` (the half-window, `bible/system-format.md`). **Name, Class, Level, Storage** show `--`; **Race: ???** (T01). Whole numbers with commas from 1,000 everywhere: EXP, and the stats (×100).
+- The sheet sits between two bars of 14 `━` (the half-window, `bible/system-format.md`). **Name, Class, Level, Storage** show `--`; **Race: ???** (T01). Stats and EXP with two decimals (EXP ÷ 100), commas from 1,000; Level and Storage whole.
 - **Skills** go below the stats under the heading `Skills:`, one per line, `Name Lv. N`, in the order he got them (section 4). A skill the system can't name shows as `??? Lv. 1` (section 4.1), the same `???` as his Race.
-- **Notices** appear by themselves, for a moment, and go. On the page they're in lenticular brackets on their own line (Webnovel drops italics; readers of translated novels know 【】): `【EXP +150】`, `【Climbing Lv. 2】`, `【??? Lv. 1】`, and for humans `【Level 15】`. Only these kinds: EXP after an eat or kill that gave at least 1 (nothing for 0: the beetle kill in 0005 is silence); a skill or combo line when it's noticed or ranks up; nothing at a molt (the stat lines just show `--`, 3.2).
+- **Notices** appear by themselves, for a moment, and go. On the page they're in lenticular brackets on their own line (Webnovel drops italics; readers of translated novels know 【】): `【EXP +1.50】`, `【Climbing Lv. 2】`, `【??? Lv. 1】`, and for humans `【Level 15】`. Only these kinds: EXP after an eat or kill that gave at least 1 engine EXP, `【EXP +0.01】` (nothing for 0, never `【EXP +0.00】`: the beetle kill in 0005 is silence); a skill or combo line when it's noticed or ranks up; nothing at a molt (the stat lines just show `--`, 3.2).
 - **On the page:** each notice gets its own line, then one beat of his reaction before the next; never more than three in a row. The full sheet at most every 2-3 chapters, plus every molt, and only when something changed that the reader can feel. Hidden values (G, trace, rel, thresholds, hit odds) never appear in a chapter.
 - **A visible tick every chapter** (planner rule, from the LitRPG reader): each chapter has at least one of an EXP notice, a rank-up, a material he now gets through, or a body change. A chapter with none needs the reason the progression check asks for.
 - **What counts as interacting.** Interaction means changing the system's state: choices, picks, storage, anything that makes the system do something other than show. Looking is perception. He can call up his own sheet and read another person's by looking at them and concentrating (`power-system.md`); he can't open storage or choose anything. Never a creature's sheet: beasts and dragons have none. Others' notices are invisible to him.
@@ -218,7 +218,7 @@ Stat multipliers (Str / Tou / Spd / End / Sen) for stages 1-4 are in `tools/stat
 | 7-12 (sketch) | 35,000 to 2,000,000, listed in `stages.json` | ×0.75 per stage | ×1.20 | 7-12 | | the bite line +0.4 per stage (sketch) | |
 | **13+ (generated)** | the rule below, forever | ×0.75 per stage | ×1.20 | +1 every 2 stages | ×1.5 per stage | the bite line +0.4 per stage | |
 
-**Open-ended evolution: the rule past the listed stages (2026-12-17).** There is no last stage. Past stage 12 every stage is generated by the engine (`engine.generate_stage`, rule in `stages.json` "beyond"), deterministically, so a log can run to chapter 1,000 and past it without anyone typing a stage in: threshold ×2.2 per stage (rounded to 2 significant figures), `per_point` ×0.75, every stat ×1.2 at the molt, mass ×1.5, one more molt day every 2 stages, and the bite line +0.4. Because the gap between thresholds grows ×2.2 while `per_point` falls only ×0.75, the stat points one stage's worth of EXP buys grow ×1.65 a stage, and every molt is still a flat 20% on numbers that keep growing: on the sheet (×100) a late molt moves each stat by thousands at once. `validate` refuses a rule that would let gains shrink. Bodies and traits past stage 12 are the author's to design when the story gets there; the generated ones are placeholders that keep the numbers honest. Printed by the engine (`python3 -c` over `Data().stage(n)`; asserted in `test_engine.py` Stages):
+**Open-ended evolution: the rule past the listed stages (2026-12-17).** There is no last stage. Past stage 12 every stage is generated by the engine (`engine.generate_stage`, rule in `stages.json` "beyond"), deterministically, so a log can run to chapter 1,000 and past it without anyone typing a stage in: threshold ×2.2 per stage (rounded to 2 significant figures), `per_point` ×0.75, every stat ×1.2 at the molt, mass ×1.5, one more molt day every 2 stages, and the bite line +0.4. Because the gap between thresholds grows ×2.2 while `per_point` falls only ×0.75, the stat points one stage's worth of EXP buys grow ×1.65 a stage, and every molt is still a flat 20% on numbers that keep growing: on the sheet a late molt moves each stat by tens or hundreds at once (`Strength: 1,234.50`). `validate` refuses a rule that would let gains shrink. Bodies and traits past stage 12 are the author's to design when the story gets there; the generated ones are placeholders that keep the numbers honest. Printed by the engine (`python3 -c` over `Data().stage(n)`; asserted in `test_engine.py` Stages):
 
 | Stage | At EXP | Per point | Stat points the stage's EXP buys (one stat, all EXP into it) | Molt days | Mass kg | Bite line |
 |---|---|---|---|---|---|---|
@@ -437,12 +437,12 @@ Code tracks every item he takes, carries, stashes or loses (`gain_item`, `lose_i
 - Before stage 4 he has only his jaws: carry × 0.4.
 - Over the carry limit: Speed ×0.5 on movement and Stamina cost ×2. Over the drag limit: he can't move it.
 
-| After | Strength (engine value; the sheet shows ×100) | Jaws carry | Drag / hold |
+| After | Strength (engine value; the sheet shows it with two decimals) | Jaws carry | Drag / hold |
 |---|---|---|---|
 | 0003 | 1.50 | 1.50 kg | 4.50 kg |
 | 0004 | 2.70 | 2.70 kg | 8.10 kg |
 
-So the 4 kg marmot in 0007 is more than he can carry and less than he can hold: he can grab it and drag it for the tunnel, and hang on to it all the way down from her teeth, but he can't run with it. That's what the outline already has. (He eats it in 0008, so 0007's limits are the 0005 ones: Strength 270.)
+So the 4 kg marmot in 0007 is more than he can carry and less than he can hold: he can grab it and drag it for the tunnel, and hang on to it all the way down from her teeth, but he can't run with it. That's what the outline already has. (He eats it in 0008, so 0007's limits are the 0005 ones: Strength 2.70.)
 
 ### 6.4 Items (data)
 
@@ -488,7 +488,7 @@ Events: `hatch`, `eat` (thing, carcass, portion, kg, with, strain), `kill` (thin
 
 - Replay is the only source of state: same log and same data → the same sheet, byte for byte.
 - Events apply in file order. At the first event of a new day: molt windows that end that day close (and a queued molt starts), and the stomach refills. Within one event: EXP from the stats before it; stat gains at the old stage's rate; a crossing starts or queues a molt; then skill practice (component skills, then combos); then notices.
-- Floats inside, unrounded. **Rounding only at display**, with one shared function: the value is rounded to 9 decimals with `Decimal`, then half up to 2 decimals for stats, then shown ×100 as a whole number with commas (`fmt_stat`; 2.675 shows as `268`, where Python's `format(x, ".2f")` would give 2.67; 38 shows as `3,800`). The sheet and `check_numbers.py` both call `fmt_stat`; `check_numbers.py` compares strings and never re-rounds. EXP: the same two-step rounding to a whole number, once per event (2.1), commas on display.
+- Floats inside, unrounded. **Rounding only at display**, with one shared function: the value is rounded to 9 decimals with `Decimal`, then half up to 2 decimals for stats, shown with two decimals and commas (`fmt_stat`; 2.675 shows as `2.68`, where Python's `format(x, ".2f")` would give 2.67; 38 shows as `38.00`). The sheet and `check_numbers.py` both call `fmt_stat`; `check_numbers.py` compares strings and never re-rounds. EXP: the same two-step rounding to a whole number, once per event (2.1); on display ÷ 100 with two decimals and commas (`fmt_exp`).
 - The sim uses `random.Random(seed)`, default seed 1, default 10,000 runs; a given seed and setup always print the same odds.
 - `validate` rejects: unknown keys, events out of chapter or day order, a missing `day`, events before `hatch`, killing an eat-only thing, an eat over the day's stomach room or with too few kg for its portion, a portion that takes a carcass past 1 (or marrow behind a bone he can't bite through), a combo not in `combos.json`, an item lost that he doesn't have, and failed `expect`s. A skill over 3 counted uses in a day is a warning (the extra uses count 0).
 
@@ -496,7 +496,7 @@ Events: `hatch`, `eat` (thing, carcass, portion, kg, with, strain), `kill` (thin
 
 ## 8. Arc-1 trajectory
 
-His EXP and stats from the engine (`tools/game/samples.py` arc1_world, asserted in `test_engine.py`). **Ch 1-10 are the planned events of outlines 0004-0010; ch 11-60 are a sample diet played on top of them (her portions in the Her stretch, his own hunting in her absences, a mid-arc beast set piece, his first own mountain goat near the end), not canon.** The ch 11-60 sample treats each chapter as enough days to eat what it lists (no stomach cap), takes only what he can reach (no marrow until his bite beats the bone), and logs no skill use (its skill column is a sketch). "×adult" is his mean against the untrained adult's 10. The stat columns are engine values to one decimal (planner view); his sheet shows each ×100 (5.0 is about `500`, exactly as `cli.py sheet` prints it).
+His EXP and stats from the engine (`tools/game/samples.py` arc1_world, asserted in `test_engine.py`). **Ch 1-10 are the planned events of outlines 0004-0010; ch 11-60 are a sample diet played on top of them (her portions in the Her stretch, his own hunting in her absences, a mid-arc beast set piece, his first own mountain goat near the end), not canon.** The ch 11-60 sample treats each chapter as enough days to eat what it lists (no stomach cap), takes only what he can reach (no marrow until his bite beats the bone), and logs no skill use (its skill column is a sketch). "×adult" is his mean against the untrained adult's 10. The stat columns are engine values to one decimal (planner view); his sheet shows each with two decimals (5.0 is about `5.00`, exactly as `cli.py sheet` prints it). The EXP column is engine EXP; the sheet shows it ÷ 100 (348 is `EXP: 3.48`).
 
 | After ch | EXP | Stage | Str | Tou | Spd | End | Sen | Mean | ×adult | Skills (ch 1-11 computed; later a sketch) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -517,22 +517,22 @@ His EXP and stats from the engine (`tools/game/samples.py` arc1_world, asserted 
 - His Strength reaches an untrained adult's 10 around ch 30-31, and his mean passes 10 around ch 40. Only the reader can know that, and only once human sheets appear.
 - **Grinding goes nowhere:** 1,000 lizards killed and eaten (seven a day, all his stomach holds, 143 days) give **12 EXP** in total, mean 2.85, no molt. One goat portion is worth 150.
 
-**Ch 1-10 skills, planned** (computed from the planned log; practice in brackets): the climb out of the cave and down (0002, day 1, limit ×3: 9) and the ledges (0003, day 2, hard ×3: 12) notice **Climbing 1 in 0003**, before the system has shown itself, so his very first sheet in 0004 already carries the climb out of the place he was born. The chase up the cliff (0006, limit ×3: 21) makes **`【Climbing Lv. 2】`**, the visible tick in a chapter with no meal. Bite: the failed egg and hawk bites (0003: 2.0), the goat hide (0004: 2.5), the beetle fight and kill (0005: 4.5), then the lump in 0007 (two failed goes at limit, 1.5 each, and the third at limit, 3: 10.5) makes **`【Bite Lv. 1】`** as the lump breaks off. The flight is hard practice (11.5, no notice), her toe and the marmot's skin (0008: 14), and the three root holds in 0009, Bite and Climbing named together at limit, failed (18.5), which also give the combo its first 4.5. The first hawk latch (0010, limit: Bite 21.5) makes **`【Bite Lv. 2】`**; the second (combo 10.5) makes **`【Clinging Bite Lv. 1】`**. The kill names Bite only (kill credit 3 + 0.25 × 44 = 14, Bite 38.5, just short of rank 3). In the order the notices come on the page: `【Bite Lv. 2】`, `【Clinging Bite Lv. 1】`, `【EXP +44】`, then a beat, then `【EXP +57】` when he eats (the egg's `【EXP +3】` comes first and is left off the page).
+**Ch 1-10 skills, planned** (computed from the planned log; practice in brackets): the climb out of the cave and down (0002, day 1, limit ×3: 9) and the ledges (0003, day 2, hard ×3: 12) notice **Climbing 1 in 0003**, before the system has shown itself, so his very first sheet in 0004 already carries the climb out of the place he was born. The chase up the cliff (0006, limit ×3: 21) makes **`【Climbing Lv. 2】`**, the visible tick in a chapter with no meal. Bite: the failed egg and hawk bites (0003: 2.0), the goat hide (0004: 2.5), the beetle fight and kill (0005: 4.5), then the lump in 0007 (two failed goes at limit, 1.5 each, and the third at limit, 3: 10.5) makes **`【Bite Lv. 1】`** as the lump breaks off. The flight is hard practice (11.5, no notice), her toe and the marmot's skin (0008: 14), and the three root holds in 0009, Bite and Climbing named together at limit, failed (18.5), which also give the combo its first 4.5. The first hawk latch (0010, limit: Bite 21.5) makes **`【Bite Lv. 2】`**; the second (combo 10.5) makes **`【Clinging Bite Lv. 1】`**. The kill names Bite only (kill credit 3 + 0.25 × 44 = 14, Bite 38.5, just short of rank 3). In the order the notices come on the page: `【Bite Lv. 2】`, `【Clinging Bite Lv. 1】`, `【EXP +0.44】`, then a beat, then `【EXP +0.57】` when he eats (the egg's `【EXP +0.03】` comes first and is left off the page).
 
 ### The arc-end sting (the hunters' sheets)
 
 At the region's edge he reads human sheets for the first time. A sample party (levels and classes are a taste call):
 
-| Who | Level | Class | Str | Tou | Spd | End | Sen (as the sheet shows them, ×100) | Mean (engine) | EXP line | Storage |
+| Who | Level | Class | Str | Tou | Spd | End | Sen (as the sheet shows them) | Mean (engine) | EXP line | Storage |
 |---|---|---|---|---|---|---|---|---|---|---|
-| porter | 3 | Porter | 1,750 | 1,600 | 1,375 | 1,900 | 1,375 | 16.00 | `… of 1,600` | 5 slots |
-| hunter | 9 | Hunter | 2,800 | 2,575 | 3,025 | 2,575 | 3,025 | 28.00 | `… of 10,000` | 11 |
-| the heart-eater | 14 → 15 | Hunter | 3,800 | 3,450 | 4,150 | 3,450 | 4,150 | 38.00 | `21,900 of 22,500`; after her heart he reads him again: `Level: 15`, `EXP: 74 of 25,600` (he never sees another person's notices) | 16 |
+| porter | 3 | Porter | 17.50 | 16.00 | 13.75 | 19.00 | 13.75 | 16.00 | `… of 16.00` | 5 slots |
+| hunter | 9 | Hunter | 28.00 | 25.75 | 30.25 | 25.75 | 30.25 | 28.00 | `… of 100.00` | 11 |
+| the heart-eater | 14 → 15 | Hunter | 38.00 | 34.50 | 41.50 | 34.50 | 41.50 | 38.00 | `219.00 of 225.00`; after her heart he reads him again: `Level: 15`, `EXP: 0.74 of 256.00` (he never sees another person's notices) | 16 |
 | warrior | 17 | Warrior | 5,250 | 5,250 | 3,975 | 4,400 | 3,125 | 44.00 | `… of 32,400` | 19 |
 | leader | 22 | Hunter | 5,400 | 4,850 | 5,950 | 4,850 | 5,950 | 54.00 | `… of 52,900` | 24 |
 
 - **Her heart** to the level-14 hunter: her stored G is 1,743 (a beast-line dragon her size would be 5,810; she's a hollow, ×0.3). The heart is 0.35 of the eat share: **674** EXP. Enough to tip him from 21,900 over 22,500 into level 15, and the party is still angry at the haul. He sees the level go up after the man eats her heart.
-- **His sheet beside theirs** (sample): mean 14.57. The leader is more than three and a half times that. The weakest of them, the porter, is about where he is, and his Strength (`2,005` on the sheet) is actually higher than the porter's (`1,750`): one line where he's ahead, which he can't enjoy. His whole EXP, `2,657`, with nothing after it, is less than what that one hunter needed for a single level. He can't tell whether it's a lot. On a reread it's a lot: no human turns 2,657 EXP into five times what they were born with.
+- **His sheet beside theirs** (sample): mean 14.57. The leader is more than three and a half times that. The weakest of them, the porter, is about where he is, and his Strength (`20.05` on the sheet) is actually higher than the porter's (`17.50`): one line where he's ahead, which he can't enjoy. His whole EXP, `26.57`, with nothing after it, is less than what that one hunter needed for a single level. He can't tell whether it's a lot. On a reread it's a lot: no human turns 26.57 EXP into five times what they were born with.
 
 ---
 
@@ -544,7 +544,7 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 - `tools/check_numbers.py`: compare with `fmt_stat` strings, never `format(.2f)`; accept `--` stat lines only inside a molt window; check EXP, skill lines, 【】 notices and storage as well as the stats, and the house format strictly (`tools/sysfmt.py`).
 - **Outline numbers: done** (2026-12-17, growth rework 2 and the second plan check). The outlines 0004-0010 carry the planned events; their numbers are the 2.1 table, 5.3 and section 8 above, and `PlannedBatch` asserts them. Details the numbers need, all in the outlines (proposals for the author, not canon): in 0004 he eats mostly the goat's heart and blood (a quarter of its growth in 0.214 kg; on a reread, she left him the heart); in 0009 her chewed lump is part of the heart (portion 0.16); in 0008 most of the marmot is left over (she eats it in the night); in 0010 about 0.5 kg of the hawk is left, mostly wings and feathers; in 0011 the goat-hide bite comes after the molt is done (inside the window it skids, 5.41 against 5.5; after it, 7.72); `【Climbing Lv. 2】` in 0006 and `【Bite Lv. 1】` in 0007 (the lump) are those chapters' ticks; `【Bite Lv. 2】` and `【Clinging Bite Lv. 1】` come at the two hawk latches in 0010.
 - `power-system.md` already uses "EXP" in its "full game system" section; no change needed.
-- **Done 2026-12-17 (house format, `bible/system-format.md`):** the engine prints sheets between two bars of 14 `━`, notices in 【】, `--` for an empty field, `???` for his race, stats ×100 as whole numbers with commas (display only: `fmt_stat`; every formula, rounding step and hardness check is unchanged). `tools/sysfmt.py` is the one definition of a system line, used by the engine, `check_numbers.py` (strict format plus values), `lint_chapter.py` (system lines exempt from prose rules, format errors fail), `export_chapter.py` (every system line on its own line, gaps inside a window kept) and `wordcount.py` (system text not counted). Stages past 12 come from the open-ended rule (3.3). The display values in this file and in outlines 0004-0010 were regenerated by `tools/game/regen_display.py`.
+- **Done 2026-12-17 (house format, `bible/system-format.md`):** the engine prints sheets between two bars of 14 `━`, notices in 【】, `--` for an empty field, `???` for his race, stats with two decimals and EXP ÷ 100 with two decimals (author, 2026-12-21; before that ×100 whole numbers), commas from 1,000 (display only: `fmt_stat`, `fmt_exp`; every formula, rounding step and hardness check is unchanged). `tools/sysfmt.py` is the one definition of a system line, used by the engine, `check_numbers.py` (strict format plus values), `lint_chapter.py` (system lines exempt from prose rules, format errors fail), `export_chapter.py` (every system line on its own line, gaps inside a window kept) and `wordcount.py` (system text not counted). Stages past 12 come from the open-ended rule (3.3). The display values in this file and in outlines 0004-0010 were regenerated by `tools/game/regen_display.py`.
 
 ## 10. Taste calls in this design (recommended first)
 
@@ -555,8 +555,8 @@ At the region's edge he reads human sheets for the first time. A sample party (l
 5. **Combo name** (Bite + Climbing): Clinging Bite (2026-12-17: the author called "Hold Fast" mid and leaves skill names to Claude). Other option: no name, like the tail.
 6. **The hunting party's levels** (3 to 22) and the heart-eater levelling up on her heart: as in section 8, or the author's numbers.
 7. **Human classes** (Hunter, Warrior, Porter as samples, picked by the system from what a person practised): keep, or the author designs the class list.
-8. **The first notice** (LitRPG reader): (a) one line, `【EXP +5】`, in chapter 3 right after he eats the egg, which he takes for a hallucination; the full sheet still waits for 0004 (b) nothing before 0004 (as written). Recommended (a): readers from the LitRPG tag want a number by chapter 3. It changes the finished chapter 3 (not published), so it's the author's call.
-9. **The molt reveal:** (a) the system shows only the new sheet; the old numbers are in his head (he remembers 340 and reads 495) (b) the system prints `Strength: 340 → 495`. Recommended (a): the system never compares and never cheers him on; the reader still gets the before and after.
+8. **The first notice** (LitRPG reader): (a) one line, `【EXP +0.05】`, in chapter 3 right after he eats the egg, which he takes for a hallucination; the full sheet still waits for 0004 (b) nothing before 0004 (as written). Recommended (a): readers from the LitRPG tag want a number by chapter 3. It changes the finished chapter 3 (not published), so it's the author's call.
+9. **The molt reveal:** (a) the system shows only the new sheet; the old numbers are in his head (he remembers 3.40 and reads 4.95) (b) the system prints `Strength: 3.40 → 4.95`. Recommended (a): the system never compares and never cheers him on; the reader still gets the before and after.
 10. **A human level-10 sheet before ch 30** (LitRPG reader: a yardstick for his climb): needs people on the page before the arc-end, which `plot/arcs/arc-01.md` doesn't have. A plot call for the author; nothing in the maths needs it.
 11. **She leaves him the heart** (0004 and 0009, from 2.3): (a) yes, quietly (b) his 150 comes from somewhere else, and the portion changes.
 
@@ -575,6 +575,6 @@ Revision 2 (2026-12-17). Two reviews: a systems critic (12 problems plus four ha
 - **"Braced ×1.10" as a category-E modifier** (critic, fix 10). Rejected: the calibration's ×1.10 was Climbing 1's K bonus on hold, not a situation. Bracing is now the condition that lets Climbing and Clinging Bite apply (4.6), so adding it to E would count it twice.
 - **Rank 2 at 25, or 5 × r² up to rank 3** (LitRPG reader). Changed to one smooth curve, `5 × (r² − r + 2)` (10, 20, 40, 70, ...): the same speed early without a cliff where two formulas meet, and rank 10 at 460.
 - **The first notice in chapter 3, a human level-10 sheet before ch 30, and the `3.81 → 5.33` delta line** (LitRPG reader): not maths. Chapter 3 is finished, people on the page early is a plot change, and a delta line would make the system compare for him. All three are taste calls 8-10 for the author.
-- **Not from the reviews, found while re-running the numbers:** the old reference script gave the hawk no weak point when he latched (the factor was set on him, not on her), and its "after the first molt" fight used his pre-molt stats. That's where the old "a hawk still beats him after his molt, 0.8%" came from. Fixed: the weak-point factor comes from the materials table (throat 3.0 ÷ feathers 4.0), and the crack fight is now 81.8%, not 67.7% (both on the older sample log; on the planned log it's 44.4%, braced 47.3%, section 5.3). A flyer in open air isn't modelled yet (5.1), so nothing here says how a hawk does in open sky. In 0004 the hide check used his after-meal Strength (270); he bites before he eats, so it's 150.
+- **Not from the reviews, found while re-running the numbers:** the old reference script gave the hawk no weak point when he latched (the factor was set on him, not on her), and its "after the first molt" fight used his pre-molt stats. That's where the old "a hawk still beats him after his molt, 0.8%" came from. Fixed: the weak-point factor comes from the materials table (throat 3.0 ÷ feathers 4.0), and the crack fight is now 81.8%, not 67.7% (both on the older sample log; on the planned log it's 44.4%, braced 47.3%, section 5.3). A flyer in open air isn't modelled yet (5.1), so nothing here says how a hawk does in open sky. In 0004 the hide check used his after-meal Strength (2.70); he bites before he eats, so it's 1.50.
 - **Engine build (2026-12-17), found while turning the spec into tests:** the reference script gave him hold ×1.2 (the stage-1 grip trait) in the "after the first molt, on a ledge" fight, but 5.1 says grip traits, Climbing and Clinging Bite apply to a hold only while braced. The engine follows 5.1: unbraced 95.8% (was 96.1%), braced 96.9% (older sample; planned: 94.0% and 95.5%, section 5.3). No outline depends on the difference. Also made explicit: the one-rank cap applies to kill credit (as 4.1 says), not to plain practice, which is what puts `【Climbing Lv. 2】` in 0006; a level-0 person in `people.json` may name the class the system will give them at level 1 (shown blank until then).
 - **Adversarial test (2026-12-17), `tools/game/test_adversarial.py`:** 57 hand-computed checks written from this file alone (combo stacking and ties, every cap and clamp, Decimal rounding at display only, repeat penalties including the P = M boundary, `rel` clamps, one-crossing and three-crossing meals with queued molt windows and the stomach by the stage held at the start of the day, rank curve, daily use cap, kill credit capped at one rank, combo formation, human levels and class grants, storage slots and kg, his carry and drag limits, the 0003 expected-damage row by hand, the sim's determinism, 23 kinds of invalid log). The engine matched the spec on every rule. Found and fixed: (1) code: an `expect` on a skill key that doesn't exist (a combo not in `combos.json`, a typo) passed silently as rank 0; it's now rejected. (2) code: `"day": true` passed the day check (Python counts a bool as an int); now rejected. (3) spec: table 2.4's level-0 "1,000" holds the level fixed across the kill and the eat; by the rule (M read just before each event) the kill levels a level-0 person up first and the pair is 900. The table is now labelled as a yardstick; no story number depends on it. (4) spec: the 1,000-lizard grind takes 143 days at seven a day, not 144 (the 12 EXP and mean 2.85 are right).

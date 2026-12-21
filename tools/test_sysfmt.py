@@ -2,7 +2,8 @@
 the engine's output, check_numbers.py, export_chapter.py, lint_chapter.py and wordcount.py.
 
 House format (bible/system-format.md): sheets between two bars of 14 ━, notices in 【】, -- for an empty field,
-??? for his race, stats as whole numbers (x100), commas from 1,000.
+??? for his race, stats and EXP with two decimals (EXP is the engine's / 100; author, 2026-12-21), commas
+from 1,000.
 Usage: python3 tools/test_sysfmt.py
 """
 import pathlib
@@ -35,19 +36,24 @@ def after(ch):
 
 class Lines(unittest.TestCase):
     GOOD_SHEET = ["Name: --", "Name: Bren Hollis", "Race: ???", "Race: Human", "Class: --", "Class: Hunter",
-                  "Level: --", "Level: 0", "Level: 14", "EXP: 155", "EXP: 1,250", "EXP: 21,900 of 22,500",
-                  "Storage: --", "Storage: 3 of 16", "Strength: 340", "Strength: 3,800", "Senses: --",
-                  "Strength: 12,345", "Climbing Lv. 1", "Clinging Bite Lv. 10", "??? Lv. 1", "Bite Lv. 2", "Skills:"]
-    BAD_SHEET = ["Name:", "Race: Unreadable", "Race:", "Class:", "Level:", "Storage:", "Strength:", "Strength: 3.40",
-                 "Strength: 1250", "EXP: 1250", "EXP: +80", "Strength : 340", "Strength:340", "Strength:  340",
-                 "Climbing Lv. 11", "Climbing Lv. 0", "climbing: 1", "Speed: that was all he had.", "*Strength: 340*",
-                 "Storage: 0 of 3 kg", "Level: -", "Race: N/A", "Strength: 340 ",
+                  "Level: --", "Level: 0", "Level: 14", "EXP: 1.55", "EXP: 0.01", "EXP: 0.00", "EXP: 1,250.00",
+                  "EXP: 219.00 of 225.00", "EXP: 0.00 of 1.00", "Storage: --", "Storage: 3 of 16", "Strength: 3.40",
+                  "Strength: 38.00", "Strength: 10.00", "Senses: --", "Strength: 12,345.00", "Strength: 0.00", "Climbing Lv. 1", "Clinging Bite Lv. 10", "??? Lv. 1", "Bite Lv. 2", "Skills:"]
+    BAD_SHEET = ["Name:", "Race: Unreadable", "Race:", "Class:", "Level:", "Storage:", "Strength:",
+                 "Strength: 340", "Strength: 3,800", "EXP: 155", "EXP: 21,900 of 22,500", "EXP: 1.55 of 225",  # the retired x100 display
+                 "Strength: 3.4", "Strength: 3.400", "EXP: 1.5", "Strength: .40", "Strength: 03.40", "Level: 14.00",
+                 "Storage: 3.00 of 16.00", "Strength: 1250.00", "EXP: 1250.00", "EXP: +0.80", "Strength : 3.40",
+                 "Strength:3.40", "Strength:  3.40",
+                 "Climbing Lv. 11", "Climbing Lv. 0", "climbing: 1", "Speed: that was all he had.", "*Strength: 3.40*",
+                 "Storage: 0 of 3 kg", "Level: -", "Race: N/A", "Strength: 3.40 ",
                  "Skills: --", "Skills: 3", "skills:", "Skills :", "Skill:", "SKILLS:", "Skills: Climbing",
                  "Climbing: 2", ": 1", "Climbing Lv 2", "Climbing lv. 2", "Climbing Lv.2", "Climbing LV. 2", "Climbing Lvl. 2",
                  "Climbing Lv. 2 ", "? Lv. 1", "Climbing: Lv. 2", "Lv. 2"]
-    GOOD_NOTICE = ["【EXP +80】", "【EXP +1,250】", "【Climbing Lv. 2】", "【Bite Lv. 10】", "【Clinging Bite Lv. 1】", "【??? Lv. 1】", "【Level 15】"]
-    BAD_NOTICE = ["[EXP +80]", "【EXP + 80】", "【EXP: +80】", "【+80 EXP】", "【EXP +0】", "【EXP +1250】", "【Level: 15】", "【Level Lv. 15】",
-                  "【Level Up!】", "【Stage 1】", "【Molt】", "【Climbing Lv. 0】", "【Climbing:2】", " 【EXP +80】", "【EXP +80】.",
+    GOOD_NOTICE = ["【EXP +0.80】", "【EXP +0.01】", "【EXP +1.50】", "【EXP +1,250.00】", "【EXP +10.00】", "【Climbing Lv. 2】", "【Bite Lv. 10】", "【Clinging Bite Lv. 1】", "【??? Lv. 1】", "【Level 15】"]
+    BAD_NOTICE = ["【EXP +80】", "【EXP +150】", "【EXP +1,250】", "【EXP +0.00】", "【EXP +0.8】", "【EXP +0.800】", "【EXP +1250.00】",
+                  "【Level 15.00】", "【Climbing Lv. 2.00】",
+                  "[EXP +0.80]", "【EXP + 0.80】", "【EXP: +0.80】", "【+0.80 EXP】", "【EXP +0】", "【EXP +1250】", "【Level: 15】", "【Level Lv. 15】",
+                  "【Level Up!】", "【Stage 1】", "【Molt】", "【Climbing Lv. 0】", "【Climbing:2】", " 【EXP +0.80】", "【EXP +0.80】.",
                   "【Climbing: 2】", "【: 1】", "【Climbing Lv 2】", "【Clinging Bite Lv.1】", "【climbing Lv. 2】", "【Climbing Lv. 11】"]
 
     def test_sheet_lines(self):
@@ -61,7 +67,7 @@ class Lines(unittest.TestCase):
             self.assertTrue(F.is_notice(x), x)
         for x in self.BAD_NOTICE:
             self.assertFalse(F.is_notice(x), x)
-        self.assertEqual(F.notice("EXP +80"), "【EXP +80】")
+        self.assertEqual(F.notice("EXP +0.80"), "【EXP +0.80】")
 
     def test_narration_is_never_system(self):
         for x in ("Speed: that was all he had.", "Then: nothing.", "He looked at it: nothing.", "---", "***",
@@ -77,16 +83,16 @@ class Lines(unittest.TestCase):
 
 
 class Scanning(unittest.TestCase):
-    TEXT = ("# Chapter 9: Lump\n\nShe dropped it.\n\n【EXP +80】\n\nHe brought up the sheet.\n\n"
-            + win("Strength: 340", "Toughness: 343", "Endurance: 301") + "\n\nAll three had been lower.\n\n---\n\nNight.\n")
+    TEXT = ("# Chapter 9: Lump\n\nShe dropped it.\n\n【EXP +0.80】\n\nHe brought up the sheet.\n\n"
+            + win("Strength: 3.40", "Toughness: 3.43", "Endurance: 3.01") + "\n\nAll three had been lower.\n\n---\n\nNight.\n")
 
     def test_kinds_and_split(self):
         sc = F.scan(self.TEXT)
         self.assertEqual(len(sc.windows), 1)
         self.assertEqual(sorted(sc.system_indexes()), [4, 8, 9, 10, 11, 12])
         story, system = F.split_story(self.TEXT)
-        self.assertEqual(system, ["【EXP +80】", B, "Strength: 340", "Toughness: 343", "Endurance: 301", B])
-        self.assertNotIn("340", story)
+        self.assertEqual(system, ["【EXP +0.80】", B, "Strength: 3.40", "Toughness: 3.43", "Endurance: 3.01", B])
+        self.assertNotIn("3.40", story)
         self.assertNotIn("Lump", story)
 
     def test_empty_lines_inside_a_window_are_system(self):
@@ -119,36 +125,46 @@ class Format(unittest.TestCase):
         self.assertFails("x\n\n[EXP +80]\n", "wrong brackets")
         self.assertFails("x\n\n(EXP +80)\n", "wrong brackets")
         self.assertFails("x\n\n[Climbing: 2]\n", "wrong brackets")
-        self.assertEqual(self.problems("x\n\n" + win("Strength: 270") + "\n\ny\n"), [])
-        self.assertFails("x\n\n" + win("Strength: 2.70") + "\n", "decimals")
+        self.assertEqual(self.problems("x\n\n" + win("Strength: 2.70") + "\n\ny\n"), [])
+        self.assertEqual(self.problems("x\n\n" + win("EXP: 1.55", "", "Strength: 2.70") + "\n\ny\n"), [])
+        # the retired x100 display fails with its own message (author, 2026-12-21)
+        self.assertFails("x\n\n" + win("Strength: 270") + "\n", "old format: stats show exactly two decimals")
+        self.assertFails("x\n\n" + win("EXP: 155") + "\n", "old format: EXP shows exactly two decimals")
+        self.assertFails("x\n\n" + win("EXP: 21,900 of 22,500") + "\n", "old format")
+        self.assertFails("x\n\n【EXP +150】\n\ny\n", "old format: an EXP notice shows two decimals")
+        self.assertFails("x\n\n" + win("Strength: 2.7") + "\n", "exactly two decimals")
+        self.assertFails("x\n\n【EXP +1.5】\n\ny\n", "exactly two decimals")
+        self.assertFails("x\n\n" + win("Level: 14.00") + "\n", "whole number")
+        self.assertFails("x\n\n【Climbing Lv. 2.00】\n\ny\n", "whole number")
         self.assertFails("x\n\n" + win("Race: Unreadable") + "\n", "???")
         self.assertFails("x\n\nRace: Unreadable\n", "")
         self.assertFails("x\n\n" + win("Name:") + "\n", "empty field shows --")
         self.assertFails("x\n\n" + win("Strength:") + "\n", "empty field shows --")
-        self.assertFails("x\n\n" + win("Strength: 2700") + "\n", "commas")
-        self.assertFails("x\n\n" + B + "\nStrength: 270\n\ny\n", "never closed")
-        self.assertFails("x\n\nStrength: 270\n" + B + "\n\ny\n", "never opened")
-        self.assertFails("x\n\nStrength: 270\nToughness: 294\n\ny\n", "outside a window")
-        both = self.problems("x\n\nStrength: 270\n" + B + "\n\ny\n\n" + win("EXP: 1") + "\n\nz\n")
+        self.assertFails("x\n\n" + win("Strength: 2700.00") + "\n", "commas")
+        self.assertFails("x\n\n【EXP +1250.00】\n\ny\n", "commas")
+        self.assertFails("x\n\n" + B + "\nStrength: 2.70\n\ny\n", "never closed")
+        self.assertFails("x\n\nStrength: 2.70\n" + B + "\n\ny\n", "never opened")
+        self.assertFails("x\n\nStrength: 2.70\nToughness: 2.94\n\ny\n", "outside a window")
+        both = self.problems("x\n\nStrength: 2.70\n" + B + "\n\ny\n\n" + win("EXP: 0.01") + "\n\nz\n")
         self.assertEqual(len([m for m in both if "never opened" in m]), 1, both)            # never paired across prose
-        self.assertFails("x\n\n" + B + "\nStrength: 270\nSpeed 300\nSenses: 600\n" + B + "\n", "not a sheet line")
-        self.assertFails("x\n\n" + "━" * 12 + "\nStrength: 270\n" + B + "\n", "exactly 14")
-        self.assertFails("x\n\n" + "═" * 14 + "\nStrength: 270\n" + "═" * 14 + "\n", "exactly 14")
-        self.assertFails("x\n\n" + win("*Strength: 270*") + "\n", "markup")
-        self.assertFails("x\n\n*【EXP +80】*\n", "markup")
-        self.assertFails("He saw 【EXP +80】 and blinked.\n", "never inside a sentence")
-        self.assertFails("x\n【EXP +80】\n", "own paragraph")
+        self.assertFails("x\n\n" + B + "\nStrength: 2.70\nSpeed 300\nSenses: 6.00\n" + B + "\n", "not a sheet line")
+        self.assertFails("x\n\n" + "━" * 12 + "\nStrength: 2.70\n" + B + "\n", "exactly 14")
+        self.assertFails("x\n\n" + "═" * 14 + "\nStrength: 2.70\n" + "═" * 14 + "\n", "exactly 14")
+        self.assertFails("x\n\n" + win("*Strength: 2.70*") + "\n", "markup")
+        self.assertFails("x\n\n*【EXP +0.80】*\n", "markup")
+        self.assertFails("He saw 【EXP +0.80】 and blinked.\n", "never inside a sentence")
+        self.assertFails("x\n【EXP +0.80】\n", "own paragraph")
         self.assertFails("x\n\n【Stage 1】\n", "nothing at a molt")
-        self.assertFails("x\n\n【EXP +0】\n", "0 EXP")
-        self.assertFails("x\n\n" + "\n\n".join(["【EXP +1】"] * 4) + "\n\ny\n", "more than 3 notices")
-        self.assertFails("x\n\n【EXP +1】\n\n" + win("EXP: 1") + "\n", "next to a window")
-        self.assertFails("x\n" + win("EXP: 1") + "\n", "empty line before its top bar")
-        self.assertFails("x\n\n" + win("Strength: 270", "Name: --") + "\n", "field order")
-        self.assertFails("x\n\n" + win("EXP: 155", "Strength: 270") + "\n", "empty line between the head and stats")
-        self.assertFails("x\n\n" + win("Strength: 270", "", "Speed: 300") + "\n", "no empty line inside")
-        self.assertFails("x\n\n" + win("Name: --", "EXP: 5 of 100") + "\n", "nothing after the number")
+        self.assertFails("x\n\n【EXP +0.00】\n", "0 EXP")
+        self.assertFails("x\n\n" + "\n\n".join(["【EXP +0.01】"] * 4) + "\n\ny\n", "more than 3 notices")
+        self.assertFails("x\n\n【EXP +0.01】\n\n" + win("EXP: 0.01") + "\n", "next to a window")
+        self.assertFails("x\n" + win("EXP: 0.01") + "\n", "empty line before its top bar")
+        self.assertFails("x\n\n" + win("Strength: 2.70", "Name: --") + "\n", "field order")
+        self.assertFails("x\n\n" + win("EXP: 1.55", "Strength: 2.70") + "\n", "empty line between the head and stats")
+        self.assertFails("x\n\n" + win("Strength: 2.70", "", "Speed: 3.00") + "\n", "no empty line inside")
+        self.assertFails("x\n\n" + win("Name: --", "EXP: 0.05 of 1.00") + "\n", "nothing after the number")
         self.assertFails("x\n\n" + win("Name: --", "Storage: 0 of 3") + "\n", "Storage is always --")
-        self.assertFails("x\n\n" + win("EXP: 5", "Growth: 5") + "\n", "")
+        self.assertFails("x\n\n" + win("EXP: 0.05", "Growth: 5") + "\n", "")
 
     def test_bar_char_only_in_bars(self):
         self.assertFails("He read " + B + " twice.\n", "never in a sentence")
@@ -157,30 +173,30 @@ class Format(unittest.TestCase):
     def test_prose_with_a_colon_number_is_prose(self):
         for x in ("He counted the eggs: 3", "The answer was simple: 12", "Day: 4", "Time: 10"):
             self.assertEqual(self.problems("x\n\n" + x + "\n\ny\n"), [], x)
-        for x in ("Climbing Lv. 2", "Clinging Bite Lv. 1", "??? Lv. 1", "Strength: 340"):
+        for x in ("Climbing Lv. 2", "Clinging Bite Lv. 1", "??? Lv. 1", "Strength: 3.40"):
             self.assertFails("x\n\n" + x + "\n\ny\n", "outside a window")
 
     def test_skills_heading(self):
-        head = ["Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 380", "Storage: --"]
-        stats = ["Strength: 525", "Toughness: 466", "Speed: 411", "Endurance: 382", "Senses: 728"]
+        head = ["Name: --", "Race: ???", "Class: --", "Level: --", "EXP: 3.80", "Storage: --"]
+        stats = ["Strength: 5.25", "Toughness: 4.66", "Speed: 4.11", "Endurance: 3.82", "Senses: 7.28"]
         ok = lambda *ls: self.assertEqual(self.problems("x\n\n" + win(*ls) + "\n\ny\n"), [], ls)
         bad = lambda words, *ls: self.assertFails("x\n\n" + win(*ls) + "\n\ny\n", words)
         ok(*head, "", *stats, "", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "??? Lv. 1")       # full sheet
         ok(*head, "", *stats)                                                       # no skills, no heading
         ok("Skills:", "Bite Lv. 1")                                                    # partial: one skill line
-        ok("EXP: 380", "", "Strength: 525", "", "Skills:", "Climbing Lv. 2")           # partial across groups
+        ok("EXP: 3.80", "", "Strength: 5.25", "", "Skills:", "Climbing Lv. 2")           # partial across groups
         ok("Skills:", "??? Lv. 2")                                                        # the nameless skill
         bad("sit under the heading Skills:", *head, "", *stats, "", "Climbing Lv. 2", "Bite Lv. 1")
         bad("sit under the heading Skills:", "Bite Lv. 1")
-        bad("sit under the heading Skills:", "Strength: 525", "", "Bite Lv. 1")
+        bad("sit under the heading Skills:", "Strength: 5.25", "", "Bite Lv. 1")
         bad("first line of the skill group", *stats, "", "Skills:", "Climbing Lv. 2", "Skills:", "Bite Lv. 1")
         bad("first line of the skill group", "Skills:", "Climbing Lv. 2", "Bite Lv. 1", "Skills:")
         bad("first line of the skill group", "Climbing Lv. 2", "Skills:", "Bite Lv. 1")
         bad("no skill lines under it", *head, "", *stats, "", "Skills:")
         bad("no empty line inside the skills group", *stats, "", "Skills:", "", "Climbing Lv. 2")
         bad("an empty line between the stats and skills groups", *stats, "Skills:", "Climbing Lv. 2")
-        bad("skills come after every head and stat line", "Skills:", "Climbing Lv. 2", "", "Strength: 525")
-        bad("skills come after every head and stat line", "Skills:", "", "Strength: 525")
+        bad("skills come after every head and stat line", "Skills:", "Climbing Lv. 2", "", "Strength: 5.25")
+        bad("skills come after every head and stat line", "Skills:", "", "Strength: 5.25")
         for wrong in ("Skills: --", "skills:", "Skills :", "SKILLS:", "Skill:", "Skills: none"):
             got = self.problems("x\n\n" + win(*stats, "", wrong, "Climbing Lv. 2") + "\n\ny\n")
             self.assertEqual(len(got), 1, (wrong, got))
@@ -196,7 +212,7 @@ class Format(unittest.TestCase):
 
     def test_old_skill_shape_fails(self):
         """Skill ranks are "Name Lv. N" (author, 2026-12-17); the old "Climbing: 2" shape fails everywhere."""
-        stats = ["Strength: 525", "Toughness: 466", "Speed: 411", "Endurance: 382", "Senses: 728"]
+        stats = ["Strength: 5.25", "Toughness: 4.66", "Speed: 4.11", "Endurance: 3.82", "Senses: 7.28"]
         for old in ("Climbing: 2", ": 1", "Climbing Lv 2", "Climbing lv. 2", "Climbing Lv.2", "Climbing Lvl 2"):
             got = self.problems("x\n\n" + win(*stats, "", "Skills:", old) + "\n\ny\n")
             self.assertEqual(len(got), 1, (old, got))
@@ -211,7 +227,7 @@ class Format(unittest.TestCase):
         self.assertEqual(self.problems("x\n\n" + win("Skills:", "Climbing Lv. 2", "Bite Lv. 2", "Clinging Bite Lv. 1", "??? Lv. 1") + "\n\ny\n"), [])
 
     def test_blank_stat_gives_one_message(self):
-        got = self.problems("x\n\n" + win("EXP: 348", "", "Strength:", "Toughness: --") + "\n\ny\n")
+        got = self.problems("x\n\n" + win("EXP: 3.48", "", "Strength:", "Toughness: --") + "\n\ny\n")
         self.assertEqual(len(got), 1, got)
         self.assertIn("empty field shows --", got[0])
 
@@ -237,7 +253,7 @@ class Format(unittest.TestCase):
             pages.append(E.render_sheet(w, only=["EXP", "Strength", "Climbing"]))
         world = E.replay(PLAN, D)
         notes = [n["text"] for r in world.records for n in r["notices"]]
-        self.assertIn("【EXP +150】", notes)
+        self.assertIn("【EXP +1.50】", notes)
         self.assertIn("【Clinging Bite Lv. 1】", notes)
         for n in notes:
             self.assertTrue(F.is_notice(n), n)
@@ -247,7 +263,7 @@ class Format(unittest.TestCase):
                     "kid": {"name": "Tam", "level": 0}}
         hw = E.World(d)
         pages += [E.render_sheet(hw, "bren"), E.render_sheet(hw, "kid")]
-        self.assertIn("Strength: 3,800", pages[-2])
+        self.assertIn("Strength: 38.00", pages[-2])
         self.assertIn("Class: --", pages[-1])
         text = "Start.\n\n" + "\n\nHe read it.\n\n".join(pages) + "\n\nEnd.\n"
         self.assertEqual(F.format_problems(text), [])
@@ -278,8 +294,8 @@ class Export(unittest.TestCase):
         self.assertIn("Strength: --", out)
 
     def test_partial_sheet_three_lines_out(self):
-        text = "x\n\n" + win("Strength: 340", "Toughness: 343", "Endurance: 301") + "\n\ny\n"
-        self.assertEqual(X.render_txt(text), "x\n\n" + win("Strength: 340", "Toughness: 343", "Endurance: 301") + "\n\ny\n")
+        text = "x\n\n" + win("Strength: 3.40", "Toughness: 3.43", "Endurance: 3.01") + "\n\ny\n"
+        self.assertEqual(X.render_txt(text), "x\n\n" + win("Strength: 3.40", "Toughness: 3.43", "Endurance: 3.01") + "\n\ny\n")
 
     def test_html_one_line_each(self):
         h = X.render_html(self.chapter())
@@ -290,9 +306,9 @@ class Export(unittest.TestCase):
 
     def test_mixed_paragraph_refused(self):
         with self.assertRaises(X.ExportError):
-            X.render_txt("He looked.\n【EXP +80】\n")
+            X.render_txt("He looked.\n【EXP +0.80】\n")
         with self.assertRaises(X.ExportError):
-            X.render_txt("x\n\n" + win("EXP: 5") + "\nHe looked.\n")
+            X.render_txt("x\n\n" + win("EXP: 0.05") + "\nHe looked.\n")
 
     def test_old_chapters_unchanged(self):
         """Chapters with no system text export exactly as before (exports/0001-0003.txt)."""
@@ -318,13 +334,28 @@ class PlanningDocs(unittest.TestCase):
 
     def test_check_sees_old_values_in_plain_text(self):
         for bad in ('stops on "Race: Unreadable" first', "name blank, race unreadable, no class",
-                    'shows "race: unreadable" and', "Strength: 3.4 in prose", "notice `[EXP +3]` here"):
+                    'shows "race: unreadable" and', "Strength: 3.4 in prose", "notice `[EXP +3]` here",
+                    "Strength: 150 in prose", "the sheet said Strength 270", "notice `【EXP +150】` here", "EXP 155 on the sheet"):
             with tempfile.TemporaryDirectory() as t:
                 p = pathlib.Path(t) / "x.md"
                 p.write_text("Plan.\n\n" + bad + "\n", encoding="utf-8")
                 r = subprocess.run([sys.executable, str(TOOLS / "game" / "regen_display.py"), "check", str(p)],
                                    capture_output=True, text=True)
                 self.assertEqual(r.returncode, 1, bad)
+
+    def test_write_turns_the_x100_display_into_decimals(self):
+        """regen_display rewrites the retired x100 display from the engine (author, 2026-12-21)."""
+        old = ("Gain: `【EXP +150】` (EXP 155), Strength 150 to 270, Toughness 294 to 295. Bite 1, day 3.\n\n"
+               "```\nEXP: 155\n\nStrength: 270\n```\n")
+        new = ("Gain: `【EXP +1.50】` (EXP 1.55), Strength 1.50 to 2.70, Toughness 2.94 to 2.95. Bite 1, day 3.\n\n"
+               "```\n" + win("EXP: 1.55", "", "Strength: 2.70") + "\n```\n")
+        with tempfile.TemporaryDirectory() as t:
+            p = pathlib.Path(t) / "x.md"
+            p.write_text(old, encoding="utf-8")
+            r = subprocess.run([sys.executable, str(TOOLS / "game" / "regen_display.py"), "write", str(p)],
+                               capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertEqual(p.read_text(encoding="utf-8"), new)
 
     def test_sheet_blocks_are_house_format(self):
         for f in self.FILES:
@@ -348,10 +379,10 @@ class Lint(unittest.TestCase):
         self.assertIn("0 hit(s)", r.stdout)
 
     def test_format_errors_fail_lint(self):
-        r = self.lint("He woke.\n\n[EXP +80]\n\n" + win("Strength: 3.40") + "\n\nHe got up.\n")
+        r = self.lint("He woke.\n\n[EXP +0.80]\n\n" + win("Strength: 340") + "\n\nHe got up.\n")
         self.assertEqual(r.returncode, 1)
         self.assertIn("SYSTEM FORMAT: wrong brackets", r.stdout)
-        self.assertIn("SYSTEM FORMAT: a value with decimals", r.stdout)
+        self.assertIn("SYSTEM FORMAT: old format: stats show exactly two decimals", r.stdout)
         self.assertIn("system-format error(s)", r.stdout)
 
 

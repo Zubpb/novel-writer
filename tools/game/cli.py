@@ -22,6 +22,7 @@ Usage (python3 tools/game/cli.py <command> ...; tools/stats.py passes everything
                                               human:LEVEL:CLASS
   human LEVEL [CLASS] [--exp N] [--name N] [--skills spear=4,lunge=3]
                                               a human sheet from the level and class rules
+                                              (--exp is engine EXP: the page shows it / 100)
   through TARGET [--after NNNN] [--at I] [--skills k,k] [--cond braced]
                                               does his bite (or grip) get through: TARGET is CREATURE:MATERIAL
                                               ("mountain goat:hide") or a task from rules.json
@@ -141,9 +142,9 @@ def cmd_log(a):
             continue
         line = f"#{r['index']:<3} {ev['chapter']} day {ev['day']:<3} {('[' + who + '] ') if who != 'him' else ''}{describe(ev)}"
         if r["exp"] is not None:
-            line += f"   EXP +{r['exp']}"
+            line += f"   EXP +{E.fmt_exp(r['exp'])}"
             if who == "him":
-                line += f" = {E.fmt_int(total[who])}"
+                line += f" = {E.fmt_exp(total[who])}"
         print(line)
         for d in r["derived"]:
             if d.startswith(("molt", "hatched")):
@@ -158,12 +159,12 @@ def cmd_next(a):
     w, _, _ = world_at(a)
     h = w.him
     st = w.data.stage(h.stage)
-    print(f"stage {h.stage} ({st['name']}), EXP {E.fmt_int(h.exp)}" + (f", molting until the start of day {h.molt_until}" if h.molting() else ""))
+    print(f"stage {h.stage} ({st['name']}), EXP {E.fmt_exp(h.exp)}" + (f", molting until the start of day {h.molt_until}" if h.molting() else ""))
     if h.queue:
         print(f"queued molts: {h.queue}")
     p = E.proximity(w)
     if p:
-        print(f"next: stage {p['next']} at {E.fmt_int(p['at'])}, {E.fmt_int(p['at'] - h.exp)} to go, "
+        print(f"next: stage {p['next']} at {E.fmt_exp(p['at'])}, {E.fmt_exp(p['at'] - h.exp)} to go, "
               f"{p['frac'] * 100:.0f}% of the way: {p['band']}")
     print(f"stomach room left today (day {w.day}): {h.stomach_room:.3f} kg of {w.data.rules['stomach_factor'] * st['mass']:.3f}")
 
@@ -299,7 +300,7 @@ def cmd_human(a):
     print(E.render_sheet(w, "_preview"))
     st = data.human_stats(a.level, cls)
     _, kg = data.storage_limits(a.level)
-    print(f"\n(planner) mean {E.mean(st):.2f}; storage {kg:g} kg; EXP to the next level {E.fmt_int(data.to_next(a.level))}; "
+    print(f"\n(planner) mean {E.mean(st):.2f}; storage {kg:g} kg; EXP to the next level {E.fmt_exp(data.to_next(a.level))}; "
           f"class skills by the level rule unless --skills says otherwise")
 
 

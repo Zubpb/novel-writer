@@ -42,7 +42,7 @@ After chapter 4 (day 2, afternoon into evening).
 - **Body:** cat-sized hatchling. Three talon cuts on one shoulder, now crusted with dirt and dried blood, itching, not bleeding; cheek split (he has been swallowing blood all morning); sore ribs, every breath stabs when he runs; torn claw and toe still tucked up, he runs on three legs. His wounds did not close on their own. He is hot through and shaking with the warmth, but the cough did not come when he ran.
 - **Hunger / thirst:** stuffed with raw goat heart and blood (about a quarter of the goat's worth of heart and blood, 0.214 kg), the first full belly of his life here; drank from the trickle at midday. Day 2 food: two thirds of a hawk egg and the goat heart.
 - **Items:** none.
-- **Knows:** the cloud sinks onto the mountain by midday; below it lies a wide grassy shoulder with forest and a trickle of water. Goats here are bigger than a horse, with horns each thicker than he is. His teeth cannot get through a goat's hide (same click in the jaw as on the egg), but he can eat from inside an opened carcass. Something with a four-toed, heel-padded foot wide enough for him to lie in killed the goat today and cracked the leg bone for marrow; it will probably come back for the rest, and it would not notice him. Something large moves back along the slope (forest birds went up all at once). Eating the heart was followed by a line `【EXP +150】` in front of his eyes and, under the roots, a full sheet of lines that stay and move with his eyes. He has read only the top: `Name: --`, nothing after it. Last chapter's knowledge still holds (no people visible, hawk guards two eggs, fire is warm air and spit).
+- **Knows:** the cloud sinks onto the mountain by midday; below it lies a wide grassy shoulder with forest and a trickle of water. Goats here are bigger than a horse, with horns each thicker than he is. His teeth cannot get through a goat's hide (same click in the jaw as on the egg), but he can eat from inside an opened carcass. Something with a four-toed, heel-padded foot wide enough for him to lie in killed the goat today and cracked the leg bone for marrow; it will probably come back for the rest, and it would not notice him. Something large moves back along the slope (forest birds went up all at once). Eating the heart was followed by a line `【EXP +1.50】` in front of his eyes and, under the roots, a full sheet of lines that stay and move with his eyes. He has read only the top: `Name: --`, nothing after it. Last chapter's knowledge still holds (no people visible, hawk guards two eggs, fire is warm air and spit).
 - **Believes:** the lines are either his brain (he first thought dizziness) or something he has no word for yet; he has not worked it out. He is annoyed that the thing with the big foot will get the rest of the goat ("I found that. I was eating that."). Mum and Dad, Lily and the funeral: unchanged from chapter 3. He does not know about the thousand years, or that he is not defective.
 - **Can do:** everything from chapter 3, plus eat raw meat from inside a carcass, run flat out on three legs far further than his ribs should allow (no cough), squeeze into tight gaps under roots. Still cannot bite through hide or feathers, fly, make fire, or beat a hawk. Skill known to the numbers: Climbing Lv. 1 (on the sheet; he has not read it). He has not yet read below the Name line.
 - **Feeling:** terror of the print, then stubborn annoyance at losing the goat, then bewilderment: the sheet came up in front of his face and has no name on it.
@@ -55,14 +55,14 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 155
+EXP: 1.55
 Storage: --
 
-Strength: 270
-Toughness: 294
-Speed: 300
-Endurance: 246
-Senses: 600
+Strength: 2.70
+Toughness: 2.94
+Speed: 3.00
+Endurance: 2.46
+Senses: 6.00
 
 Skills:
 Climbing Lv. 1

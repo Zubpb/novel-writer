@@ -6,7 +6,7 @@
 System text (tools/sysfmt.py decides what it is) passes through untouched:
   - every line of a window stays on its own line, the bars (14 ━) included, and the empty lines between its
     groups are kept, so a sheet never collapses into one line;
-  - a notice (【EXP +80】) stays its own paragraph; 【】 and ━ are never escaped, quoted or italicised.
+  - a notice (【EXP +0.80】) stays its own paragraph; 【】 and ━ are never escaped, quoted or italicised.
 A paragraph that mixes system lines and story text is refused, with the line number: fix the chapter.
 
 Usage: python3 tools/export_chapter.py chapters/arc-NN/NNNN.md   (or just the number: 0154, 154a)

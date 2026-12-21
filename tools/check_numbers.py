@@ -3,12 +3,12 @@ format (bible/system-format.md; tools/sysfmt.py decides what is a system line an
 
 What counts as a system line (tools/sysfmt.py):
   - a window: a sheet, full or partial, between two bars of 14 ━; every line inside it, empty ones too;
-  - a notice: a line that is only 【...】: 【EXP +150】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】.
+  - a notice: a line that is only 【...】: 【EXP +1.50】, 【Climbing Lv. 2】, 【??? Lv. 1】, 【Level 15】.
   Inside a window the skill group starts with the heading "Skills:", then "Name Lv. N" lines (??? for the nameless one).
 
 Rules:
-  - FORMAT first, strictly: wrong brackets ([EXP +80]), a missing or wrong bar, a value with decimals
-    (Strength: 3.40), "Unreadable", an empty field shown blank ("Name:" instead of "Name: --"), markup on a system
+  - FORMAT first, strictly: wrong brackets ([EXP +0.80]), a missing or wrong bar, a stat or EXP without its
+    two decimals (the retired x100 display: Strength: 150, 【EXP +150】), "Unreadable", an empty field shown blank ("Name:" instead of "Name: --"), markup on a system
     line, sheet lines outside a window, field order, commas from 1,000: every one fails (sysfmt.format_problems).
   - A window must equal the engine's sheet (tools/game/engine.py sheet_lines, the same fmt_stat strings, never
     re-rounded) at ONE point of the chapter: just before its first event, or after any of its events.

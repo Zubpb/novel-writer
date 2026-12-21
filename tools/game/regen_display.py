@@ -1,21 +1,28 @@
 """Regenerate the display values in planning docs from the engine (never by hand).
 
-The outlines (0004-0010) and bible/system-math.md quote what his sheet shows. When the display format changes
-(tools/sysfmt.py: bars, 【】, --, ???, stats x100), this rewrites those quotes from the engine:
+The outlines (0004-0010), the arc plan, STATE.md and the character files quote what his sheet shows. When the
+display format changes (tools/sysfmt.py), this rewrites those quotes from the engine. The current display
+(author, 2026-12-21): stats with two decimals (Strength: 1.50), EXP as the engine's / 100 with two decimals
+(EXP: 1.55, 【EXP +1.50】, 【EXP +0.01】). The format it replaces showed both x100 as whole numbers (Strength: 150,
+EXP: 155, 【EXP +150】).
 
   - every fenced sheet block (``` ... ``` holding "Field: value" lines) is replaced by engine.render_sheet at the
-    point of the planned log whose sheet it shows (found by matching every line it holds), keeping only the lines
-    the block had (a partial sheet stays partial);
-  - every stat value quoted after a stat's name ("Strength 2.70", "Toughness 2.94 to 2.95", "Speed still says
-    3.00") is replaced by the engine's display string, but only if the engine really showed that stat with that
-    value at some point of the planned log (so a Power or a hardness in the same sentence is never touched);
+    point of the planned log whose sheet it shows (found by matching every line it holds, in the old or the new
+    display), keeping only the lines the block had (a partial sheet stays partial);
+  - every stat value quoted after a stat's name ("Strength 270", "Toughness 294 to 295", "Speed stays 300") is
+    replaced by the engine's display string, but only if the engine really showed that stat with that value at
+    some point of the planned log (so a Power or a hardness in the same sentence is never touched);
+  - EXP quoted the old way becomes the new display, again only for values the engine really had: notices
+    (【EXP +150】 -> 【EXP +1.50】), "EXP 155", "EXP: 155", "EXP +5", "EXP 5 to 155", and a running total in
+    brackets right after a notice ("`【EXP +3】` (247; ..." -> "(2.47; ...");
   - notices in square brackets in backticks (`[EXP +80]`) become the engine's 【】 form;
   - skill ranks in the old shape become "Name Lv. N" (2026-12-17): notices 【Climbing: 2】 -> 【Climbing Lv. 2】,
     【: 1】 -> 【??? Lv. 1】, and sheet lines quoted in backticks (`Climbing: 2` -> `Climbing Lv. 2`);
   - renamed skills and combos get their new name (RENAMED: Hold Fast, Lockjaw -> Clinging Bite).
 
-`check` also fails, anywhere in the text, on the retired race value ("Race: Unreadable", "race unreadable")
-and on a stat quoted sheet-style with decimals ("Strength: 3.4"); those are fixed by hand.
+`check` also fails, anywhere in the text, on the retired race value ("Race: Unreadable", "race unreadable"),
+on a stat quoted sheet-style without its two decimals ("Strength: 150", "Strength: 3.4") and on a whole-number
+EXP notice (【EXP +150】); prose that only says a number ("the goat gave 150") is fixed by hand from the engine.
 
 Engine values in formulas (Power, hardness, means, kg, multipliers) are not display values and stay as they are.
 
@@ -67,8 +74,13 @@ def parse_line(line):
 
 
 def old_stat(x):
-    """The display before 2026-12-17: half up to two decimals."""
-    return str(E._dec(x).quantize(E.Decimal("0.01"), rounding=E.ROUND_HALF_UP))
+    """The display from 2026-12-17 to 2026-12-21: half up to two decimals, shown x100 as a whole number."""
+    return E.fmt_int(int(E._dec(x).quantize(E.Decimal("0.01"), rounding=E.ROUND_HALF_UP) * 100))
+
+
+def old_exp(n):
+    """EXP before 2026-12-21: the engine's whole number, commas from 1,000."""
+    return E.fmt_int(n)
 
 
 def snapshots():
@@ -90,13 +102,24 @@ def stat_table(worlds):
     return out
 
 
+def exp_tables(worlds):
+    """({old total: new}, {old gain: new}) for every EXP total he had and every EXP gain the engine gave him."""
+    totals, gains = {}, {}
+    for w in worlds:
+        totals[old_exp(w.him.exp)] = E.fmt_exp(w.him.exp)
+    for r in worlds[-1].records:
+        if r["exp"] is not None and r["event"].get("who", "him") == "him":
+            gains[old_exp(r["exp"])] = E.fmt_exp(r["exp"])
+    return totals, gains
+
+
 def old_sheet(world):
-    """His sheet as the old format showed it: {field: value}, '' for blanks."""
+    """His sheet as the old (x100) format showed it: {field: value}."""
     L = E.sheet_lines(world)
-    old = {k: ("" if v == F.EMPTY else v) for k, v in L.items() if k != "_skills"}
-    old["Race"] = "Unreadable" if old["Race"] == F.RACE_UNKNOWN else old["Race"]
+    old = {k: v for k, v in L.items() if k != "_skills"}
+    old["EXP"] = old_exp(world.him.exp)
     for s in F.STATS:
-        old[s] = "" if world.him.molting() else old_stat(world.him.stats[s])
+        old[s] = F.EMPTY if world.him.molting() else old_stat(world.him.stats[s])
     for n, r in L["_skills"]:
         old[n] = r
     return old
@@ -133,8 +156,15 @@ def regen_block(lines, worlds):
 NOTICE_OLD = re.compile(r"`\[((?:EXP \+[\d,]+)|(?:Level \d+)|(?:[A-Z][A-Za-z ]*|): \d+)\]`")
 
 
+WHOLE = r"(?<![\d.])(?<!\d,)\d{1,3}(?:,\d{3})*(?!\d|[.,]\d)"                 # a whole number, not part of a decimal
+EXP_PROSE = re.compile(rf"\b(EXP:? \+?)({WHOLE})((?: to \+?{WHOLE})*)")         # EXP 155, EXP: 155, EXP +5, EXP 5 to 155
+EXP_NOTICE_OLD = re.compile(rf"【EXP \+({WHOLE})】")
+AFTER_NOTICE = re.compile(rf"(【EXP \+[\d,]+\.\d\d】`? \()({WHOLE})(?=[);])")       # `【EXP +3】` (247; ...
+
+
 def regen_text(text, worlds):
     table = stat_table(worlds)
+    totals, gains = exp_tables(worlds)
     changes = []
     # 1. fenced sheet blocks
     parts = text.split("```")
@@ -160,7 +190,7 @@ def regen_text(text, worlds):
                 return old
             changes.append(f"{stat} {old} -> {new}")
             return new
-        return stat + re.sub(r"(?<![\d.])\d+\.\d\d(?![\d])", sub, span)
+        return stat + re.sub(WHOLE, sub, span)
 
     parts = text.split("```")
     for k in range(0, len(parts), 2):
@@ -183,8 +213,47 @@ def regen_text(text, worlds):
         parts[k] = re.sub(r"((?:\b(?:" + STAT_NAMES + r")\b[^.]*?)+\.)(\s[^(.]*by heart\s)\(([\d., ]+)\)", heart, parts[k])
     text = "```".join(parts)
 
-    # 3. notices
+    # 3. EXP (notices, prose, a running total right after a notice), outside code blocks
+    def exp_notice(m):
+        new = gains.get(m.group(1))
+        if new is None:
+            return m.group(0)
+        changes.append(f"{m.group(0)} -> 【EXP +{new}】")
+        return f"【EXP +{new}】"
+
+    def exp_prose(m):
+        first = (gains if "+" in m.group(1) else totals).get(m.group(2))
+        if first is None:
+            return m.group(0)
+        rest = m.group(3)
+        if rest:
+            def one(v):
+                new = totals.get(v.group(0)) or gains.get(v.group(0))
+                return new if new is not None else v.group(0)
+            rest = re.sub(WHOLE, one, rest)
+        out = m.group(1) + first + rest
+        changes.append(f"{m.group(0)} -> {out}")
+        return out
+
+    def after_notice(m):
+        new = totals.get(m.group(2))
+        if new is None:
+            return m.group(0)
+        changes.append(f"({m.group(2)} after a notice -> ({new}")
+        return m.group(1) + new
+
+    parts = text.split("```")
+    for k in range(0, len(parts), 2):
+        parts[k] = EXP_NOTICE_OLD.sub(exp_notice, parts[k])
+        parts[k] = EXP_PROSE.sub(exp_prose, parts[k])
+        parts[k] = AFTER_NOTICE.sub(after_notice, parts[k])
+    text = "```".join(parts)
+
+    # 4. notices in the old brackets and skill shapes
     def inner(t):
+        m = re.fullmatch(r"EXP \+([\d,]+)", t)
+        if m and m.group(1) in gains:
+            return f"EXP +{gains[m.group(1)]}"
         m = re.fullmatch(r"([A-Z][A-Za-z ]*|): (\d+)", t)
         return F.skill_line(skill_name(m.group(1)), m.group(2)) if m else t
 
@@ -199,7 +268,7 @@ def regen_text(text, worlds):
         return new
     text = SKILL_NOTICE_OLD.sub(skill_note, text)
 
-    # 4. sheet skill lines quoted in backticks, and renamed skills
+    # 5. sheet skill lines quoted in backticks, and renamed skills
     def bt(m):
         if not is_skill_name(m.group(1)):
             return m.group(0)
@@ -222,24 +291,34 @@ def old_values_left(text, worlds):
     """Old-format display quotes still in the text (for `check`)."""
     left = []
     table = stat_table(worlds)
+    totals, gains = exp_tables(worlds)
     for k, part in enumerate(text.split("```")):
         if k % 2:
             for line in part.split("\n"):
                 s = line.strip()
                 m = OLD_FIELD.match(s)
-                if m and s != F.SKILLS_HEADING and (re.search(r"\d\.\d\d$", s) or s.endswith(":") or "Unreadable" in s):
+                if m and s != F.SKILLS_HEADING and (m.group(1) in F.STATS or m.group(1) == "EXP") \
+                        and re.search(r"\d", m.group(2)) and not re.fullmatch(rf"{F.D}(?: of {F.D})?", m.group(2)):
+                    left.append(s)                                  # a stat or EXP without its two decimals
+                elif m and s != F.SKILLS_HEADING and (s.endswith(":") or "Unreadable" in s):
                     left.append(s)
                 elif m and m.group(1) not in F.FIELDS and is_skill_name(m.group(1)) and re.fullmatch(r"\d{1,2}", m.group(2)):
                     left.append(s)                                  # a skill line in the old "Climbing: 2" shape
             left += [m.group(0) for m in SKILL_NOTICE_OLD.finditer(part)]
             left += [m.group(0) for m in RENAMED_RE.finditer(part)]
             continue
-        for m in re.finditer(rf"\b({STAT_NAMES}):? (\d+\.\d\d)\b", part):
+        # a stat quoted with an old (x100) value the engine really showed: "Strength 270", "Speed: 300"
+        for m in re.finditer(rf"\b({STAT_NAMES}):? ({WHOLE})", part):
             if m.group(2) in table[m.group(1)]:
                 left.append(m.group(0))
-        # display-style stat with decimals anywhere ("Strength: 3.4"); engine values in prose have no colon
-        left += [m.group(0) for m in re.finditer(rf"\b(?:{STAT_NAMES}): \d+\.\d+\b", part)
-                 if m.group(0) not in left]
+        # sheet-style stat without exactly two decimals, anywhere ("Strength: 150", "Strength: 3.4")
+        left += [m.group(0) for m in re.finditer(rf"\b(?:{STAT_NAMES}): \d[\d,]*(?:\.\d+)?\b", part)
+                 if not re.fullmatch(rf"\w+: {F.D}", m.group(0)) and m.group(0) not in left]
+        # EXP in the old whole-number display
+        left += [m.group(0) for m in EXP_NOTICE_OLD.finditer(part)]
+        left += [m.group(0) for m in EXP_PROSE.finditer(part)
+                 if m.group(2) in (gains if "+" in m.group(1) else totals)]
+        left += [m.group(0) for m in AFTER_NOTICE.finditer(part) if m.group(2) in totals]
         # the retired race value, quoted or described: "Race: Unreadable", race unreadable, "race: unreadable"
         left += [m.group(0) for m in RACE_OLD.finditer(part)]
         left += [m.group(0) for m in NOTICE_OLD.finditer(part)]

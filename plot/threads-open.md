@@ -6,7 +6,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 
 | ID | Hint | Planted | Pays off |
 |---|---|---|---|
-| T01 | The system shows `Race: ???` and `--` fields; he assumes a glitch | 0004 (first sheet: `Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`; he reads only the name: "*Where's my name?!*"; 0005 fed: "Race: ???" read as a glitch ("It was trying to read a dragon and finding some guy from a hospital ward in there instead"), EXP 155 "with no second number after it to fill up towards", Storage on the sheet with no comment) | secrets #1, #2 |
+| T01 | The system shows `Race: ???` and `--` fields; he assumes a glitch | 0004 (first sheet: `Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`; he reads only the name: "*Where's my name?!*"; 0005 fed: "Race: ???" read as a glitch ("It was trying to read a dragon and finding some guy from a hospital ward in there instead"), EXP 1.55 "with no second number after it to fill up towards", Storage on the sheet with no comment) | secrets #1, #2 |
 | T02 | Humans call him a sick lizard or a failed dragon | arc 2 | secrets #4 (true dragons start weak) |
 | T03 | He meets or hears of an ordinary dragon that grew fast and big, nothing like him | early to mid | secrets #4, #9 |
 | T04 | Old ruins or stories describe true dragons hatching small and colourless | late | secrets #4 reveal |
@@ -21,7 +21,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 | T14 | Things built for ten: an old star with one point chiseled off, a counting rhyme that stops at nine | mid to late | secrets #5 (the Tenth) |
 | T13 | Ancient spearhead in his mother's rib (proposed; PLANTED in 0002: "When he finally shifted, something on the rib dug into his side. A crusted lump, furred over with moss like everything else." He moves away from it; pending the author's OK); quietly echoed by the iron arrowhead he digs out of the foster mother (arc 1 middle) | 0002 | how the true dragons fell |
 | T15 | Humans give noticeably more XP than beasts of the same strength; the world has a wrong explanation for it | arc 2+ | secrets #1 |
-| T16 | Levelling by killing and eating looks exactly like how dragons grow | 0004 fed (the system first shows anything after he eats the goat heart: "【EXP +150】"; he notes "he had not killed anything"; 0005 fed: killing the beetle gives nothing, eating it gives "【EXP +1】"; "He hadn't killed the goat either, only shoved his face in behind its ribs, and it had paid him a hundred and fifty.") | secrets #1 (system is dragon-made) |
+| T16 | Levelling by killing and eating looks exactly like how dragons grow | 0004 fed (the system first shows anything after he eats the goat heart: "【EXP +1.50】"; he notes "he had not killed anything"; 0005 fed: killing the beetle gives nothing, eating it gives "【EXP +0.01】"; "He hadn't killed the goat either, only shoved his face in behind its ribs, and it had paid him a hundred and fifty.") | secrets #1 (system is dragon-made) |
 | T17 | "Hollow" dragons: big but give little XP and sell for less; blamed on bad luck | arc 2+ | secrets #9 (fallen humans) |
 | T18 | He thinks about his sister as if she's alive now (her age, what she's doing) | 0002 fed ("Lily would be in bed by now, at home. Most nights she fought it and Mum had to go in twice. Tonight Mum would probably just stay in there with her."); 0001 planted ("*Somebody better make her go. She'll try to skip it.*"; "she had school in the morning"; "Mum and Dad would have had the phone call by now") then 0003 ( "Mum and Dad were probably arranging his funeral about now") | secrets #3b (a thousand years passed) |
 | T19 | Foster mother's pendant, hum, forehead gesture, staring toward human lands | growth arc | secrets #9 (she's a hollow), her lost child |
@@ -46,7 +46,7 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 ## Fed or touched in 0004 (final text c0004v2)
 
 - T01 planted: the first sheet (`Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`) is on the page; he reads only the top line ("*Where's my name?!*"). The glitch guess comes in 0005.
-- T16 planted: the system first shows anything after he eats ("【EXP +150】"; "*EXP? For what? I didn't kill anything!*"). He blames dizziness and a blow to the head.
+- T16 planted: the system first shows anything after he eats ("【EXP +1.50】"; "*EXP? For what? I didn't kill anything!*"). He blames dizziness and a blow to the head.
 - T21 planted: the goat and its print ("Four toes and a heel pad, pressed deep, wide enough for him to lie down in."; "His front foot sat inside one toe mark, and didn't fill it."). Bones cracked for marrow, scrap of skin still wet. She left the heart, never said.
 - T05: not fed. The cough that doesn't come is a body fact, not a pull: "Nothing came." (heart beat, no comment).
 - T18: not fed.

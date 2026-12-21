@@ -47,8 +47,13 @@ def two(x):
 
 
 def shown(x):
-    """system-format.md: a sheet shows a stat rounded as in 7.3, then x100 as a whole number, commas from 1,000."""
-    return f"{int(Decimal(two(x)) * 100):,}"
+    """system-format.md: a sheet shows a stat rounded as in 7.3, with two decimals, commas from 1,000."""
+    return f"{Decimal(two(x)):,.2f}"
+
+
+def shown_exp(n):
+    """system-format.md (author, 2026-12-21): EXP on the page is the whole engine EXP / 100, two decimals."""
+    return f"{Decimal(n) / 100:,.2f}"
 
 
 def hand_exp(G, P, M, action, portion=1.0, party=1.0, n=0):
@@ -137,12 +142,17 @@ class Rounding(unittest.TestCase):
         self.assertEqual(E.exp_round(2.4999999), 2)           # a real 2.4999999 stays below half
 
     def test_fmt_stat(self):
-        self.assertEqual(E.fmt_stat(2.675), "268")            # 2.68 x100 (format(2.675, ".2f") gives 2.67)
-        self.assertEqual(E.fmt_stat(1.005), "101")
-        self.assertEqual(E.fmt_stat(2.674999), "267")
-        self.assertEqual(E.fmt_stat(5), "500")
-        self.assertEqual(E.fmt_stat(41.5), "4,150")           # commas from 1,000
-        self.assertEqual(E.fmt_stat(0.004999), "0")
+        self.assertEqual(E.fmt_stat(2.675), "2.68")           # format(2.675, ".2f") gives 2.67
+        self.assertEqual(E.fmt_stat(1.005), "1.01")
+        self.assertEqual(E.fmt_stat(2.674999), "2.67")
+        self.assertEqual(E.fmt_stat(5), "5.00")
+        self.assertEqual(E.fmt_stat(10), "10.00")             # an untrained adult
+        self.assertEqual(E.fmt_stat(41.5), "41.50")
+        self.assertEqual(E.fmt_stat(4150), "4,150.00")        # commas from 1,000
+        self.assertEqual(E.fmt_stat(0.004999), "0.00")
+        for n in (0, 1, 5, 99, 100, 150, 155, 999, 1000, 123456, 18381983321):
+            self.assertEqual(E.fmt_exp(n), shown_exp(n))
+        self.assertEqual(E.fmt_exp(18381983321), "183,819,833.21")
         self.assertEqual(E.fmt_int(999), "999")
         self.assertEqual(E.fmt_int(1000), "1,000")
         self.assertEqual(E.fmt_int(2671), "2,671")
@@ -150,7 +160,7 @@ class Rounding(unittest.TestCase):
     def test_stats_kept_unrounded_inside(self):
         w = run(CH[:14])                                    # through the marmot (Senses +0.032)
         self.assertAlmostEqual(w.him.stats["Senses"], 6.032, places=12)
-        self.assertEqual(E.sheet_lines(w)["Senses"], "603")
+        self.assertEqual(E.sheet_lines(w)["Senses"], "6.03")
 
     def test_exp_rounded_once_per_event_not_cumulative(self):
         # beetle kill 0.4 -> 0 and beetle eat 0.6 -> 1: total 1, not round(1.0)=1 by luck; check each event
@@ -183,15 +193,15 @@ class WorkedExample(unittest.TestCase):
             self.assertAlmostEqual(w.him.stats[s], h.s[s], places=9)
         # 0011, after the molt window: 5.25 / 4.66 / 4.11 / 3.82 / 7.28
         w2 = run(CH + [ev("0011", 7, "expect", what="stage", value=1)])
-        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["525", "466", "411", "382", "728"])
-        self.assertEqual([shown(h.s[s]) for s in STATS], ["525", "466", "411", "382", "728"])
+        self.assertEqual([E.sheet_lines(w2)[s] for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
+        self.assertEqual([shown(h.s[s]) for s in STATS], ["5.25", "4.66", "4.11", "3.82", "7.28"])
 
     def test_sheet_after_0004_and_0009(self):
         w = run(CH[:8])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["270", "294", "300", "246", "600"])
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["2.70", "2.94", "3.00", "2.46", "6.00"])
         w = run(CH[:16])
-        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["376", "370", "300", "328", "603"])
-        self.assertEqual(E.sheet_lines(w)["EXP"], "289")
+        self.assertEqual([E.sheet_lines(w)[s] for s in STATS], ["3.76", "3.70", "3.00", "3.28", "6.03"])
+        self.assertEqual(E.sheet_lines(w)["EXP"], "2.89")
 
     def test_kill_crossing_uses_old_rate_then_multiplies(self):
         w = run(CH[:21])                       # through the hawk kill
@@ -205,7 +215,7 @@ class WorkedExample(unittest.TestCase):
 
     def test_notices_at_the_kill(self):
         w = run(CH[:21])
-        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +42】", "【Bite Lv. 1】", "【Clinging Bite Lv. 1】"])
+        self.assertEqual([n["text"] for n in w.records[20]["notices"]], ["【EXP +0.42】", "【Bite Lv. 1】", "【Clinging Bite Lv. 1】"])
         self.assertEqual(w.records[8]["notices"], [])              # beetle kill gave 0: silence
 
     def test_proximity_after_0009(self):
@@ -320,14 +330,14 @@ class Levels(unittest.TestCase):
         self.assertEqual((p.level, p.exp), (4, 0))
         self.assertEqual([n["text"] for n in w.records[1]["notices"] if n["text"].startswith("【Level")],
                          ["【Level 1】", "【Level 2】", "【Level 3】", "【Level 4】"])
-        self.assertEqual(E.sheet_lines(w, "p")["EXP"], "0 of 2,500")
+        self.assertEqual(E.sheet_lines(w, "p")["EXP"], "0.00 of 25.00")
 
     def test_heart_eater(self):
         D = self.person(14, exp=21900, skills={"tracking": 1, "spear": 1, "lunge": 1, "snare": 1})
         w = run([HATCH, ev("0060", 1, "eat", who="p", thing="foster mother", carcass="her", portion=0.35, kg=4.5)], D)
         self.assertEqual(w.records[1]["exp"], whole(1743 * 0.6 * 0.35 * (70 / 38)))
         self.assertEqual(w.records[1]["exp"], 674)
-        self.assertEqual(E.sheet_lines(w, "p")["EXP"], "74 of 25,600")
+        self.assertEqual(E.sheet_lines(w, "p")["EXP"], "0.74 of 256.00")
         self.assertEqual(w.actors["p"].level, 15)
 
     def test_table_24_kill_then_eat_levels_up_between(self):
@@ -513,7 +523,7 @@ class BigMeals(unittest.TestCase):
         self.assertEqual(w.him.stage, 1)
         self.assertAlmostEqual(w.him.stats["Strength"], (1.5 + 330 * 0.02) * 1.3)
         self.assertAlmostEqual(w.him.stats["Strength"], h.s["Strength"])
-        self.assertEqual(w.records[1]["notices"], [{"who": "him", "text": "【EXP +330】"}])   # nothing at a molt
+        self.assertEqual(w.records[1]["notices"], [{"who": "him", "text": "【EXP +3.30】"}])   # nothing at a molt
         self.assertTrue(w.him.molting())
         # the stomach that day is still the hatchling's (0.75 kg): 0.4 kg more doesn't fit
         with self.assertRaises(E.GameError):

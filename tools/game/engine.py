@@ -46,15 +46,21 @@ def exp_round(x):
 
 
 def fmt_stat(x):
-    """The one display function for stats: 9 decimals, then half up to 2, then shown x100 as a whole number with
-    commas (3.40 -> "340", 38.00 -> "3,800", 2.675 -> "268"). Display only: the math never sees this.
-    Sheets and check_numbers both use it."""
+    """The one display function for stats: 9 decimals, then half up to 2 decimals, shown with two decimals and
+    commas from 1,000 (2.675 -> "2.68", 38 -> "38.00", 1234.5 -> "1,234.50"). Display only: the math never sees
+    this. Sheets and check_numbers both use it."""
     hundredths = _dec(x).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
-    return fmt_int(int(hundredths * F.STAT_SCALE))
+    return f"{hundredths:,.2f}"
+
+
+def fmt_exp(n):
+    """The one display function for EXP (author, 2026-12-21): the engine's whole EXP / 100, with two decimals and
+    commas from 1,000 (150 -> "1.50", 1 -> "0.01", 155 -> "1.55", 123456 -> "1,234.56"). Display only."""
+    return f"{Decimal(int(n)).scaleb(-2).quantize(Decimal('0.01')):,.2f}"
 
 
 def fmt_int(n):
-    """Whole numbers on the page: commas from 1,000."""
+    """Whole numbers on the page (Level, Storage, skill ranks): commas from 1,000."""
     return f"{int(n):,}"
 
 
@@ -675,7 +681,7 @@ class World:
         rec["exp"] = g
         rec["derived"].append(f"M {info['M']:.3f}, rel {info['rel']:.3f}, n {info['n']} -> EXP +{g}")
         if g >= 1:
-            rec["notices"].append({"who": a.key, "text": F.notice(f"{d.rules['display']['exp_label']} +{fmt_int(g)}")})
+            rec["notices"].append({"who": a.key, "text": F.notice(f"{d.rules['display']['exp_label']} +{fmt_exp(g)}")})
         if a.kind == "dragon":
             per = d.stage(a.stage)["per_point"]       # the stage held before the event, even if this event crosses
             for s, w in c["feeds"].items():
@@ -899,7 +905,7 @@ class World:
             d.skill_or_combo(ev.get("skill"))          # an unknown skill or combo key is an error, not rank 0
             got = a.rank(d, ev.get("skill"))
         elif what == "stat":
-            # a string is the value exactly as the sheet shows it ("495", "--"); a number is an engine value
+            # a string is the value exactly as the sheet shows it ("4.95", "--"); a number is an engine value
             got, want = sheet_lines(self, a.key).get(ev.get("stat")), (want if isinstance(want, str) else fmt_stat(want))
         elif what == "molting":
             got = a.molting()
@@ -941,7 +947,7 @@ def index_after_chapter(events, chapter):
 
 def sheet_lines(world, who="him"):
     """{field: shown value} exactly as the system shows it (tools/sysfmt.py): an empty field is "--", his Race
-    "???", stats x100 as whole numbers. Skill lines are keyed by display name ('' for the nameless skill)."""
+    "???", stats and EXP with two decimals (EXP is the engine's / 100). Skill lines are keyed by display name ('' for the nameless skill)."""
     d = world.data
     a = world.actors[who]
     lab = d.rules["display"]["exp_label"]
@@ -950,7 +956,7 @@ def sheet_lines(world, who="him"):
     if a.kind == "dragon":
         out["Name"] = d.rules["him"]["name"] or E_
         out["Race"], out["Class"], out["Level"] = d.rules["him"]["race"], E_, E_
-        out[lab] = fmt_int(a.exp)
+        out[lab] = fmt_exp(a.exp)
         out["Storage"] = E_
         for s in d.STATS:
             out[s] = E_ if a.molting() else fmt_stat(a.stats[s])
@@ -958,7 +964,7 @@ def sheet_lines(world, who="him"):
         out["Name"], out["Race"] = a.name or E_, "Human"
         out["Class"] = d.classes[a.cls]["name"] if a.cls and a.level >= 1 else E_
         out["Level"] = fmt_int(a.level)
-        out[lab] = f"{fmt_int(a.exp)} of {fmt_int(d.to_next(a.level))}"
+        out[lab] = f"{fmt_exp(a.exp)} of {fmt_exp(d.to_next(a.level))}"
         slots, _ = d.storage_limits(a.level)
         used = len({it["item"] for it in world.holding(who, "storage")})
         out["Storage"] = f"{used} of {slots}" if a.level >= 1 else E_

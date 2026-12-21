@@ -3,7 +3,7 @@
 Readers scroll past the windows, so the 1,500-2,000 target is for story text only. Left out:
 - the title line and scene breaks (---),
 - every system line as tools/sysfmt.py defines it: the two bars of a window (14 ━) and every line between
-  them, and one-line notices in lenticular brackets (【EXP +80】).
+  them, and one-line notices in lenticular brackets (【EXP +0.80】).
 
 Usage: python3 tools/wordcount.py chapters/arc-NN/NNNN.md [...]   (or chapter numbers: 0004 154a)
 Prints story words (the number every length rule uses), system lines left out, and raw words.
