@@ -12,5 +12,49 @@
     "strain": "limit",
     "count": 3,
     "note": "out of the cave and down the ledges, the torn claw"
+  },
+  {
+    "chapter": "0003",
+    "day": 2,
+    "event": "use_skill",
+    "skill": "climbing",
+    "strain": "hard",
+    "count": 3,
+    "note": "the lip to the crack, the gust"
+  },
+  {
+    "chapter": "0003",
+    "day": 2,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "hard",
+    "result": "fail",
+    "note": "teeth skid off the egg"
+  },
+  {
+    "chapter": "0003",
+    "day": 2,
+    "event": "use_skill",
+    "skill": "tail_strike",
+    "strain": "hard",
+    "note": "tail whip cracks the egg"
+  },
+  {
+    "chapter": "0003",
+    "day": 2,
+    "event": "eat",
+    "thing": "hawk egg",
+    "carcass": "egg-1",
+    "portion": 1,
+    "kg": 0.06
+  },
+  {
+    "chapter": "0003",
+    "day": 2,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "limit",
+    "result": "fail",
+    "note": "the hawk: teeth stop on the feathers"
   }
 ]
