@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0006 "Back Up" (1,993 story words): a heavy gust and a shadow send Luke running up the cliff to the cave; the dragon (seen only in pieces: toes, flank, wing wind) follows one foothold behind and never grabs him; at the 0002 bulge he goes over one-legged and gets `【Climbing Lv. 2】`; he hides in his mother's spine as she settles at the top of the tunnel, breathing warm air that smells of meat. Passed all story checks, no open flags. New details in `outlines/0006.md` await the author.
+**Last chapter written:** 0007 "Bait" (1,979 story words): Luke tears the crusted lump off his mother's rib (3 goes, `【Bite Lv. 1】`; the lump is junk and cuts his foot), then, starving after two nights of siege, sees the marmot on the ledge is bait, takes it anyway and is carried off by the dragon, still gripping it; she sets him in a hollow below and lies across the exit. Passed all story checks, no open flags. New details in `outlines/0007.md` await the author.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 6 finished (final c0006v3, bookkeeping done); next chapter 7.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 7 finished (final c0007v2, bookkeeping done); next chapter 8.
 
 ## Phase 0 checklist
 

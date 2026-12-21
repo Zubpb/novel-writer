@@ -58,3 +58,11 @@ No human has ever got into the region. The foster mother is only reachable when 
 - The cliff from the forest edge to the cave runs up through the cloud; the holds from his descent are still there (cracks, knobs, ledges). The hawk's crack with white streaks below it is passed on the left. A bulge with a sideways crack under its lip and a round knob below the crack (where he hung by one claw in 0002) sits between the ledge where he licked his toe and the upper ledges.
 - The ledges are too small for a full dragon: she clings to the face with four toes hooked over the dip ledge and climbs foothold by foothold.
 - The cave tunnel is too narrow for her beyond her head and neck; she can get her head in at the top of the tunnel but not the rest. The low gap at its bottom is tight even for him. The beam from the roof crack is too thin for a toe.
+
+## Added by 0007 (the siege, the bait, the carry down)
+
+- The cave mouth at the top of the tunnel has an overhanging brow of rock: from the ledge you see only the underside and a strip of sky, so someone clinging above it is hidden from below. Below the ledge the cliff drops to the cloud.
+- The cave has no other food: only the pool, the skeleton and bones. At night the cave is grey on black; the beam of light crosses the floor by day.
+- The rib lump came from low on one of the mother's ribs (rust-stained, pitted bone where it was torn off). The lump itself lies in the dark at the back of the cave.
+- A hollow under a rock overhang on the forested shoulder below the cloud: deep and dim, floor of snapped and trampled branches, old gnawed bones, smelling of the foster mother's meat smell; one opening, across which she lies.
+- Marmots live here (brown, blunt-faced, round-eared, fatter than a hatchling).

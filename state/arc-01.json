@@ -111,5 +111,39 @@
     "strain": "limit",
     "count": 3,
     "note": "the chase up the cliff"
+  },
+  {
+    "chapter": "0007",
+    "day": 4,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "limit",
+    "result": "fail",
+    "count": 2,
+    "note": "the lump: the first two goes, it holds"
+  },
+  {
+    "chapter": "0007",
+    "day": 4,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "limit",
+    "note": "the lump: the third go, it breaks off"
+  },
+  {
+    "chapter": "0007",
+    "day": 5,
+    "event": "gain_item",
+    "item": "marmot carcass",
+    "where": "carried:jaws",
+    "carcass": "marmot-0007"
+  },
+  {
+    "chapter": "0007",
+    "day": 5,
+    "event": "use_skill",
+    "skill": "bite",
+    "strain": "hard",
+    "note": "jaws locked on the marmot through the flight"
   }
 ]

@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 6 (day 3, late morning to afternoon).
+After chapter 7 (day 5, morning).
 
-- **Place:** the hatching cave inside the mountain, crouched in the hollow where his egg was, inside the curve of his mother's spine, in the dim just past the edge of the daylight beam, among bits of his own shell, eyes on the low gap. The foster mother (a live dragon, seen only in pieces) has her head and neck in the top of the tunnel above the gap and has settled there, breathing slow.
-- **Body:** cat-sized hatchling. Three talon cuts on one shoulder pulled open again on the climb (hot, sharp); cheek split; sore ribs, scraped again squeezing through the gap; torn claw and toe still tucked up, he moves on three legs. Wounds still do not close on their own. Front legs stronger than on the way down.
-- **Hunger / thirst:** hungry, stomach clenching on nothing; has eaten one beetle since the goat. The cave pool is nearby.
-- **Items:** none.
-- **Knows:** everything from chapter 5. Plus: the thing with the four-toed foot is a dragon, alive, huge, dark-scaled, climbs a sheer cliff like a pavement, came up after him, could have grabbed him and did not, and now waits at the top of the tunnel. It cannot get past the tunnel. He cannot get out. The only other dragon he ever saw (the skeleton) is dead. The hawk is still in her crack and still screams. Climbing now ranks Lv. 2 (he caught only the 2 mid-climb).
-- **Believes:** it is toying with him / is not in a hurry because he has nowhere to go ("Where am I going to go?"). He does not know why it does not grab him. Mum and Dad, Lily and the funeral: unchanged. Still believes he is defective; does not know about the thousand years.
-- **Can do:** everything from chapter 5, plus climb the cliff much faster and one-legged over the 0002 bulge, slide the glass tunnel on his belly and squeeze the low gap. Still cannot bite through hide, feathers or beetle shell from above, fly (wings folded), make fire, or beat a hawk. Skill on the sheet: Climbing Lv. 2.
-- **Feeling:** terror, then pulled in two: he wants to hide from her and, for a moment, to see "a real one". Stubborn anger at being chased, not yet admitted.
+- **Place:** a hollow under a rock overhang on the forested shoulder below the cloud, floor of trampled branches and old gnawed bones, smelling of her. He is at the back, pressed flat over the marmot. The foster mother lies across the only way out with her head on the branches, one eye on him. He has been carried there in her jaws (first time in the air, dangling).
+- **Body:** cat-sized hatchling. Shoulder cuts (three talon cuts) torn hot again; cheek split; sore ribs; torn claw and toe tucked up on one front foot; new cut across the pad of his good front foot. Jaw sore from the lump, then burned and numb from holding the marmot through the flight. Wounds still do not close on their own. Wings folded and useless.
+- **Hunger / thirst:** two days without food (since the beetle), lightheaded; drank at the pool before leaving; the marmot is under his chest, uneaten.
+- **Items:** the marmot carcass (about 4 kg, bigger than he is; over his carry limit, drag only). The lump is back in the dark of the cave, left behind. Storage will not take anything.
+- **Knows:** everything from chapter 6. Plus: the dragon waited at the tunnel top two days and nights, then left food at the mouth; he saw it was bait and took it anyway; she dropped from above, took him by the neck without biting, and flew him down. He knows tearing the crust off the rib gave him a skill, `Bite Lv. 1`, and that the lump itself is worthless and sharp. He knows `Storage` is empty and nothing he thinks goes into it. The cave mouth has an overhanging brow of rock.
+- **Believes:** she is keeping him as a larder, fattening him up. Does not know why she did not bite. Still believes he is defective; does not know the secrets. Mum and Dad, Lily and the funeral: unchanged.
+- **Can do:** everything from chapter 6, plus bite hard enough to tear a crust off bone and hold on to a carcass for the length of a flight. Still cannot bite through hide, feathers or beetle shell, fly, make fire, run with the marmot, or beat the hawk. Skills: Climbing Lv. 2, Bite Lv. 1.
+- **Feeling:** terror, hunger, stubbornness (he kept the marmot), a hard-edged suspicion; wants to eat and to know what she wants.
 
-**Sheet (python3 tools/stats.py sheet --after 0006; not read on the page in 0006, only the notice 【Climbing Lv. 2】 flashes):**
+**Sheet (python3 tools/stats.py sheet --after 0007; only the `Storage: --` line is shown on the page in 0007, and the notice 【Bite Lv. 1】):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -66,5 +66,6 @@ Senses: 6.00
 
 Skills:
 Climbing Lv. 2
+Bite Lv. 1
 ━━━━━━━━━━━━━━
 ```

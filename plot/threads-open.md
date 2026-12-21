@@ -68,3 +68,11 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - T19: not fed. The first time he calls her a dragon: "*That's a dragon.* A live one. The only other dragon he'd ever seen was the one he was crouched inside, and that one was dead." (links to T13/mother's skeleton; he does not go in between the ribs).
 - Small setups: his wings stay folded; the glass-smooth tunnel he slides on purpose pays off the 0002 chin-slide; her breath "smelled of meat" (the bait in 0007); "He'd eaten one beetle since the goat" feeds the 0007 hunger.
 - T01 / T16 / T18 / T05: not fed.
+
+## Fed or touched in 0007 (final text c0007v2)
+
+- T13 fed: the crust on the rib comes off and is junk, nobody names it: "a shapeless knob of reddish-brown crud, like a stone with a skin of rust on it"; "It tasted of dust and old stone."; "The broken edge sliced the pad of that foot open."; he flings it into the back of the cave. Reread payoff: the spearhead. It is left in the cave, still available.
+- T21 fed (the foster mother): she waits two nights at the tunnel top, sets out a marmot, drops from above and carries him, gripping "firm. Not tighter."; "The eye went to the marmot under his chest, and back to him. It didn't reach for it." His misreading: "A larder... Fattening him up." Reread: a mother luring a kitten from a hole.
+- T01 / T16 fed: `Storage: --` becomes meaningful ("An inventory, and empty."); the thought "Inventory. Store. Put it in!" does nothing. Notice 【Bite Lv. 1】 comes from tearing the lump off by work, with no meal and no kill; EXP unchanged ("EXP hadn't moved since the beetle").
+- T19: not fed. T05: not fed (he avoids the ribs and goes between them quickly "and didn't look along the row"). T18: not fed.
+- Small setups: the overhanging brow of rock over the tunnel mouth; the hollow of bones and trampled branches with her smell (her place; 0008); the hawk is not mentioned; his wings hang and do nothing in flight (flight skill later); the bite works because he is stronger than at the egg in 0003.
