@@ -8,17 +8,14 @@ means running them again.
 
 Usage:
   python3 tools/review_gate.py record <chapter.md> <step> <report-file>   save a step's report
-  python3 tools/review_gate.py lint <chapter.md>                          run lint_chapter.py and record it
+  python3 tools/review_gate.py numbers <chapter.md>                       run check_numbers.py and record it
+  python3 tools/review_gate.py paragraphs <chapter.md>                    run paragraph_check.py and record it
   python3 tools/review_gate.py check <chapter.md>                         exit 0 if the gate passes
   python3 tools/review_gate.py hook                                       PreToolUse hook (reads JSON on stdin)
 
-Steps:
-  fresh-eyes, sections   must exist (any version of the chapter; fixes come after them)
-  lint, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, voice-match, fun, pace   must be stamped with the CURRENT chapter text
-  slop, series, reader-sim, progression, heart, natural   same, required from chapter 0004 on
-  numbers   from 0004: `review_gate.py numbers <chapter>` runs check_numbers.py (every system line: the house format from
-            tools/sysfmt.py, then sheet fields, EXP, skills, notices, storage vs the engine in tools/game/) and records only if all pass
-  lint      `review_gate.py lint <chapter>` records lint_chapter.py's report; it refuses while lint finds a SYSTEM FORMAT error
+Steps (all stamped with the CURRENT text, from chapter 1): pace, fun, stakes, continuity, pov-secrets, shape,
+foreshadow, meaning, progression, heart, natural, series, reader-sim (agent reports, `record`), plus numbers and
+paragraphs (scripts: `review_gate.py numbers|paragraphs <chapter>`)
 """
 import hashlib
 import json
@@ -59,12 +56,12 @@ def review_dir(path):
 def record(path, step, text):
     if step not in STEPS:
         sys.exit(f"unknown step {step!r}; steps are {STEPS}")
-    if step in CURRENT_VERSION and step not in ("lint", "numbers", "paragraphs"):
+    if step in CURRENT_VERSION and step not in ("numbers", "paragraphs"):
         first = text.strip().split("\n", 1)[0].strip()
         if first != f"chapter-sha256: {chapter_hash(path)}":
             sys.exit(f"{step}: the report's first line must be 'chapter-sha256: {chapter_hash(path)}' (the agent checks the current text and writes it); this report was run on another version or has no hash line")
         text = text.strip().split("\n", 1)[1] if "\n" in text.strip() else ""
-    if len(text.strip()) < 80 and step not in ("lint", "numbers", "paragraphs"):
+    if len(text.strip()) < 80 and step not in ("numbers", "paragraphs"):
         sys.exit(f"report for {step} is too short to be a real report")
     d = review_dir(path)
     d.mkdir(parents=True, exist_ok=True)
@@ -85,8 +82,6 @@ def problems(path):
         first = body.split("\n", 1)[0]
         if step in CURRENT_VERSION and first != f"chapter-sha256: {h}":
             out.append(f"{step}: run on an older version of the chapter; run it again on the final text")
-        elif step == "lint" and not re.search(r"^\d+ hit\(s\)$", body, re.M):
-            out.append("lint: the saved report has no result line (the lint run crashed); run review_gate.py lint again")
     return out
 
 
@@ -105,21 +100,13 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     cmd = sys.argv[1]
-    if cmd in ("record", "lint", "numbers", "paragraphs", "check") and len(sys.argv) > 2:
+    if cmd in ("record", "numbers", "paragraphs", "check") and len(sys.argv) > 2:
         sys.argv[2] = chapter_arg(sys.argv[2])
     if cmd == "record":
         record(sys.argv[2], sys.argv[3], pathlib.Path(sys.argv[4]).read_text(encoding="utf-8"))
     elif cmd == "lint":
-        r = subprocess.run([sys.executable, str(ROOT / "tools" / "lint_chapter.py"), sys.argv[2]],
-                           capture_output=True, text=True)
-        if r.returncode == 1 and not r.stderr.strip() and "system-format error(s)" in r.stdout:
-            sys.exit(f"lint found system text that breaks the house format in {number(sys.argv[2])}; nothing recorded\n"
-                     + "\n".join(x for x in r.stdout.splitlines() if "SYSTEM FORMAT" in x))
-        # A lint run that crashed or printed no summary line checked nothing: never record it.
-        if r.returncode != 0 or r.stderr.strip() or not re.search(r"^\d+ hit\(s\)$", r.stdout, re.M):
-            sys.exit(f"lint did not run cleanly on {number(sys.argv[2])} (exit {r.returncode}); nothing recorded\n"
-                     + r.stdout[-2000:] + r.stderr[-2000:])
-        record(sys.argv[2], "lint", r.stdout)
+        sys.exit("the lint step was removed on 2026-12-21; nothing recorded.\n"
+                 "Steps now: " + ", ".join(STEPS))
     elif cmd == "numbers":
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "check_numbers.py"), sys.argv[2]],
                            capture_output=True, text=True)

@@ -705,11 +705,13 @@ class Validation(unittest.TestCase):
         self.assertIn("weights", bad)
 
     def test_real_log_is_valid(self):
+        """The live state/arc-NN.json log replays without errors. No value asserts: it is reset and
+        rewritten as chapters are written (the planned values are tested against fixtures/)."""
         import cli
         evs = cli.load_events()
-        E.replay(evs, D)                                                  # the whole log replays
-        w = E.replay(evs, D, upto=E.index_after_chapter(evs, "0003"))     # chapters after 0003 may be logged by now
-        self.assertEqual(w.him.exp, 5)
+        self.assertEqual(E.validate_data(D), [])
+        if evs:
+            E.replay(evs, D)
 
     def test_determinism(self):
         a = E.render_sheet(E.replay(FIX, D))

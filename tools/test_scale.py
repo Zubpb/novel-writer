@@ -12,9 +12,10 @@ log split over two arc files) in a temp folder with a copy of tools/, and checks
   - the house format at chapter 1,000 (tools/sysfmt.py) through check_numbers, lint, wordcount and the export, and
     evolution stages that never run out (the "beyond" rule);
   - the 1,200-chapter stress-test findings: chapter numbers for lint/split, bad --after values fail, log --chapter,
-    a crashed lint is never recorded, arc summaries due only once over, no chapter dropped silently, packed lists.
+    the removed lint step is refused, arc summaries due only once over, no chapter dropped silently, packed lists.
 Usage: python3 tools/test_scale.py
 """
+import hashlib
 import json
 import pathlib
 import shutil
@@ -264,17 +265,17 @@ class Scale(unittest.TestCase):
         self.assertLess(len(one), 5000)
         self.assertEqual(len(self.run_tool("tools/stats.py", "log", "--from", "0999").split("\n#")),
                          len([e for e in self.events if e["chapter"] >= "0999"]))
-        # a lint run that crashes must not be recorded by the gate
+        # the removed lint step is refused and records nothing; agent steps record through `record`
+        x = r("tools/review_gate.py", "lint", "0999")
+        self.assertNotEqual(x.returncode, 0)
+        self.assertIn("removed", x.stdout + x.stderr)
+        self.assertFalse((self.root / "reviews/0999/lint.md").exists())
         f = self.root / "chapters/arc-10/0999.md"
-        keep = f.read_bytes()
-        try:
-            f.write_bytes(keep + b"\xff\xfe")
-            x = r("tools/review_gate.py", "lint", "0999")
-            self.assertNotEqual(x.returncode, 0)
-            self.assertFalse((self.root / "reviews/0999/lint.md").exists())
-        finally:
-            f.write_bytes(keep)
-        self.run_tool("tools/review_gate.py", "lint", "0999")
+        h = hashlib.sha256(f.read_bytes()).hexdigest()
+        rep = self.root / "pace-report.md"
+        rep.write_text(f"chapter-sha256: {h}\n" + "Every paragraph earns its place; nothing to cut. " * 3, encoding="utf-8")
+        self.run_tool("tools/review_gate.py", "record", "0999", "pace", str(rep))
+        self.assertTrue((self.root / "reviews/0999/pace.md").exists())
         # arc summaries are only due once their arc is over by --upto
         x = r("tools/make_summaries.py", "missing", "--upto", "0250")
         self.assertNotIn("arc-03/_arc.md", x.stdout)       # arc 03 is 0201-0300: not over at 0250

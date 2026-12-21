@@ -116,11 +116,16 @@ for lv, cls in ((0, None), (5, "hunter"), (10, "hunter"), (20, "hunter")):
     print(f"  human level {lv:2} {cls or '':6}: mean {E.mean(D.human_stats(lv, cls)):.0f}")
 
 # --- the stats.py wrapper keeps the old commands
+# Log-reading commands run against the PLANNED fixture, never the live state/arc-NN.json (which is reset
+# and rewritten as chapters are written).
 print()
+PLAN_LOG = TOOLS / "game" / "fixtures" / "planned-ch01-11.json"
+LOG_CMDS = {"sheet", "log", "next", "preview", "fight", "validate"}
 
 
 def run(*args):
-    r = subprocess.run([sys.executable, str(TOOLS / "stats.py"), *args], capture_output=True, text=True)
+    extra = ["--log", str(PLAN_LOG)] if args[0] in LOG_CMDS else []
+    r = subprocess.run([sys.executable, str(TOOLS / "stats.py"), *args, *extra], capture_output=True, text=True)
     return r.returncode, r.stdout + r.stderr
 
 
@@ -129,7 +134,7 @@ check(rc == 0 and "EXP: 5\n" in out and "Race: ???" in out and "Strength: 150" i
       and out.startswith("━" * 14 + "\n"), "stats.py sheet --after 0003 (house format)")
 rc, out = run("log")
 check(rc == 0 and "EXP +5" in out, "stats.py log")
-rc, out = run("next")
+rc, out = run("next", "--after", "0003")
 check(rc == 0 and "stage 0" in out, "stats.py next")
 rc, out = run("human", "--level", "3", "--class", "porter")
 check(rc == 0 and "Strength: 1,750" in out and "EXP: 0 of 1,600" in out, "stats.py human --level 3 --class porter")
@@ -142,7 +147,7 @@ check(rc == 0 and "EXP +60" in out, "stats.py preview kill hawk")
 rc, out = run("fight", "him", "hawk", "--n", "200")
 check(rc == 0 and "win" in out, "stats.py fight passes through to the engine")
 rc, out = run("validate")
-check(rc == 0 and out.startswith("valid"), "stats.py validate: data and log are valid")
+check(rc == 0 and out.strip().splitlines()[-1].startswith("valid"), "stats.py validate: data and the planned log are valid")
 
 # --- check_numbers.py against the ch 1-11 sample (system text in the house format: tools/sysfmt.py)
 BAR = "━" * 14
