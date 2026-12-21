@@ -1,0 +1,28 @@
+# 0004 merge log
+
+## Round 1 merge
+
+Input: c0004v1 reports. NOT PASS: continuity, reader-sim. Output: c0004v2 (1,884 story words; paragraph_check and check_numbers pass).
+
+Must-fix:
+- Continuity 1 (MUST FIX), "half expected to wake up with the cuts gone" with no sleep since the cuts: **fixed**. Now "He'd half expected them to have closed up by now." Healing guess still broken.
+- Reader-sim 1 (required), opening cloud climb repeats 0002-0003, two dead-end ledges: **fixed**. Dead-end ledges cut. The blood smell now comes up through the cloud on the wind, so the descent has a pull ("He climbed faster after that."). Outline beat 1 kept (blind in the cloud, out onto grass, thirst, cuts still open).
+
+Recommended / optional, applied:
+- Continuity 3, trickle and goat placement: **fixed** with the same rewrite. The trickle runs down the way the smell comes from; he drinks on the way and follows it to the goat, so the wet ground by the goat's head is the same water.
+- Continuity 2, belly vs. opened chest on the same side: **fixed**. He tries "higher up, along the back" before going round.
+- Reader-sim 2 and shape note, "Nothing came." twice: **fixed**. Kept for the cough only. Under the roots, a stretch of forest back along the slope goes up in birds, then settles; the threat stays alive without being shown. New canon detail (author to accept or reject).
+- Reader-sim 3, wound re-list under the roots: **fixed**. One line (shoulder crusted, itching, not bleeding). "I found that. I was eating that." kept.
+- Reader-sim 4 and heart optional, closing hook: **fixed** the specific-to-him way: "the way he'd always read his test results". Ending on *Where's my name?!* kept (outline).
+- Natural and meaning, "There was no cough in it." points at the heart beat a second time: **fixed** (cut; both reports agree).
+- Fun and series, "*No. Absolutely not.*" repeats 0002: **fixed**. Now only "*That is the inside of a goat.*"
+- Series, fourth cramp-folds-him beat: **fixed**. Hunger pulls him forward to the hole instead.
+- Series, gag replays the egg: **fixed**. Trimmed to two short paragraphs.
+- Series, three "?!" reactions: **fixed**. "*That's a goat?*" made plain; "*Why is this good?!*" and "*Where's my name?!*" kept.
+- Meaning, "*Not here. This can't be where you start—*" vague/game talk: **fixed**. Now "*Not again. Not on day two—*" (ties to his first death, still cut off, no reflection).
+
+Rejected:
+- Natural, aim "out of spite" at the bird: **rejected**. The report says it can stay; it reads as his pettiness, and the bird is already named in the line before.
+- Progression, foreshadow and series batch notes for 0005 (felt size of the Strength jump, root hiding place not "leaves", 0005 not a third food chapter, T13 touch): **not for this chapter**, carried to the 0005 planner.
+
+No flips: this is the first merge.

@@ -36,18 +36,18 @@ A real 20-year-old's inner voice: he reacts big and honestly (panic, disbelief, 
 
 ## CURRENT STATE
 
-After chapter 3 (day 2, sunrise into early morning).
+After chapter 4 (day 2, afternoon into evening).
 
-- **Place:** on the ledge just below the one he slept on, at the foot of the cliff below the hawk's nest (the nest is a crack in the cliff a few ledges' traverse along from where he slept, five ledges below the cave mouth). Out of her sight against the rock, about to climb down further. The cloud sea lies below him.
-- **Body:** cat-sized hatchling. Three long talon cuts through the scales on one shoulder (side not said), burning when he moves; cheek split open by her beak, he keeps swallowing blood; sore ribs (every breath catches); torn claw and toe still throbbing. On three legs. Scales did not stop talons or beak.
-- **Hunger / thirst:** ate about two thirds of one egg (lukewarm, slimy, very strong smell). A small steady warmth in the belly and his legs steady, but he is still hungry enough for both other eggs. Last drink: the cave pool.
+- **Place:** hidden in the gap under the roots of a fallen tree on the grassy, forested shoulder of his own mountain, a long way along the slope from the goat carcass, which is out of sight behind the curve of the mountain. Back wedged against the dirt, tail dragged in after him.
+- **Body:** cat-sized hatchling. Three talon cuts on one shoulder, now crusted with dirt and dried blood, itching, not bleeding; cheek split (he has been swallowing blood all morning); sore ribs, every breath stabs when he runs; torn claw and toe still tucked up, he runs on three legs. His wounds did not close on their own. He is hot through and shaking with the warmth, but the cough did not come when he ran.
+- **Hunger / thirst:** stuffed with raw goat heart and blood (about a quarter of the goat's worth of heart and blood, 0.214 kg), the first full belly of his life here; drank from the trickle at midday. Day 2 food: two thirds of a hawk egg and the goat heart.
 - **Items:** none.
-- **Knows:** no people, road, smoke or roof visible anywhere from his mountain; his mountain is higher than everything around it; plateaus with forest to the edge and cloud channels between. Only five ledges lie between the cave mouth and his sleeping ledge. His wings open halfway and wind can take him off a ledge. His nostrils are slits that close and open on purpose. His bite does not go through a shell or the hawk's neck; his jaw clicked on the shell. His tail whip caves in an egg but numbs the tip. Fire: warm air and spit, nothing more. A hawk-like parent (twice his length, yellow eyes) guards two remaining eggs; she did not follow him down. Something grazing the grass lower down may be easier prey and probably has no talons.
-- **Believes:** Mum and Dad are alive and arranging his funeral "about now" (T18), Lily sitting through it in black on a school day. Dragons ate birds in every story, so being beaten by one is shameful, "Unless it was just him." Believes he is weak and defective. Thinks the second egg was his to take if she leaves the nest ("She'd have to go hunting sometime"). Still does not know about the thousand years, or that he is not defective.
-- **Can do:** climb and sidestep along narrow ledges in wind, jam a toe in a crack, swallow food he finds disgusting, close nostril slits, hit with his tail (hurts him too), bite (weak). Cannot fly, make fire, or beat a hawk. Skill known to the numbers: Climbing Lv. 1. No system screen has appeared to him.
-- **Feeling:** humiliated, stubborn, and hungry again. Grin and class joke over the egg, then fear and anger at the bird. He does not let go of the eggs, and starts down the cliff anyway.
+- **Knows:** the cloud sinks onto the mountain by midday; below it lies a wide grassy shoulder with forest and a trickle of water. Goats here are bigger than a horse, with horns each thicker than he is. His teeth cannot get through a goat's hide (same click in the jaw as on the egg), but he can eat from inside an opened carcass. Something with a four-toed, heel-padded foot wide enough for him to lie in killed the goat today and cracked the leg bone for marrow; it will probably come back for the rest, and it would not notice him. Something large moves back along the slope (forest birds went up all at once). Eating the heart was followed by a line `【EXP +150】` in front of his eyes and, under the roots, a full sheet of lines that stay and move with his eyes. He has read only the top: `Name: --`, nothing after it. Last chapter's knowledge still holds (no people visible, hawk guards two eggs, fire is warm air and spit).
+- **Believes:** the lines are either his brain (he first thought dizziness) or something he has no word for yet; he has not worked it out. He is annoyed that the thing with the big foot will get the rest of the goat ("I found that. I was eating that."). Mum and Dad, Lily and the funeral: unchanged from chapter 3. He does not know about the thousand years, or that he is not defective.
+- **Can do:** everything from chapter 3, plus eat raw meat from inside a carcass, run flat out on three legs far further than his ribs should allow (no cough), squeeze into tight gaps under roots. Still cannot bite through hide or feathers, fly, make fire, or beat a hawk. Skill known to the numbers: Climbing Lv. 1 (on the sheet; he has not read it). He has not yet read below the Name line.
+- **Feeling:** terror of the print, then stubborn annoyance at losing the goat, then bewilderment: the sheet came up in front of his face and has no name on it.
 
-**Sheet (python3 tools/stats.py sheet --after 0003; not shown to him yet):**
+**Sheet (python3 tools/stats.py sheet --after 0004; on the page in 0004, he has read only the Name line):**
 
 ```
 ━━━━━━━━━━━━━━
@@ -55,13 +55,13 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 5
+EXP: 155
 Storage: --
 
-Strength: 150
-Toughness: 204
+Strength: 270
+Toughness: 294
 Speed: 300
-Endurance: 156
+Endurance: 246
 Senses: 600
 
 Skills:

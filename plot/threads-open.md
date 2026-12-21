@@ -42,3 +42,12 @@ Planned hints. ID, where it's planted, what it pays off. "Planted" gets a chapte
 - Setup paid off: the grass on the ledges now points at something grazing below: "Below him the cliff went on down, with grass in its cracks. Something had to be eating that grass, and whatever it was, it probably didn't have talons." (pays off in 0004, the goat)
 - Small setups: his bite not going through shell or feathers ("They didn't go in."), pays off in the Clinging Bite / bite growth line; the jaw click ("something low in his jaw clicked, right by his ear") is unexplained; the hollow search for people ("Nothing.") feeds T09/T10-style emptiness and the arc 1 aloneness; fire failing ("Warm air came out. And spit.") is open until his fire appears; the hawk mother and her two remaining eggs ("She'd have to go hunting sometime") is a possible return in 0004-0006.
 - T05: not fed.
+
+## Fed or touched in 0004 (final text c0004v2)
+
+- T01 planted: the first sheet (`Name: --`, `Race: ???`, `Class: --`, `Level: --`, `Storage: --`) is on the page; he reads only the top line ("*Where's my name?!*"). The glitch guess comes in 0005.
+- T16 planted: the system first shows anything after he eats ("【EXP +150】"; "*EXP? For what? I didn't kill anything!*"). He blames dizziness and a blow to the head.
+- T21 planted: the goat and its print ("Four toes and a heel pad, pressed deep, wide enough for him to lie down in."; "His front foot sat inside one toe mark, and didn't fill it."). Bones cracked for marrow, scrap of skin still wet. She left the heart, never said.
+- T05: not fed. The cough that doesn't come is a body fact, not a pull: "Nothing came." (heart beat, no comment).
+- T18: not fed.
+- Small setups: his teeth skid off the goat hide, "the click went off low in his jaw, right by his ear, the same as on the egg" (jaw click still unexplained; pays off in the 0011 hide bite after the molt). The birds that go up "all at once, shrieking" a long way back along the slope are something big moving, never explained here. "I found that. I was eating that." is his petty stubbornness, not a thread. The cough heart beat pays off later as lungs that no longer fail him.
