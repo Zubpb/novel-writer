@@ -23,3 +23,12 @@ Input c0002v1 -> output c0002v2 (1,969 story words; paragraph_check ok; check_nu
 - reader-sim 4 (ch1 hook resolved at once): **fixed lightly.** He waits longer before accepting it's dead ("counted to a hundred twice, the way he used to count the drip in his arm"), which also takes tells optional 1 (the second "Nothing" beat is gone). New Earth detail: the IV drip.
 - tells optional 2 ("All fine. Only the claw.") and 3 ("Fine. There was nothing in here..."): **rejected**; heart, continuity and meaning value the check line, and tells marks both as optional.
 - fun optional ("which didn't help"), pov-secrets nit ("the whole way"): **no change**, optional and untouched lines.
+
+## Round 2 merge
+
+Input c0002v2 -> output c0002v3 (1,957 story words; paragraph_check ok; check_numbers ok, no system lines). Only tells was NOT PASS; every other report PASS.
+
+- tells must-fix 1 (ending "So something down there ate the grass. And something else, by the sound of it, ate that." is a composed food-chain summary; "the way a sound never stops by itself" explains the sound): **fixed** by cutting both. The round-1 fix for reader-sim 2 stands: the bleat that cuts off mid-sound, him holding his breath, "Nothing else came up.", pushing back into the dip and "waited for the sun" all stay, so the new question at the end is kept. Conflict: natural, stakes, shape and pace were fine with the inference line, fun called it optional to cut; cutting it satisfies all of them because the cut-off bleat and his reaction carry the same danger without saying it.
+- tells must-fix 2 (whimper line "It was a baby-animal noise. It was exactly the noise that told everything in earshot where the small, soft thing was hiding." announces its meaning): **fixed** by replacing it with his own panic thought, "*Stop. Everything out there can hear that.*" This keeps the round-1 reader-sim 1 fix (the whimper frightens him as a danger signal, not grief; no hum, nothing pointing at the mother) and the reason stakes, natural and meaning valued, now in his head instead of narrated.
+- tells optional ("Nothing else came up."): **no change**, plain report of what he heard.
+- reader-sim non-blocking notes (whimper length, ledges 3-5 sag, repeated drink/squeak beats, ch3 must deliver growth): **no change** this round; reader-sim PASS, not must-fix, and the merge is limited to the open flags.
