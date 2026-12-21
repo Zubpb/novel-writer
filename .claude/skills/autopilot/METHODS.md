@@ -1,4 +1,7 @@
-# Methods registry
+# Methods registry (restart 2026-12-21)
+
+The author removed every anti-AI rule and kept the workflow that makes the story interesting. The archived methods (slop, voice-match, the line hunters, thought and reaction audits, the Shadow Slave rulebook and paragraph comparison, the reviewer sections, calibration) are in `archive/ai-rules/`. Don't use them.
+
 
 Every method we've built to make chapters good. Read this at the start of every chapter run and every planning session, and use every method that applies. When a new test or method is invented, add it here in the same turn (author, 2026-12-17: "save the methods we use... so it's not forgotten").
 
@@ -24,26 +27,12 @@ Each method lists when to use it, what it is, where its instructions are, and wh
 
 ## Check level (the gate, `tools/review_gate.py`)
 
-The checkers are slop, pace, fun, voice-match, hunt-shape, hunt-sense, thought-audit, reaction-audit, stakes, continuity, pov-secrets, shape, foreshadow, meaning, fresh-eyes and sections.
+Story checkers only, each a separate agent: pace, fun, stakes, continuity, pov-secrets, shape, foreshadow, meaning, progression, heart, natural (nothing forced), series (against the previous chapters) and reader-sim (3 simulated readers). Two scripts also run: `numbers` (system lines against the engine) and `paragraphs` (length).
 
-Added 2026-12-17, required from chapter 0004:
-- **series**: checks the chapter against the 3 chapters before it (`tools/chapters.py prev`, across arcs), for repeated beats, repeated tics, the same-shape loop, nothing changing, and threads that have gone quiet. `author-voice/series-check.md`
-- **reader-sim**: 3 simulated readers read the book in order and say whether they'd click "next" and where they got bored. `author-voice/reader-sim.md`
-- **slop**: now a gate step (it already ran before).
-- **numbers**: `tools/check_numbers.py` (via `review_gate.py numbers`) checks every sheet value against `tools/stats.py`; the chapter's meals and kills go into `state/arc-NN.json` (its arc) before drafting; the engine reads every arc's log in order.
-- **continuity** also flags names missing from `bible/glossary.md` and unconfirmed proposals used as fact.
-- **progression** (author, 2026-12-17: getting stronger is why readers read): every chapter he grows or gets closer, the growth is earned, felt, seen on the sheet and used; evolution beats at thresholds. `author-voice/progression-check.md`, also a PLANNER.
-- **heart** (author, 2026-12-17, after Overgeared: "something that really pulls me in... every chapter"): a small emotional beat in every chapter and 2-4 big ones per arc, from his real wounds, shown not stated; scored by an ensemble of 3 reader types on 8 features. `author-voice/heart-check.md`, also a PLANNER.
-- **natural** (author, 2026-12-17: "nothing should feel forced just because I said something"): every requested beat (the author's, heart, growth, fun, plants, system lines) must have a cause in the scene, the right timing and size, and no seams; otherwise it gets moved or cut. `author-voice/forced-check.md`
-- **paragraphs** (author, 2026-12-17: "too long compared to Shadow Slave"): `tools/paragraph_check.py` measures story paragraphs against the benchmark (median at most 20 words, at least 55% at 25 words or fewer). A script gate step via `review_gate.py paragraphs`.
-- **Revise mode:** `chapter.js` with `{num, revise: '<instruction>'}` fixes a finished chapter and re-runs every check (no bookkeeping).
-- **series** starts from `tools/series_lint.py` (shared phrases, openers, thoughts, swears across chapters).
-
-Then a merge and re-check loop until every check passes (chapter.js, at most 3 rounds). **Efficiency (author, 2026-12-17):**
-- Checkers read only their role file and what it names, never the whole drafter list.
-- Roles that passed re-check only the merge diff (sonnet) and go full when needed. Failed roles, fresh-eyes and reader-sim always run full.
-- Counting, verdicts and gate recording are scripts (`tools/pipeline_util.py`) run by haiku.
-- The Shadow Slave comparison runs 8 paragraphs per agent on a lean reading list. Two rules for the merge: never undo a fix recorded in the merge log, and when a line keeps flipping, pick a version that satisfies both checkers or cut it.
+Merge and re-check, at most 3 rounds (`tools/workflows/chapter.js`):
+- a role that passed re-checks only the diff, and reader-sim always runs in full;
+- after round 3, the open story flags go to the author and the loop stops;
+- never undo a fix recorded in the merge log.
 
 ## Scale: the same tools at chapter 1000 (author, 2026-12-17)
 

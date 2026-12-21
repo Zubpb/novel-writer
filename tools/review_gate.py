@@ -30,10 +30,10 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import chapters as C  # noqa: E402
-ANY_VERSION = ["fresh-eyes", "sections"]
-CURRENT_VERSION = ["lint", "hunt-shape", "hunt-sense", "thought-audit", "reaction-audit", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "voice-match", "fun", "pace"]
+ANY_VERSION = []
+CURRENT_VERSION = ["pace", "fun", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "progression", "heart", "natural", "series", "reader-sim"]
 # Steps added later (author, 2026-12-17): required from this chapter number on, so finished chapters keep passing.
-FROM_CHAPTER = {"slop": 4, "series": 4, "reader-sim": 4, "numbers": 4, "progression": 4, "heart": 4, "natural": 4, "paragraphs": 4}
+FROM_CHAPTER = {"numbers": 1, "paragraphs": 1}
 CURRENT_VERSION += list(FROM_CHAPTER)
 STEPS = ANY_VERSION + CURRENT_VERSION
 

@@ -19,17 +19,15 @@ Claude drafts chapters, revises from notes, brainstorms, and catches plot holes 
 - **Numbers come from the tracking scripts, not from mental arithmetic.** (The scripts are built once the power system is designed.)
 - **Published chapters are frozen.** `STATE.md` records "published up to". Anything that changes a published chapter needs a warning first.
 - **Original story.** Shadow Slave is a reference *only* for POV and narrative voice. Don't borrow its setting, premise, tropes, or structure (dark otherworld, monster-filled wilds, rank ladders, expendable-outcast protagonist, a mysterious "system").
-- Use any skill freely without asking. Always apply `.claude/skills/no-ai-slop` to anything written for this project, both chapters and chat.
+- Use any skill freely without asking.
 - **Runs of several chapters use `.claude/skills/autopilot`** (author, 2026-12-17): batch plan with a blind-reader predictability test, a phone notification per finished chapter, questions only for real taste calls (2-3 options, recommendation first).
 - **Every chapter is written with `.claude/skills/write-chapter`** (load, beat plan, draft, checks, reviews, bookkeeping, export). The review gate (`tools/review_gate.py`) blocks export and sending until every step has run on the final text. Never work around it.
-- **Every chapter passes the specialist checkers before the author sees it**, each a separate agent with one job, run in parallel (write-chapter step 6c): two line hunters (shape, including the no-ai-slop checklist; and sense in the scene), thoughts, reactions, stakes, continuity, point of view and secrets, chapter shape, fun (funny or cool beats at big moments, never AI humour), pace (every paragraph earns its place: story, lore or a fun beat; no boring description or walking around), a fresh-eyes reader, and from chapter 4 a slop pass, a natural check (nothing feels forced just because it was asked for; beats are moved or cut instead), a heart check (an emotional pull from his real wounds every chapter, never stated), a progression check (he gets stronger in a satisfying, earned, visible way: the main reason readers read), a series check (against the previous chapters), three simulated readers and a numbers check. Merge and re-check until all pass (`tools/workflows/chapter.js`, at most 3 rounds, with lean reading lists and diff-only re-checks for roles that already passed); lines that keep flipping are decided and listed for the author. Every method is listed in `.claude/skills/autopilot/METHODS.md`. Plans and process changes get `.claude/skills/author-voice/plan-check.md` before they reach the author. Whenever the author criticises any writing, add the lesson to `author-voice` in the same turn and commit it.
+- **Every chapter passes the story checkers before the author sees it** (restart 2026-12-21, author: "remove all of our AI rules and keep the workflow that makes sure it's interesting"). Each is a separate agent with one job: pace, fun, stakes, continuity, point of view and secrets, chapter shape, foreshadow, meaning, progression, heart, natural (nothing forced), series, and three simulated readers, plus the numbers and paragraph-length scripts. There are no prose or anti-AI checkers (archived in `archive/ai-rules/`). Merge and re-check, at most 3 rounds (`tools/workflows/chapter.js`); flags still open after that are listed for the author. Every method is listed in `.claude/skills/autopilot/METHODS.md`. Plans and process changes get `.claude/skills/author-voice/plan-check.md` before they reach the author. When the author criticises something, add the lesson to `.claude/skills/author-voice/SKILL.md` (story rules) in the same turn and commit it.
 
-## Writing rules (from the author's feedback)
+## Writing rules
 
-- **Stay inside the MC's head.** Before saying what he feels, check it against what he actually lived through and knows. He never knew his dragon mother; his family is human.
-- **No fake drama.** Never write a line because it sounds deep. The author's example of the worst kind: "He finally got the body he dreamed about, and it's weak too. That hurts more than dying did." It's false and it's AI-styled.
-- No AI rhythm: no dramatic fragments, no stacked punchy lines, no "deep" closing line, no "it's not X, it's Y".
-- Keep chat replies short and plain. Recommend one option instead of listing many.
+- **Stay inside the MC's head.** Check what he feels against what he actually lived through and knows. He never knew his dragon mother, and his family is human.
+- The story rules are in `.claude/skills/author-voice/SKILL.md`. Keep chat replies short and plain, and recommend one option.
 
 ## Talking to the author
 
@@ -49,7 +47,6 @@ The chapter commands (`/new-chapter`, `/wrap-chapter`, `/check`, `/revise`) and 
 | `STATE.md` | Where we are, what's next, decisions waiting on the author, "published up to" |
 | `bible/core.md` | Premise, tone, hard world rules, protagonist core. Always loaded when writing. |
 | `bible/style-guide.md` | POV, tense, voice, chapter length, banned or overused phrases |
-| `bible/voice-examples.md` | Example lines: target voice, rejected lines with fixes, approved Luke passages. Read before every draft. |
 | `bible/power-system.md` | How power works, ranks, costs, limits |
 | `bible/system-math.md` | Formulas and number curves (computed by scripts, never by hand) |
 | `bible/glossary.md` | The one correct spelling of every name and term, plus aliases |

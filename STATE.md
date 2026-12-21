@@ -1,7 +1,7 @@
 # STATE
 
 **Phase:** 0 (story building)
-**Last chapter written:** 0005 "One Point" (c0005v5, 2026-12-18, 1,800 story words, NOT all checks passed after round 5: shape failed): he reads the sheet like blood results, checks it all night, a lizard escapes (Speed 300), a beetle gives `【EXP +1】` (EXP 156, Toughness 295, Endurance 247), he learns eating counts, then finds the huge print laid over his tracks and flattened leaves where it lay beside his hollow all night. Next: chapter 6. New details in `outlines/0005.md` wait on the author. (0004 "Leftovers" final, all checks passed.)
+**Last chapter written:** none since the restart (2026-12-21). The first versions of chapters 1-5 are in `archive/chapters-v1/`.
 **Published up to:** none
 
 ## Working on now
@@ -36,7 +36,7 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Autopilot run
 
-Batch 0004-0010 STOPPED by the author (2026-12-18): "Just stop it, still feels AI, I think it's impossible." Chapters 4-5 are final. Chapter 6 and the ch4 re-check were stopped and not kept. Don't restart without the author.
+Restart run 0001-0010 (author, 2026-12-21: "remove all of our AI rules and keep the workflow that makes sure it's interesting... go from chapter 1 rewrite to chapter 10 based on our plans"). Pipeline: tools/workflows/chapter.js (lean, story checkers only). Step: chapter 1.
 
 ## Phase 0 checklist
 

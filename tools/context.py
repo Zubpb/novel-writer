@@ -54,7 +54,7 @@ CHARS_PER_TOKEN = 4
 AV = ".claude/skills/author-voice"
 FIXED = {
     "drafter": ["CLAUDE.md", "STATE.md", ".claude/skills/autopilot/METHODS.md", "bible/reference/shadow-slave-ch2.md",
-                f"{AV}/ss-rulebook.md", f"{AV}/SKILL.md", "bible/voice-examples.md", "bible/style-guide.md",
+                f"{AV}/SKILL.md", "bible/style-guide.md",
                 "bible/core.md", "bible/secrets.md", "bible/power-system.md", "bible/system-math.md", "bible/glossary.md",
                 "plot/threads-open.md", "plot/arcs/arc-{arc}.md", "outlines/{num}.md"],
     "planner": ["CLAUDE.md", "STATE.md", ".claude/skills/autopilot/METHODS.md", f"{AV}/SKILL.md", "bible/core.md",
@@ -65,8 +65,8 @@ FIXED = {
 }
 FIXED["checker"] = ["{chapter}"] + FIXED["drafter"]
 NOTES = {"plot/synopsis.md": "the book page: only the part after the --- line",
-         "bible/reference/shadow-slave-ch2.md": "voice benchmark, read in full; never copy its wording or content",
-         f"{AV}/SKILL.md": "the 'Learned from the author' list: every rejected shape stays out",
+         "bible/reference/shadow-slave-ch2.md": "reference for POV and voice only; never copy its wording or content",
+         f"{AV}/SKILL.md": "the story rules",
          "bible/characters/mc.md": "CURRENT STATE on top"}
 
 
