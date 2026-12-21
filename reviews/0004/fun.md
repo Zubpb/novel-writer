@@ -1,27 +1,24 @@
-chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
+chapter-sha256: d139a413478bc522ab165287b19792527a1571df50c43a4091f6c6cf42d9b12a
 
 
-# Fun check (CHECKER), chapter 0004, version c0004v1
+# Fun check (CHECKER), c0004v3
 
-## Big moments and whether each gets his honest reaction
-- **Flat ground after the cloud:** relief in the body ("His legs went loose"). Short, right size. Fine.
-- **The goat's size:** "*That's a goat?*" plus the petting-zoo comparison. An honest gap reaction, and it comes from things he actually knows. Good.
-- **Teeth skid off the hide:** shown in action (the click by his ear, the hair not even flattened), then a sulky "*Great. I can't open eggs, and I can't open meat.*" It is bitter, not light, and fits after the hawk beating. Good.
-- **Eating the heart:** the best comic stretch. He gags, "*Why is this good?!*", his jaw keeps going on its own, his whole face goes in, and he has one more bite "out of spite". All of it is body first, and the danger is kept in view ("Whatever had opened this goat could come back any time"). Good.
-- **First EXP line:** "*EXP? For what? I didn't kill anything!*" is a loud, honest gamer reflex used once, and then he wrongly decides he is seeing things. Good.
-- **Tooth groove and footprint:** no jokes. "*Oh, shit.*" is a plain blurt. The mood is held correctly: no fun beat in the fear or the run.
-- **Losing the goat:** "*I found that. I was eating that.*" is petty and true to him (stubborn, holds grudges). Good.
-- **The sheet:** he reads it like test results, waits "in case it was still loading", then "*Where's my name?!*" Plain, loud and true. Good ending beat.
+## Big moments and whether they get his reaction
+- **The goat's size** (first look): gets his reaction. "*That's a goat?*" then petting zoos, then the horns. Honest gap reaction, fine.
+- **Teeth skid off the hide**: gets action (jaw click, hair not even flattened, tries again higher) and a sulky "*Great. I can't open eggs, and I can't open meat.*" Bitter, fits the misery mood.
+- **Eating inside the ribs**: the strongest fun run in the chapter. Body first (nearly bites his own tongue, gags, jaw keeps going on its own), then "*Why is this good?!*", then face-first eating. Rubbing the itchy shoulder on the rib "before he remembered what the rib was attached to" and having to suck his stomach in to get out are comic in action. Good.
+- **First EXP line**: honest, loud, wrong conclusion ("*I didn't kill anything!*", decides his brain is showing him things). Good.
+- **Groove and footprint**: correctly no fun. "*Oh, shit.*" and "*Not again. Not on day two—*" are raw, not quips. Danger mood respected.
+- **After the run**: "*I found that. I was eating that.*" is petty and real, and it comes after the birds settle, so it doesn't fight the danger.
+- **The sheet**: reaction, not description. Jerks back, shuts eyes, turns face into dirt and the lines follow, waits for the name "in case it was still loading" feel, ends on "*Where's my name?!*" Good.
 
-## Flags (none must-fix)
-1. "It annoyed him far more than it should have." The narrator explains the petty beat right after it has already landed, which the role file counts as naming the joke. Story fix: cut the line and let "*I found that. I was eating that.*" stand alone. If a bridge is wanted, use an action instead (he glares back along the slope towards where the goat was).
-2. "He looked at the horns again and decided not to wonder what the sheep here were like." This is close to a narrator wink. It is optional, because it also carries real fear (the animals here are oversized). Story fix if a later round calls it a quip: keep the action and make it his thought, e.g. he looks at the horns again and *What are the sheep like, then?* Or cut the second half and keep "He looked at the horns again."
-3. Minor: "He rubbed the shoulder on the nearest rib before he remembered what the rib was attached to." It works as action, but the "before he remembered" clause leans towards a setup and payoff. It can stay. If it needs trimming, keep only the rubbing and his flinch.
+## Flags (minor, not must-fix)
+1. Line 230: "and then he had one more anyway, out of spite." The petty extra bite is a good beat, but "out of spite" is the narrator naming the joke, and the fun should work without the label. Fix: cut the tag: "...until he couldn't fit in one more bite, and then he had one more anyway." (Checked with `tools/lint_chapter.py`: no new hits from the change.)
+2. Line 184: "He looked at the horns again and decided not to wonder what the sheep here were like." This sits close to a narrator wink, but it is his own aside, it's short, and it doesn't stop the scene. Optional: let it stand. If the author dislikes it, cut the line; "Goats lived in petting zoos." already lands the gap.
 
-## Does any fun beat fight the moment?
-No. There is no humour in the fear beat, the run, the cough beat or near his family. The "out of spite" bite comes while he knows the thing could come back. That is his impatience and stubbornness, not a wink, and it builds tension instead of breaking it.
+No rejected humour shape appears: no composed quip in pain or danger, no caps, no callback joke, no line at an object.
 
-## The moment a reader would retell
-He climbs inside the ribcage of a goat bigger than a horse to eat its heart because his teeth can't get through the hide. Then he puts his snout into a groove in the bone to check it, and his whole snout fits.
+## Moment a reader would retell
+Squeezing in between the ribs of a horse-sized goat, eating the heart blind with flies in his eyes, then backing out and finding his whole snout fits in a bite groove and his foot doesn't fill one toe of the print. Second: the sheet ending on "*Where's my name?!*"
 
 VERDICT: PASS

@@ -1,20 +1,17 @@
-chapter-sha256: b3306746ca0457cac45e16b7b586a98e99e10dfa89f0446af6375a0f7443de9c
+chapter-sha256: d139a413478bc522ab165287b19792527a1571df50c43a4091f6c6cf42d9b12a
 
 
-# Shape check, 0004 (c0004v1)
+# Shape delta, 0004 (c0004v3)
 
-**Length:** 1884 story words (`tools/wordcount.py`; 18 system lines not counted). Inside 1,500-2,000. PASS.
+Read: role file, my v2 report, the v3 diff, the changed paragraphs in context (eating, tooth-mark/track sequence, "would never notice me", the hiding-place goat paragraph, the ending). Ran tools/wordcount.py.
 
-**Opening:** 0003 ends with him turning his back on the crack and starting down towards the grass. 0004 opens "By midday the cloud had sunk onto the mountain, and he was climbing down through it blind". Clean pickup, time jump is small and stated. The blood smell in the cloud gives the descent a pull at once. PASS.
+Length: PASS. 1,878 story words (18 system lines not counted), inside 1,500-2,000.
+Ending: PASS, untouched. Ends on "*Where's my name?!*", a loud blurt in the present, with the missing name on the sheet.
+Payoff: PASS, unchanged (meal, warmth, first EXP, the sheet, the bone-cracker's tracks).
+Hook: PASS, unchanged. Fresh skin on the bone, the toe print he doesn't fill, and the nameless sheet.
+Opening: PASS, untouched.
+Pacing: PASS. Dropped "raw heart / flies / jaw" line: the flies and his jaw are already given in the paragraphs just before and after, so nothing is lost and the eating beat moves faster. Merged snout line and "not even sticky yet" keep the discovery beat intact ("Oh, shit." still follows). The scraps line now splits into the fact plus the italic interior "It wouldn't even notice me. I'd go down with the ribs.", which keeps his fear on the page before "Not again." The goat paragraph is tightened and the "MY goat. Sort of." beat is gone; the replacement "He turned his head back the way he'd come" is a small present action that keeps the goat in his head, and the story still moves to the warmth and the sheet. No lost setup.
 
-**Ending:** stops on something new in the present: the sheet has arrived, he reads the Name line first, "Nothing loaded." / "*Where's my name?!*". A concrete moment, not a summary or a deep line, and not a random cut mid-action. PASS.
-
-**Payoff:** several. A win (first real meal, the heart, warmth spreading, cuts itch instead of burn), new facts (wounds don't self-heal; animals here are huge; the first `【EXP +1.50】`; the footprint and fresh marrow-cracked bone), and a change (the body runs past where the cough always came; the full sheet). PASS.
-
-**Hook:** two strong ones. The sheet itself (empty Name, "Race: ???", unread Skills line) and the thing with the foot still out there, with the birds going up "a long way back along the slope". PASS.
-
-**Pacing:** shape is discovery, dread, run, new arrival, as the outline plans. Descent and water are short. The goat beats move; the fear beat gets room ("He told his legs to run. They shook and stayed where they were.") without dragging. The resentment beat ("*I found that. I was eating that.*") is a brief, earned breather before the sheet. Nothing rushed past that matters. No flags.
-
-Must-fix: none.
+No flags.
 
 VERDICT: PASS
