@@ -211,14 +211,14 @@ Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 1.55
+EXP: 1.57
 Storage: --
 
-Strength: 2.70
-Toughness: 2.94
-Speed: 3.00
-Endurance: 2.46
-Senses: 6.00
+Strength: 2.90
+Toughness: 2.71
+Speed: 1.50
+Endurance: 2.57
+Senses: 3.50
 
 Skills:
 Climbing Lv. 1
