@@ -1,21 +1,19 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
-# Meaning check (delta), 0007 "Bait", version c0007v2
+# Meaning check (delta), 0007, version c0007v2
 
-Story only. Read the role file, the v1 report, the diff and the changed passages (ending read in full).
+Checked: role file, my previous report, the diff (c0007v1 to c0007v2), and the changed passages, plus the ending in full.
 
-## v1 flags
-- Stated line "something had noticed and given it a name": cut. Now "He'd done that, with his own teeth." plus the grin carries it. Fixed.
-- Rib shallow spot: fixed in action. He "hadn't been back in between them since", goes in quickly and "didn't look along the row"; "Good thing you're the dead one" is gone; he gets "right in against the rib". Pays off the night's distance from the ribs without a stated feeling.
+Most hunks only merge one-line paragraphs (the pull on the lump, "He worked his aching jaw", "In the morning", "There was no breathing") and trim repeats (the "Bite" line on the sheet, the second "No breathing. No shadow on the ledge."). Beats and order are unchanged. The earlier-gained physical details are kept: jaw ache, back legs sliding out, the grin round the rock.
 
-## New material
-- Listening beats while the head is above (grey-on-black cave, breathing lost under his heartbeat, freezing after the lump is flung, looking at the gap after Bite). They deepen the siege and keep the dread under the progression moment. Nothing stated.
-- "I know it's a trap. I'll be quick." Keeps his impatience as the flaw, and drops the gamer-confidence line. Still earns the walk into the bait.
-- Looking up from the mouth and seeing nothing makes the trap believable and the loss his misjudgement.
-- Ending: the eye going to the marmot and not taking it, then "You put that out for me. And now you're letting me keep it." This is his own deduction from what he just saw, inside his head, and it sharpens the larder guess ("fattening him up") as the wrong-but-plausible reading. It is a thought, not a lesson or feeling summary. Cutting "Food for something smaller" loses nothing.
-- Fixes to the cut foot/three legs: continuity only, consistent.
+Story-touching hunks:
+- "He'd done that, with his own teeth." is cut. The grin round a mouthful of rock now carries that small pride on its own, in action, with nothing stated. Better.
+- The failed-pull moment now ends on "the lump stayed exactly where it was" and his legs slide out. The body-limit beat is intact and he still ends up looking at the skull, so the scale contrast still lands.
+- Ending line changed from "You put that out for me. And now you're letting me keep it." to "You put that out. You're not even taking it." This is slightly less warm and less interpretive: it reports what he sees (it set out the marmot and isn't reaching for it), which sets up "So what do you want?" and the wrong-but-plausible larder fear that follows. It fits his lived experience (he knows only the two days of breathing and bait, nothing of a mother). It is also a better set-up for the larder guess than "for me" was, because he hasn't yet decided it was a gift. No stated lesson, no unearned grief.
 
-No new stated depth, no unearned grief, nothing outside his lived experience. No flags.
+Undercurrent, earned turn, and fit with what he has lived: all unchanged and still working.
+
+No flags.
 
 VERDICT: PASS

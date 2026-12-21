@@ -1,33 +1,21 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
 # Heart check (delta re-check), chapter 0007, version c0007v2
 
-Read: heart-check.md, my v1 report, the v2 diff. The changes sit in the beats I scored, so I judged each from the diff.
+Read: heart-check.md, my c0007v1 report, the diff, and the chapter ending (lines 170-230).
 
 ## What I checked
 
-- Lump beat (growth meaning): v1 line "something had noticed and given it a name" is cut; now "He'd done that, with his own teeth." then "He was grinning round a mouthful of rock." The win is plainer, nothing is stated about his life, and the pause to listen for the breathing keeps the danger in the scene. The empty-hands payoff (EXP hasn't moved since the beetle) is sharper. Holds.
-- Storage line: "which figured, since he'd never owned anything to put in it" is gone; now "An inventory, and empty." This fixes my v1 truth-to-him nit. Good.
-- Ribs: new "He hadn't been back in between them since... he went in quickly and didn't look along the row." Small, shown through an action, touches the alone-among-the-dead feeling without naming it. Earned and true to him. Removing "Good thing you're the dead one" drops a joke, which makes the beat cleaner.
-- Hunger: "He'd eaten one beetle" cut from the second-night line. The stakes remain via the tilting cave and the shaking legs earlier. Fine.
-- Marmot hold, the chapter's aftermath beat, is untouched.
-- New hollow lines: "You put that out for me. And now you're letting me keep it." followed by the unchanged larder suspicion. It is in his head, plain, and still wary. It reads as a first small trust from someone who was only ever fed by others, but nothing says so. No fake depth, no stated meaning. Fine.
-- "I know it's a trap. I'll be quick." is truer to a starving person than the old line.
-- Remaining diff lines (the cut pad, the torn toe, the looking-up beat, the dangling feet) are continuity and physical detail, and they do not touch the heart job.
+- Most of the diff merges and trims paragraphs in the rib-lump scene (the bite, "grinning round a mouthful of rock", the "EXP hadn't moved" line, the morning gap, the empty ledge). The small beat there, that he did it with his own teeth and grins, survives in merged form. No wound or heart content is lost.
+- Only heart-relevant change: ending line "You put that out for me. And now you're letting me keep it." is now "You put that out. You're not even taking it." It still shows a person who has only ever been fed by others being offered something and not taking it back, and it stays unstated and in his head. It is a little more guarded and less tender than before, which suits the next line ("So what do you want?") and the larder joke as wary coping. The first-trust note is weaker, but it was never named and the final image (the eye blinking and staying on him) still holds the beat. Marmot hold as aftermath is intact.
 
-## Scores (small beat, bar 9; items 1, 5, 6 must not be 0)
+## Scores (small beat, bar 9; items 1, 5, 6 not 0)
 
-| Reader | Total |
-|---|---|
-| Progression fan | 14 |
-| Overgeared crier | 10 |
-| Melodrama cynic | 11 |
-
-Mean 11.7. Items 1, 5 and 6 are above 0 for all three readers. The cynic gives 5 and 6 full marks, so nothing reads as fake drama.
+Progression fan 14, Overgeared crier 9, Melodrama cynic 11. Mean 11.3. Cynic gives 5 and 6 full marks.
 
 ## Flags
 
-None. The v1 nit is fixed. The optional concrete-habit idea from v1 stays optional.
+None.
 
 VERDICT: PASS

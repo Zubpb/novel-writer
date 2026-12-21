@@ -1,45 +1,17 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
-# Stakes check, 0007 "Bait" (c0007v2)
+# Stakes delta re-check, 0007 (c0007v2)
 
-Read: stakes-check.md, mc.md, core.md, author-voice SKILL.md, outline 0007, chapter 0006, chapter 0007.
+Read: stakes-check.md, my c0007v1 report, the diff, and the changed passages in the chapter.
 
-## Scene 1: night in the cave
-- **Stake:** a huge live dragon is breathing at the only way out, and he has to know it is still there.
-- **Size:** right. He drinks fast on the far side of the pool, creeps, backs out "an inch at a time", doesn't turn round until through, sleeps away from the ribs. Fear is in what he does.
-- **Needs:** thirst handled; hunger not mentioned until morning, which is fine for a short beat.
-- **Carry-over:** the whimper/ribs rule held. Belly-squeeze through the gap with scraped ribs passes without a twinge (minor, see nit 3).
+Checked:
+- Lump pull: the two failed attempts are merged into fewer beats. The effort (legs braced, jaw creaking, ache to his ears) stays, and the lump still does not move. His back legs now slide out from under him, so the exhaustion shows in his body. Pain and fatigue carry into the next beat (lying panting, then the skull). Stakes content is intact and slightly stronger.
+- Grin beat merged into one line, "the lump" no longer "nothing", and the sheet line trimmed to "EXP hadn't moved since the beetle". Nothing here touches fear, hunger or danger.
+- Morning scene: "No breathing / No warm air" is now a clause, "There was no breathing and no warm air, but he waited until the beam had crawled a good way across the floor before he went through the gap". His caution still shows in what he does (waiting, then looking up from the tunnel). The second "No breathing. No shadow on the ledge." was cut, and the empty ledge plus the strip of white sky still carry it. No loss of menace.
+- Closing italic thought changed to "You put that out. You're not even taking it." It still has him reading the marmot as bait and the watcher as a threat that has not acted, with the eye on the marmot under his chest. The following "So what do you want?" and the later terror line are unchanged. Fear is not reduced.
+- Carry-over: injuries, jaw soreness and hunger tracking are untouched by the diff.
 
-## Scene 2: the loot
-- **Stake:** something useful (numbers) from the only thing in the room, while starving and besieged.
-- **Size:** right. Boredom after a night of fear is believable, and the danger stays on him: he lies still with his eyes on the gap after the crack, freezes after the lump clatters. Two failed goes with jaw ache, the third tears the shoulder cuts: real cost. The grin is earned.
-- **Needs:** hunger is a "dull, hollow ache" and drives the search. Good.
-- **Carry-over:** good. Good claw vs torn toe tracked; new cut on the other front foot, both front feet held up, limps; shoulder cuts reopen.
-
-## Scene 3: siege drags
-- **Stake:** starving it out.
-- **Size:** right for a compressed paragraph: lightheaded, drinks to fill his belly, checks twice anyway.
-
-## Scene 4: bait
-- **Stake:** food he needs vs a trap he can see.
-- **Size:** right. Mouth floods, he stays still, reasons it out correctly, backs off to prove he can, comes back. Hunger shown in the body ("legs already shaking just from climbing the tunnel") plus the numbers. Hunger winning against correct reasoning is exactly true to a starving, impatient Luke.
-
-## Scene 5: dash and grab
-- **Stake:** the marmot, then his life.
-- **Size:** mostly right. Weight shown (one paw-length per heave, cut pad stings). Grab: thrashes, goes rigid waiting for teeth to meet. Good.
-- **Gap:** "He went." is the moment he steps out under open sky on the ledge where a dragon waited two days, and his body shows nothing (nit 1).
-
-## Scene 6: flight and hollow
-- **Stake:** being dropped / being eaten; keeping the marmot.
-- **Size:** slightly small but acceptable. The body is there (legs pumping, wings useless, cloud far down, jaw burning then numb), and stubbornness carries it. The one fear a person in his place would have most, that the teeth open over the drop, isn't in his head until it happens (nit 2). The hollow is right: pressed flat over the food, larder thought, no attempt to eat under that eye, which is true to fear beating hunger.
-- **Carry-over:** torn toe and cut pad tracked in the flight and the scramble; jaw soreness from the lump carried into the hold. Landing "hard" costs him nothing (nit 3).
-
-## Fixes (all optional, none must-fix)
-1. **"He went."** Add one body beat as he leaves the tunnel: the skin along his back crawling under the open sky, or his eyes going up to the brow of rock every heave. Keeps the trap live while he works.
-2. **Flight, after "much too far down."** One beat of his body expecting the teeth to open: he goes stiff every time the grip shifts. Makes "Then the teeth opened" land as the thing he dreaded.
-3. **"landed hard on something that crackled"** Let the landing hit something already hurt (the shoulder cuts or the sore ribs), one clause, so the wounds don't reset in the hollow.
-
-No real story problem: reactions match the danger, hunger drives the key choice, and wounds carry through.
+No new flags. The earlier optional nits are unchanged and not blocking.
 
 VERDICT: PASS

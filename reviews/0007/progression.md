@@ -1,16 +1,11 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
 # Progression check (delta, CHECKER), chapter 0007, version c0007v2
 
-Read: progression-check.md, my v1 report, c0007v2.diff, the changed paragraphs, `stats.py sheet --after 0007` and `stats.py log --from 0006 --after 0007`.
+Read: progression-check.md, my previous report, c0007v2.diff, and the Bite beat and the jaw-lock paragraphs in the chapter.
 
-Checked against the diff:
-- Bite Lv. 1 beat (growth, earned, felt) is intact: two failed goes, third go with a braced stance, crack, notice, grin. The merge trimmed the reaction ("three goes at it" line) and added a listening beat, but the gain still lands with a body reaction and a small, matching moment. Shoulder cuts tearing on the third go adds cost, which strengthens "earned".
-- Sheet excerpt now shows only `Storage: --` (Level line dropped). This is a partial excerpt of a real line pair; value matches the engine (Storage --). No new numbers introduced.
-- v1 nit fixed: "EXP hadn't moved since the beetle" is exact (EXP 1.56, last move at the beetle), and "The only new line on it was the Bite" matches the sheet (Bite Lv. 1).
-- Use of the gain unchanged: marmot dragged but not run with (log #15 warning, over carry 2.70), jaws locked through flight (log #16). The added "back feet pumped at the air", "cut pad stinging", "three legs, torn toe tucked up" are injury continuity only, no stat claims.
-- No new gains, no stat numbers, no extra power-up; rhythm unchanged (small tick, then meal in 0008). Meaning: grin line is lighter and still his own; no speech added.
+Checked: the Bite Lv. 1 beat is intact. Two failed pulls (now merged into tighter paragraphs, the second one ending with his legs sliding out), then the third go with both back feet braced, a crack, the shoulder cuts tearing, and the 【Bite Lv. 1】 popup. Earned by effort and pain. Felt in the body (aching jaw, grin round the rock). The grin line is now one paragraph, still his own reaction. The sheet line "The only new line on it was the Bite" was cut to "EXP hadn't moved since the beetle." The gain is still seen via the popup, and EXP is unchanged, so no number conflicts with the engine. Use of the gain is unchanged: the later jaw-lock on the marmot, held until numb through the flight. Storage stays "--". The "You put that out. You're not even taking it." edit is dialogue only and touches no growth. No new gain, no stat values changed, rhythm unchanged.
 
 Flags: none.
 

@@ -1,33 +1,38 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
-# Reader sim, chapter 0007 "Bait" (v2)
+# Reader simulation: chapter 7 "Bait" (v2)
 
-Read: synopsis (book page), L1 summaries 0001-0002, chapters 0003-0007 in full.
+Read: book page, L1 summaries 0001-0002, chapters 0003-0007 in full.
 
 ## A. The binge reader
-1. Dip: "He got up. / For the third go, he got right in against the rib..." The lump is three pulls long (first pull, second pull "like a dog with a sock", third pull). By the second failed pull they know it comes off and skim to the result. "Starting room. Giant dead dragon in the middle of it." is a familiar loot-the-boss beat, but the payoff (a worthless lump, a cut foot, licking it) undercuts the trope, so the skim is short.
-2. Clicks next: yes. They want to know what the big dragon is doing with him; a monster MC getting carried into another monster's den is exactly the hook they read for.
-3. Expects: the big dragon feeds or raises him (or uses him), and the lump turns out to be valuable later (a core or crystal he'll come back for).
-4. Best: the bait marmot. He calls it a mousetrap, backs off "to prove he could", then goes anyway: "*I know it's a trap. I'll be quick.*" Worst: the middle pull on the lump.
+
+1. Dip: "He let go, breathed, and tried again, worrying at it like a dog with a sock..." The rib lump takes three pulls, a cut foot, a lick and a sheet check before it pays out nothing. A has seen "loot the starting-room corpse" many times and skims until "He hissed at the lump." The Bite Lv. 1 pop is the only thing that holds them, and it comes in the middle. The "Starting room. Giant dead dragon" thought is familiar too, though it's quick and self-aware enough to pass.
+2. Next chapter: Yes. He's been carried off to the big dragon's nest and it isn't eating him. A wants to know what it does with him.
+3. Expects: the big dragon feeds him or makes him eat the marmot, and stats jump. The thrown-away lump comes back later as something important (dragon core or heart).
+4. Best: the teeth closing on his neck from above the brow just as he's about to win the tug of war. Worst: the lump extraction. Also the repeated "torn toe tucked up" phrasing. It's turned up in nearly every chapter since 3 and twice here, and A is starting to notice it as a verbal tic.
 
 ## B. The bus reader
-1. Dip: none worth naming. The second night is one short paragraph, which they like. Slight sag at the lump, same as A, but the Bite Lv. 1 line gives them a small win.
-2. Clicks next: yes. The last image (one eye bigger than his face, lying across the only way out, blinking slowly) is a cliffhanger they can't leave on.
-3. Expects: the dragon doesn't eat him; next chapter is about what it wants from him, maybe it brings more food.
-4. Best: being lifted off the ledge by the scruff, still hugging the marmot, jaw too numb to let go. Funny and tense at once. Worst: the lump tasting "of dust and old stone" after he cut his foot on it, a little flat as a beat.
+
+1. Dip: a small one at "By the time the beam came back, his stomach had given up clenching..." The chapter takes a while to get out of the cave. It's the second chapter in a row where he crouches in the dark listening to breathing. The gamer "inventory" idea perks B back up.
+2. Next chapter: Yes. A huge dragon just flew off with him in its mouth and set him down in its den. "I'm the larder" is a funny, scary last line.
+3. Expects: the dragon is looking after him (it was the warmth behind the roots, and now it gives him food), and Luke will slowly work that out.
+4. Best: the flight. He hangs by the scruff and won't let go of the marmot even when his jaw goes numb. That's the most "this kid" moment in the book. Worst: the first night at the gap, which repeats the end of chapter 6 (breathing, warm meat smell, backing away).
 
 ## C. The "I called it" reader
-1. Dip: the closing guess. "A larder. Something you kept alive until you were hungry. Fattening him up." They worked out in chapter 6 (it climbed after him and never grabbed) that this dragon doesn't want to eat him, and the bait plus the carry confirm it. The MC being one step behind is fine for one beat, but they feel ahead of the book here.
-2. Clicks next: yes, narrowly. The question is no longer "will it eat him" for them, it's "why him / who is it / is it tied to the dead dragon in the cave". That is enough. The thrown lump is also a planted thing they want to see paid off.
-3. Expects: the dragon is protecting or adopting him (maybe tied to the dead one, his mother); the lump comes back.
-4. Best: the marmot on the doorstep; they called "trap" with the MC and still enjoyed him walking into it. Worst: "Fattening him up", which they read as the book telling them the wrong answer they already threw away.
+
+1. Dip: "That's bait. That is a mousetrap with a marmot in it." C has thought "it's not trying to eat him, it's looking after him" since the flattened leaves in chapter 5. Luke calling it a trap is fine as character, but it confirms what C already guessed. The capture itself is a beat C saw coming once the marmot appeared.
+2. Next chapter: Yes, but only just. What holds C is not *whether* the dragon is friendly but *why*. Is it kin to the dead dragon? Does it know what Luke is? Why did it wait two days and then use bait instead of just reaching in? The "Race: ???" line and the rust-stained rib keep C guessing about something C hasn't solved.
+3. Expects: the dragon is a parent figure, possibly the dead one's mate or rival. The rust lump matters (C noted he threw it "into the dark at the back of the cave").
+4. Best: the eye going to the marmot and back to him without taking it. It's a quiet, unexplained choice. Worst: the den's "old bones, scattered and gnawed" is a scare C doesn't believe, because the story has already shown this dragon won't hurt him.
 
 ## Problems and fixes
-1. Lump scene runs one pull too long (A, mild B). Fix: merge the first two failed pulls into one, so it's one fail, the look at the skull, then the third go that works.
-2. The "larder" guess at the end is already behind reader C. Not a fail, but next chapter must not spend long on "is it going to eat me"; move fast to what it actually does, or give the dragon a behaviour that doesn't fit either guess (predator or parent) so C stops feeling ahead.
-3. Minor repetition across chapters 6-7 that a binge reader notices: warm breath "thick with meat" / "smelled of meat" (ch6 twice, ch7 three times), and "the torn toe tucked up" in nearly every movement scene since ch4. Vary or drop a couple.
 
-No two readers would stop, and no shared dead stretch serious enough to fail (A and B both dip at the lump, but only mildly and briefly; neither stops).
+- **Rib-lump stretch runs long for a zero payoff** (A). Cut one of the three pull attempts, or merge the first two into a single sentence, so Bite Lv. 1 arrives sooner. Keep the cut foot and the toss. They're good.
+- **The first night at the gap repeats chapter 6's closing beat** (B). Shorten the silhouette-at-the-tunnel scene to its one new image (the head blocking the moon) and get to the morning faster.
+- **The dragon being friendly has been predictable since chapter 5** (C). This isn't fatal, because the open question has moved to *why*. But the next chapter must hand C something they didn't call: a behaviour from the dragon that doesn't fit "parent" either, or a reason it can't simply be kind.
+- **Repeated phrasing:** "the torn toe tucked up / held up" appears twice in this chapter and in most earlier ones. Vary it or drop it here. By now readers know he limps.
+
+No two readers named the same dead stretch. All three would click next.
 
 VERDICT: PASS

@@ -1,19 +1,16 @@
-chapter-sha256: e1e8a88b83379f33f6d1caba44c5e62917051c787bdde0dd003e79e642632409
+chapter-sha256: 050cc905e94700d4680f1aff12ea7dd9abf7ee313bee56c2db985c93cbed2a59
 
 
 # Natural delta check, 0007 version c0007v2
 
-Read: forced-check.md, my v1 report, the diff.
+Read: forced-check.md, my c0007v1 report (PASS), the diff, the changed paragraphs and the ending in context.
 
 ## Checked
-- Night opening rewrite (cave stays visible, cause is losing the breathing under his heartbeat): NATURAL. Gives a stronger real cause for creeping to the gap.
-- Added "hadn't been back between the ribs since": NATURAL. Gives the rib lump a cost and ties to the first night; no stitch.
-- Removed "Good thing you're the dead one" and the Level line: nothing forced remains; removals only reduce risk.
-- Bite notice now interrupted by listening at the gap; shoulder cuts tearing: NATURAL. Win is still earned, now sits inside the siege tension.
-- Added "He froze, listening" after the throw and the upward look at the ledge: NATURAL. Each has a cause (noise, checking before stepping out) and the look-up gives his bait decision a fair reason to feel safe.
-- "I'll be quick" replacing "Knowing is the important bit": NATURAL. Still his flaw, less knowing.
-- Closing change ("You put that out for me. And now you're letting me keep it."): NATURAL. Cause is seen on the page (her eye goes to the marmot and doesn't reach). Larder guess kept short; no neat closing line added. Fits his earlier mousetrap reasoning.
-- Minor note A (two "first night" phrases) is fixed by "since the goat".
+- Lump-pulling paragraphs merged ("the lump stayed exactly where it was", legs sliding out, "lay where he'd dropped"): same beats, same cause (he is starving and bored, the lump dug into him the first night). Effort and exhaustion stay in proportion. NATURAL.
+- "found he was grinning round a mouthful of rock": small win, small size, his reaction to the system line. Not a bolted-on meaning line. NATURAL.
+- Trimmed "He'd done that, with his own teeth" and "The only new line on it was the Bite": nothing requested lost; the cause for checking the sheet (wanting EXP) stays. NATURAL.
+- Morning and ledge paragraphs merged, repeated "No breathing" cuts: no beat changed; his caution has its cause (two days of the head). NATURAL.
+- Ending line changed to "You put that out. You're not even taking it.": the cause is on the page (the eye goes to the marmot and does not reach for it, after the carry). Short, in character, not a meaning line. "Oh god. I'm the larder" is his panicked guess. NATURAL.
 
 No new forced elements. No requested beat that cannot happen naturally.
 
