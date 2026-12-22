@@ -1,7 +1,7 @@
 # STATE
 
 **Now:** rewriting the book from chapter 1 with the new workflow (author, 2026-12-22: agents get a job, not rules). Chapters go in order; send each one to the author.
-**Last chapter written (new workflow):** 0001, "Your Go, Lucky" (arc 01). The files `chapters/arc-01/0002.md` to `0010.md` are the old versions and get replaced one by one.
+**Last chapter written (new workflow):** 0001, "Lucky" (arc 01). The files `chapters/arc-01/0002.md` to `0010.md` are the old versions and get replaced one by one.
 **Published up to:** none
 
 ## Calls Claude made that the author can overrule
@@ -14,6 +14,8 @@
 
 ## Waiting on the author
 
+- Chapter 1 ends with something blocking the draught. Claude's suggestion: the foster mother, so the first scary thing is the one who adopts him.
+- Something came through the door and his mother turned to cover the egg. What was it, and why did it leave the egg?
 - Her first long absence at about chapter 12-14, right after the molt (Claude recommends it).
 - Who or what killed his real mother. Readers will assume humans.
 - Do his human memories fade as he grows (he can't picture Lily's face)? Not used until the author says yes.

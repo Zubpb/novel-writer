@@ -25,12 +25,12 @@ Luke is twenty and has spent his life in a hospital bed, so he's impatient to do
 
 ## CURRENT STATE
 
-After chapter 1 (the book is being rewritten from the start, 2026-12-22).
+After chapter 1 (rewritten 2026-12-22).
 
-- **Where:** the hatching cave, day 1, sitting in the last of the daylight patch behind the far side of the skull, tail pulled in, mouth shut, watching the dark where the cave goes on.
-- **Body:** newly hatched true dragon, small enough to fit on Lily's lap with room for a book. Washed-out grey, thin soft scales that bend when poked, thin neck, four clawed fingers on each paw (sixteen claws), long tail, wings that stuck to him while wet and don't carry him yet, slit pupils, little pointed teeth, a squeak ("Eeeeep!") for a roar. No pain, no cough, full breaths, he can run. Sore chin from two jumps, claws sore from heaving at a bone. Very hungry and cold; has eaten nothing. He drinks nothing on the page.
+- **Where:** the hatching cave, day 1, squeezed under the hinge of the big skull's jaw, wings tucked in, holding his breath, watching the dark behind the skull. Something seems to have stopped up the only opening.
+- **Body:** newly hatched dragon about the size of a cat. Grey and thin, four legs with small black claws, a tail, a narrow head, a blunt snout with a little white spike on the end, two horn nubs, small teeth, folded wings (one won't open all the way). His voice comes out as "Eep". No pain, breathes all the way down, stands and walks on his own (falls less than at first). No fire. Cannot cry, only makes a small thin sound. Eyes do well in dim light; a keen nose he can't name smells with. Has eaten eggshell and drunk from the puddle; still hungry.
 - **Items:** none.
-- **Knows:** he died on the ward and has a second body; he hatched from an egg; he is a dragon; the rocks around the egg are the skeleton of a dragon the size of a cathedral that did not die of a cough.
-- **Believes:** he is a bargain-bin dragon, a poorly one (wrong, `secrets.md` #4). Lily is still out there in the corridor or going home, and Mum doesn't know yet (wrong, #3b).
-- **Fears:** whatever killed the big dragon; he thinks about how loudly he roared.
+- **Knows:** he died on the ward in the middle of Lily's story; he hatched from an egg; he is a dragon; the egg sat in the closed hand of an enormous dragon skeleton, whose whole body lies between the egg and the opening.
+- **Believes:** he has a weak body (wrong, `secrets.md` #4). Lily is still in the hospital corridor and Mum and Dad have just arrived (wrong, #3b). The big dragon turned round to put itself between the egg and whatever came through the opening.
+- **Fears:** whatever killed the big dragon; whatever is at the opening.
 - **No system seen yet.**

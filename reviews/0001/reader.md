@@ -1,20 +1,19 @@
-# Reader report: chapter 1, "Your Go, Lucky"
+Yes, it's good. I'd read chapter 2. The main thing to fix is the layout of the skeleton, because the best reveal depends on it.
 
-**Would I read the next one? Yes, right away.** It's good as it is. Nothing below has to be fixed before it goes out; item 1 is the one I'd fix first.
+**What worked**
+- The hospital scene. Lily cheating, Luke letting her, and him changing the subject instead of promising. The sneezing dragon story is funny and then it hurts.
+- The first deep breath, and standing on four feet just because he can. I liked him straight away.
+- The grief landing late, after the jokes. "He'd asked her about the village so that he wouldn't have to promise" is the best line in the chapter.
+- The old man's riddle paying off at the end, and the draught stopping. Good hook.
 
-## Where I was hooked
-- **The card game.** I liked Luke and Lily within a few lines ("I'm not. This is just my face."). The dragon-on-the-barn story is funny, and it pays off with "He could sit on any barn he liked!" The death lands because he doesn't notice it: "He'd just rest his eyes, and then he'd pick it up."
-- **"Eep," said the box.** Biggest laugh. The breathing right after it ("There wasn't a shelf") told me how ill he'd been better than any explanation could.
-- **The realisation.** "But it hadn't been past the curtain, had it? It had been right by his head." Then Lily going through his cards and finding the hand he was about to win with. Best part of the chapter.
-- **The ending.** "He'd been sitting next to that rock all day" and then "He thought about how loudly he'd roared." I want to know what killed it and what's in the back of the cave.
+**What didn't**
+1. **I couldn't picture the skeleton, and it hurts the big moment.** Luke walks from the hand, along the spine and neck, to the skull, and the only exit is past the skull. So the head is the part nearest the door, and the ribs and hand are deeper in. Then I'm told the split is "behind all of it" and the dragon "had its back to the door". The skull faces inward, but the neck runs towards the door, so I had to stop and work it out. "You turned round" should hit instantly. Simplest fix: put the body between the door and the egg, with its back to the opening and its head and hand curled round the egg on the far side. He'd then have to come round the body to see the door.
+2. **The hand is muddled too.** The egg sits in a ring of "boulders", which turn out to be five long finger bones, but the other boulders are the spine. While he's in the palm, the ribs are also rising on both sides of him. Is the hand inside the ribcage?
+3. **The hiding place shifts.** He squeezes under the hinge of the jaw, then two sentences later he's "between the teeth". Pick one.
+4. **"But what the hell is with that weak-looking body?" doesn't sound like him.** Everything else he thinks is dry and specific; this is stiff. The "Twenty years" rant right after makes the same joke much better. I'd cut the line.
+5. **It sags a little between eating the shell and finding the skull.** It's a lot of looking around and working out bones, with "he looked" again and again. Fixing the layout would let you shorten it.
+6. **Lots of comparisons in the cave.** Light switch, umbrella, chick, sponge, washing basket, oak, ambulance. Most are good, but there are enough that I started noticing them. Lose a few of the weaker ones.
 
-## Where I drifted
-- Only once: the long paragraph where he follows the bones ("He should have gone back to the light then..."). Lower back, ribs, a left bend, behind the egg, neck, nearly round the cave, back to the light. I had to stop and work out the map just as I should have been getting scared. I'd guessed "dead dragon" at the poster, so the count to nineteen could be a little shorter.
+Small one: he hasn't stood unaided since he was twelve, but the ninety-four-year-old "used to beat me to the toilet". It works as a joke, but I did wonder how he was getting there.
 
-## Mistakes and things that snagged
-1. **He misses a giant skull right beside him.** Its teeth are "longer than he was", so it's huge, and it is "just in front of him" next to the patch he sat in all day. He also ran nearly two laps of the puddle beside that patch. "Large pale rocks lying about in the gloom" sets up the backbones, but not something that size. One early line would cover it, such as him noticing one much bigger rock near the light, or leaning on it.
-2. **"And it was nice in here."** The cave has been "freezing cold", he left the puddle "because it was freezing", and "it was the cold that got him moving". I get the point (shelter and water, so the killer would stay), but "nice" is the wrong word. "It was dry, and there was water" does the job alone.
-3. **The cards (small).** "He had three nines. He had the eight, nine and ten of hearts." That makes four nines. It's possible, but I stopped to check whether the nine of hearts was counted twice. Three sixes or three queens would avoid it.
-4. **The blurb doesn't match the chapter.** The blurb says he thought the nurses had doubled his morphine; here his first thought is that he's been buried, and the drugs idea comes later. The blurb has a second roar that "cracked even higher"; here he roars once. The blurb says "pale" dragon and "pool"; here he's grey, and it's a puddle. A reader coming straight from the blurb will notice the roar. I'd change the blurb, not the chapter.
-
-No typos found. Nothing is repeated by accident; the repeats ("Oh", "past the curtain", the trolley) read as deliberate, and they work.
+Leave the hospital scene and the grief section alone.

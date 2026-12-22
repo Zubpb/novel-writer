@@ -21,10 +21,11 @@ No human has ever got into the region. The foster mother is only reachable when 
 
 ## Added by 0001 (the cave, rewrite of 2026-12-22)
 
-Sections marked 0002-0010 below come from the old chapter versions, which are being replaced.
+Sections marked 0002-0010 below come from the old chapter versions, which are being replaced. Where they differ from this one, this one wins.
 
-- The cave: big, freezing, mostly too dark to see; a split very high in the roof lets light down into one bright, warmer patch that moves across the floor during the day, with a puddle beside it. The cave is dry and has water.
-- The skeleton's bones are set hard into the floor. The skull is at the edge of the light, the bones curl most of the way round the cave, and behind the skull the cave goes on, end unseen.
+- The cave: huge and dim; grey light leaks from cracks very high up, the roof not visible; floor of bare black wet rock, no moss or beetles; water drips from high above into a puddle.
+- The skeleton curls round the egg place on its side; the spine lies in a curve most of the way round.
+- The only way out Luke can see is a tall black split in the rock behind the body, hidden from the nest side. A cold draught comes through it and smells partly of food.
 
 ## Added by 0002 (the way out)
 
