@@ -21,19 +21,7 @@ A true dragon hatchling with a human soul. He believes he's a runt, a defective 
 
 ## Personality
 
-He's twenty and he spent nearly all of it in a hospital bed. Everything below comes from that.
-
-- **Impatient.** He waited twenty years to live, so he acts first and thinks after: he jumps, climbs in the dark, grabs the egg without checking for the parent. It gets him hurt, and he does it again.
-- **Stubborn and petty.** He can't stand losing, even to a bird. He holds grudges, keeps score and turns everything into a contest.
-- **Hates being pitied or looked after.** People fed him, washed him and talked over his head for years. Being helpless is the worst thing he can think of.
-- **Jokes about pain and death.** He grew up around both, the way nurses do. The more scared he is, the more he jokes, until he's too scared to.
-- **Talks big, then panics.** He makes grand plans and threats, and they last until something looks at him.
-- **Amazed by ordinary things.** Breathing in all the way, running, being hungry, being warm: he never got used to having them, and he still stops to enjoy them.
-- **Kind underneath.** He feels for others, thinks it's fair when it's fair even if he's the one who loses, and can't stand cruelty. It shows in what he does. He'd be embarrassed if you pointed it out.
-- **Lily.** The one thing he never jokes about. He misses her in small, practical ways: what she's doing now, what he'd tell her.
-- **What he knows.** Hospital life, games, fantasy books and videos. He's never had a job, a girlfriend or a proper fight, and he fills the gaps with confident guesses that are often wrong.
-
-He thinks like a real person his age: he rambles, gets distracted, contradicts himself and notices the wrong thing first.
+Luke is twenty and has spent his life in a hospital bed, so he's impatient to do everything and hates being helpless or fussed over. He's stubborn, petty about losing, jokes when he's scared, and is kinder than he lets on. Ordinary things like running or being hungry still amaze him. He loves Lily more than anything. Most of what he knows comes from books, games and hospital.
 
 ## CURRENT STATE
 

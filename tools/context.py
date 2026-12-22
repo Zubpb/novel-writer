@@ -52,15 +52,14 @@ CACHE = ROOT / ".cache" / "mentions.json"
 CHARS_PER_TOKEN = 4
 
 FIXED = {
-    "drafter": ["bible/core.md", "bible/characters/mc.md", "bible/secrets.md", "bible/power-system.md",
-                "bible/system-format.md", "bible/glossary.md", "plot/threads-open.md", "plot/arcs/arc-{arc}.md",
-                "outlines/{num}.md"],
+    "drafter": ["bible/core.md", "bible/characters/mc.md", "outlines/{num}.md"],
     "planner": ["STATE.md", "bible/core.md", "bible/characters/mc.md", "bible/secrets.md", "bible/power-system.md",
                 "bible/glossary.md", "plot/master-plan.md", "plot/arcs/arc-{arc}.md", "plot/arcs/arc-{next_arc}.md",
                 "plot/threads-open.md", "outlines/{num}.md"],
     "reader": ["plot/synopsis.md"],
 }
-FIXED["checker"] = ["{chapter}"] + FIXED["drafter"]
+FIXED["checker"] = ["{chapter}", "bible/core.md", "bible/characters/mc.md", "bible/secrets.md", "bible/power-system.md",
+                    "bible/glossary.md", "plot/threads-open.md", "plot/arcs/arc-{arc}.md", "outlines/{num}.md"]
 NOTES = {"plot/synopsis.md": "the book page: only the part after the --- line",
          "bible/characters/mc.md": "CURRENT STATE on top"}
 

@@ -1,6 +1,6 @@
 """Review gate: a chapter is exported and sent only after the checkers have read it and its numbers match the engine.
 
-Reports live in reviews/NNNN/<step>.md. luke, blind-luke, lore and reader are written by the checkers on the first
+Reports live in reviews/NNNN/<step>.md. luke, sense, lore and reader are written by the checkers on the first
 draft (tools/workflows/chapter.js); numbers is a script and must have run on the exact final text.
 
 Usage (<chapter> is a path or a number such as 0154 or 154a):
@@ -19,7 +19,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import chapters as C  # noqa: E402
-ANY_VERSION = ["luke", "blind-luke", "lore", "reader"]   # read the first draft; the writer then fixes it once
+ANY_VERSION = ["luke", "sense", "lore", "reader"]   # read the first draft; the writer then fixes it once
 CURRENT_VERSION = ["numbers"]                             # script, on the final text
 FROM_CHAPTER = {}
 STEPS = ANY_VERSION + CURRENT_VERSION

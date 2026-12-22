@@ -14,7 +14,7 @@ At the start of a chat, read this and `STATE.md`. The files are the memory, so s
 
 ## Writing chapters
 
-Use the `write-chapter` skill. There are no style rules (author, 2026-12-22); don't bring the old ones back. Shadow Slave is an inspiration for how close we are to the main character, never for content.
+Use the `write-chapter` skill: one writer, a few fresh eyes, one fix. No rules (author, 2026-12-22). When something feels off, give the writer less, not more.
 
 ## Where things are
 
