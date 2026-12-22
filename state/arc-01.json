@@ -51,5 +51,26 @@
   "portion": 0.1,
   "kg": 0.05,
   "note": "the piece trapped behind the stone"
+ },
+ {
+  "chapter": "0003",
+  "day": 1,
+  "event": "kill",
+  "thing": "cave rat",
+  "with": [
+   "bite"
+  ],
+  "strain": "limit",
+  "note": "under the jaw"
+ },
+ {
+  "chapter": "0003",
+  "day": 1,
+  "event": "eat",
+  "thing": "cave rat",
+  "carcass": "rat-0003",
+  "portion": 1.0,
+  "kg": 0.4,
+  "note": "all of it"
  }
 ]
