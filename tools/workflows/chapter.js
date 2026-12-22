@@ -25,13 +25,13 @@ phase('Fresh eyes')
 const end = f => `If it's fine, say so. Don't edit the chapter. Save what you'd tell the writer to ${REV}/${f}.md and reply with it.`
 const notes = await parallel([
   () => agent(`Read about Luke in ${R}/bible/characters/mc.md, then read ${CH}. Does he act like himself? ${end('luke')}`, {label: 'is it Luke?', phase: 'Fresh eyes'}),
-  () => agent(`Read ${CH}${Number(N) > 1 ? ` and the chapter before it` : ''}. Does everything make sense? Look for mistakes. ${end('sense')}`, {label: 'does it make sense?', phase: 'Fresh eyes'}),
+  () => agent(`Read ${CH}${Number(N) > 1 ? ` and the chapter before it` : ''}. Go through it line by line: would he really do, say, think or know that, and why? Be blunt about every line where the answer is no, and about any mistakes. ${end('sense')}`, {label: 'does it make sense?', phase: 'Fresh eyes'}),
   () => agent(`${list('checker')} Does chapter ${CH} fit the lore, and is there a good spot for some foreshadowing? ${end('lore')}`, {label: 'lore', phase: 'Fresh eyes'}),
   () => agent(`You read webnovels for fun. Read ${CH} and nothing else${Number(N) > 1 ? ' except the chapter before it' : ''}. Is it good? What's bad about it? Does anything feel forced? ${end('reader')}`, {label: 'is it good?', phase: 'Fresh eyes'}),
 ])
 
 phase('Fix')
-const fix = await agent(`This is chapter ${Number(N)} of a webnovel: ${CH}. ${list('drafter')} Four people read it and their notes are below. Fix what's really wrong and leave the rest as it is; they won't all be right. Keep it at about 2,000 words. Edit the file, then reply with what you changed.
+const fix = await agent(`This is chapter ${Number(N)} of a webnovel: ${CH}. ${list('drafter')} Four people read it and their notes are below. Fix what's really wrong and leave the rest as it is; they won't all be right. If something doesn't make sense, change it instead of explaining it. Keep it at about 2,000 words. Edit the file, then reply with what you changed.
 
 ${notes.map((c, i) => `## ${['Luke', 'Sense', 'Lore', 'Reader'][i]}\n${c || '(no notes)'}`).join('\n\n')}`, {label: 'fix', phase: 'Fix'})
 
