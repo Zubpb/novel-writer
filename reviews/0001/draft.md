@@ -26,13 +26,13 @@ Luke had spent twenty years in rooms like this one. He knew what it meant when n
 
 "Funnier."
 
-He couldn't argue with that. Each breath had to be fetched from somewhere further away than the last one, and his chest hurt from the fetching. Everything else hurt too, but it was the usual hurt, the one he'd had for so long that he only noticed it when somebody asked him to give it a number.
+He couldn't argue with that. Each breath had to be fetched from somewhere further away than the last one, and his chest hurt from the fetching. Everything else hurt too, but it was the usual hurt, the one no doctor had ever found a name for, and he'd had it for so long that he only noticed it when somebody asked him to give it a number.
 
-The bed next to his was empty. It had been empty since March, with the sheets pulled so tight you could have bounced a coin off them. Before that it had belonged to an old man with terrible lungs and a wonderful voice, who had looked over at Luke on his first night and said, without so much as a hello, "Do you know why a dragon never sleeps with its back to the door?"
+The curtain round the next bed was half drawn. Behind it lay an old man with terrible lungs and a wonderful voice, though he hadn't used the voice tonight. He'd been moved in when Luke was fifteen. He had looked over at Luke that first night and said, without so much as a hello, "Do you know why a dragon never sleeps with its back to the door?"
 
-Luke had been fifteen and in a foul mood. He'd said no, and he didn't care.
+Luke had been in a foul mood. He'd said no, and he didn't care.
 
-He'd got the answer anyway. He'd got dragons most nights after that, for the better part of four years. There were dragons who drank lakes and dragons who fell in love with mountains, and one who counted its gold every evening for a thousand years and was always a single coin short. The old man never read them out of a book. If Luke asked where he'd heard one, he said, "Around."
+He'd got the answer anyway. He'd got dragons most nights since, for the better part of five years. There were dragons who drank lakes and dragons who fell in love with mountains, and one who counted its gold every evening for a thousand years and was always a single coin short. None of them came out of a book. If Luke asked where he'd heard one, the old man said, "Around."
 
 "Tell me a dragon one," said Lily, who had a way of following his eyes.
 
@@ -112,7 +112,7 @@ He rolled over and got his feet under him. The front pair went one way and the b
 
 He stood there for a full minute on his four stupid feet, just because he could.
 
-Behind him lay the thing he'd come out of. It was round and dull and about as big as a washing basket, with the top knocked in. A curved piece of it was still stuck to his shoulder.
+Behind him lay the thing he'd come out of. It was round and dull and about as big as a bucket, with the top knocked in. A curved piece of it was still stuck to his shoulder.
 
 *That's an egg,* he thought. *I was in an egg.*
 
@@ -120,7 +120,7 @@ There was a puddle not far off, where water dripped from somewhere high above. H
 
 Something looked back. It had a narrow head and a blunt snout with a little white spike on the end, like a chick's. It had two nubs where horns might go if anyone ever got round to it. When Luke turned sideways he saw a pair of wings folded against its ribs, crumpled and wet, like an umbrella that had been left in a bag. He opened his mouth and saw a lot of very small teeth.
 
-He knew what it was. He'd had four years of evening classes.
+He knew what it was. He'd had nearly five years of evening classes.
 
 *I'm a dragon.*
 
@@ -146,7 +146,7 @@ He stayed sitting.
 
 He'd been careful not to look straight at it until then. He'd had the breathing to play with, and the feet. But you didn't get a new body while the old one was still in use, and he remembered the noise of the machine now, and how fast she had been talking.
 
-He was dead. He'd died in the middle of her story with her holding on to him. She'd have felt it. She would have had to sit there in all that noise until somebody moved her out of the way, and Mum and Dad would have come up in the lift with their hair still wet.
+He was dead. He'd died in the middle of her story with her holding on to him. She'd have felt it. She would have had to sit there in all that noise until somebody moved her out of the way, and Mum and Dad would have come up in the lift with their hair still wet. They'd all still be in the building. She'd be on one of the chairs in the corridor with somebody's coat round her.
 
 He'd asked her about the village so that he wouldn't have to promise. She was a sharp kid. She'd work that out, if she hadn't already.
 
@@ -158,52 +158,14 @@ It wasn't like any hunger he'd had before. For years food had been something peo
 
 *All right,* he thought. *All right. I'm up.*
 
-He ate the piece of shell off his shoulder, since it was there. It tasted like chalk and salt. He went back to the egg and ate the rest of what he could break off, crunching away in the quiet, and drank from the puddle, and his stomach accepted all this as a starter and asked what was next.
+There was still a piece of the egg stuck to his shoulder. He peeled it off with his teeth and ate it, since it was there. It tasted like chalk and salt, and it was gone in three crunches, and something warm went down after it and spread out in his stomach.
 
-So he looked, properly this time, at where he was.
+【EXP +0.06】
 
-It was a cave, and it was huge. A little grey light leaked down from cracks so high up that he couldn't make out the roof between them. His eyes seemed to do well with it. The floor was black rock, bare and wet, without a scrap of moss or a beetle on it. Nothing else moved. If anybody had laid this egg, they weren't waiting around to meet him.
+Luke stopped with his mouth open.
 
-He looked for a while longer in case he'd missed someone.
+The words were just there, small and neat, in front of the puddle and in front of the dark. He shut his eyes and they were there too. He counted to five. When he looked again they had gone.
 
-The egg had been sitting in a ring of boulders. They were the only pale things in the place, smooth and nearly white, and beyond the ring there were more of them, a whole line leading off across the cave. Luke went over to the closest and put a foot on it. It was dry and faintly rough. There were tiny holes in it, thousands of them, like a sponge.
+He had put about nine thousand hours into games, because there isn't much else you can do lying down. He knew what that was.
 
-He had spent a great deal of his life being shown the inside of his own hip on a screen. He knew what bone looked like.
-
-He took his foot off.
-
-*That's a big bone,* he thought, and then he followed it upward.
-
-What he'd taken for pillars were ribs. They went up on both sides of him, each one thicker than an oak, and curved in towards each other in the gloom until the tops were lost. The line of boulders was a spine. The ring around his egg was five long bones laid in a curl, each ending in a hook taller than a door, and it took him a moment to see them all together as a hand.
-
-It had been holding the egg.
-
-Luke stood in the middle of the palm. He thought about hills, and villages. The old man had been good with numbers, wingspans especially, and he'd liked to spread his arms out over the blanket to show that they weren't big enough. He hadn't come anywhere close to this.
-
-*What are you?* Luke thought. And then, because he was the size of a cat and there wasn't a mark on him, and it was lying here dead, *What did that to you?*
-
-He walked along the spine. It took a long time. He went on falling over, but less. The neck bones lay in a neat row and got narrower as they went, and at the end of them, chin on the rock, was the skull.
-
-You could have parked an ambulance in the eye. The teeth were longer than his old bed. It lay facing back the way he had come, towards the hand and the egg, and past it the cave closed in to a single opening, a tall black split in the rock where the grey light gave out.
-
-There was no other way out that he could see. A cold draught came through it and moved over his face. It smelled of something. He had never had a nose like this one and had no names to put to things, but his stomach clenched, and he understood that whatever was through there, some of it was food.
-
-He'd taken two steps before he heard the old man, plain as if he were in the next bed.
-
-*Do you know why a dragon never sleeps with its back to the door?*
-
-*Because it knows what comes through doors.*
-
-Luke looked at the skull again. He looked at the long line of the neck and the great spread ribs, and the split in the rock behind all of it.
-
-It had its back to the door.
-
-*You were asleep,* he thought. Then he looked at the hand, far off now and very small, with the broken egg in it. The fingers were closed on the side that faced the opening.
-
-*No. You weren't asleep. You turned round.*
-
-The draught stopped.
-
-It didn't die away. It stopped, as if someone had leaned into the gap. Luke backed up until his tail touched bone, and then he squeezed himself in under the hinge of the giant jaw, where it was tight and dry and only something as small as he was could possibly have fitted. He tucked in his wings. He held his nice new breath.
-
-He was still hungry. He lay between the teeth and watched the dark behind the skull, and he didn't blink.
+He sat very still. Then he turned his head, slowly, and looked at the rest of the egg.

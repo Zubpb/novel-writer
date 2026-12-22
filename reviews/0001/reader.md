@@ -1,19 +1,23 @@
-Yes, it's good. I'd read chapter 2. The main thing to fix is the layout of the skeleton, because the best reveal depends on it.
+Yes, it's good. I'd click next. Nothing here needs a big rewrite.
 
 **What worked**
-- The hospital scene. Lily cheating, Luke letting her, and him changing the subject instead of promising. The sneezing dragon story is funny and then it hurts.
-- The first deep breath, and standing on four feet just because he can. I liked him straight away.
-- The grief landing late, after the jokes. "He'd asked her about the village so that he wouldn't have to promise" is the best line in the chapter.
-- The old man's riddle paying off at the end, and the draught stopping. Good hook.
+- The hospital scene. Luke letting Lily cheat, then asking about the village so he doesn't have to promise. When he admits that later ("She'd work that out"), it's the best hit in the chapter.
+- The sneeze callback. He sneezes, remembers "it held it in", and the joke turns into grief. That got me.
+- The first full breath and standing on four feet. These are the real "getting stronger" moments, and they feel great because I know what he had before.
+- Hatching is fun, and the ending is a proper hook. He looks at the rest of the egg and I know exactly what he's about to do.
 
-**What didn't**
-1. **I couldn't picture the skeleton, and it hurts the big moment.** Luke walks from the hand, along the spine and neck, to the skull, and the only exit is past the skull. So the head is the part nearest the door, and the ribs and hand are deeper in. Then I'm told the split is "behind all of it" and the dragon "had its back to the door". The skull faces inward, but the neck runs towards the door, so I had to stop and work it out. "You turned round" should hit instantly. Simplest fix: put the body between the door and the egg, with its back to the opening and its head and hand curled round the egg on the far side. He'd then have to come round the body to see the door.
-2. **The hand is muddled too.** The egg sits in a ring of "boulders", which turn out to be five long finger bones, but the other boulders are the spine. While he's in the palm, the ribs are also rising on both sides of him. Is the hand inside the ribcage?
-3. **The hiding place shifts.** He squeezes under the hinge of the jaw, then two sentences later he's "between the teeth". Pick one.
-4. **"But what the hell is with that weak-looking body?" doesn't sound like him.** Everything else he thinks is dry and specific; this is stiff. The "Twenty years" rant right after makes the same joke much better. I'd cut the line.
-5. **It sags a little between eating the shell and finding the skull.** It's a lot of looking around and working out bones, with "he looked" again and again. Fixing the layout would let you shorten it.
-6. **Lots of comparisons in the cave.** Light switch, umbrella, chick, sponge, washing basket, oak, ambulance. Most are good, but there are enough that I started noticing them. Lose a few of the weaker ones.
+**Did it keep moving?**
+Mostly. The hospital is slow but earns it. The one place I drifted was the middle of the cave: legs, falling over, egg, puddle, reflection, wings, then the reflection again. It's one discovery ("I'm a dragon, and a runty one") spread over a lot of small jokes. Losing a few lines around the puddle would fix it.
 
-Small one: he hasn't stood unaided since he was twelve, but the ninety-four-year-old "used to beat me to the toilet". It works as a joke, but I did wonder how he was getting there.
+**Did getting stronger feel good?**
+The body part, yes. The game part has barely started: one line, +0.06, at the very end. As a tease it works, and such a tiny number is funny. But I don't know what 0.06 is out of, and he doesn't get visibly stronger from it. Fine for chapter 1, as long as chapter 2 pays off fast: he eats the shell, the number climbs, and something about him actually changes.
 
-Leave the hospital scene and the grief section alone.
+**Small things that bugged me**
+- "But what the hell is with that weak-looking body?" doesn't sound like him. The rest of his voice is dry and British, and this reads like a translated line. The "Twenty years I had the worst body in the building" rant right after makes the same point much better.
+- A fifteen-year-old sharing a room with a man of about ninety for five years made me stop. If it's on purpose, one line of Luke finding it odd would help. If not, it needs a reason.
+- The old man is silent all night and nobody comments. I assumed it's a clue. If it isn't, it looks like one.
+- He hatches in the dark with a bit of grey light and then sees himself in a puddle in full detail. Where does the light come from? Half a sentence would do it.
+- I know nothing about where he is except rock and dripping water. No sound, no smell, no hint that anything else lives there. One small wrong thing would add some danger under the ending.
+- Lots of little comparisons in the cave (light switch, umbrella, chick, cat). Each is fine, but there are enough that I started noticing them.
+
+If you only fix two things: the "weak-looking body" line and the slight sag at the puddle.

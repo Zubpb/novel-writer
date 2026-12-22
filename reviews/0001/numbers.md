@@ -1,3 +1,3 @@
-chapter-sha256: 895c53f93c328cf8d01c1a00529e02932be515de732311560d81d42bd7dd16d8
+chapter-sha256: d7594763daf740780ed284bfd2e01731f820ecfd4949b63d7177eba96fea4a54
 
-numbers: no system lines in 0001; nothing to check
+numbers: 0 sheet lines in 0 window(s) and 1 notice(s) in 0001 all match the engine and the house format

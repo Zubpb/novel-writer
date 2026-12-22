@@ -23,4 +23,4 @@
 
 ## CURRENT STATE
 
-Dead (skeleton in the hatching cave). As shown in the rewritten 0001: curled on its side like a sleeping cat; pale, dry bone with thousands of tiny holes; ribs thicker than oaks; the egg sat in the palm of one hand (four long bones ending in hooks taller than a door), fingers closed on the side facing the opening; the whole body lies between the egg and the opening; skull chin on the rock, facing hand and egg, an eye you could park an ambulance in, teeth longer than a hospital bed. No moss. Luke does not know whose it is, wonders what killed it, and concludes it turned round to shield the egg. (The older "Added by 0002" notes above come from the old version.)
+Dead (skeleton in the hatching cave). Not yet shown as such. Chapter 1 shows only long pale rocks standing in a ring round the egg, with gaps between them; Luke rolls out through a gap and thinks nothing of them. When he looks about for whoever laid the egg he sees only rock and dripping.

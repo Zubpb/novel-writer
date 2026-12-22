@@ -15,11 +15,11 @@
 
 No human has ever got into the region. The foster mother is only reachable when she leaves it.
 
-## Added by 0001 (the cave, rewrite of 2026-12-22)
+## Added by 0001 (the cave, final text)
 
-- The cave: huge and dim; grey light leaks from cracks very high up, the roof not visible; floor of bare black wet rock, no moss or beetles; water drips from high above into a puddle.
-- The skeleton curls round the egg place on its side; the spine lies in a curve most of the way round.
-- The only way out Luke can see is a tall black split in the rock behind the body, hidden from the nest side. A cold draught comes through it and smells partly of food.
+- The cave: dim; grey light comes in through cracks very high up; water drips from under the same cracks into a puddle not far from the egg; rock floor.
+- The egg lies in a ring of long pale rocks with gaps between them, with a short slope beside it.
+- No way out, draught or skeleton is shown yet.
 
 ## Leaning (from discussion, not final)
 

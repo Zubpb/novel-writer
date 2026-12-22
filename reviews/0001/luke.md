@@ -1,15 +1,18 @@
-Yes, he acts like himself. Nothing here is out of character, and the chapter works as it stands.
+# Luke check, chapter 1
 
-What sounds most like him:
-- He pretends not to see Lily cheat, then dodges the promise by asking about the village. He's kinder than he lets on, and it comes back to hurt him later.
-- Breathing in "like a kid with a light switch", and standing for a full minute "just because he could". This is the wonder at ordinary things.
-- Insulting his own reflection. The ninety-four-year-old beating him to the toilet is petty and funny, and it turns naturally into the grief.
-- He only lets himself make the crying sound because nobody is there to hear it.
-- He works things out from hospital and stories: scanners, the call bulb, knowing bone from his own hip scans, the old man's door riddle.
+**Verdict: it's fine. He acts like himself all the way through.** Nothing here has to change.
 
-Three small things, all optional:
-1. Lily disappears after "All right. I'm up." He loves her more than anything and has just worked out what he did to her, but she never crosses his mind again. One brief thought in the second half would be enough, perhaps while he's hiding under the jaw.
-2. He jokes when he's scared, but the jokes stop once he sees the hand. The quiet suits the ending, so don't add many. One weak joke that fails to help, around "What did that to you?" or when he squeezes under the jaw, would sound like him.
-3. The hunger is only a nuisance. He has never really been hungry before, so he might be a little pleased or surprised by it for a second before it gets nasty.
+**What is most him (keep it)**
+- He looks out of the window so Lily can cheat, and never lets on. Kinder than he lets on, shown without saying it.
+- He dodges the promise by asking about the village, and later knows she'll work out why.
+- Joy in ordinary things: the ten breaths "like a kid with a light switch", standing for a full minute "just because he could", enjoying the steps between falls.
+- Petty and funny when let down: the 94-year-old who beat him to the toilet, "and it's you?"
+- The grief comes late because he was avoiding it, and it comes through Lily's sneezing dragon. Then hunger gets him up. Stubborn, not wallowing.
+- His guesses come from his life: good drugs, then scanners, then coffins. He recognises EXP from games.
 
-One snag: he last stood without someone's arm around him at twelve, but the toilet joke sounds as if he was walking there himself. It passes as a joke, though a careful reader might notice.
+**Small things, all optional**
+1. The toilet joke rubs against "the last time he had stood without someone's arm around him, he'd been twelve". If he couldn't walk alone, how was he racing? It passes as a joke. "Used to beat me to the toilet with a walking frame", with Luke on a nurse's arm, would settle it. It's also unclear whether this man is the storyteller in the next bed. If he isn't, "a man down the hall" makes that plain.
+2. He never wonders where he is or who laid the egg. A dragon-mad reader would, at least for a second. One line would do, here or early in chapter 2.
+3. The EXP moment is a little calm for someone this impatient with nine thousand hours of games. The slow look at the egg is a good ending, so leave that. One flash of greed or glee just before it would sound like him.
+
+**Not a chapter problem:** CURRENT STATE in `bible/characters/mc.md` describes a different, longer version (the skeleton, the skull, something at the opening, "no system seen yet"). This chapter ends at the egg with the first EXP line, so that section needs updating before chapter 2 is written from it.

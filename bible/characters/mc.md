@@ -25,12 +25,12 @@ Luke is twenty and has spent his life in a hospital bed, so he's impatient to do
 
 ## CURRENT STATE
 
-After chapter 1 (rewritten 2026-12-22).
+After chapter 1 (final text).
 
-- **Where:** the hatching cave, day 1, squeezed under the hinge of the big skull's jaw, wings tucked in, holding his breath, watching the dark behind the skull. Something seems to have stopped up the only opening.
-- **Body:** newly hatched dragon about the size of a cat. Grey and thin, four legs with small black claws, a tail, a narrow head, a blunt snout with a little white spike on the end, two horn nubs, small teeth, folded wings (one won't open all the way). His voice comes out as "Eep". No pain, breathes all the way down, stands and walks on his own (falls less than at first). No fire. Cannot cry, only makes a small thin sound. Eyes do well in dim light; a keen nose he can't name smells with. Has eaten eggshell and drunk from the puddle; still hungry.
-- **Items:** none.
-- **Knows:** he died on the ward in the middle of Lily's story; he hatched from an egg; he is a dragon; the egg sat in the closed hand of an enormous dragon skeleton, whose whole body lies between the egg and the opening.
-- **Believes:** he has a weak body (wrong, `secrets.md` #4). Lily is still in the hospital corridor and Mum and Dad have just arrived (wrong, #3b). The big dragon turned round to put itself between the egg and whatever came through the opening.
-- **Fears:** whatever killed the big dragon; whatever is at the opening.
-- **No system seen yet.**
+- **Where:** a cave, day 1, at night on Earth when he died. He sits by the puddle, a short slope from his egg, which stands in a ring of long pale rocks. He is turning to look at the rest of the egg.
+- **Body:** newly hatched dragon about the size of a cat. Grey and thin, four legs with small black claws, a tail, a narrow head, a blunt snout with a little white spike on the end, two horn nubs, lots of very small teeth, folded wet wings (one won't open all the way). His voice comes out as "Eep". No pain, breathes all the way down, stands and walks on his own (falls less than at first). No fire. Cannot cry, only makes a small thin sound. His eyes find the dim grey light plenty. Fiercely hungry; has eaten one curved piece of eggshell (chalk and salt, something warm spread in his stomach).
+- **Items:** none. The rest of the egg is behind him.
+- **System:** first seen now: `【EXP +0.06】` after the eggshell. Visible with eyes shut, gone after a count of five. He has seen no sheet. He knows it as a game thing (about nine thousand hours of games).
+- **Knows:** he died on the ward in the middle of Lily's story, with her holding on to him; he hatched from an egg; he is a dragon.
+- **Believes:** he has a weak body (wrong, `secrets.md` #4). Lily is still in the hospital corridor and Mum and Dad have just come up (wrong, #3b). Lily will work out why he didn't promise.
+- **Has not noticed:** anything about the pale rocks, or who laid the egg (he looked about and saw only rock and dripping).
