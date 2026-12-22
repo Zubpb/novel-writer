@@ -25,12 +25,14 @@ Luke is twenty and has spent his life in a hospital bed, so he's impatient to do
 
 ## CURRENT STATE
 
-After chapter 2 (final text).
+After chapter 3 (final text).
 
-- **Where:** the cave, day 1. Backed into the gap under the dead dragon's jaw, nose to nose with a rat as big as he is. Something huge has its nose in the split, the only way out; it can't get in and hasn't left.
-- **Body:** hatchling about the size of a cat, claws, back teeth that crack shell, one bad wing; hungry even after eating. Much stronger than an hour ago: he can feel a push go from his back feet all the way up, and rolled a black rock his own size down the slope (legs shaking; the point where his body would stop him never came). He growls while eating and decided to keep it; can make a sound like a kettle.
-- **Items:** none. The egg is eaten down to shell as thick as his foot, too hard for his teeth, in the skeleton's hand.
-- **System:** notices appear behind his eyes; wanting to keep the fading words opens a sheet. First sheet: Name `--`, Race `???`, Class `--`, Level `--`, EXP 0.09, Storage `--`, Strength 0.63, Toughness 0.94, Speed 1.50, Endurance 0.69, Senses 3.50. Since then `【EXP +0.21】` (the egg) and `【EXP +0.06】` (the piece behind the stone). Strength 1.00, the last value he read. He cannot write on the sheet ("Luke", "Lucky" and "dragon" did nothing).
-- **Knows:** eating the eggshell raises EXP and Strength; this is a system like the ones in his stories, and he can grind it. The pale rocks are the bones of a huge dragon curled like a cat, its hand closed round his egg, its body between the egg and the way in. Something that breathes and stinks of meat is at the split; what he saw filling it is only its nose. The stone's boom echoed very far.
-- **Believes:** the dragon was not asleep but turned round to shield the egg (his own reading). His noise was as good as ringing the doorbell. Mum, Dad and Lily are still in the hospital corridor (wrong, `secrets.md` #3b).
-- **Does not know:** that the dragon is his mother; what came through the door; what is at the split.
+- **Where:** the cave, day 1, a few hours after hatching. Back in the gap under the dead dragon's jaw (his hole), facing out. The thing at the split is still on the only way out; it has cracked the rock and pushed further in.
+- **Body:** hatchling about the size of a cat, one bad wing. Bitten in the shoulder (a five on his pain scale), front leg (a four, buckles on a landing), neck, belly raked; blood down three legs. He can still run on them, lopsided. Ate a whole rat his own size and his stomach hardly noticed; pins and needles down his legs after. Far faster: ran three laps and more, jumped a skeleton finger, dodged falling rock with his feet where he wanted them. Can growl; can make a sound like a kettle.
+- **Items:** none. No remains of the rat, only a wet patch. The egg is eaten down to shell too hard for his teeth.
+- **System:** `【EXP +0.26】` for killing the rat, `【Bite Lv. 1】`, then `【EXP +0.35】` for eating it. Thinking *Sheet* opens the sheet: EXP 0.97, Strength 1.74, Toughness 1.38, Speed 2.48, Endurance 0.96, Senses 4.23, Skills: Bite Lv. 1 (the earlier sheet's Name `--`, Race `???`, Class, Level and Storage `--` were not shown again).
+- **Senses:** hears the drip and which stone it lands on; smells grass, cold water and coming rain from the passage.
+- **Pain:** he rates it one to ten from hospital (ten was the pin in his hip, eight was most Februaries); the rat was a five and stopped frightening him.
+- **Knows:** killing gives EXP and eating gives it again. The split is a crack with a passage beyond that turns a corner into sunlight. The thing outside is as big as a house, fast, smelled his blood, and missed him once. A lure of sunlight and smell brought him to the edge.
+- **Believes:** he hopes eating a fast thing is why Speed rose, and that eating something built like a hammer would make him strong that way. He is still a rogue. He wonders how much EXP the thing at the door is.
+- **Does not know:** that the dragon is his mother; what the crusted lump on one rib is; what came through the door; what is at the split.
