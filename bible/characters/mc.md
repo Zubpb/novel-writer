@@ -25,12 +25,12 @@ Luke is twenty and has spent his life in a hospital bed, so he's impatient to do
 
 ## CURRENT STATE
 
-After chapter 1 (final text).
+After chapter 2 (final text).
 
-- **Where:** a cave, day 1, at night on Earth when he died. He sits by the puddle, a short slope from his egg, which stands in a ring of long pale rocks. He is turning to look at the rest of the egg.
-- **Body:** newly hatched dragon about the size of a cat. Grey and thin, four legs with small black claws, a tail, a narrow head, a blunt snout with a little white spike on the end, two horn nubs, lots of very small teeth, folded wet wings (one won't open all the way). His voice comes out as "Eep". No pain, breathes all the way down, stands and walks on his own (falls less than at first). No fire. Cannot cry, only makes a small thin sound. His eyes find the dim grey light plenty. Fiercely hungry; has eaten one curved piece of eggshell (chalk and salt, something warm spread in his stomach).
-- **Items:** none. The rest of the egg is behind him.
-- **System:** first seen now: `【EXP +0.06】` after the eggshell. Visible with eyes shut, gone after a count of five. He has seen no sheet. He knows it as a game thing (about nine thousand hours of games).
-- **Knows:** he died on the ward in the middle of Lily's story, with her holding on to him; he hatched from an egg; he is a dragon.
-- **Believes:** he has a weak body (wrong, `secrets.md` #4). Lily is still in the hospital corridor and Mum and Dad have just come up (wrong, #3b). Lily will work out why he didn't promise.
-- **Has not noticed:** anything about the pale rocks, or who laid the egg (he looked about and saw only rock and dripping).
+- **Where:** the cave, day 1. Backed into a low, narrow gap under the hinge of the dead dragon's jaw, bone behind and beside him. A rat as big as he is stands a foot from his nose, in the only opening. Something too big to get in is at the split in the wall, the only way out he has seen. The fight has not started; he has dug in his claws and opened his mouth, and his voice is about to come out as something other than "eep".
+- **Body:** hatchling about the size of a cat, four legs with claws, back teeth that crack shell, one bad wing. Much stronger than an hour ago: he can feel a push go from his back feet all the way up, rolled a black rock his own size down the slope, and no tiredness stopped him (legs shaking). He growls while eating, and can make a sound like a kettle.
+- **Items:** none. The egg is eaten down to a bowl of shell as thick as his foot, too hard for his teeth, still in the skeleton's hand.
+- **System:** he can open a sheet by wanting it; it stays while he looks. First sheet: Name `--`, Race `???`, Class `--`, Level `--`, EXP 0.06, Storage `--`, Strength 0.58, Toughness 0.90, Speed 1.50, Endurance 0.66, Senses 3.50. Since then `【EXP +0.24】` (the egg) and `【EXP +0.06】` (the piece behind the stone). Strength 1.00, the last value he read. He cannot write on the sheet ("Luke", "Lucky" and "dragon" did nothing).
+- **Knows:** eating the egg raises EXP and Strength. The pale rocks are the bones of a huge dragon curled like a cat, its hand closed round his egg, its body between the egg and the door. Something that breathes, smells of meat and only fits its face in the split is outside. The stone's boom echoed very far.
+- **Believes:** the dragon was not asleep but turned round to shield the egg (his own reading). His noise brought the thing at the door. Mum, Dad and Lily are still in the hospital corridor (wrong, `secrets.md` #3b). He has a weak body (wrong, #4).
+- **Does not know:** that the dragon is his mother; what came through the door; what is at the split.

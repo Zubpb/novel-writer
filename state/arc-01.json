@@ -17,16 +17,6 @@
  {
   "chapter": "0002",
   "day": 1,
-  "event": "eat",
-  "thing": "dragon eggshell",
-  "carcass": "egg-0001",
-  "portion": 0.5,
-  "kg": 0.25,
-  "note": "the rest he can break off"
- },
- {
-  "chapter": "0002",
-  "day": 1,
   "event": "use_skill",
   "skill": "bite",
   "strain": "hard",
@@ -35,20 +25,21 @@
  {
   "chapter": "0002",
   "day": 1,
-  "event": "kill",
-  "thing": "cave rat",
-  "with": [
-   "bite"
-  ],
-  "strain": "limit"
+  "event": "eat",
+  "thing": "dragon eggshell",
+  "carcass": "egg-0001",
+  "portion": 0.4,
+  "kg": 0.2,
+  "note": "all of the egg he can break off"
  },
  {
   "chapter": "0002",
   "day": 1,
   "event": "eat",
-  "thing": "cave rat",
-  "carcass": "rat-0002",
-  "portion": 1.0,
-  "kg": 0.4
+  "thing": "dragon eggshell",
+  "carcass": "egg-0001",
+  "portion": 0.1,
+  "kg": 0.05,
+  "note": "the piece trapped behind the stone"
  }
 ]

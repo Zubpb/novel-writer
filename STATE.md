@@ -1,7 +1,7 @@
 # STATE
 
 **Now:** rewriting the book from chapter 1 with the new workflow (author, 2026-12-22: agents get a job, not rules). Chapters go in order; send each one to the author.
-**Last chapter written (new workflow):** 0001, "Lucky" (arc 01), ends at the first `【EXP +0.06】`; 0002 starts as he turns to the rest of the egg. The old chapters 2-10 are in `drafts/old-ch02-10/`.
+**Last chapter written (new workflow):** 0002, "One" (arc 01). Next is 0003, from `outlines/0003.md`; outlines 0004-0010 are from the slow version and get redone before use. The old chapters 2-10 are in `drafts/old-ch02-10/`.
 **Published up to:** none
 
 ## Calls Claude made that the author can overrule
