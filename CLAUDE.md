@@ -32,5 +32,5 @@ Use the `write-chapter` skill. There are no style rules (author, 2026-12-22); do
 | `exports/NNNN.txt` | What the author pastes into Webnovel (the title goes in separately) |
 | `tools/context.py` | What each agent should read. Works at 1000+ chapters. |
 
-The old rules and workflow are in git under the tag `old-workflow`.
+The old rules and workflow are in git history, last at commit `5010d09`.
 Commit after every step.
