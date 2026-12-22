@@ -37,7 +37,10 @@
   "chapter": "0002",
   "day": 1,
   "event": "kill",
-  "thing": "cave rat"
+  "thing": "cave rat",
+  "with": [
+   "bite"
+  ]
  },
  {
   "chapter": "0002",
