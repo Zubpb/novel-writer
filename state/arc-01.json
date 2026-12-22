@@ -29,9 +29,8 @@
   "day": 1,
   "event": "use_skill",
   "skill": "bite",
-  "strain": "limit",
-  "count": 3,
-  "note": "the fight with the cave rat"
+  "strain": "hard",
+  "note": "biting chunks off the egg"
  },
  {
   "chapter": "0002",
@@ -40,7 +39,8 @@
   "thing": "cave rat",
   "with": [
    "bite"
-  ]
+  ],
+  "strain": "limit"
  },
  {
   "chapter": "0002",
