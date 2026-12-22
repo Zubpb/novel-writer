@@ -17,6 +17,16 @@
  {
   "chapter": "0002",
   "day": 1,
+  "event": "eat",
+  "thing": "dragon eggshell",
+  "carcass": "egg-0001",
+  "portion": 0.05,
+  "kg": 0.025,
+  "note": "the crumb, to test it"
+ },
+ {
+  "chapter": "0002",
+  "day": 1,
   "event": "use_skill",
   "skill": "bite",
   "strain": "hard",
@@ -28,8 +38,8 @@
   "event": "eat",
   "thing": "dragon eggshell",
   "carcass": "egg-0001",
-  "portion": 0.4,
-  "kg": 0.2,
+  "portion": 0.35,
+  "kg": 0.175,
   "note": "all of the egg he can break off"
  },
  {

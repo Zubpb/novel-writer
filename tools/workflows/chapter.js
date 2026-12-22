@@ -24,10 +24,10 @@ Save it to ${CH} with the title as "# Chapter ${Number(N)}: Title", thoughts in 
 phase('Fresh eyes')
 const end = f => `If it's fine, say so. Don't edit the chapter. Save what you'd tell the writer to ${REV}/${f}.md and reply with it.`
 const notes = await parallel([
-  () => agent(`Read about Luke in ${R}/bible/characters/mc.md, then read ${CH}. Does he act like himself? ${end('luke')}`, {label: 'is it Luke?', phase: 'Fresh eyes'}),
+  () => agent(`Read about Luke in ${R}/bible/characters/mc.md, then read ${CH}. Does he act like himself, and does he react to what happens the way a real person would? ${end('luke')}`, {label: 'is it Luke?', phase: 'Fresh eyes'}),
   () => agent(`Read ${CH}${Number(N) > 1 ? ` and the chapter before it` : ''}. Does everything make sense? Look for mistakes. ${end('sense')}`, {label: 'does it make sense?', phase: 'Fresh eyes'}),
   () => agent(`${list('checker')} Does chapter ${CH} fit the lore, and is there a good spot for some foreshadowing? ${end('lore')}`, {label: 'lore', phase: 'Fresh eyes'}),
-  () => agent(`You read webnovels for fun. Read ${CH} and nothing else${Number(N) > 1 ? ' except the chapter before it' : ''}. Is it good? What's bad about it? Did it keep moving, and did getting stronger feel good? ${end('reader')}`, {label: 'is it good?', phase: 'Fresh eyes'}),
+  () => agent(`You read webnovels for fun. Read ${CH} and nothing else${Number(N) > 1 ? ' except the chapter before it' : ''}. Is it good? What's bad about it? Did it keep moving, and did getting stronger feel good? Did anything feel forced or skipped over, as if it only happened because the story needed it, or because webnovels always do it? ${end('reader')}`, {label: 'is it good?', phase: 'Fresh eyes'}),
 ])
 
 phase('Fix')
