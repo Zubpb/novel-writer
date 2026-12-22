@@ -16,7 +16,7 @@ phase('Write')
 if (args.draft) {
   await agent(`Run: mkdir -p ${REV} && rm -f ${REV}/* && cp "${args.draft}" ${CH} && cp ${CH} ${REV}/draft.md. Reply "done".`, {label: 'load draft', phase: 'Write', model: 'haiku'})
 } else {
-  await agent(`Write chapter ${Number(N)} of this webnovel, around 2,000 to 2,500 words. ${list('drafter')} Tell it however you like; the outline is the story, and you can change how it gets there.${args.note ? ` From the author: ${args.note}` : ''}
+  await agent(`Write chapter ${Number(N)} of this webnovel, about 2,000 words; when you get there, find a good place to stop, and the rest goes in the next chapter. ${list('drafter')} Tell it however you like; the outline is the story, and you can change how it gets there. The author wants the climb from weak to strong to feel like a great game: he gets something in every chapter, it's earned, it means something to him, and he gets to use it.${args.note ? ` From the author: ${args.note}` : ''}
 If it shows the game system: bible/system-format.md has the look, and the numbers come from the engine (put the chapter's events in state/arc-${ARC}.json, then \`python3 tools/stats.py log --chapter ${N}\` and \`sheet --after ${N}\`; \`python3 tools/check_numbers.py ${CH}\` must pass).
 Save it to ${CH} with the title as "# Chapter ${Number(N)}: Title", thoughts in *italics*, "---" between scenes. Then run: mkdir -p ${REV} && rm -f ${REV}/* && cp ${CH} ${REV}/draft.md. Reply with the title.`, {label: 'writer', phase: 'Write'})
 }
@@ -27,11 +27,11 @@ const notes = await parallel([
   () => agent(`Read about Luke in ${R}/bible/characters/mc.md, then read ${CH}. Does he act like himself? ${end('luke')}`, {label: 'is it Luke?', phase: 'Fresh eyes'}),
   () => agent(`Read ${CH}${Number(N) > 1 ? ` and the chapter before it` : ''}. Does everything make sense? Look for mistakes. ${end('sense')}`, {label: 'does it make sense?', phase: 'Fresh eyes'}),
   () => agent(`${list('checker')} Does chapter ${CH} fit the lore, and is there a good spot for some foreshadowing? ${end('lore')}`, {label: 'lore', phase: 'Fresh eyes'}),
-  () => agent(`You read webnovels for fun. Read ${CH} and nothing else${Number(N) > 1 ? ' except the chapter before it' : ''}. Is it good? What's bad about it? ${end('reader')}`, {label: 'is it good?', phase: 'Fresh eyes'}),
+  () => agent(`You read webnovels for fun. Read ${CH} and nothing else${Number(N) > 1 ? ' except the chapter before it' : ''}. Is it good? What's bad about it? Did it keep moving, and did getting stronger feel good? ${end('reader')}`, {label: 'is it good?', phase: 'Fresh eyes'}),
 ])
 
 phase('Fix')
-const fix = await agent(`This is chapter ${Number(N)} of a webnovel: ${CH}. ${list('drafter')} Four people read it and their notes are below. Fix what's really wrong and leave the rest as it is; they won't all be right. Edit the file, then reply with what you changed.
+const fix = await agent(`This is chapter ${Number(N)} of a webnovel: ${CH}. ${list('drafter')} Four people read it and their notes are below. Fix what's really wrong and leave the rest as it is; they won't all be right. Keep it at about 2,000 words. Edit the file, then reply with what you changed.
 
 ${notes.map((c, i) => `## ${['Luke', 'Sense', 'Lore', 'Reader'][i]}\n${c || '(no notes)'}`).join('\n\n')}`, {label: 'fix', phase: 'Fix'})
 

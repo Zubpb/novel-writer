@@ -31,5 +31,7 @@
   "human/untrained/0": {"P": 10, "G": 300, "mass": 70, "feeds": {"Strength": 0.2, "Toughness": 0.2, "Speed": 0.2, "Endurance": 0.2, "Senses": 0.2},
                     "note": "humans: trace 30; kinds keyed by class and level band; mass Claude's call"},
   "human/bandit/5":   {"P": 20, "G": 600, "mass": 70, "feeds": {"Strength": 0.2, "Toughness": 0.2, "Speed": 0.2, "Endurance": 0.2, "Senses": 0.2},
-                    "note": "the level-5 bandit of table 2.4"}
+                    "note": "the level-5 bandit of table 2.4"},
+  "dragon eggshell": {"P": 4.0, "G": 40, "mass": 0.5, "feeds": {"Toughness": 0.4, "Strength": 0.35, "Endurance": 0.25}, "eat_only": true},
+  "cave rat": {"P": 1.56, "G": 25, "mass": 0.4, "feeds": {"Speed": 0.4, "Strength": 0.3, "Senses": 0.3}, "stats": {"Strength": 1.2, "Toughness": 1.2, "Speed": 2.6, "Endurance": 1.2, "Senses": 1.6}, "attacks": [{"name": "teeth", "W": 0.82, "tags": ["natural", "tooth"], "hold": false}], "materials": {"skin": {"hardness": 0.8, "role": "body"}, "bone": {"hardness": 1.5, "role": "bone"}}}
 }

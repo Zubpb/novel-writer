@@ -1,7 +1,7 @@
 # STATE
 
 **Now:** rewriting the book from chapter 1 with the new workflow (author, 2026-12-22: agents get a job, not rules). Chapters go in order; send each one to the author.
-**Last chapter written (new workflow):** 0001, "Lucky" (arc 01). The files `chapters/arc-01/0002.md` to `0010.md` are the old versions and get replaced one by one.
+**Last chapter written (new workflow):** 0001, "Lucky" (arc 01). The old chapters 2-10 are in `drafts/old-ch02-10/`.
 **Published up to:** none
 
 ## Calls Claude made that the author can overrule
@@ -12,9 +12,11 @@
 - The foster mother's pendant, her one sound for him, LUKE scratched in the dirt and wiped away by her tail, the first food he catches for her.
 - Two traits added to Luke: amazed by ordinary things; talks big, then panics.
 
+- What blocks the draught in chapter 2 is the foster mother.
+- The system starts at the end of chapter 1, not chapter 4: his own eggshell gives EXP.
+
 ## Waiting on the author
 
-- Chapter 1 ends with something blocking the draught. Claude's suggestion: the foster mother, so the first scary thing is the one who adopts him.
 - Something came through the door and his mother turned to cover the egg. What was it, and why did it leave the egg?
 - Her first long absence at about chapter 12-14, right after the molt (Claude recommends it).
 - Who or what killed his real mother. Readers will assume humans.

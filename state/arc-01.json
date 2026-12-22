@@ -1,283 +1,51 @@
 [
-  {
-    "chapter": "0001",
-    "day": 1,
-    "event": "hatch"
-  },
-  {
-    "chapter": "0002",
-    "day": 1,
-    "event": "use_skill",
-    "skill": "climbing",
-    "strain": "limit",
-    "count": 3,
-    "note": "out of the cave and down the ledges, the torn claw"
-  },
-  {
-    "chapter": "0003",
-    "day": 2,
-    "event": "use_skill",
-    "skill": "climbing",
-    "strain": "hard",
-    "count": 3,
-    "note": "the lip to the crack, the gust"
-  },
-  {
-    "chapter": "0003",
-    "day": 2,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "hard",
-    "result": "fail",
-    "note": "teeth skid off the egg"
-  },
-  {
-    "chapter": "0003",
-    "day": 2,
-    "event": "use_skill",
-    "skill": "tail_strike",
-    "strain": "hard",
-    "note": "tail whip cracks the egg"
-  },
-  {
-    "chapter": "0003",
-    "day": 2,
-    "event": "eat",
-    "thing": "hawk egg",
-    "carcass": "egg-1",
-    "portion": 1,
-    "kg": 0.06
-  },
-  {
-    "chapter": "0003",
-    "day": 2,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "limit",
-    "result": "fail",
-    "note": "the hawk: teeth stop on the feathers"
-  },
-  {
-    "chapter": "0004",
-    "day": 2,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "hard",
-    "result": "fail",
-    "note": "goat hide skids"
-  },
-  {
-    "chapter": "0004",
-    "day": 2,
-    "event": "eat",
-    "thing": "mountain goat",
-    "carcass": "goat-0004",
-    "portion": 0.25,
-    "kg": 0.214,
-    "note": "inside the opened ribs: the heart and blood"
-  },
-  {
-    "chapter": "0005",
-    "day": 3,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "hard",
-    "note": "the beetle fight"
-  },
-  {
-    "chapter": "0005",
-    "day": 3,
-    "event": "kill",
-    "thing": "beetle",
-    "with": [
-      "bite"
-    ],
-    "strain": "hard"
-  },
-  {
-    "chapter": "0005",
-    "day": 3,
-    "event": "eat",
-    "thing": "beetle",
-    "carcass": "beetle-0005",
-    "portion": 1,
-    "kg": 0.005
-  },
-  {
-    "chapter": "0006",
-    "day": 3,
-    "event": "use_skill",
-    "skill": "climbing",
-    "strain": "limit",
-    "count": 3,
-    "note": "the chase up the cliff"
-  },
-  {
-    "chapter": "0007",
-    "day": 4,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "limit",
-    "result": "fail",
-    "count": 2,
-    "note": "the lump: the first two goes, it holds"
-  },
-  {
-    "chapter": "0007",
-    "day": 4,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "limit",
-    "note": "the lump: the third go, it breaks off"
-  },
-  {
-    "chapter": "0007",
-    "day": 5,
-    "event": "gain_item",
-    "item": "marmot carcass",
-    "where": "carried:jaws",
-    "carcass": "marmot-0007"
-  },
-  {
-    "chapter": "0007",
-    "day": 5,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "hard",
-    "note": "jaws locked on the marmot through the flight"
-  },
-  {
-    "chapter": "0008",
-    "day": 5,
-    "event": "move_item",
-    "item": "marmot carcass",
-    "from": "carried:jaws",
-    "to": "stash:her nest",
-    "note": "his numb jaw drops it in her nest; the rest becomes his hoard"
-  },
-  {
-    "chapter": "0008",
-    "day": 5,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "limit",
-    "result": "fail",
-    "note": "her toe: nothing"
-  },
-  {
-    "chapter": "0008",
-    "day": 5,
-    "event": "use_skill",
-    "skill": "bite",
-    "strain": "hard",
-    "note": "through the marmot's skin"
-  },
-  {
-    "chapter": "0008",
-    "day": 5,
-    "event": "eat",
-    "thing": "marmot",
-    "carcass": "marmot-0007",
-    "portion": 0.579,
-    "kg": 0.7495
-  },
-  {
-    "chapter": "0008",
-    "day": 5,
-    "event": "use_skill",
-    "skill": "climbing",
-    "strain": "hard",
-    "result": "fail",
-    "note": "over her tail; the tail puts him back"
-  },
-  {
-    "chapter": "0009",
-    "day": 6,
-    "event": "lose_item",
-    "item": "marmot carcass",
-    "from": "stash:her nest",
-    "note": "she ate the rest of his marmot in the night"
-  },
-  {
-    "chapter": "0009",
-    "day": 6,
-    "event": "use_skill",
-    "skill": [
-      "bite",
-      "climbing"
-    ],
-    "strain": "limit",
-    "result": "fail",
-    "count": 3,
-    "note": "teeth in a root, all four feet braced; she pulls him free anyway"
-  },
-  {
-    "chapter": "0009",
-    "day": 6,
-    "event": "eat",
-    "thing": "mountain goat",
-    "carcass": "goat-0009",
-    "portion": 0.16,
-    "kg": 0.1372,
-    "note": "her chewed lump: part of the heart"
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "use_skill",
-    "skill": "climbing",
-    "strain": "easy",
-    "note": "the climb to the crack, easy now"
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "eat",
-    "thing": "hawk egg",
-    "carcass": "egg-2",
-    "portion": 1,
-    "kg": 0.06
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "use_skill",
-    "skill": [
-      "bite",
-      "climbing"
-    ],
-    "strain": "limit",
-    "note": "first latch on her throat, braced; she tears free"
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "use_skill",
-    "skill": [
-      "bite",
-      "climbing"
-    ],
-    "strain": "limit",
-    "note": "second latch, her neck, braced"
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "kill",
-    "thing": "hawk",
-    "with": [
-      "bite"
-    ],
-    "strain": "limit",
-    "note": "she stops moving in his jaws"
-  },
-  {
-    "chapter": "0010",
-    "day": 7,
-    "event": "eat",
-    "thing": "hawk",
-    "carcass": "hawk-0010",
-    "portion": 0.8903,
-    "kg": 0.6899
-  }
+ {
+  "chapter": "0001",
+  "day": 1,
+  "event": "hatch"
+ },
+ {
+  "chapter": "0001",
+  "day": 1,
+  "event": "eat",
+  "thing": "dragon eggshell",
+  "carcass": "egg-0001",
+  "portion": 0.1,
+  "kg": 0.05,
+  "note": "the piece on his shoulder"
+ },
+ {
+  "chapter": "0002",
+  "day": 1,
+  "event": "eat",
+  "thing": "dragon eggshell",
+  "carcass": "egg-0001",
+  "portion": 0.5,
+  "kg": 0.25,
+  "note": "the rest he can break off"
+ },
+ {
+  "chapter": "0002",
+  "day": 1,
+  "event": "use_skill",
+  "skill": "bite",
+  "strain": "limit",
+  "count": 3,
+  "note": "the fight with the cave rat"
+ },
+ {
+  "chapter": "0002",
+  "day": 1,
+  "event": "kill",
+  "thing": "cave rat"
+ },
+ {
+  "chapter": "0002",
+  "day": 1,
+  "event": "eat",
+  "thing": "cave rat",
+  "carcass": "rat-0002",
+  "portion": 1.0,
+  "kg": 0.4
+ }
 ]

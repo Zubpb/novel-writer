@@ -23,6 +23,10 @@ Don't propose these again, or anything shaped like them:
 
 The author wants arc 1 to be genuinely unpredictable (core.md: twists change what the reader thought the story was about, hidden in things the reader takes as normal). The author may have told another chat more about this that was never saved; ask.
 
+## Pace (author, 2026-12-22)
+
+The old chapters were too slow. He gets stronger in every chapter in a way he can feel and use, with bigger moments often, and chapters stop at about 2,000 words. The system starts at the end of chapter 1. The chapter-by-chapter notes for ch 4-11 below are from the slow version: keep the events, but bring them forward.
+
 ## Beats (shape accepted by the author, 2026-12-16)
 
 Chapter numbers are rough.
