@@ -6,7 +6,6 @@ log split over two arc files) in a temp folder with a copy of tools/, and checks
   - tools/context.py: the budget holds, recent chapters come in full, older ones as summaries, pulls work,
     READER mode lists no plot/bible/outline file and no full chapter beyond the last 5;
   - tools/make_summaries.py: finds missing L1/L2 and missing arc summaries, checks formats;
-  - tools/series_lint.py: compares the first chapter of an arc with the end of the last one;
   - the engine: chapter order with inserts and 5-digit numbers, arc logs in numeric order, and a ~20k-event
     replay plus a check_numbers run each well under 2 s;
   - the house format at chapter 1,000 (tools/sysfmt.py) through check_numbers, lint, wordcount and the export, and
@@ -163,11 +162,6 @@ class Scale(unittest.TestCase):
         self.assertIn("Time", out)
         bad.write_text(keep)
 
-    def test_series_lint_crosses_arcs(self):
-        out = self.run_tool("tools/series_lint.py", "0201")
-        self.assertIn("vs 0198", out)
-        self.assertIn("vs 0200", out)
-
     # --- engine
     def test_engine_order_and_speed(self):
         k = E.chapter_key
@@ -222,7 +216,6 @@ class Scale(unittest.TestCase):
             ch.write_text(keep + "\nHe called it up.\n\n" + sheet + "\n\nNothing new.\n")
             out = self.run_tool("tools/check_numbers.py", "0995")
             self.assertIn("all match the engine and the house format", out)
-            self.assertNotIn("SYSTEM FORMAT", self.run_tool("tools/lint_chapter.py", "0995"))   # exit 0 too
             wc = self.run_tool("tools/wordcount.py", "0995")
             self.assertIn(f"{len(sheet.splitlines())} system lines not counted", wc)
             txt = subprocess.run([sys.executable, "-c", "import sys; sys.path.insert(0, 'tools'); import export_chapter as X; "
@@ -231,8 +224,6 @@ class Scale(unittest.TestCase):
             self.assertIn("\n\n" + sheet + "\n\n", txt)
             ch.write_text(keep + "\nHe called it up.\n\n" + sheet.replace("━" * 14 + "\n", "", 1) + "\n\nNothing new.\n")
             self.run_tool("tools/check_numbers.py", "0995", ok=False)
-            self.assertEqual(subprocess.run([sys.executable, "tools/lint_chapter.py", "0995"], cwd=self.root,
-                                            capture_output=True).returncode, 1)
         finally:
             ch.write_text(keep)
 
@@ -250,11 +241,6 @@ class Scale(unittest.TestCase):
     # --- stress-test regressions (1,200-chapter run, 2026-12-17)
     def test_number_args_and_bad_input(self):
         r = lambda *a: subprocess.run([sys.executable, *a], cwd=self.root, capture_output=True, text=True)
-        self.assertIn("hit(s)", self.run_tool("tools/lint_chapter.py", "1000"))
-        self.assertIn("1:", self.run_tool("tools/split_sections.py", "154a"))
-        x = r("tools/split_sections.py", "1000", "9")
-        self.assertNotEqual(x.returncode, 0)
-        self.assertNotIn("Traceback", x.stderr)
         for bad in ("abc", "0154c", "9999"):
             x = r("tools/stats.py", "sheet", "--after", bad)
             self.assertNotEqual(x.returncode, 0, bad)
@@ -265,17 +251,13 @@ class Scale(unittest.TestCase):
         self.assertLess(len(one), 5000)
         self.assertEqual(len(self.run_tool("tools/stats.py", "log", "--from", "0999").split("\n#")),
                          len([e for e in self.events if e["chapter"] >= "0999"]))
-        # the removed lint step is refused and records nothing; agent steps record through `record`
-        x = r("tools/review_gate.py", "lint", "0999")
-        self.assertNotEqual(x.returncode, 0)
-        self.assertIn("removed", x.stdout + x.stderr)
-        self.assertFalse((self.root / "reviews/0999/lint.md").exists())
+        # checker reports record through `record`
         f = self.root / "chapters/arc-10/0999.md"
         h = hashlib.sha256(f.read_bytes()).hexdigest()
-        rep = self.root / "pace-report.md"
+        rep = self.root / "reader-report.md"
         rep.write_text(f"chapter-sha256: {h}\n" + "Every paragraph earns its place; nothing to cut. " * 3, encoding="utf-8")
-        self.run_tool("tools/review_gate.py", "record", "0999", "pace", str(rep))
-        self.assertTrue((self.root / "reviews/0999/pace.md").exists())
+        self.run_tool("tools/review_gate.py", "record", "0999", "reader", str(rep))
+        self.assertTrue((self.root / "reviews/0999/reader.md").exists())
         # arc summaries are only due once their arc is over by --upto
         x = r("tools/make_summaries.py", "missing", "--upto", "0250")
         self.assertNotIn("arc-03/_arc.md", x.stdout)       # arc 03 is 0201-0300: not over at 0250

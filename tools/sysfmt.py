@@ -11,13 +11,13 @@ House format (bible/system-format.md, the decisions at the top):
     partial sheet; no skill lines, no heading. "Skills:" is valid only there.
 
 A system line is: a bar, any line inside a window (empty lines included), or a notice line.
-Everything else is story text. wordcount.py, export_chapter.py, lint_chapter.py, check_numbers.py and the engine
+Everything else is story text. wordcount.py, export_chapter.py, check_numbers.py and the engine
 all import this module, so they can never disagree.
 
 Main entry points:
   scan(text)             -> Scan: per-line kinds, the windows, the notices
   split_story(text)      -> (story text, [system lines])           (word count)
-  format_problems(text)  -> [(line number, message)]               (lint and check_numbers; empty = clean)
+  format_problems(text)  -> [(line number, message)]               (check_numbers; empty = clean)
   window_fields(lines)   -> [(line number, field, value)]          (check_numbers compares these with the engine)
 """
 import re

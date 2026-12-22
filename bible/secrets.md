@@ -1,6 +1,6 @@
 # Secrets
 
-The hidden truths of the story. The reader never sees this list. The narration only knows what the POV character knows (see `style-guide.md`).
+The hidden truths of the story. The reader never sees this list. The narration only knows what the POV character knows.
 "Known by" is who in the story knows each truth at the start.
 
 ## How secrets are handled (author's rule, 2026-12-15)

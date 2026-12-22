@@ -365,26 +365,5 @@ class PlanningDocs(unittest.TestCase):
                     self.assertEqual(F.format_problems("x\n\n" + block.strip("\n") + "\n\ny\n"), [], f)
 
 
-class Lint(unittest.TestCase):
-    def lint(self, text):
-        with tempfile.TemporaryDirectory() as t:
-            p = pathlib.Path(t) / "0010.md"
-            p.write_text(text, encoding="utf-8")
-            return subprocess.run([sys.executable, str(TOOLS / "lint_chapter.py"), str(p)], capture_output=True, text=True)
-
-    def test_system_lines_exempt_from_prose_rules(self):
-        sheet = E.render_sheet(after("0011"))
-        r = self.lint("He woke.\n\n" + sheet + "\n\nHe blinked at it.\n\n【Bite Lv. 2】\n\nHe got up.\n")
-        self.assertEqual(r.returncode, 0, r.stdout)
-        self.assertIn("0 hit(s)", r.stdout)
-
-    def test_format_errors_fail_lint(self):
-        r = self.lint("He woke.\n\n[EXP +0.80]\n\n" + win("Strength: 340") + "\n\nHe got up.\n")
-        self.assertEqual(r.returncode, 1)
-        self.assertIn("SYSTEM FORMAT: wrong brackets", r.stdout)
-        self.assertIn("SYSTEM FORMAT: old format: stats show exactly two decimals", r.stdout)
-        self.assertIn("system-format error(s)", r.stdout)
-
-
 if __name__ == "__main__":
     unittest.main(verbosity=1)

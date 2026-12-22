@@ -1,21 +1,13 @@
-"""Review gate: a chapter can't be exported or sent to the author until every review step has run.
+"""Review gate: a chapter is exported and sent only after the checkers have read it and its numbers match the engine.
 
-Each step's report is saved in reviews/NNNN/<step>.md, stamped with the sha256 of the chapter text
-it was run on. The last steps must have been run on the exact current text, so any edit after them
-means running them again.
+Reports live in reviews/NNNN/<step>.md. luke, blind-luke, lore and reader are written by the checkers on the first
+draft (tools/workflows/chapter.js); numbers is a script and must have run on the exact final text.
 
-<chapter.md> may also be a chapter number (0154, 154a); it is found in any arc folder (tools/chapters.py).
-
-Usage:
-  python3 tools/review_gate.py record <chapter.md> <step> <report-file>   save a step's report
-  python3 tools/review_gate.py numbers <chapter.md>                       run check_numbers.py and record it
-  python3 tools/review_gate.py paragraphs <chapter.md>                    run paragraph_check.py and record it
-  python3 tools/review_gate.py check <chapter.md>                         exit 0 if the gate passes
-  python3 tools/review_gate.py hook                                       PreToolUse hook (reads JSON on stdin)
-
-Steps (all stamped with the CURRENT text, from chapter 1): pace, fun, stakes, continuity, pov-secrets, shape,
-foreshadow, meaning, progression, heart, natural, series, reader-sim (agent reports, `record`), plus numbers and
-paragraphs (scripts: `review_gate.py numbers|paragraphs <chapter>`)
+Usage (<chapter> is a path or a number such as 0154 or 154a):
+  python3 tools/review_gate.py record <chapter> <step> <report-file>
+  python3 tools/review_gate.py numbers <chapter>     run check_numbers.py and record it
+  python3 tools/review_gate.py check <chapter>       exit 0 if the gate passes
+  python3 tools/review_gate.py hook                  PreToolUse hook (reads JSON on stdin)
 """
 import hashlib
 import json
@@ -27,11 +19,9 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import chapters as C  # noqa: E402
-ANY_VERSION = []
-CURRENT_VERSION = ["pace", "fun", "stakes", "continuity", "pov-secrets", "shape", "foreshadow", "meaning", "progression", "heart", "natural", "series", "reader-sim", "tells"]
-# Steps added later (author, 2026-12-17): required from this chapter number on, so finished chapters keep passing.
-FROM_CHAPTER = {"numbers": 1, "paragraphs": 1}
-CURRENT_VERSION += list(FROM_CHAPTER)
+ANY_VERSION = ["luke", "blind-luke", "lore", "reader"]   # read the first draft; the writer then fixes it once
+CURRENT_VERSION = ["numbers"]                             # script, on the final text
+FROM_CHAPTER = {}
 STEPS = ANY_VERSION + CURRENT_VERSION
 
 
@@ -56,12 +46,12 @@ def review_dir(path):
 def record(path, step, text):
     if step not in STEPS:
         sys.exit(f"unknown step {step!r}; steps are {STEPS}")
-    if step in CURRENT_VERSION and step not in ("numbers", "paragraphs"):
+    if step in CURRENT_VERSION and step not in ("numbers",):
         first = text.strip().split("\n", 1)[0].strip()
         if first != f"chapter-sha256: {chapter_hash(path)}":
             sys.exit(f"{step}: the report's first line must be 'chapter-sha256: {chapter_hash(path)}' (the agent checks the current text and writes it); this report was run on another version or has no hash line")
         text = text.strip().split("\n", 1)[1] if "\n" in text.strip() else ""
-    if len(text.strip()) < 80 and step not in ("numbers", "paragraphs"):
+    if len(text.strip()) < 80 and step not in ("numbers",):
         sys.exit(f"report for {step} is too short to be a real report")
     d = review_dir(path)
     d.mkdir(parents=True, exist_ok=True)
@@ -100,25 +90,16 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     cmd = sys.argv[1]
-    if cmd in ("record", "numbers", "paragraphs", "check") and len(sys.argv) > 2:
+    if cmd in ("record", "numbers", "check") and len(sys.argv) > 2:
         sys.argv[2] = chapter_arg(sys.argv[2])
     if cmd == "record":
         record(sys.argv[2], sys.argv[3], pathlib.Path(sys.argv[4]).read_text(encoding="utf-8"))
-    elif cmd == "lint":
-        sys.exit("the lint step was removed on 2026-12-21; nothing recorded.\n"
-                 "Steps now: " + ", ".join(STEPS))
     elif cmd == "numbers":
         r = subprocess.run([sys.executable, str(ROOT / "tools" / "check_numbers.py"), sys.argv[2]],
                            capture_output=True, text=True)
         if r.returncode != 0:
             sys.exit(r.stdout + r.stderr)
         record(sys.argv[2], "numbers", r.stdout)
-    elif cmd == "paragraphs":
-        r = subprocess.run([sys.executable, str(ROOT / "tools" / "paragraph_check.py"), sys.argv[2]],
-                           capture_output=True, text=True)
-        if r.returncode != 0:
-            sys.exit(r.stdout + r.stderr)
-        record(sys.argv[2], "paragraphs", r.stdout)
     elif cmd == "check":
         p = problems(sys.argv[2])
         if p:

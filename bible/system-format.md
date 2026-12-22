@@ -2,7 +2,7 @@
 
 > **Small numbers with decimals (author, 2026-12-21; this overrides the ×100 whole-number display):** "I like the EXP and numbers to be smaller and maybe even decimals at the start, so when we go up in later chapters it's not like 18381983321 EXP gained." Every value shows at engine scale ÷ 100 for EXP, and as the engine value for stats, with two decimals: `Strength: 1.50`, `EXP: 1.55`, `【EXP +1.50】`, `【EXP +0.01】`. An untrained adult reads 10.00. Display only: the math doesn't change.
 >
-> **Window decision (author asked for "more of a window", 2026-12-17; Claude's call, rendered at phone width in `reviews/format/window-options.png`):** a full box (╔═╗ ║) breaks on phones, because proportional fonts misalign the right edge and narrow screens wrap it. Use a **half-window** instead:
+> **Window decision (author asked for "more of a window", 2026-12-17; Claude's call):** a full box (╔═╗ ║) breaks on phones, because proportional fonts misalign the right edge and narrow screens wrap it. Use a **half-window** instead:
 > - a full or partial sheet sits between two bars of 14 `━` (U+2501), each bar on its own line, with nothing on the sides;
 > - one-line notices use Webnovel-style lenticular brackets: `【EXP +0.80】`, `【Climbing Lv. 2】`, `【Bite Lv. 2】`, `【Level 15】`. Readers of translated novels on Webnovel know this look.
 >
@@ -20,7 +20,7 @@
 
 Status: **PROVISIONAL** (2026-12-17). Written from the draft spec after a phone-reader review and a consistency review, then updated for the half-window, `--`, `???` and the word-count decisions above. Taste calls are marked *(taste call, provisional)* and listed in section 8 for the author to overrule.
 
-This file replaces "System messages: format to be decided" in `style-guide.md`. Every number shown comes from `tools/game/cli.py` (`preview`, `log`, `sheet`), never from mental arithmetic.
+Every number shown comes from `tools/game/cli.py` (`preview`, `log`, `sheet`), never from mental arithmetic.
 
 ## 0. The short version
 

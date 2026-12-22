@@ -51,22 +51,17 @@ ROOT = C.ROOT
 CACHE = ROOT / ".cache" / "mentions.json"
 CHARS_PER_TOKEN = 4
 
-AV = ".claude/skills/author-voice"
 FIXED = {
-    "drafter": ["CLAUDE.md", "STATE.md", ".claude/skills/autopilot/METHODS.md", "bible/reference/shadow-slave-ch2.md",
-                f"{AV}/SKILL.md", "bible/style-guide.md",
-                "bible/core.md", "bible/secrets.md", "bible/power-system.md", "bible/system-math.md", "bible/glossary.md",
-                "plot/threads-open.md", "plot/arcs/arc-{arc}.md", "outlines/{num}.md"],
-    "planner": ["CLAUDE.md", "STATE.md", ".claude/skills/autopilot/METHODS.md", f"{AV}/SKILL.md", "bible/core.md",
-                "bible/secrets.md", "bible/power-system.md", "bible/system-math.md", "bible/glossary.md",
-                "plot/master-plan.md", "plot/arcs/arc-{arc}.md", "plot/arcs/arc-{next_arc}.md", "plot/threads-open.md",
-                "plot/synopsis.md", "outlines/{num}.md"],
+    "drafter": ["bible/core.md", "bible/characters/mc.md", "bible/secrets.md", "bible/power-system.md",
+                "bible/system-format.md", "bible/glossary.md", "plot/threads-open.md", "plot/arcs/arc-{arc}.md",
+                "outlines/{num}.md"],
+    "planner": ["STATE.md", "bible/core.md", "bible/characters/mc.md", "bible/secrets.md", "bible/power-system.md",
+                "bible/glossary.md", "plot/master-plan.md", "plot/arcs/arc-{arc}.md", "plot/arcs/arc-{next_arc}.md",
+                "plot/threads-open.md", "outlines/{num}.md"],
     "reader": ["plot/synopsis.md"],
 }
 FIXED["checker"] = ["{chapter}"] + FIXED["drafter"]
 NOTES = {"plot/synopsis.md": "the book page: only the part after the --- line",
-         "bible/reference/shadow-slave-ch2.md": "reference for POV and voice only; never copy its wording or content",
-         f"{AV}/SKILL.md": "the story rules",
          "bible/characters/mc.md": "CURRENT STATE on top"}
 
 
