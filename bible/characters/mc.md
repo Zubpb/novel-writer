@@ -37,4 +37,12 @@ He thinks like a real person his age: he rambles, gets distracted, contradicts h
 
 ## CURRENT STATE
 
-Before chapter 1. The book is being rewritten from the start (2026-12-22); each chapter updates this section.
+After chapter 1 (the book is being rewritten from the start, 2026-12-22).
+
+- **Where:** the hatching cave, day 1, sitting in the last of the daylight patch behind the far side of the skull, tail pulled in, mouth shut, watching the dark where the cave goes on.
+- **Body:** newly hatched true dragon, small enough to fit on Lily's lap with room for a book. Washed-out grey, thin soft scales that bend when poked, thin neck, four clawed fingers on each paw (sixteen claws), long tail, wings that stuck to him while wet and don't carry him yet, slit pupils, little pointed teeth, a squeak ("Eeeeep!") for a roar. No pain, no cough, full breaths, he can run. Sore chin from two jumps, claws sore from heaving at a bone. Very hungry and cold; has eaten nothing. He drinks nothing on the page.
+- **Items:** none.
+- **Knows:** he died on the ward and has a second body; he hatched from an egg; he is a dragon; the rocks around the egg are the skeleton of a dragon the size of a cathedral that did not die of a cough.
+- **Believes:** he is a bargain-bin dragon, a poorly one (wrong, `secrets.md` #4). Lily is still out there in the corridor or going home, and Mum doesn't know yet (wrong, #3b).
+- **Fears:** whatever killed the big dragon; he thinks about how loudly he roared.
+- **No system seen yet.**

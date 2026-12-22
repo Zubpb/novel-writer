@@ -31,4 +31,4 @@
 
 ## CURRENT STATE
 
-Dead (skeleton in the hatching cave). As shown in 0001: a spine as thick as a tree trunk curving round the place he hatched, ribs taller than a door along the cave wall, a skull with eye sockets bigger than Luke, turned towards him. Dust over it, moss where it touches the floor. Luke has not yet worked out whose it is.
+Dead (skeleton in the hatching cave). As shown in the rewritten 0001: a skull the size of an ambulance with teeth longer than Luke and an empty eye he could lie down in, tipped with the top of its head to the light and its nose pointing at the broken egg; a row of back bones, ribs going up into the dark, a neck of nineteen bones, curled most of the way round the cave; the floor has set hard round them. Luke calls it a dragon, does not know whose it is, and wonders what killed it. (The older "Added by 0002" notes above come from the old version.)

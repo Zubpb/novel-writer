@@ -19,4 +19,4 @@ An old man, a fellow patient, who was there for him through his hospital years. 
 
 ## CURRENT STATE
 
-Unknown.
+Unknown. In 0001: the old man in the next bed on Luke's last night, telling one of his nightly dragon stories (enormous dragons, "Big as a cathedral"; a dragon on a barn roof, a farmer in a nightshirt). He stops telling it when Lily starts calling Luke.

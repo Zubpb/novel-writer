@@ -1,7 +1,7 @@
 # STATE
 
 **Now:** rewriting the book from chapter 1 with the new workflow (author, 2026-12-22: agents get a job, not rules). Chapters go in order; send each one to the author.
-**Last chapter written (new workflow):** none yet. The files `chapters/arc-01/0002.md` to `0010.md` are the old versions and get replaced one by one.
+**Last chapter written (new workflow):** 0001, "Your Go, Lucky" (arc 01). The files `chapters/arc-01/0002.md` to `0010.md` are the old versions and get replaced one by one.
 **Published up to:** none
 
 ## Calls Claude made that the author can overrule
