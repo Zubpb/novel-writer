@@ -26,8 +26,7 @@ No human has ever got into the region. The foster mother is only reachable when 
 - Bare black rock floor, very large: it goes on past what his eyes reach; a loud noise echoes back from very far away. The light cracks are as high as stars.
 - A slope by the egg; a black rock (Luke's size) sat on it until he rolled it down.
 - The "pale rocks" are a huge dragon skeleton curled round the egg (`characters/mother.md`).
-- The only way out he has seen: a tall black split in the wall, on the far side of the spine from the egg. Cold air full of smells comes through it. Too narrow for the big thing outside.
-- Cave rats as big as the hatchling, bald in patches, with long yellow front teeth.
+- The only way out he has seen: a tall black split in the wall, on the far side of the spine from the egg. Cold air full of smells comes through it. The nose of the big thing outside fills it from side to side.
 
 ## Leaning (from discussion, not final)
 

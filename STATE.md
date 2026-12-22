@@ -1,7 +1,7 @@
 # STATE
 
 **Now:** rewriting the book from chapter 1 with the new workflow (author, 2026-12-22: agents get a job, not rules). Chapters go in order; send each one to the author.
-**Last chapter written (new workflow):** 0002, "One" (arc 01). Next is 0003, from `outlines/0003.md`; outlines 0004-0010 are from the slow version and get redone before use. The old chapters 2-10 are in `drafts/old-ch02-10/`.
+**Last chapter written (new workflow):** 0002, "One" (arc 01). It ends on a nose filling the split; the rat has not appeared yet. Next is 0003, from `outlines/0003.md`; outlines 0004-0010 are from the slow version and get redone before use. The old chapters 2-10 are in `drafts/old-ch02-10/`.
 **Published up to:** none
 
 ## Calls Claude made that the author can overrule
@@ -14,6 +14,7 @@
 
 - What blocks the draught in chapter 2 is the foster mother.
 - The system starts at the end of chapter 1, not chapter 4: his own eggshell gives EXP.
+- The system shows itself in whatever language you think in.
 
 ## Waiting on the author
 

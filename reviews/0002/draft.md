@@ -1,31 +1,51 @@
 # Chapter 2: One
 
-First he wanted to see the screen again.
+He didn't get up straight away.
 
-If there was EXP, there had to be somewhere it went. Luke sat down by the puddle and tried to open a menu. He tried saying "status", which came out as "eep". He tried "menu", which also came out as "eep". He tried swiping at the air with one foot, and fell over.
+He waited to see if it would happen again. There was the puddle, and the dripping, and the dark. He looked left and right. He looked behind him, in case somebody was holding up a sign.
 
-*Oh, come on. Just show me.*
+*It said EXP,* he thought. *It definitely said EXP.*
 
-It showed him.
+He could just about believe in the dragon. The dragon had feet, and when it fell over, it hurt. But that had been *writing*. It had been in English! It had hung there in front of his face, in a cave, with a little plus sign on it.
+
+There was a sensible explanation, and Luke made himself think it. People's brains did things when they were dying. They saw tunnels, and lights, and their dead gran. He'd played a lot of games and heard a lot of stories, and maybe this was just what came out when you shook him. In which case he hadn't finished dying yet. He was still in the bed, and Lily was still holding his hand and telling him about the village, and if he listened hard enough he'd hear her.
+
+He listened as hard as he could.
+
+The water dripped.
+
+It was a while before he got up and went over to the egg. He picked a flake off the broken edge, about as big as a fingernail, and put it on his tongue. This time he kept his eyes wide open.
+
+【EXP +0.03】
+
+Luke yelped and jumped backwards, and the words came with him.
+
+He turned his head and they turned too. He shut one eye, and then the other. He tried to rub them off with his foot. They weren't in the cave at all. They were in *him*, somewhere just behind his eyes, and something had put them there. It had seen him eat a crumb, and it had written it down.
+
+"Eep?" he said, very quietly. It was supposed to be *who's there*.
+
+Nobody was. The words were already going, and he was so frightened that it surprised him how much he didn't want them to. *No, wait,* he thought, and he snatched at them, the way you'd snatch at a dream when you've just woken up, and they opened.
 
 ━━━━━━━━━━━━━━
 Name: --
 Race: ???
 Class: --
 Level: --
-EXP: 0.06
+EXP: 0.09
 Storage: --
 
-Strength: 0.58
-Toughness: 0.90
+Strength: 0.63
+Toughness: 0.94
 Speed: 1.50
-Endurance: 0.66
+Endurance: 0.69
 Senses: 3.50
 ━━━━━━━━━━━━━━
 
-This time it stayed as long as he kept looking at it.
+He didn't dare move. It stayed where it was for as long as he kept looking at it.
 
-*Luke,* he told it, because the first line was empty and that seemed rude. Nothing happened. *Lucky, then.* The line stayed empty. He told it he was a dragon, too, since it was obviously stuck on that one, and it went on not knowing. He didn't have a level either. He'd never played anything that started you below level one.
+It was a chart. He'd seen thousands of those. They'd hung on the end of every bed he'd ever had, and he'd learned to read them upside down when he was seven, because nobody would tell him what was on them. This one was the right way up, and it was about him. So he read it the way he read all of them, from the top, looking for the bad news.
+
+The first line was empty. *Luke,* he told it, since that seemed rude. Nothing happened. *Lucky, then.* It stayed empty. He told it he was a dragon, too, because it was obviously stuck on that one, and it went on not knowing.
 
 Then he got to Strength.
 
@@ -35,13 +55,11 @@ It had been a long time since he'd expected anything else from a number. When he
 
 In all that time it had never gone up. Not once, not by one.
 
-Luke looked at the EXP line, which a minute ago had presumably said nothing at all. Then he looked at the egg.
-
-He got up and went to eat it.
+He looked at the EXP line. It had counted the crumb. Then he looked at the rest of the egg, and he forgot to be frightened.
 
 ---
 
-The best piece wasn't in the egg. It was a big curved bit off the top, as long as his whole front leg, and when he'd headbutted his way out it had gone skidding off and slid in behind a stone. He could see the white edge of it. He couldn't get his head in far enough to reach.
+The easiest piece wasn't in the egg. It was a bit off the top, about the size of the one off his shoulder, already broken off and ready to eat, and when he'd headbutted his way out it had gone skidding away and slid in behind a stone. He could see the white edge of it. He couldn't get his head in far enough to reach.
 
 So he'd move the stone. It was a lump of black rock about his own size, and it sat on the slope as if it had been there forever. He put his shoulder against it and pushed. His feet slid out behind him until he was lying on his stomach. He got up and tried it with his back, and then with his forehead, and the stone took no interest in any of it.
 
@@ -53,11 +71,11 @@ The broken edge came away easily, in flakes. Lower down it got thicker, and he h
 
 He ate until there was only the bottom left, a bowl as thick as his foot, which his teeth just skated over. He licked it to be sure.
 
-【EXP +0.24】
+【EXP +0.21】
 
 "Eep!" said Luke.
 
-He had the sheet open before the words were gone. Strength had moved. It had gone up by more than half. It had also stopped just short of one, so close that it felt personal.
+He had the sheet open before the words were gone. Strength had moved. It had gone up by nearly half. It had also stopped just short of one, so close that it felt personal.
 
 *You're joking. That close?*
 
@@ -71,7 +89,7 @@ It moved about as much as a fingernail. Luke made a sound like a kettle and went
 
 It rolled down the slope, faster and faster, and hit something at the bottom with a *boom*.
 
-Luke stood in the place where it had been, with his sides heaving. The piece of shell lay between his feet. He picked it up and ate the whole thing, slowly, with his eyes shut.
+Luke stood in the place where it had been, with his sides heaving. The piece of shell lay between his feet. There were only about three crunches in it. He ate them slowly, with his eyes shut.
 
 【EXP +0.06】
 
@@ -103,15 +121,15 @@ He'd spent a lot of his life being shown the inside of his own hip on a screen. 
 
 He took his foot off.
 
-The pillars were ribs. Each one was thicker than an oak, and they rose out of the line of boulders and leaned in over him until he lost the tops. The line of boulders was a spine. He backed away from it, into the ring, and turned in a circle. There were four long bones around him, laid in a curl, and each of them ended in a hook as tall as a door. It took him a moment to see all four at once, as a hand.
+The line of boulders was a spine. The pillars were ribs, each one thicker than an oak, and they leaned in over him until he lost the tops. He backed away into the ring and turned in a circle. There were four long bones around him, laid in a curl, and each of them ended in a hook as tall as a door. It took him a moment to see all four at once, as a hand.
 
 It had been holding the egg.
 
-Luke thought about hills, and the people who built villages on them. The old man used to spread his arms over the blanket to show how big a dragon was, and then shake his head, because it wasn't enough. It hadn't been anywhere close.
+Luke thought about hills, and the people who built villages on them. The old man used to spread his arms over the blanket to show how big a dragon was, and then shake his head, because it wasn't enough.
 
-He climbed out between two of the fingers and followed the bones round. It was a long walk. The dragon lay curled up on its side like a sleeping cat, with the hand in the middle, and at the far end of the neck, chin on the rock, was the skull. You could have parked an ambulance in the eye. It was facing the egg.
+He climbed out between two of the fingers and followed the bones round. It was a long walk. The dragon lay curled up like a sleeping cat, with the hand in the middle, and at the end of the neck was the skull, chin on the rock, facing the egg. You could have parked an ambulance in the eye.
 
-From here he could see past it, out between the ribs, to the part of the cave that the body had been hiding from him. There was a split in the wall there, tall and black. It was the only way out he'd seen. Cold air came through it and moved over his face, and it smelled of a hundred things he had no names for, and at least one of them was food.
+From here he could see what the bones had been hiding from him. In the cave wall, on the far side of the spine from the egg, there was a split, tall and black. It was the only way out he'd seen. Cold air came through it into his face, and it smelled of a hundred things he had no names for, and at least one of them was food.
 
 He'd taken two steps towards it when he remembered the old man's first question.
 
@@ -140,27 +158,3 @@ Then it started again, going the other way. The air slid past him towards the sp
 *That's breathing,* thought Luke. *That's something breathing in.*
 
 It had put its face in the door. That was only its face.
-
-*I threw a rock down a hill. I made the loudest noise I could possibly make, and then I stood here feeling pleased with myself.*
-
-There was a gap under the hinge of the jaw, low and narrow, and he was in it before he'd finished the thought. He shoved himself backwards until there was bone against his tail and bone on both sides of him, and tucked in his wings. Out in the dark, claws scraped on stone. Something leaned, and grit pattered down off the wall, and leaned again. The split held. It was too big to get in.
-
-It didn't go away, either. The warm air came and went, and Luke lay under a dead dragon and tried to breathe only when it did.
-
-That was how he came to hear the other thing.
-
-It was a quick, light, scrabbling sound, and it was on this side of the gap. It ran a little way and stopped. It ran again. Whatever was at the door had scared something in ahead of it, and now that something was looking for what he'd been looking for, a hole too small for a monster to follow it into. It came along the wall and past the teeth. It was in a terrible hurry. It came round the corner of the jaw, straight in at the only opening, and stopped with its nose a foot from his.
-
-It was a rat. It was also as big as he was.
-
-It was bald in patches, and its sides were going in and out, and it had long yellow front teeth that didn't fit in its mouth. It stared at him. Luke stared at it. He could see it work the whole thing out, because he was working it out too. There was one hole, and there were two of them. Behind it was the thing in the door. Behind him was bone.
-
-He tried to go back a bit further anyway, and there wasn't any further.
-
-*I've never been in a fight,* he thought. *I've never even been in an argument standing up.*
-
-The rat's lips went back.
-
-An hour ago he couldn't have budged a stone. Luke dug in his claws, the way he had on the slope, and felt it start at his back feet and come all the way up. He opened his mouth and showed the rat every one of his very small teeth.
-
-This time it didn't come out as "eep".

@@ -19,4 +19,4 @@ An old man, a fellow patient, who was there for him through his hospital years. 
 
 ## CURRENT STATE
 
-Unknown. In 0001: the old man in the next bed since Luke was fifteen, with terrible lungs and a wonderful voice. The first night he asked, with no hello, "Do you know why a dragon never sleeps with its back to the door?" (the answer is not given in the chapter). He told dragon stories most nights for the better part of five years; none came from a book ("Around"). He did not use his voice on Luke's last night.
+Unknown. In 0001: the old man in the next bed since Luke was fifteen, with terrible lungs and a wonderful voice. The first night he asked, with no hello, "Do you know why a dragon never sleeps with its back to the door?" (the answer is not given in the chapter). He told dragon stories most nights for the better part of five years; none came from a book ("Around"). He did not use his voice on Luke's last night. 0002: Luke remembers him spreading his arms over the blanket to show how big a dragon was, then shaking his head; and recalls the riddle's answer, "Because it knows what comes through doors."

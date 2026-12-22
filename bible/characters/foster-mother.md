@@ -45,7 +45,7 @@ He lets her care for him, then loses her. The wrong lesson he takes from it: car
 
 ## CURRENT STATE
 
-**New workflow, after 0002 (final):** day 1, not yet seen. The stone's boom is followed by something putting its face in the split in the cave wall: warm breath stinking of meat, claws scraping stone, too big to get in, still there at the end. It has scared a cat-sized rat into the cave. Luke does not know what it is. (That it is her is Claude's call, see `STATE.md`; the page does not say.) Everything below describes the old chapters 4-8 (`drafts/old-ch02-10/`), not the rewritten book.
+**New workflow, after 0002 (final):** day 1, only her nose seen. The draught at the split stops, then moves as slow breathing, warm and stinking of meat; then something dark and wet fills the split from side to side, with two holes that open and close. Luke thinks the stone's boom brought it. He does not know what it is. (That it is her is Claude's call, see `STATE.md`; the page does not say.) Everything below describes the old chapters 4-8 (`drafts/old-ch02-10/`), not the rewritten book.
 
 Not yet met. In 0004 (day 2) she killed a horse-sized goat on the grassy shoulder below the cloud, ate from the chest, cracked a leg bone lengthways for the marrow and left the heart (the reread gift, never said). Luke saw only the carcass and her footprint (four toes and a heel pad, wide enough for him to lie in) and fled; he thinks it is a monster that will come back for the rest. Night of day 2 (shown in 0005 only by traces): she followed his trail, lay against the far side of the fallen tree's root plate all night, warm through the dirt at his back, and left before dawn without touching him. Her prints lie on top of his. He has not seen her.
 

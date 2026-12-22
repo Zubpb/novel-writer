@@ -47,3 +47,8 @@ A true dragon growing stronger can be noticed from outside the world. The strong
 ## Avoid
 
 A monster-evolution menu (picking evolutions and skills like *So I'm a Spider* or *Slime*). Growth must not feel like shopping.
+
+
+## What language the system is in (Claude's call, 2026-12-22; author can overrule)
+
+There are no letters in it. It's inside your head, so everyone sees it in the language they think in. Luke sees English, and that's why real writing in this world will still be unreadable to him.

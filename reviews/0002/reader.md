@@ -1,17 +1,21 @@
-Yes, it's good. I'd click next chapter straight away.
+**Verdict:** Good. I'd read chapter 3. Nothing here breaks it, but a few spots could be smoother.
 
-**What worked**
-- Getting stronger felt great. He fails to move the stone, eats, and the same stone moves. The grip-test backstory with Dad makes a tiny number matter, and "It went up, Dad" was the best moment in the chapter. Stopping just short of 1 was a nice tease.
-- The loud boom is his win and also what brings the monster. That made the second half feel earned.
-- The dead dragon having turned round to shield the egg hit me, and the needles and Mum's cardigan sold it.
-- The ending is a proper cliffhanger: one hole, two animals, and he uses the same push from the back feet. The last line lands.
+**The system window:** It doesn't feel forced to me. He doubts it, tries the "I'm still dying in the bed" explanation, tests it with a crumb, gets scared when the words follow his head, then reads it like a hospital chart. That last part is his own reaction, not the standard webnovel one.
+- Small wobble at the start: chapter 1 ends with him recognising EXP, tail thumping, turning to the egg. Chapter 2 opens with him doubting it and scared. I can buy excitement first and doubt second, but the switch isn't shown. One line would do it.
+- "Something had put them there. It had seen him eat a crumb" is the creepiest idea in the chapter, and it never comes back. "He forgot to be frightened" covers the moment, but one uneasy thought later would stop it feeling dropped.
+- "He snatched at them... and they opened" is a little handy. I didn't mind.
 
-**What's bad about it**
-- The EXP looks off. In chapter 1 a scrap stuck to his shoulder, three crunches, gives +0.06. Here the "best piece", as long as his front leg, also gives +0.06, and nearly the whole egg gives only +0.24. Readers who like numbers will notice, and it makes the prize he worked for look small. Make the shoulder scrap worth less, or this piece worth more, or give a reason.
-- The slowest stretch is between the boom and the breathing. Bones, ribs, spine, hand, walk to the skull, crack in the wall, old man's riddle, Mum: it's one discovery after another with nothing pressing him. I didn't skim, but it's where I would. A little shorter would help.
-- I lost the layout there. I had to reread to work out where the door was compared with the spine, the hand and the skull, and the "it turned round" reveal depends on it. One plain sentence placing the door behind the spine before the riddle would fix that.
-- Small: only Strength is shown at the end. I wanted to know if the other stats moved too.
+**Getting stronger:** The best part. He fails at the stone, eats, just misses 1, moves the stone, gets the last piece, hits 1.00. The grip test with Dad makes a tiny number matter, and "It went up, Dad" got me.
+- I wanted the full sheet once more at the end. Only Strength is shown, so I don't know if anything else moved.
+- The food amounts look off. A fingernail flake gives 0.03, a three-crunch piece gives 0.06, and nearly the whole bucket-sized egg gives only 0.21. That should be a much bigger meal.
 
-**Did it keep moving?** Yes, apart from that dip in the bone section. Every scene changes something, and the last part is fast.
+**Anything forced or skipped:**
+- The stone is slightly set up. The shell slid behind it on an open slope, so why can't he go round? Say it's wedged against something.
+- The monster turns up just as he finishes working out the dead dragon. The boom probably drew it, which is a great consequence of his win, but the chapter never connects them. A quick "the boom" thought would make it his fault instead of good timing.
 
-Only the EXP and the layout really need fixing. The rest is fine as it is.
+**Pace:** It keeps moving. The slowest stretch is the walk round the skeleton, but the back-to-the-door reveal pays for it, and Mum's cardigan is lovely.
+- I lost the layout there. First the ribs are behind the spine as seen from the egg. Later the ribs are between the egg and the spine. The second one makes sense.
+
+**Ending:** The draught stopping and then reversing is properly scary. The last two lines are weaker: "That was only its face" made me stop and work out what he could actually see. I'd end on something he sees or smells in the gap, or make clear that the face alone fills the whole split.
+
+**If you only fix three:** link the boom to the monster, fix the rib/spine layout, clear up the last line.
