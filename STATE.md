@@ -20,6 +20,8 @@ Decided so far: premise (true dragon hatchling, working title *Rebirth of the Tr
 
 ## Decisions waiting on the author
 
+- **Fresh chapter 1 (2026-12-22):** `drafts/0001-fresh.md`, written in one go with none of the project's rules, planners or checkers, at the author's request. The checked version in `chapters/arc-01/0001.md` is untouched. If the author prefers the fresh one, it replaces 0001 and chapters 2+ get rewritten the same way.
+
 - **From the blind readers after 0008 (`reviews/plot/judge-ch0008.md`), taste calls for chapters 11+:** (1) her first absence right after the molt (about ch 12-14), with a few dusks of her staring at the horizon first: he wakes in his new body to an empty nest and no food, so she gets a felt agenda and the Her stretch gets a deadline (moves an accepted beat earlier; Claude recommends it); (2) decide who killed his real mother before T13's next hint: all three readers assume humans did, so if it's something else, their guess becomes useful misdirection.
 
 - **Before 0004 is published: the Webnovel paste test** (`bible/system-format.md` 3.2): paste an export that has a sheet into a Webnovel draft and look at it on a phone: every sheet line on its own line, and the empty lines between the groups still there. Only the author's phone can do this.
